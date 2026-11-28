@@ -7,6 +7,12 @@
  * and billing are preserved. Do not add local-branch exceptions for nationals.
  */
 export const excludedWebsiteDomains = [
+  // Southern Home Services operates across multiple US regions under NAEHS.
+  'airnowhvac.com',
+  'calldunns.com',
+  'cunninghamhvac.com',
+  'fastofflorida.com',
+
   // Public operating brands of the national TurnPoint Services group.
   'accutempbr.com',
   'accutempbr.generacdealers.com',
