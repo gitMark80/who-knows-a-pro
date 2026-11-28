@@ -78,6 +78,7 @@ for (const website of [
   'https://www.donovanac.com/',
   'https://www.getbest.com/',
   'https://redcapnow.com/',
+  'https://hansensupertechs.com/',
   'https://www.accutempbr.com/',
   'https://accutempbr.generacdealers.com/',
   'https://blakebrothers.com/',

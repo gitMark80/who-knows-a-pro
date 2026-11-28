@@ -14,6 +14,7 @@ export const excludedWebsiteDomains = [
   'myreliablepower.com',
 
   // Wrench Group and Apex operate national home-service networks.
+  'hansensupertechs.com',
   'coolray.com',
   'cooltoday.com',
   'donovanac.com',
