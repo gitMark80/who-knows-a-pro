@@ -65,6 +65,13 @@ for (const website of ['https://www.911restorationmississippigulfcoast.com/', 'h
 }
 
 for (const website of [
+  'https://www.mazdafwb.com/',
+  'https://www.timsmithacura.com/',
+  'https://johnleenissan.com/',
+  'https://www.crestviewbuickgmc.com/',
+  'https://www.billcramergm.com/about-us/',
+  'https://www.allenturnerchevrolet.com/',
+  'https://www.prestonhood.com/',
   'https://www.cannonnissanmosspoint.com/collision-center.htm',
   'https://www.lokeynissan.com/',
   'https://www.porscheofdestin.com/',

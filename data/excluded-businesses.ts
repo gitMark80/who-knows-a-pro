@@ -8,6 +8,13 @@
  */
 export const excludedWebsiteDomains = [
   // Dealership locations operating under national manufacturer brands.
+  'mazdafwb.com',
+  'timsmithacura.com',
+  'johnleenissan.com',
+  'crestviewbuickgmc.com',
+  'billcramergm.com',
+  'allenturnerchevrolet.com',
+  'prestonhood.com',
   'cannonnissanmosspoint.com',
   'lokeynissan.com',
   'porscheofdestin.com',
