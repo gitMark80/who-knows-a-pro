@@ -7,6 +7,9 @@
  * and billing are preserved. Do not add local-branch exceptions for nationals.
  */
 export const excludedWebsiteDomains = [
+  // Serclean operates as part of the national HighGround restoration network.
+  'serclean.com',
+
   // Local operating names of Legacy Service Partners and NearU.
   'lunsfordac.com',
   'customairinc.com',

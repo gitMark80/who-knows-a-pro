@@ -65,6 +65,7 @@ for (const website of ['https://www.911restorationmississippigulfcoast.com/', 'h
 }
 
 for (const website of [
+  'https://www.serclean.com/',
   'https://www.generxgenerators.com/service-areas/florida/panama-city/',
   'https://www.lunsfordac.com/',
   'https://www.customairinc.com/',
