@@ -7,6 +7,14 @@
  * and billing are preserved. Do not add local-branch exceptions for nationals.
  */
 export const excludedWebsiteDomains = [
+  // Local operating names of Legacy Service Partners and NearU.
+  'lunsfordac.com',
+  'customairinc.com',
+  // Wind River operates a national network and displays acquired septic brands at this host.
+  'wrenvironmental.com',
+  // GenerX is a national Canter Power Systems operating brand.
+  'generxgenerators.com',
+
   // Southern Home Services operates across multiple US regions under NAEHS.
   'airnowhvac.com',
   'calldunns.com',
