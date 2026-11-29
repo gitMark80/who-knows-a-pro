@@ -7,6 +7,11 @@
  * and billing are preserved. Do not add local-branch exceptions for nationals.
  */
 export const excludedWebsiteDomains = [
+  // Dealership locations operating under national manufacturer brands.
+  'cannonnissanmosspoint.com',
+  'lokeynissan.com',
+  'porscheofdestin.com',
+
   // Serclean operates as part of the national HighGround restoration network.
   'serclean.com',
 
