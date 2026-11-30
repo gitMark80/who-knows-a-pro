@@ -4,6 +4,7 @@ const commercialOnly = /\b(commercial[- ]only|commercial (?:facility|facilities|
 const intermediary = /\b(referral (?:site|website|service)|lead seller|lead[- ]generation (?:company|website|site|service|platform|network)|contractor[- ]matching|vendor network|managed (?:vendor|contractor|technician) network|sources? unrelated vendors)\b/i;
 const thirdPartyMatching = /\b(?:independent matching service|not (?:a |an )?(?:restoration|installation|repair|service) contractor|connects? [^.!?\n]{0,60}homeowners with (?:a |an )?(?:pre-vetted|vetted|independent|third-party|licensed local)[, ]+(?:[^.!?\n]{0,32} )?(?:installers?|contractors?|professionals?|pros|technicians?))\b/i;
 const contractorReferral = /\b(?:connect(?:s|ing)? (?:you|customers|homeowners) (?:to|with) (?:local|independent|participating) (?:service )?contractors|our partners will (?:be in contact with|contact|reach out to) you|join (?:the|our) waitlist[^.!?\n]{0,140}(?:find|match)[^.!?\n]{0,48}(?:electricians?|contractors?|technicians?))\b/i;
+const outsourcedService = /\b(?:(?:we (?:match|connect) (?:you|homeowners|property owners) (?:with|to) (?:an? )?(?:independent|third-party)[, ]+(?:licensed )?(?:electricians?|contractors?|installers?|technicians?))|we (?:do not|don.t) perform (?:the |any )?(?:electrical |installation |repair |restoration |plumbing )?work ourselves)\b/i;
 const vagueGeography = /\b(nationwide|all 50 states|throughout florida|the southeast)\b/i;
 
 export function validateQualifyingCandidate(candidate, { catalog, finalUrl } = {}) {
@@ -21,7 +22,7 @@ export function validateQualifyingCandidate(candidate, { catalog, finalUrl } = {
 
   const combined = [candidate.evidenceNote, candidate.customerEvidence, candidate.providerEvidence, candidate.officialServiceExcerpt].join(' ');
   assert(!commercialOnly.test(combined), `Commercial-only evidence rejected for ${label}`);
-  assert(!intermediary.test(combined) && !thirdPartyMatching.test(combined) && !contractorReferral.test(combined), `Intermediary/network evidence rejected for ${label}`);
+  assert(!intermediary.test(combined) && !thirdPartyMatching.test(combined) && !contractorReferral.test(combined) && !outsourcedService.test(combined), `Intermediary/network evidence rejected for ${label}`);
   if (vagueGeography.test(candidate.geographicEvidence)) {
     assert(/\b(city|county|metro|branch|street address|location|service area)\b/i.test(candidate.geographicEvidence), `Broad geography without a specific local connection rejected for ${label}`);
   }

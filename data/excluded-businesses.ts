@@ -468,6 +468,14 @@ export const excludedWebsiteDomains = [
   'maidright.com',
   'maids.com',
   'restoration1ofgulfcoast.com',
+  // National manufacturer dealership service departments using local domains.
+  'bobtylertoyota.com',
+  'panamacitytoyota.com',
+  'classicmazda.com',
+  'lexusofwestkendall.com',
+  'easternshoretoyota.com',
+  'sandysansingford.com',
+  'stadiumtoyota.com',
   // Official domain currently resolves to a Wix disconnected-domain error page.
   'solveall.biz',
   // Official domains failed production-time working-site verification; source records are retained.

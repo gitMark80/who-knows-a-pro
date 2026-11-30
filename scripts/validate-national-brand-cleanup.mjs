@@ -65,6 +65,13 @@ for (const website of ['https://www.911restorationmississippigulfcoast.com/', 'h
 }
 
 for (const website of [
+  'https://www.bobtylertoyota.com/',
+  'https://www.panamacitytoyota.com/',
+  'https://www.classicmazda.com/',
+  'https://www.lexusofwestkendall.com/',
+  'https://www.easternshoretoyota.com/',
+  'https://www.sandysansingford.com/',
+  'https://www.stadiumtoyota.com/',
   'https://www.mazdafwb.com/',
   'https://www.timsmithacura.com/',
   'https://johnleenissan.com/',
