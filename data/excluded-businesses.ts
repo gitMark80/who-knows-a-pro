@@ -248,6 +248,7 @@ export const excludedWebsiteDomains = [
   'pwiconstruction.com',
   'renosys.com',
   'retailfixit.com',
+  'uplandservices.com',
   'slmfacilities.com',
   'smartbuildne.com',
   'smartcaresolutions.com',
