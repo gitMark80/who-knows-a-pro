@@ -476,6 +476,8 @@ export const excludedWebsiteDomains = [
   'easternshoretoyota.com',
   'sandysansingford.com',
   'stadiumtoyota.com',
+  'audihuntsville.com',
+  'bramanmotorsbmw.com',
   // Official domain currently resolves to a Wix disconnected-domain error page.
   'solveall.biz',
   // Official domains failed production-time working-site verification; source records are retained.

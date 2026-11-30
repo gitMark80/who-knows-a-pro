@@ -72,6 +72,8 @@ for (const website of [
   'https://www.easternshoretoyota.com/',
   'https://www.sandysansingford.com/',
   'https://www.stadiumtoyota.com/',
+  'https://www.audihuntsville.com/en/service/service-scheduling/',
+  'https://www.bramanmotorsbmw.com/service/',
   'https://www.mazdafwb.com/',
   'https://www.timsmithacura.com/',
   'https://johnleenissan.com/',
