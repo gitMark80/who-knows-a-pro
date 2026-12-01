@@ -7,6 +7,10 @@
  * and billing are preserved. Do not add local-branch exceptions for nationals.
  */
 export const excludedWebsiteDomains = [
+  // Coastal Mississippi operates under the international Leisure Pools brand.
+  'leisurepoolscoastalmississippi.com',
+  'leisurepoolsusa.com',
+
   // Dealership locations operating under national manufacturer brands.
   'mazdafwb.com',
   'timsmithacura.com',
