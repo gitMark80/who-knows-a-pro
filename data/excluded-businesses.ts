@@ -123,6 +123,7 @@ export const excludedWebsiteDomains = [
 
   // 911 Restoration and OGD use national brands on these local sites.
   '911restorationmississippigulfcoast.com',
+  '911restorationsouthalabama.com',
   'ogd.com',
   'overheadgaragedoorpensacola.com',
 
@@ -266,6 +267,7 @@ export const excludedWebsiteDomains = [
   'venergygroup.com',
   'vixxo.com',
   'vortexdoors.com',
+  'vortexdoorstallahassee.com',
   'vxoservices.com',
   'wheels.com',
   'williamsdiversified.com',
@@ -363,10 +365,14 @@ export const excludedWebsiteDomains = [
   'nationalgeneral.com',
   'nationalhailanddent.com',
   'npiweb.com',
+  'odcpensacola.com',
   'overheaddoor.com',
   'overheaddoorbatonrouge.com',
   'overheaddoorclearwater.com',
   'overheaddoorcompanyofhuntsville.com',
+  // Local domains of DuraServ garage-door divisions.
+  'ohdfireplace.com',
+  'ohdno.com',
   'ohdsarasota.com',
   'pdr-br.com',
   'pepboys.com',
@@ -460,6 +466,8 @@ export const excludedWebsiteDomains = [
   'mrfencepensacola.com',
   'pella.com',
   'trulynolen.com',
+  'windowworld.com',
+  'windowworlddothan.com',
   'windowworldpensacola.com',
   'windowworldriverregion.com',
   'windowworldsouthernms.com',
