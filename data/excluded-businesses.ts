@@ -422,6 +422,9 @@ export const excludedWebsiteDomains = [
   'trutechinc.com',
   'twomaidscleaning.com',
   'unitedwaterrestoration.com',
+  'uwrgmobile.com',
+  // National franchise brand with locally branded service-area pages.
+  'pacificlawnsprinklers.com',
   'unitedvanlines.com',
   'uslawns.com',
   'usaa.com',
