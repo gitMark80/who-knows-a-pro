@@ -18,13 +18,13 @@
     "displayedEmpty": 0,
     "displayedDeficit": 6399
   },
-  "verifiedNewBusinesses": 0,
-  "newBusinessPlacements": 0,
-  "existingBusinessPlacements": 0,
-  "shortfall": 1000,
-  "awaitingDeployment": 64,
-  "awaitingLiveVerification": 64,
-  "publicationStatus": "Validated for publication. Live checks pending deployment.",
+  "verifiedNewBusinesses": 50,
+  "newBusinessPlacements": 51,
+  "existingBusinessPlacements": 13,
+  "shortfall": 950,
+  "awaitingDeployment": 0,
+  "awaitingLiveVerification": 0,
+  "publicationStatus": "Production deployed and live pages checked",
   "nationalVisibilityRemovals": [
     {
       "name": "Turan Foley Collision Center",
@@ -39,7 +39,14 @@
       ],
       "sourceVerifiedAt": "2026-12-01",
       "evidenceNote": "The collision operation is serviced under the national Chevrolet, Buick and Cadillac dealership brands. The parent dealership website and Cadillac collision service identify the same Gulfport operation.",
-      "status": "awaiting-production-verification"
+      "status": "live-removed",
+      "liveVerification": {
+        "status": 200,
+        "removed": true,
+        "nationalProfileStatus": 404,
+        "nationalSitemapExcluded": true,
+        "retailPublicStatus": 404
+      }
     },
     {
       "name": "Turan Foley Collision Center",
@@ -54,7 +61,14 @@
       ],
       "sourceVerifiedAt": "2026-12-01",
       "evidenceNote": "The collision operation is serviced under the national Chevrolet, Buick and Cadillac dealership brands. The parent dealership website and Cadillac collision service identify the same Gulfport operation.",
-      "status": "awaiting-production-verification"
+      "status": "live-removed",
+      "liveVerification": {
+        "status": 200,
+        "removed": true,
+        "nationalProfileStatus": 404,
+        "nationalSitemapExcluded": true,
+        "retailPublicStatus": 404
+      }
     }
   ],
   "retailFixIt": {
@@ -845,6 +859,19 @@
       "observedVisible": true,
       "status": "pending",
       "evidence": "The residential page documents real homeowner garage-door work, while the city landing page emphasizes industrial and commercial facilities. Confirm that the local operation directly offers household garage-door service. Keep this placement outside verified counts until the service and city are jointly supported."
+    },
+    {
+      "name": "LuxLine Automotive Refinishing",
+      "city": "panama-city-fl",
+      "category": "auto-body-collision",
+      "sourceUrls": [
+        "https://luxlinerefinishing.com/",
+        "https://whoknowsapro.com/panama-city-fl/auto-body-collision"
+      ],
+      "sourceVerifiedAt": "2026-12-01",
+      "observedVisible": true,
+      "status": "pending",
+      "evidence": "Earlier first-party content describes consumer vehicle refinishing across Bay County. The direct official website currently returns a client-rendered shell, so it could not support a fresh complete qualification count."
     }
   ],
   "collisionPageAudits": [
@@ -3153,9 +3180,23 @@
       ],
       "researchId": 14,
       "baselineMainSlug": null,
-      "status": "validated-awaiting-publication",
+      "status": "live-verified",
       "businessSlug": "a1-patio-screen-inc",
-      "placementId": "verified-v1-biloxi-ms-screen-enclosures-pool-cages-a1patioandscreen-com"
+      "placementId": "verified-v1-biloxi-ms-screen-enclosures-pool-cages-a1patioandscreen-com",
+      "liveVerification": {
+        "city": "biloxi-ms",
+        "category": "screen-enclosures-pool-cages",
+        "businessSlug": "a1-patio-screen-inc",
+        "page": "https://whoknowsapro.com/biloxi-ms/screen-enclosures-pool-cages",
+        "pageStatus": 200,
+        "status": "live-verified",
+        "matchedCards": 1,
+        "publicWebsiteHref": "https://www.a1patioandscreen.com/",
+        "officialStatus": 200,
+        "officialFinalUrl": "https://www.a1patioandscreen.com/",
+        "officialBodyLength": 1322,
+        "sourceTokenOverlap": 1.0
+      }
     },
     {
       "name": "A1 Patio & Screen Inc.",
@@ -3186,9 +3227,23 @@
       ],
       "researchId": 14,
       "baselineMainSlug": null,
-      "status": "validated-awaiting-publication",
+      "status": "live-verified",
       "businessSlug": "a1-patio-screen-inc",
-      "placementId": "verified-v1-gulfport-ms-screen-enclosures-pool-cages-a1patioandscreen-com"
+      "placementId": "verified-v1-gulfport-ms-screen-enclosures-pool-cages-a1patioandscreen-com",
+      "liveVerification": {
+        "city": "gulfport-ms",
+        "category": "screen-enclosures-pool-cages",
+        "businessSlug": "a1-patio-screen-inc",
+        "page": "https://whoknowsapro.com/gulfport-ms/screen-enclosures-pool-cages",
+        "pageStatus": 200,
+        "status": "live-verified",
+        "matchedCards": 1,
+        "publicWebsiteHref": "https://www.a1patioandscreen.com/",
+        "officialStatus": 200,
+        "officialFinalUrl": "https://www.a1patioandscreen.com/",
+        "officialBodyLength": 1322,
+        "sourceTokenOverlap": 1.0
+      }
     },
     {
       "name": "Lagniappe Electric",
@@ -3219,9 +3274,23 @@
       ],
       "researchId": 23,
       "baselineMainSlug": "lagniappe-electric",
-      "status": "validated-awaiting-publication",
+      "status": "live-verified",
       "businessSlug": "lagniappe-electric",
-      "placementId": "verified-v1-new-orleans-la-generator-installation-lagniappeelectric-com-about"
+      "placementId": "verified-v1-new-orleans-la-generator-installation-lagniappeelectric-com-about",
+      "liveVerification": {
+        "city": "new-orleans-la",
+        "category": "generator-installation",
+        "businessSlug": "lagniappe-electric",
+        "page": "https://whoknowsapro.com/new-orleans-la/generator-installation",
+        "pageStatus": 200,
+        "status": "live-verified",
+        "matchedCards": 1,
+        "publicWebsiteHref": "https://www.lagniappeelectric.com/about/",
+        "officialStatus": 200,
+        "officialFinalUrl": "https://www.lagniappeelectric.com/about/",
+        "officialBodyLength": 2276,
+        "sourceTokenOverlap": 1.0
+      }
     },
     {
       "name": "Jacksonville Screens",
@@ -3252,9 +3321,23 @@
       ],
       "researchId": 35,
       "baselineMainSlug": null,
-      "status": "validated-awaiting-publication",
+      "status": "live-verified",
       "businessSlug": "jacksonville-screens",
-      "placementId": "verified-v1-jacksonville-fl-screen-enclosures-pool-cages-jacksonvillescreens-com-about-us"
+      "placementId": "verified-v1-jacksonville-fl-screen-enclosures-pool-cages-jacksonvillescreens-com-about-us",
+      "liveVerification": {
+        "city": "jacksonville-fl",
+        "category": "screen-enclosures-pool-cages",
+        "businessSlug": "jacksonville-screens",
+        "page": "https://whoknowsapro.com/jacksonville-fl/screen-enclosures-pool-cages",
+        "pageStatus": 200,
+        "status": "live-verified",
+        "matchedCards": 1,
+        "publicWebsiteHref": "https://jacksonvillescreens.com/about-us/",
+        "officialStatus": 200,
+        "officialFinalUrl": "https://jacksonvillescreens.com/about-us/",
+        "officialBodyLength": 2036,
+        "sourceTokenOverlap": 1.0
+      }
     },
     {
       "name": "TLS Air Conditioning & Insulation",
@@ -3285,9 +3368,23 @@
       ],
       "researchId": 36,
       "baselineMainSlug": "tls-air-conditioning-insulation",
-      "status": "validated-awaiting-publication",
+      "status": "live-verified",
       "businessSlug": "tls-air-conditioning-insulation",
-      "placementId": "verified-v1-st-petersburg-fl-insulation-tlsenergysavers-com-contact"
+      "placementId": "verified-v1-st-petersburg-fl-insulation-tlsenergysavers-com-contact",
+      "liveVerification": {
+        "city": "st-petersburg-fl",
+        "category": "insulation",
+        "businessSlug": "tls-air-conditioning-insulation",
+        "page": "https://whoknowsapro.com/st-petersburg-fl/insulation",
+        "pageStatus": 200,
+        "status": "live-verified",
+        "matchedCards": 1,
+        "publicWebsiteHref": "https://tlsenergysavers.com/contact/",
+        "officialStatus": 200,
+        "officialFinalUrl": "https://tlsenergysavers.com/contact/",
+        "officialBodyLength": 13577,
+        "sourceTokenOverlap": 1.0
+      }
     },
     {
       "name": "Lightning Bay Electric",
@@ -3318,9 +3415,23 @@
       ],
       "researchId": 38,
       "baselineMainSlug": "lightning-bay-electric",
-      "status": "validated-awaiting-publication",
+      "status": "live-verified",
       "businessSlug": "lightning-bay-electric",
-      "placementId": "verified-v1-st-petersburg-fl-generator-installation-lightningbayelectric-com-service-areas-st-petersburg"
+      "placementId": "verified-v1-st-petersburg-fl-generator-installation-lightningbayelectric-com-service-areas-st-petersburg",
+      "liveVerification": {
+        "city": "st-petersburg-fl",
+        "category": "generator-installation",
+        "businessSlug": "lightning-bay-electric",
+        "page": "https://whoknowsapro.com/st-petersburg-fl/generator-installation",
+        "pageStatus": 200,
+        "status": "live-verified",
+        "matchedCards": 1,
+        "publicWebsiteHref": "https://www.lightningbayelectric.com/service-areas/st-petersburg/",
+        "officialStatus": 200,
+        "officialFinalUrl": "https://www.lightningbayelectric.com/service-areas/st-petersburg/",
+        "officialBodyLength": 15089,
+        "sourceTokenOverlap": 1.0
+      }
     },
     {
       "name": "Craig's Insulation",
@@ -3351,9 +3462,23 @@
       ],
       "researchId": 40,
       "baselineMainSlug": "craig-s-insulation",
-      "status": "validated-awaiting-publication",
+      "status": "live-verified",
       "businessSlug": "craig-s-insulation",
-      "placementId": "verified-v1-tampa-fl-insulation-craigsinsulationinc-com"
+      "placementId": "verified-v1-tampa-fl-insulation-craigsinsulationinc-com",
+      "liveVerification": {
+        "city": "tampa-fl",
+        "category": "insulation",
+        "businessSlug": "craig-s-insulation",
+        "page": "https://whoknowsapro.com/tampa-fl/insulation",
+        "pageStatus": 200,
+        "status": "live-verified",
+        "matchedCards": 1,
+        "publicWebsiteHref": "https://www.craigsinsulationinc.com/",
+        "officialStatus": 200,
+        "officialFinalUrl": "https://www.craigsinsulationinc.com/",
+        "officialBodyLength": 8441,
+        "sourceTokenOverlap": 1.0
+      }
     },
     {
       "name": "Green's Environmental Services",
@@ -3384,9 +3509,23 @@
       ],
       "researchId": 44,
       "baselineMainSlug": null,
-      "status": "validated-awaiting-publication",
+      "status": "live-verified",
       "businessSlug": "green-s-environmental-services",
-      "placementId": "verified-v1-orlando-fl-septic-services-greensontheweb-com-about-us"
+      "placementId": "verified-v1-orlando-fl-septic-services-greensontheweb-com-about-us",
+      "liveVerification": {
+        "city": "orlando-fl",
+        "category": "septic-services",
+        "businessSlug": "green-s-environmental-services",
+        "page": "https://whoknowsapro.com/orlando-fl/septic-services",
+        "pageStatus": 200,
+        "status": "live-verified",
+        "matchedCards": 1,
+        "publicWebsiteHref": "https://greensontheweb.com/about-us/",
+        "officialStatus": 200,
+        "officialFinalUrl": "https://greensontheweb.com/about-us/",
+        "officialBodyLength": 4144,
+        "sourceTokenOverlap": 1.0
+      }
     },
     {
       "name": "Thomas Edison Electric",
@@ -3417,9 +3556,23 @@
       ],
       "researchId": 45,
       "baselineMainSlug": null,
-      "status": "validated-awaiting-publication",
+      "status": "live-verified",
       "businessSlug": "thomas-edison-electric",
-      "placementId": "verified-v1-orlando-fl-generator-installation-orlandofloridaelectrician-com-electrical-services-generator-installation"
+      "placementId": "verified-v1-orlando-fl-generator-installation-orlandofloridaelectrician-com-electrical-services-generator-installation",
+      "liveVerification": {
+        "city": "orlando-fl",
+        "category": "generator-installation",
+        "businessSlug": "thomas-edison-electric",
+        "page": "https://whoknowsapro.com/orlando-fl/generator-installation",
+        "pageStatus": 200,
+        "status": "live-verified",
+        "matchedCards": 1,
+        "publicWebsiteHref": "https://orlandofloridaelectrician.com/electrical-services/generator-installation/",
+        "officialStatus": 200,
+        "officialFinalUrl": "https://orlandofloridaelectrician.com/electrical-services/generator-installation/",
+        "officialBodyLength": 13508,
+        "sourceTokenOverlap": 1.0
+      }
     },
     {
       "name": "All Electric Services",
@@ -3450,9 +3603,23 @@
       ],
       "researchId": 46,
       "baselineMainSlug": null,
-      "status": "validated-awaiting-publication",
+      "status": "live-verified",
       "businessSlug": "all-electric-services",
-      "placementId": "verified-v1-orlando-fl-generator-installation-allelectric-com-electrical-services-generator-installation"
+      "placementId": "verified-v1-orlando-fl-generator-installation-allelectric-com-electrical-services-generator-installation",
+      "liveVerification": {
+        "city": "orlando-fl",
+        "category": "generator-installation",
+        "businessSlug": "all-electric-services",
+        "page": "https://whoknowsapro.com/orlando-fl/generator-installation",
+        "pageStatus": 200,
+        "status": "live-verified",
+        "matchedCards": 1,
+        "publicWebsiteHref": "https://www.allelectric.com/electrical-services/generator-installation/",
+        "officialStatus": 200,
+        "officialFinalUrl": "https://www.allelectric.com/electrical-services/generator-installation/",
+        "officialBodyLength": 9770,
+        "sourceTokenOverlap": 1.0
+      }
     },
     {
       "name": "Sprinkler Contractors of Palm Beaches",
@@ -3479,13 +3646,28 @@
       "brandEvidence": "The owner-operated sprinkler contractor lists residential services and supports repairs and installation. Its local operation lists a West Palm Beach address.",
       "sourceSearchRef": "turn759105544search2",
       "supportingUrls": [
-        "https://sprinklercontractorsfl.com/about/"
+        "https://sprinklercontractorsfl.com/about/",
+        "https://sprinklercontractorsfl.com/"
       ],
       "researchId": 48,
       "baselineMainSlug": null,
-      "status": "validated-awaiting-publication",
+      "status": "live-verified",
       "businessSlug": "sprinkler-contractors-of-palm-beaches",
-      "placementId": "verified-v1-west-palm-beach-fl-irrigation-sprinkler-repair-sprinklercontractorsfl-com-about"
+      "placementId": "verified-v1-west-palm-beach-fl-irrigation-sprinkler-repair-sprinklercontractorsfl-com-about",
+      "liveVerification": {
+        "city": "west-palm-beach-fl",
+        "category": "irrigation-sprinkler-repair",
+        "businessSlug": "sprinkler-contractors-of-palm-beaches",
+        "page": "https://whoknowsapro.com/west-palm-beach-fl/irrigation-sprinkler-repair",
+        "pageStatus": 200,
+        "status": "live-verified",
+        "matchedCards": 1,
+        "publicWebsiteHref": "https://sprinklercontractorsfl.com/about/",
+        "officialStatus": 200,
+        "officialFinalUrl": "https://sprinklercontractorsfl.com/about/",
+        "officialBodyLength": 4560,
+        "sourceTokenOverlap": 1.0
+      }
     },
     {
       "name": "Designer Landscapes",
@@ -3516,9 +3698,23 @@
       ],
       "researchId": 49,
       "baselineMainSlug": null,
-      "status": "validated-awaiting-publication",
+      "status": "live-verified",
       "businessSlug": "designer-landscapes",
-      "placementId": "verified-v1-west-palm-beach-fl-irrigation-sprinkler-repair-designerlandscapesfl-com-other-services-sprinkler-system-repair"
+      "placementId": "verified-v1-west-palm-beach-fl-irrigation-sprinkler-repair-designerlandscapesfl-com-other-services-sprinkler-system-repair",
+      "liveVerification": {
+        "city": "west-palm-beach-fl",
+        "category": "irrigation-sprinkler-repair",
+        "businessSlug": "designer-landscapes",
+        "page": "https://whoknowsapro.com/west-palm-beach-fl/irrigation-sprinkler-repair",
+        "pageStatus": 200,
+        "status": "live-verified",
+        "matchedCards": 1,
+        "publicWebsiteHref": "https://designerlandscapesfl.com/other-services/sprinkler-system-repair/",
+        "officialStatus": 200,
+        "officialFinalUrl": "https://designerlandscapesfl.com/other-services/sprinkler-system-repair/",
+        "officialBodyLength": 5017,
+        "sourceTokenOverlap": 1.0
+      }
     },
     {
       "name": "Elite Decks",
@@ -3549,9 +3745,23 @@
       ],
       "researchId": 52,
       "baselineMainSlug": null,
-      "status": "validated-awaiting-publication",
+      "status": "live-verified",
       "businessSlug": "elite-decks",
-      "placementId": "verified-v1-birmingham-al-screen-enclosures-pool-cages-elitedecksllc-com"
+      "placementId": "verified-v1-birmingham-al-screen-enclosures-pool-cages-elitedecksllc-com",
+      "liveVerification": {
+        "city": "birmingham-al",
+        "category": "screen-enclosures-pool-cages",
+        "businessSlug": "elite-decks",
+        "page": "https://whoknowsapro.com/birmingham-al/screen-enclosures-pool-cages",
+        "pageStatus": 200,
+        "status": "live-verified",
+        "matchedCards": 1,
+        "publicWebsiteHref": "https://elitedecksllc.com/",
+        "officialStatus": 200,
+        "officialFinalUrl": "https://elitedecksllc.com/",
+        "officialBodyLength": 5846,
+        "sourceTokenOverlap": 1.0
+      }
     },
     {
       "name": "Total Power Electric",
@@ -3582,9 +3792,23 @@
       ],
       "researchId": 53,
       "baselineMainSlug": null,
-      "status": "validated-awaiting-publication",
+      "status": "live-verified",
       "businessSlug": "total-power-electric",
-      "placementId": "verified-v1-birmingham-al-generator-installation-totalpwrelectric-com"
+      "placementId": "verified-v1-birmingham-al-generator-installation-totalpwrelectric-com",
+      "liveVerification": {
+        "city": "birmingham-al",
+        "category": "generator-installation",
+        "businessSlug": "total-power-electric",
+        "page": "https://whoknowsapro.com/birmingham-al/generator-installation",
+        "pageStatus": 200,
+        "status": "live-verified",
+        "matchedCards": 1,
+        "publicWebsiteHref": "https://www.totalpwrelectric.com/",
+        "officialStatus": 200,
+        "officialFinalUrl": "https://www.totalpwrelectric.com/",
+        "officialBodyLength": 3785,
+        "sourceTokenOverlap": 1.0
+      }
     },
     {
       "name": "East Coast Pools",
@@ -3615,9 +3839,23 @@
       ],
       "researchId": 58,
       "baselineMainSlug": null,
-      "status": "validated-awaiting-publication",
+      "status": "live-verified",
       "businessSlug": "east-coast-pools",
-      "placementId": "verified-v1-fort-lauderdale-fl-pool-service-eastcoastpoolsinc-com-about-us"
+      "placementId": "verified-v1-fort-lauderdale-fl-pool-service-eastcoastpoolsinc-com-about-us",
+      "liveVerification": {
+        "city": "fort-lauderdale-fl",
+        "category": "pool-service",
+        "businessSlug": "east-coast-pools",
+        "page": "https://whoknowsapro.com/fort-lauderdale-fl/pool-service",
+        "pageStatus": 200,
+        "status": "live-verified",
+        "matchedCards": 1,
+        "publicWebsiteHref": "https://eastcoastpoolsinc.com/about-us",
+        "officialStatus": 200,
+        "officialFinalUrl": "https://eastcoastpoolsinc.com/about-us",
+        "officialBodyLength": 1661,
+        "sourceTokenOverlap": 1.0
+      }
     },
     {
       "name": "AquaBuddy Pools",
@@ -3648,9 +3886,23 @@
       ],
       "researchId": 59,
       "baselineMainSlug": null,
-      "status": "validated-awaiting-publication",
+      "status": "live-verified",
       "businessSlug": "aquabuddy-pools",
-      "placementId": "verified-v1-fort-lauderdale-fl-pool-service-aquabuddypools-com"
+      "placementId": "verified-v1-fort-lauderdale-fl-pool-service-aquabuddypools-com",
+      "liveVerification": {
+        "city": "fort-lauderdale-fl",
+        "category": "pool-service",
+        "businessSlug": "aquabuddy-pools",
+        "page": "https://whoknowsapro.com/fort-lauderdale-fl/pool-service",
+        "pageStatus": 200,
+        "status": "live-verified",
+        "matchedCards": 1,
+        "publicWebsiteHref": "https://aquabuddypools.com/",
+        "officialStatus": 200,
+        "officialFinalUrl": "https://aquabuddypools.com/",
+        "officialBodyLength": 3310,
+        "sourceTokenOverlap": 1.0
+      }
     },
     {
       "name": "Cocoplum Pools",
@@ -3681,9 +3933,23 @@
       ],
       "researchId": 60,
       "baselineMainSlug": null,
-      "status": "validated-awaiting-publication",
+      "status": "live-verified",
       "businessSlug": "cocoplum-pools",
-      "placementId": "verified-v1-fort-lauderdale-fl-pool-service-cocoplumpools-com"
+      "placementId": "verified-v1-fort-lauderdale-fl-pool-service-cocoplumpools-com",
+      "liveVerification": {
+        "city": "fort-lauderdale-fl",
+        "category": "pool-service",
+        "businessSlug": "cocoplum-pools",
+        "page": "https://whoknowsapro.com/fort-lauderdale-fl/pool-service",
+        "pageStatus": 200,
+        "status": "live-verified",
+        "matchedCards": 1,
+        "publicWebsiteHref": "https://www.cocoplumpools.com/",
+        "officialStatus": 200,
+        "officialFinalUrl": "https://www.cocoplumpools.com/",
+        "officialBodyLength": 4932,
+        "sourceTokenOverlap": 1.0
+      }
     },
     {
       "name": "Liberty Insulation & Fireproofing",
@@ -3714,9 +3980,23 @@
       ],
       "researchId": 61,
       "baselineMainSlug": null,
-      "status": "validated-awaiting-publication",
+      "status": "live-verified",
       "businessSlug": "liberty-insulation-fireproofing",
-      "placementId": "verified-v1-fort-lauderdale-fl-insulation-libertyinsulationfl-net"
+      "placementId": "verified-v1-fort-lauderdale-fl-insulation-libertyinsulationfl-net",
+      "liveVerification": {
+        "city": "fort-lauderdale-fl",
+        "category": "insulation",
+        "businessSlug": "liberty-insulation-fireproofing",
+        "page": "https://whoknowsapro.com/fort-lauderdale-fl/insulation",
+        "pageStatus": 200,
+        "status": "live-verified",
+        "matchedCards": 1,
+        "publicWebsiteHref": "https://www.libertyinsulationfl.net/",
+        "officialStatus": 200,
+        "officialFinalUrl": "https://www.libertyinsulationfl.net/",
+        "officialBodyLength": 7197,
+        "sourceTokenOverlap": 1.0
+      }
     },
     {
       "name": "Florida Screen Repair",
@@ -3743,13 +4023,29 @@
       "brandEvidence": "The family-owned contractor repairs and rescreens household patio screens and pool cages. Its website identifies Miami-Dade County and names Miami neighborhoods it serves.",
       "sourceSearchRef": "turn224545839search3",
       "supportingUrls": [
-        "https://floridascreenrepair.com/"
+        "https://floridascreenrepair.com/",
+        "https://www.miamidade.gov/resources/international-trade/documents/itc-resource-guide.pdf#page=34"
       ],
       "researchId": 63,
       "baselineMainSlug": null,
-      "status": "validated-awaiting-publication",
+      "status": "live-verified",
       "businessSlug": "florida-screen-repair",
-      "placementId": "verified-v1-miami-fl-screen-enclosures-pool-cages-floridascreenrepair-com"
+      "placementId": "verified-v1-miami-fl-screen-enclosures-pool-cages-floridascreenrepair-com",
+      "liveVerification": {
+        "city": "miami-fl",
+        "category": "screen-enclosures-pool-cages",
+        "businessSlug": "florida-screen-repair",
+        "page": "https://whoknowsapro.com/miami-fl/screen-enclosures-pool-cages",
+        "pageStatus": 200,
+        "status": "live-verified",
+        "matchedCards": 1,
+        "publicWebsiteHref": "https://floridascreenrepair.com/",
+        "officialStatus": 200,
+        "officialFinalUrl": "https://floridascreenrepair.com/",
+        "officialBodyLength": 6260,
+        "sourceTokenOverlap": 1.0
+      },
+      "geographicConnection": "The official service page explicitly names Miami-Dade County, whose municipalities include the City of Miami."
     },
     {
       "name": "At Ease Home Inspections",
@@ -3780,9 +4076,23 @@
       ],
       "researchId": 242,
       "baselineMainSlug": null,
-      "status": "validated-awaiting-publication",
+      "status": "live-verified",
       "businessSlug": "at-ease-home-inspections",
-      "placementId": "verified-v1-baton-rouge-la-home-inspections-ateasehomeinspectionsbr-com-about-us"
+      "placementId": "verified-v1-baton-rouge-la-home-inspections-ateasehomeinspectionsbr-com-about-us",
+      "liveVerification": {
+        "city": "baton-rouge-la",
+        "category": "home-inspections",
+        "businessSlug": "at-ease-home-inspections",
+        "page": "https://whoknowsapro.com/baton-rouge-la/home-inspections",
+        "pageStatus": 200,
+        "status": "live-verified",
+        "matchedCards": 1,
+        "publicWebsiteHref": "https://ateasehomeinspectionsbr.com/about-us/",
+        "officialStatus": 200,
+        "officialFinalUrl": "https://ateasehomeinspectionsbr.com/about-us/",
+        "officialBodyLength": 5283,
+        "sourceTokenOverlap": 1.0
+      }
     },
     {
       "name": "Guardian Collision",
@@ -3813,9 +4123,23 @@
       ],
       "researchId": 245,
       "baselineMainSlug": null,
-      "status": "validated-awaiting-publication",
+      "status": "live-verified",
       "businessSlug": "guardian-collision",
-      "placementId": "verified-v1-jacksonville-fl-auto-body-collision-guardiancollision-com"
+      "placementId": "verified-v1-jacksonville-fl-auto-body-collision-guardiancollision-com",
+      "liveVerification": {
+        "city": "jacksonville-fl",
+        "category": "auto-body-collision",
+        "businessSlug": "guardian-collision",
+        "page": "https://whoknowsapro.com/jacksonville-fl/auto-body-collision",
+        "pageStatus": 200,
+        "status": "live-verified",
+        "matchedCards": 1,
+        "publicWebsiteHref": "https://www.guardiancollision.com/",
+        "officialStatus": 200,
+        "officialFinalUrl": "https://www.guardiancollision.com/",
+        "officialBodyLength": 4715,
+        "sourceTokenOverlap": 1.0
+      }
     },
     {
       "name": "Universal Body & Repair",
@@ -3846,9 +4170,23 @@
       ],
       "researchId": 246,
       "baselineMainSlug": null,
-      "status": "validated-awaiting-publication",
+      "status": "live-verified",
       "businessSlug": "universal-body-repair",
-      "placementId": "verified-v1-jacksonville-fl-auto-body-collision-universalbodyandrepair-com"
+      "placementId": "verified-v1-jacksonville-fl-auto-body-collision-universalbodyandrepair-com",
+      "liveVerification": {
+        "city": "jacksonville-fl",
+        "category": "auto-body-collision",
+        "businessSlug": "universal-body-repair",
+        "page": "https://whoknowsapro.com/jacksonville-fl/auto-body-collision",
+        "pageStatus": 200,
+        "status": "live-verified",
+        "matchedCards": 1,
+        "publicWebsiteHref": "https://www.universalbodyandrepair.com/",
+        "officialStatus": 200,
+        "officialFinalUrl": "https://www.universalbodyandrepair.com/",
+        "officialBodyLength": 4383,
+        "sourceTokenOverlap": 1.0
+      }
     },
     {
       "name": "Waterdog Pools",
@@ -3879,9 +4217,23 @@
       ],
       "researchId": 250,
       "baselineMainSlug": null,
-      "status": "validated-awaiting-publication",
+      "status": "live-verified",
       "businessSlug": "waterdog-pools",
-      "placementId": "verified-v1-new-orleans-la-pool-service-waterdogpools-com-about-1"
+      "placementId": "verified-v1-new-orleans-la-pool-service-waterdogpools-com-about-1",
+      "liveVerification": {
+        "city": "new-orleans-la",
+        "category": "pool-service",
+        "businessSlug": "waterdog-pools",
+        "page": "https://whoknowsapro.com/new-orleans-la/pool-service",
+        "pageStatus": 200,
+        "status": "live-verified",
+        "matchedCards": 1,
+        "publicWebsiteHref": "https://waterdogpools.com/about-1",
+        "officialStatus": 200,
+        "officialFinalUrl": "https://waterdogpools.com/about-1",
+        "officialBodyLength": 1813,
+        "sourceTokenOverlap": 1.0
+      }
     },
     {
       "name": "Berqus LLC",
@@ -3912,9 +4264,23 @@
       ],
       "researchId": 255,
       "baselineMainSlug": null,
-      "status": "validated-awaiting-publication",
+      "status": "live-verified",
       "businessSlug": "berqus-llc",
-      "placementId": "verified-v1-fort-lauderdale-fl-appliance-repair-berqusllc-com"
+      "placementId": "verified-v1-fort-lauderdale-fl-appliance-repair-berqusllc-com",
+      "liveVerification": {
+        "city": "fort-lauderdale-fl",
+        "category": "appliance-repair",
+        "businessSlug": "berqus-llc",
+        "page": "https://whoknowsapro.com/fort-lauderdale-fl/appliance-repair",
+        "pageStatus": 200,
+        "status": "live-verified",
+        "matchedCards": 1,
+        "publicWebsiteHref": "https://www.berqusllc.com/",
+        "officialStatus": 200,
+        "officialFinalUrl": "https://www.berqusllc.com/",
+        "officialBodyLength": 4144,
+        "sourceTokenOverlap": 1.0
+      }
     },
     {
       "name": "Precision Appliance Services",
@@ -3945,9 +4311,23 @@
       ],
       "researchId": 256,
       "baselineMainSlug": null,
-      "status": "validated-awaiting-publication",
+      "status": "live-verified",
       "businessSlug": "precision-appliance-services",
-      "placementId": "verified-v1-fort-lauderdale-fl-appliance-repair-precision-appliances-com"
+      "placementId": "verified-v1-fort-lauderdale-fl-appliance-repair-precision-appliances-com",
+      "liveVerification": {
+        "city": "fort-lauderdale-fl",
+        "category": "appliance-repair",
+        "businessSlug": "precision-appliance-services",
+        "page": "https://whoknowsapro.com/fort-lauderdale-fl/appliance-repair",
+        "pageStatus": 200,
+        "status": "live-verified",
+        "matchedCards": 1,
+        "publicWebsiteHref": "https://precision-appliances.com/",
+        "officialStatus": 200,
+        "officialFinalUrl": "https://precision-appliances.com/",
+        "officialBodyLength": 6331,
+        "sourceTokenOverlap": 1.0
+      }
     },
     {
       "name": "Pozharko Appliance Repair",
@@ -3978,9 +4358,23 @@
       ],
       "researchId": 257,
       "baselineMainSlug": null,
-      "status": "validated-awaiting-publication",
+      "status": "live-verified",
       "businessSlug": "pozharko-appliance-repair",
-      "placementId": "verified-v1-fort-lauderdale-fl-appliance-repair-pozharkoar-com"
+      "placementId": "verified-v1-fort-lauderdale-fl-appliance-repair-pozharkoar-com",
+      "liveVerification": {
+        "city": "fort-lauderdale-fl",
+        "category": "appliance-repair",
+        "businessSlug": "pozharko-appliance-repair",
+        "page": "https://whoknowsapro.com/fort-lauderdale-fl/appliance-repair",
+        "pageStatus": 200,
+        "status": "live-verified",
+        "matchedCards": 1,
+        "publicWebsiteHref": "https://www.pozharkoar.com/",
+        "officialStatus": 200,
+        "officialFinalUrl": "https://www.pozharkoar.com/",
+        "officialBodyLength": 2439,
+        "sourceTokenOverlap": 1.0
+      }
     },
     {
       "name": "Norma Appliance Repair",
@@ -4011,9 +4405,23 @@
       ],
       "researchId": 260,
       "baselineMainSlug": null,
-      "status": "validated-awaiting-publication",
+      "status": "live-verified",
       "businessSlug": "norma-appliance-repair",
-      "placementId": "verified-v1-fort-lauderdale-fl-appliance-repair-normarepair-com-about"
+      "placementId": "verified-v1-fort-lauderdale-fl-appliance-repair-normarepair-com-about",
+      "liveVerification": {
+        "city": "fort-lauderdale-fl",
+        "category": "appliance-repair",
+        "businessSlug": "norma-appliance-repair",
+        "page": "https://whoknowsapro.com/fort-lauderdale-fl/appliance-repair",
+        "pageStatus": 200,
+        "status": "live-verified",
+        "matchedCards": 1,
+        "publicWebsiteHref": "https://normarepair.com/about",
+        "officialStatus": 200,
+        "officialFinalUrl": "https://normarepair.com/about",
+        "officialBodyLength": 6075,
+        "sourceTokenOverlap": 1.0
+      }
     },
     {
       "name": "POZ Home Inspections",
@@ -4044,9 +4452,23 @@
       ],
       "researchId": 262,
       "baselineMainSlug": null,
-      "status": "validated-awaiting-publication",
+      "status": "live-verified",
       "businessSlug": "poz-home-inspections",
-      "placementId": "verified-v1-fort-lauderdale-fl-home-inspections-pozhomeinspections-com-about-us"
+      "placementId": "verified-v1-fort-lauderdale-fl-home-inspections-pozhomeinspections-com-about-us",
+      "liveVerification": {
+        "city": "fort-lauderdale-fl",
+        "category": "home-inspections",
+        "businessSlug": "poz-home-inspections",
+        "page": "https://whoknowsapro.com/fort-lauderdale-fl/home-inspections",
+        "pageStatus": 200,
+        "status": "live-verified",
+        "matchedCards": 1,
+        "publicWebsiteHref": "https://www.pozhomeinspections.com/about-us/",
+        "officialStatus": 200,
+        "officialFinalUrl": "https://www.pozhomeinspections.com/about-us/",
+        "officialBodyLength": 2158,
+        "sourceTokenOverlap": 1.0
+      }
     },
     {
       "name": "Ellenbogen Inspections",
@@ -4077,9 +4499,23 @@
       ],
       "researchId": 265,
       "baselineMainSlug": null,
-      "status": "validated-awaiting-publication",
+      "status": "live-verified",
       "businessSlug": "ellenbogen-inspections",
-      "placementId": "verified-v1-fort-lauderdale-fl-home-inspections-ellenbogeninspections-com-about-html"
+      "placementId": "verified-v1-fort-lauderdale-fl-home-inspections-ellenbogeninspections-com-about-html",
+      "liveVerification": {
+        "city": "fort-lauderdale-fl",
+        "category": "home-inspections",
+        "businessSlug": "ellenbogen-inspections",
+        "page": "https://whoknowsapro.com/fort-lauderdale-fl/home-inspections",
+        "pageStatus": 200,
+        "status": "live-verified",
+        "matchedCards": 1,
+        "publicWebsiteHref": "https://www.ellenbogeninspections.com/about.html",
+        "officialStatus": 200,
+        "officialFinalUrl": "https://www.ellenbogeninspections.com/about.html",
+        "officialBodyLength": 6830,
+        "sourceTokenOverlap": 1.0
+      }
     },
     {
       "name": "Southern Home Inspection LLC",
@@ -4110,9 +4546,23 @@
       ],
       "researchId": 267,
       "baselineMainSlug": null,
-      "status": "validated-awaiting-publication",
+      "status": "live-verified",
       "businessSlug": "southern-home-inspection-llc",
-      "placementId": "verified-v1-birmingham-al-home-inspections-southern-homeinspection-com-about"
+      "placementId": "verified-v1-birmingham-al-home-inspections-southern-homeinspection-com-about",
+      "liveVerification": {
+        "city": "birmingham-al",
+        "category": "home-inspections",
+        "businessSlug": "southern-home-inspection-llc",
+        "page": "https://whoknowsapro.com/birmingham-al/home-inspections",
+        "pageStatus": 200,
+        "status": "live-verified",
+        "matchedCards": 1,
+        "publicWebsiteHref": "https://southern-homeinspection.com/about/",
+        "officialStatus": 200,
+        "officialFinalUrl": "https://southern-homeinspection.com/about/",
+        "officialBodyLength": 2213,
+        "sourceTokenOverlap": 1.0
+      }
     },
     {
       "name": "Higher Ground Inspections",
@@ -4139,13 +4589,28 @@
       "brandEvidence": "This local home inspection company provides pre-purchase residential inspections. Birmingham is identified on its official team and service information.",
       "sourceSearchRef": "turn848319871search3",
       "supportingUrls": [
-        "https://www.highergroundinspections.com/our-staff"
+        "https://www.highergroundinspections.com/our-staff",
+        "https://www.highergroundinspections.com/"
       ],
       "researchId": 268,
       "baselineMainSlug": null,
-      "status": "validated-awaiting-publication",
+      "status": "live-verified",
       "businessSlug": "higher-ground-inspections",
-      "placementId": "verified-v1-birmingham-al-home-inspections-highergroundinspections-com-our-staff"
+      "placementId": "verified-v1-birmingham-al-home-inspections-highergroundinspections-com-our-staff",
+      "liveVerification": {
+        "city": "birmingham-al",
+        "category": "home-inspections",
+        "businessSlug": "higher-ground-inspections",
+        "page": "https://whoknowsapro.com/birmingham-al/home-inspections",
+        "pageStatus": 200,
+        "status": "live-verified",
+        "matchedCards": 1,
+        "publicWebsiteHref": "https://www.highergroundinspections.com/our-staff",
+        "officialStatus": 200,
+        "officialFinalUrl": "https://www.highergroundinspections.com/our-staff",
+        "officialBodyLength": 2036,
+        "sourceTokenOverlap": 1.0
+      }
     },
     {
       "name": "Riverchase Collision Repair",
@@ -4176,9 +4641,23 @@
       ],
       "researchId": 270,
       "baselineMainSlug": null,
-      "status": "validated-awaiting-publication",
+      "status": "live-verified",
       "businessSlug": "riverchase-collision-repair",
-      "placementId": "verified-v1-birmingham-al-auto-body-collision-riverchasecollisionrepair-com"
+      "placementId": "verified-v1-birmingham-al-auto-body-collision-riverchasecollisionrepair-com",
+      "liveVerification": {
+        "city": "birmingham-al",
+        "category": "auto-body-collision",
+        "businessSlug": "riverchase-collision-repair",
+        "page": "https://whoknowsapro.com/birmingham-al/auto-body-collision",
+        "pageStatus": 200,
+        "status": "live-verified",
+        "matchedCards": 1,
+        "publicWebsiteHref": "https://www.riverchasecollisionrepair.com/",
+        "officialStatus": 200,
+        "officialFinalUrl": "https://www.riverchasecollisionrepair.com/",
+        "officialBodyLength": 4003,
+        "sourceTokenOverlap": 1.0
+      }
     },
     {
       "name": "Playa Pool Pros",
@@ -4209,9 +4688,23 @@
       ],
       "researchId": 278,
       "baselineMainSlug": null,
-      "status": "validated-awaiting-publication",
+      "status": "live-verified",
       "businessSlug": "playa-pool-pros",
-      "placementId": "verified-v1-clearwater-fl-pool-service-playapoolpros-com"
+      "placementId": "verified-v1-clearwater-fl-pool-service-playapoolpros-com",
+      "liveVerification": {
+        "city": "clearwater-fl",
+        "category": "pool-service",
+        "businessSlug": "playa-pool-pros",
+        "page": "https://whoknowsapro.com/clearwater-fl/pool-service",
+        "pageStatus": 200,
+        "status": "live-verified",
+        "matchedCards": 1,
+        "publicWebsiteHref": "https://www.playapoolpros.com/",
+        "officialStatus": 200,
+        "officialFinalUrl": "https://www.playapoolpros.com/",
+        "officialBodyLength": 6185,
+        "sourceTokenOverlap": 1.0
+      }
     },
     {
       "name": "R & A Care",
@@ -4242,9 +4735,23 @@
       ],
       "researchId": 282,
       "baselineMainSlug": null,
-      "status": "validated-awaiting-publication",
+      "status": "live-verified",
       "businessSlug": "r-a-care",
-      "placementId": "verified-v1-clearwater-fl-appliance-repair-randacare-com"
+      "placementId": "verified-v1-clearwater-fl-appliance-repair-randacare-com",
+      "liveVerification": {
+        "city": "clearwater-fl",
+        "category": "appliance-repair",
+        "businessSlug": "r-a-care",
+        "page": "https://whoknowsapro.com/clearwater-fl/appliance-repair",
+        "pageStatus": 200,
+        "status": "live-verified",
+        "matchedCards": 1,
+        "publicWebsiteHref": "https://randacare.com/",
+        "officialStatus": 200,
+        "officialFinalUrl": "https://randacare.com/",
+        "officialBodyLength": 5638,
+        "sourceTokenOverlap": 1.0
+      }
     },
     {
       "name": "Better Homes Appliance Repair",
@@ -4275,9 +4782,23 @@
       ],
       "researchId": 283,
       "baselineMainSlug": "better-homes-appliance-repair",
-      "status": "validated-awaiting-publication",
+      "status": "live-verified",
       "businessSlug": "better-homes-appliance-repair",
-      "placementId": "verified-v1-clearwater-fl-appliance-repair-betterhomesappliance-com"
+      "placementId": "verified-v1-clearwater-fl-appliance-repair-betterhomesappliance-com",
+      "liveVerification": {
+        "city": "clearwater-fl",
+        "category": "appliance-repair",
+        "businessSlug": "better-homes-appliance-repair",
+        "page": "https://whoknowsapro.com/clearwater-fl/appliance-repair",
+        "pageStatus": 200,
+        "status": "live-verified",
+        "matchedCards": 1,
+        "publicWebsiteHref": "https://www.betterhomesappliance.com/",
+        "officialStatus": 200,
+        "officialFinalUrl": "https://www.betterhomesappliance.com/",
+        "officialBodyLength": 6654,
+        "sourceTokenOverlap": 1.0
+      }
     },
     {
       "name": "PoolWorks",
@@ -4304,13 +4825,30 @@
       "brandEvidence": "Locally operated PoolWorks offers recurring upkeep and cleaning directly to homeowners in North Atlanta. Its official about page identifies its North Atlanta coverage.",
       "sourceSearchRef": "turn803737361search1",
       "supportingUrls": [
-        "https://poolworksperfect.com/about-poolworks/"
+        "https://poolworksperfect.com/about-poolworks/",
+        "https://atlantaregional.org/about-arc/about-the-atlanta-region/",
+        "https://poolworksperfect.com/"
       ],
       "researchId": 306,
       "baselineMainSlug": null,
-      "status": "validated-awaiting-publication",
+      "status": "live-verified",
       "businessSlug": "poolworks",
-      "placementId": "verified-v1-atlanta-ga-pool-service-poolworksperfect-com-about-poolworks"
+      "placementId": "verified-v1-atlanta-ga-pool-service-poolworksperfect-com-about-poolworks",
+      "liveVerification": {
+        "city": "atlanta-ga",
+        "category": "pool-service",
+        "businessSlug": "poolworks",
+        "page": "https://whoknowsapro.com/atlanta-ga/pool-service",
+        "pageStatus": 200,
+        "status": "live-verified",
+        "matchedCards": 1,
+        "publicWebsiteHref": "https://poolworksperfect.com/about-poolworks/",
+        "officialStatus": 200,
+        "officialFinalUrl": "https://poolworksperfect.com/about-poolworks/",
+        "officialBodyLength": 1991,
+        "sourceTokenOverlap": 1.0
+      },
+      "geographicConnection": "The provider’s home page explicitly lists Buckhead in its service area. Buckhead is a neighborhood of Atlanta."
     },
     {
       "name": "Pool Tech Georgia",
@@ -4337,13 +4875,29 @@
       "brandEvidence": "The independent pool company performs scheduled maintenance and repairs for residential pools. Its official site identifies metro Atlanta as its operating territory.",
       "sourceSearchRef": "turn803737361search2",
       "supportingUrls": [
-        "https://pooltechgeorgia.com/about-us"
+        "https://pooltechgeorgia.com/about-us",
+        "https://atlantaregional.org/about-arc/about-the-atlanta-region/"
       ],
       "researchId": 307,
       "baselineMainSlug": null,
-      "status": "validated-awaiting-publication",
+      "status": "live-verified",
       "businessSlug": "pool-tech-georgia",
-      "placementId": "verified-v1-atlanta-ga-pool-service-pooltechgeorgia-com-about-us"
+      "placementId": "verified-v1-atlanta-ga-pool-service-pooltechgeorgia-com-about-us",
+      "liveVerification": {
+        "city": "atlanta-ga",
+        "category": "pool-service",
+        "businessSlug": "pool-tech-georgia",
+        "page": "https://whoknowsapro.com/atlanta-ga/pool-service",
+        "pageStatus": 200,
+        "status": "live-verified",
+        "matchedCards": 1,
+        "publicWebsiteHref": "https://pooltechgeorgia.com/about-us",
+        "officialStatus": 200,
+        "officialFinalUrl": "https://pooltechgeorgia.com/about-us",
+        "officialBodyLength": 2347,
+        "sourceTokenOverlap": 1.0
+      },
+      "geographicConnection": "The Atlanta Regional Commission explicitly includes the City of Atlanta in the metropolitan area named by the provider."
     },
     {
       "name": "Buckhead Pool Company",
@@ -4374,9 +4928,23 @@
       ],
       "researchId": 308,
       "baselineMainSlug": null,
-      "status": "validated-awaiting-publication",
+      "status": "live-verified",
       "businessSlug": "buckhead-pool-company",
-      "placementId": "verified-v1-atlanta-ga-pool-service-buckheadpoolcompany-com"
+      "placementId": "verified-v1-atlanta-ga-pool-service-buckheadpoolcompany-com",
+      "liveVerification": {
+        "city": "atlanta-ga",
+        "category": "pool-service",
+        "businessSlug": "buckhead-pool-company",
+        "page": "https://whoknowsapro.com/atlanta-ga/pool-service",
+        "pageStatus": 200,
+        "status": "live-verified",
+        "matchedCards": 1,
+        "publicWebsiteHref": "https://buckheadpoolcompany.com/",
+        "officialStatus": 200,
+        "officialFinalUrl": "https://buckheadpoolcompany.com/",
+        "officialBodyLength": 4154,
+        "sourceTokenOverlap": 1.0
+      }
     },
     {
       "name": "Major Appliance Repair Company",
@@ -4403,13 +4971,29 @@
       "brandEvidence": "This metro Atlanta company is locally owned and offers direct in-home repairs of residential refrigerators and other household appliances through its repair technicians.",
       "sourceSearchRef": "turn293809841search2",
       "supportingUrls": [
-        "https://www.callmarcollc.com/"
+        "https://www.callmarcollc.com/",
+        "https://atlantaregional.org/about-arc/about-the-atlanta-region/"
       ],
       "researchId": 313,
       "baselineMainSlug": null,
-      "status": "validated-awaiting-publication",
+      "status": "live-verified",
       "businessSlug": "major-appliance-repair-company",
-      "placementId": "verified-v1-atlanta-ga-appliance-repair-callmarcollc-com"
+      "placementId": "verified-v1-atlanta-ga-appliance-repair-callmarcollc-com",
+      "liveVerification": {
+        "city": "atlanta-ga",
+        "category": "appliance-repair",
+        "businessSlug": "major-appliance-repair-company",
+        "page": "https://whoknowsapro.com/atlanta-ga/appliance-repair",
+        "pageStatus": 200,
+        "status": "live-verified",
+        "matchedCards": 1,
+        "publicWebsiteHref": "https://www.callmarcollc.com/",
+        "officialStatus": 200,
+        "officialFinalUrl": "https://www.callmarcollc.com/",
+        "officialBodyLength": 8313,
+        "sourceTokenOverlap": 1.0
+      },
+      "geographicConnection": "The Atlanta Regional Commission explicitly includes the City of Atlanta in the metropolitan area named by the provider."
     },
     {
       "name": "HomeTech Home Inspections",
@@ -4440,9 +5024,23 @@
       ],
       "researchId": 318,
       "baselineMainSlug": null,
-      "status": "validated-awaiting-publication",
+      "status": "live-verified",
       "businessSlug": "hometech-home-inspections",
-      "placementId": "verified-v1-orlando-fl-home-inspections-hometechinspect-com"
+      "placementId": "verified-v1-orlando-fl-home-inspections-hometechinspect-com",
+      "liveVerification": {
+        "city": "orlando-fl",
+        "category": "home-inspections",
+        "businessSlug": "hometech-home-inspections",
+        "page": "https://whoknowsapro.com/orlando-fl/home-inspections",
+        "pageStatus": 200,
+        "status": "live-verified",
+        "matchedCards": 1,
+        "publicWebsiteHref": "https://hometechinspect.com/",
+        "officialStatus": 200,
+        "officialFinalUrl": "https://hometechinspect.com/",
+        "officialBodyLength": 21075,
+        "sourceTokenOverlap": 1.0
+      }
     },
     {
       "name": "Miami Appliance Repair",
@@ -4473,9 +5071,23 @@
       ],
       "researchId": 331,
       "baselineMainSlug": null,
-      "status": "validated-awaiting-publication",
+      "status": "live-verified",
       "businessSlug": "miami-appliance-repair",
-      "placementId": "verified-v1-miami-fl-appliance-repair-miamiappliancerepairman-com"
+      "placementId": "verified-v1-miami-fl-appliance-repair-miamiappliancerepairman-com",
+      "liveVerification": {
+        "city": "miami-fl",
+        "category": "appliance-repair",
+        "businessSlug": "miami-appliance-repair",
+        "page": "https://whoknowsapro.com/miami-fl/appliance-repair",
+        "pageStatus": 200,
+        "status": "live-verified",
+        "matchedCards": 1,
+        "publicWebsiteHref": "https://miamiappliancerepairman.com/",
+        "officialStatus": 200,
+        "officialFinalUrl": "https://miamiappliancerepairman.com/",
+        "officialBodyLength": 5785,
+        "sourceTokenOverlap": 1.0
+      }
     },
     {
       "name": "Voltage Appliance Repair",
@@ -4506,9 +5118,23 @@
       ],
       "researchId": 332,
       "baselineMainSlug": null,
-      "status": "validated-awaiting-publication",
+      "status": "live-verified",
       "businessSlug": "voltage-appliance-repair",
-      "placementId": "verified-v1-miami-fl-appliance-repair-voltagehomeservice-com"
+      "placementId": "verified-v1-miami-fl-appliance-repair-voltagehomeservice-com",
+      "liveVerification": {
+        "city": "miami-fl",
+        "category": "appliance-repair",
+        "businessSlug": "voltage-appliance-repair",
+        "page": "https://whoknowsapro.com/miami-fl/appliance-repair",
+        "pageStatus": 200,
+        "status": "live-verified",
+        "matchedCards": 1,
+        "publicWebsiteHref": "https://www.voltagehomeservice.com/",
+        "officialStatus": 200,
+        "officialFinalUrl": "https://www.voltagehomeservice.com/",
+        "officialBodyLength": 7091,
+        "sourceTokenOverlap": 1.0
+      }
     },
     {
       "name": "Appliance Help",
@@ -4539,9 +5165,23 @@
       ],
       "researchId": 333,
       "baselineMainSlug": null,
-      "status": "validated-awaiting-publication",
+      "status": "live-verified",
       "businessSlug": "appliance-help",
-      "placementId": "verified-v1-miami-fl-appliance-repair-appliances-help-com-about"
+      "placementId": "verified-v1-miami-fl-appliance-repair-appliances-help-com-about",
+      "liveVerification": {
+        "city": "miami-fl",
+        "category": "appliance-repair",
+        "businessSlug": "appliance-help",
+        "page": "https://whoknowsapro.com/miami-fl/appliance-repair",
+        "pageStatus": 200,
+        "status": "live-verified",
+        "matchedCards": 1,
+        "publicWebsiteHref": "https://appliances-help.com/about/",
+        "officialStatus": 200,
+        "officialFinalUrl": "https://appliances-help.com/about/",
+        "officialBodyLength": 4420,
+        "sourceTokenOverlap": 1.0
+      }
     },
     {
       "name": "Blue Heron Landscape & Design",
@@ -4572,9 +5212,23 @@
       ],
       "researchId": 417,
       "baselineMainSlug": "blue-heron-landscape-design",
-      "status": "validated-awaiting-publication",
+      "status": "live-verified",
       "businessSlug": "blue-heron-landscape-design",
-      "placementId": "verified-v1-orange-beach-al-irrigation-sprinkler-repair-blueheronlandscapellc-com-irrigation"
+      "placementId": "verified-v1-orange-beach-al-irrigation-sprinkler-repair-blueheronlandscapellc-com-irrigation",
+      "liveVerification": {
+        "city": "orange-beach-al",
+        "category": "irrigation-sprinkler-repair",
+        "businessSlug": "blue-heron-landscape-design",
+        "page": "https://whoknowsapro.com/orange-beach-al/irrigation-sprinkler-repair",
+        "pageStatus": 200,
+        "status": "live-verified",
+        "matchedCards": 1,
+        "publicWebsiteHref": "https://blueheronlandscapellc.com/irrigation",
+        "officialStatus": 200,
+        "officialFinalUrl": "https://blueheronlandscapellc.com/irrigation",
+        "officialBodyLength": 3087,
+        "sourceTokenOverlap": 1.0
+      }
     },
     {
       "name": "Orange Inspections",
@@ -4605,9 +5259,23 @@
       ],
       "researchId": 441,
       "baselineMainSlug": null,
-      "status": "validated-awaiting-publication",
+      "status": "live-verified",
       "businessSlug": "orange-inspections",
-      "placementId": "verified-v1-tallahassee-fl-home-inspections-orangeinspection-com"
+      "placementId": "verified-v1-tallahassee-fl-home-inspections-orangeinspection-com",
+      "liveVerification": {
+        "city": "tallahassee-fl",
+        "category": "home-inspections",
+        "businessSlug": "orange-inspections",
+        "page": "https://whoknowsapro.com/tallahassee-fl/home-inspections",
+        "pageStatus": 200,
+        "status": "live-verified",
+        "matchedCards": 1,
+        "publicWebsiteHref": "https://www.orangeinspection.com/",
+        "officialStatus": 200,
+        "officialFinalUrl": "https://www.orangeinspection.com/",
+        "officialBodyLength": 2563,
+        "sourceTokenOverlap": 1.0
+      }
     },
     {
       "name": "Tidy Pools",
@@ -4638,9 +5306,23 @@
       ],
       "researchId": 444,
       "baselineMainSlug": null,
-      "status": "validated-awaiting-publication",
+      "status": "live-verified",
       "businessSlug": "tidy-pools",
-      "placementId": "verified-v1-orlando-fl-pool-service-tidypools-com"
+      "placementId": "verified-v1-orlando-fl-pool-service-tidypools-com",
+      "liveVerification": {
+        "city": "orlando-fl",
+        "category": "pool-service",
+        "businessSlug": "tidy-pools",
+        "page": "https://whoknowsapro.com/orlando-fl/pool-service",
+        "pageStatus": 200,
+        "status": "live-verified",
+        "matchedCards": 1,
+        "publicWebsiteHref": "https://tidypools.com/",
+        "officialStatus": 200,
+        "officialFinalUrl": "https://tidypools.com/",
+        "officialBodyLength": 3514,
+        "sourceTokenOverlap": 1.0
+      }
     },
     {
       "name": "My Pool Man",
@@ -4671,9 +5353,23 @@
       ],
       "researchId": 449,
       "baselineMainSlug": null,
-      "status": "validated-awaiting-publication",
+      "status": "live-verified",
       "businessSlug": "my-pool-man",
-      "placementId": "verified-v1-orlando-fl-pool-service-my-poolman-com"
+      "placementId": "verified-v1-orlando-fl-pool-service-my-poolman-com",
+      "liveVerification": {
+        "city": "orlando-fl",
+        "category": "pool-service",
+        "businessSlug": "my-pool-man",
+        "page": "https://whoknowsapro.com/orlando-fl/pool-service",
+        "pageStatus": 200,
+        "status": "live-verified",
+        "matchedCards": 1,
+        "publicWebsiteHref": "https://www.my-poolman.com/",
+        "officialStatus": 200,
+        "officialFinalUrl": "https://www.my-poolman.com/",
+        "officialBodyLength": 1126,
+        "sourceTokenOverlap": 1.0
+      }
     },
     {
       "name": "AccuRepair",
@@ -4700,13 +5396,29 @@
       "brandEvidence": "AccuRepair is family-owned, with its owner still carrying out appliance repairs. Its own site offers in-home repairs throughout metro Atlanta and identifies Atlanta customers.",
       "sourceSearchRef": "turn247224688search3",
       "supportingUrls": [
-        "https://www.accurepairappliance.com/"
+        "https://www.accurepairappliance.com/",
+        "https://atlantaregional.org/about-arc/about-the-atlanta-region/"
       ],
       "researchId": 451,
       "baselineMainSlug": null,
-      "status": "validated-awaiting-publication",
+      "status": "live-verified",
       "businessSlug": "accurepair",
-      "placementId": "verified-v1-atlanta-ga-appliance-repair-accurepairappliance-com"
+      "placementId": "verified-v1-atlanta-ga-appliance-repair-accurepairappliance-com",
+      "liveVerification": {
+        "city": "atlanta-ga",
+        "category": "appliance-repair",
+        "businessSlug": "accurepair",
+        "page": "https://whoknowsapro.com/atlanta-ga/appliance-repair",
+        "pageStatus": 200,
+        "status": "live-verified",
+        "matchedCards": 1,
+        "publicWebsiteHref": "https://www.accurepairappliance.com/",
+        "officialStatus": 200,
+        "officialFinalUrl": "https://www.accurepairappliance.com/",
+        "officialBodyLength": 20638,
+        "sourceTokenOverlap": 1.0
+      },
+      "geographicConnection": "The Atlanta Regional Commission explicitly includes the City of Atlanta in the metropolitan area named by the provider."
     },
     {
       "name": "Appliance Service Atlanta",
@@ -4733,13 +5445,30 @@
       "brandEvidence": "This locally operated appliance company repairs household appliances at home. Its about page describes its team's direct visits around metro Atlanta and its local history.",
       "sourceSearchRef": "turn247224688search7",
       "supportingUrls": [
-        "https://atlantaappliance.com/about"
+        "https://atlantaappliance.com/about",
+        "https://atlantaregional.org/about-arc/about-the-atlanta-region/",
+        "https://atlantaappliance.com/service-area"
       ],
       "researchId": 452,
       "baselineMainSlug": null,
-      "status": "validated-awaiting-publication",
+      "status": "live-verified",
       "businessSlug": "appliance-service-atlanta",
-      "placementId": "verified-v1-atlanta-ga-appliance-repair-atlantaappliance-com-about"
+      "placementId": "verified-v1-atlanta-ga-appliance-repair-atlantaappliance-com-about",
+      "liveVerification": {
+        "city": "atlanta-ga",
+        "category": "appliance-repair",
+        "businessSlug": "appliance-service-atlanta",
+        "page": "https://whoknowsapro.com/atlanta-ga/appliance-repair",
+        "pageStatus": 200,
+        "status": "live-verified",
+        "matchedCards": 1,
+        "publicWebsiteHref": "https://atlantaappliance.com/about",
+        "officialStatus": 200,
+        "officialFinalUrl": "https://atlantaappliance.com/about",
+        "officialBodyLength": 2807,
+        "sourceTokenOverlap": 1.0
+      },
+      "geographicConnection": "The Atlanta Regional Commission explicitly includes the City of Atlanta in the metropolitan area named by the provider."
     },
     {
       "name": "Casual Living Pools",
@@ -4770,9 +5499,23 @@
       ],
       "researchId": 455,
       "baselineMainSlug": null,
-      "status": "validated-awaiting-publication",
+      "status": "live-verified",
       "businessSlug": "casual-living-pools",
-      "placementId": "verified-v1-west-palm-beach-fl-pool-service-casuallivingpoolcare-com"
+      "placementId": "verified-v1-west-palm-beach-fl-pool-service-casuallivingpoolcare-com",
+      "liveVerification": {
+        "city": "west-palm-beach-fl",
+        "category": "pool-service",
+        "businessSlug": "casual-living-pools",
+        "page": "https://whoknowsapro.com/west-palm-beach-fl/pool-service",
+        "pageStatus": 200,
+        "status": "live-verified",
+        "matchedCards": 1,
+        "publicWebsiteHref": "https://www.casuallivingpoolcare.com/",
+        "officialStatus": 200,
+        "officialFinalUrl": "https://www.casuallivingpoolcare.com/",
+        "officialBodyLength": 7499,
+        "sourceTokenOverlap": 1.0
+      }
     },
     {
       "name": "Fountain Blue Pools",
@@ -4803,9 +5546,23 @@
       ],
       "researchId": 456,
       "baselineMainSlug": "fountain-blue-pools",
-      "status": "validated-awaiting-publication",
+      "status": "live-verified",
       "businessSlug": "fountain-blue-pools",
-      "placementId": "verified-v1-west-palm-beach-fl-pool-service-fountainbluepools-com-services-pool-and-spa-maintenance"
+      "placementId": "verified-v1-west-palm-beach-fl-pool-service-fountainbluepools-com-services-pool-and-spa-maintenance",
+      "liveVerification": {
+        "city": "west-palm-beach-fl",
+        "category": "pool-service",
+        "businessSlug": "fountain-blue-pools",
+        "page": "https://whoknowsapro.com/west-palm-beach-fl/pool-service",
+        "pageStatus": 200,
+        "status": "live-verified",
+        "matchedCards": 1,
+        "publicWebsiteHref": "https://fountainbluepools.com/services/pool-and-spa-maintenance",
+        "officialStatus": 200,
+        "officialFinalUrl": "https://fountainbluepools.com/services/pool-and-spa-maintenance",
+        "officialBodyLength": 4045,
+        "sourceTokenOverlap": 1.0
+      }
     },
     {
       "name": "Above and Beyond Home Solutions",
@@ -4836,9 +5593,23 @@
       ],
       "researchId": 461,
       "baselineMainSlug": null,
-      "status": "validated-awaiting-publication",
+      "status": "live-verified",
       "businessSlug": "above-and-beyond-home-solutions",
-      "placementId": "verified-v1-fort-myers-fl-home-inspections-abovebeyondhomesolutions-com-home-inspector-fort-myers"
+      "placementId": "verified-v1-fort-myers-fl-home-inspections-abovebeyondhomesolutions-com-home-inspector-fort-myers",
+      "liveVerification": {
+        "city": "fort-myers-fl",
+        "category": "home-inspections",
+        "businessSlug": "above-and-beyond-home-solutions",
+        "page": "https://whoknowsapro.com/fort-myers-fl/home-inspections",
+        "pageStatus": 200,
+        "status": "live-verified",
+        "matchedCards": 1,
+        "publicWebsiteHref": "https://abovebeyondhomesolutions.com/home-inspector-fort-myers/",
+        "officialStatus": 200,
+        "officialFinalUrl": "https://abovebeyondhomesolutions.com/home-inspector-fort-myers/",
+        "officialBodyLength": 8620,
+        "sourceTokenOverlap": 1.0
+      }
     },
     {
       "name": "AEG",
@@ -4869,9 +5640,23 @@
       ],
       "researchId": 471,
       "baselineMainSlug": "aeg",
-      "status": "validated-awaiting-publication",
+      "status": "live-verified",
       "businessSlug": "aeg",
-      "placementId": "verified-v1-gulfport-ms-septic-services-aegonecall-com-gulfport-biloxi-ms"
+      "placementId": "verified-v1-gulfport-ms-septic-services-aegonecall-com-gulfport-biloxi-ms",
+      "liveVerification": {
+        "city": "gulfport-ms",
+        "category": "septic-services",
+        "businessSlug": "aeg",
+        "page": "https://whoknowsapro.com/gulfport-ms/septic-services",
+        "pageStatus": 200,
+        "status": "live-verified",
+        "matchedCards": 1,
+        "publicWebsiteHref": "https://aegonecall.com/gulfport-biloxi-ms/",
+        "officialStatus": 200,
+        "officialFinalUrl": "https://aegonecall.com/gulfport-biloxi-ms/",
+        "officialBodyLength": 8665,
+        "sourceTokenOverlap": 1.0
+      }
     },
     {
       "name": "Russell Pool Company",
@@ -4902,9 +5687,23 @@
       ],
       "researchId": 479,
       "baselineMainSlug": "russell-pool-company",
-      "status": "validated-awaiting-publication",
+      "status": "live-verified",
       "businessSlug": "russell-pool-company",
-      "placementId": "verified-v1-baton-rouge-la-pool-service-russellpools-com-about"
+      "placementId": "verified-v1-baton-rouge-la-pool-service-russellpools-com-about",
+      "liveVerification": {
+        "city": "baton-rouge-la",
+        "category": "pool-service",
+        "businessSlug": "russell-pool-company",
+        "page": "https://whoknowsapro.com/baton-rouge-la/pool-service",
+        "pageStatus": 200,
+        "status": "live-verified",
+        "matchedCards": 1,
+        "publicWebsiteHref": "https://russellpools.com/about/",
+        "officialStatus": 200,
+        "officialFinalUrl": "https://russellpools.com/about/",
+        "officialBodyLength": 6877,
+        "sourceTokenOverlap": 1.0
+      }
     },
     {
       "name": "Tropical Pools",
@@ -4935,9 +5734,23 @@
       ],
       "researchId": 480,
       "baselineMainSlug": "tropical-pools",
-      "status": "validated-awaiting-publication",
+      "status": "live-verified",
       "businessSlug": "tropical-pools",
-      "placementId": "verified-v1-baton-rouge-la-pool-service-tropicalpoolsinc-net-about"
+      "placementId": "verified-v1-baton-rouge-la-pool-service-tropicalpoolsinc-net-about",
+      "liveVerification": {
+        "city": "baton-rouge-la",
+        "category": "pool-service",
+        "businessSlug": "tropical-pools",
+        "page": "https://whoknowsapro.com/baton-rouge-la/pool-service",
+        "pageStatus": 200,
+        "status": "live-verified",
+        "matchedCards": 1,
+        "publicWebsiteHref": "https://tropicalpoolsinc.net/about/",
+        "officialStatus": 200,
+        "officialFinalUrl": "https://tropicalpoolsinc.net/about/",
+        "officialBodyLength": 2026,
+        "sourceTokenOverlap": 1.0
+      }
     },
     {
       "name": "Kev's Kars",
@@ -4968,9 +5781,23 @@
       ],
       "researchId": 483,
       "baselineMainSlug": null,
-      "status": "validated-awaiting-publication",
+      "status": "live-verified",
       "businessSlug": "kev-s-kars",
-      "placementId": "verified-v1-new-orleans-la-auto-body-collision-kevskars-com-about-us"
+      "placementId": "verified-v1-new-orleans-la-auto-body-collision-kevskars-com-about-us",
+      "liveVerification": {
+        "city": "new-orleans-la",
+        "category": "auto-body-collision",
+        "businessSlug": "kev-s-kars",
+        "page": "https://whoknowsapro.com/new-orleans-la/auto-body-collision",
+        "pageStatus": 200,
+        "status": "live-verified",
+        "matchedCards": 1,
+        "publicWebsiteHref": "https://kevskars.com/about-us/",
+        "officialStatus": 200,
+        "officialFinalUrl": "https://kevskars.com/about-us/",
+        "officialBodyLength": 3358,
+        "sourceTokenOverlap": 1.0
+      }
     },
     {
       "name": "Boudreaux's Collision",
@@ -5001,9 +5828,23 @@
       ],
       "researchId": 485,
       "baselineMainSlug": null,
-      "status": "validated-awaiting-publication",
+      "status": "live-verified",
       "businessSlug": "boudreaux-s-collision",
-      "placementId": "verified-v1-new-orleans-la-auto-body-collision-boudreauxscollision-com-about"
+      "placementId": "verified-v1-new-orleans-la-auto-body-collision-boudreauxscollision-com-about",
+      "liveVerification": {
+        "city": "new-orleans-la",
+        "category": "auto-body-collision",
+        "businessSlug": "boudreaux-s-collision",
+        "page": "https://whoknowsapro.com/new-orleans-la/auto-body-collision",
+        "pageStatus": 200,
+        "status": "live-verified",
+        "matchedCards": 1,
+        "publicWebsiteHref": "https://boudreauxscollision.com/about/",
+        "officialStatus": 200,
+        "officialFinalUrl": "https://boudreauxscollision.com/about/",
+        "officialBodyLength": 11355,
+        "sourceTokenOverlap": 1.0
+      }
     },
     {
       "name": "Jacksonville Appliance and Repair",
@@ -5034,9 +5875,23 @@
       ],
       "researchId": 487,
       "baselineMainSlug": null,
-      "status": "validated-awaiting-publication",
+      "status": "live-verified",
       "businessSlug": "jacksonville-appliance-and-repair",
-      "placementId": "verified-v1-jacksonville-fl-appliance-repair-jacksonvilleapplianceandrepair-com-about"
+      "placementId": "verified-v1-jacksonville-fl-appliance-repair-jacksonvilleapplianceandrepair-com-about",
+      "liveVerification": {
+        "city": "jacksonville-fl",
+        "category": "appliance-repair",
+        "businessSlug": "jacksonville-appliance-and-repair",
+        "page": "https://whoknowsapro.com/jacksonville-fl/appliance-repair",
+        "pageStatus": 200,
+        "status": "live-verified",
+        "matchedCards": 1,
+        "publicWebsiteHref": "https://jacksonvilleapplianceandrepair.com/about/",
+        "officialStatus": 200,
+        "officialFinalUrl": "https://jacksonvilleapplianceandrepair.com/about/",
+        "officialBodyLength": 1989,
+        "sourceTokenOverlap": 1.0
+      }
     },
     {
       "name": "Jax Fix Appliance",
@@ -5067,9 +5922,23 @@
       ],
       "researchId": 488,
       "baselineMainSlug": null,
-      "status": "validated-awaiting-publication",
+      "status": "live-verified",
       "businessSlug": "jax-fix-appliance",
-      "placementId": "verified-v1-jacksonville-fl-appliance-repair-jaxfixappliance-com"
+      "placementId": "verified-v1-jacksonville-fl-appliance-repair-jaxfixappliance-com",
+      "liveVerification": {
+        "city": "jacksonville-fl",
+        "category": "appliance-repair",
+        "businessSlug": "jax-fix-appliance",
+        "page": "https://whoknowsapro.com/jacksonville-fl/appliance-repair",
+        "pageStatus": 200,
+        "status": "live-verified",
+        "matchedCards": 1,
+        "publicWebsiteHref": "https://jaxfixappliance.com/",
+        "officialStatus": 200,
+        "officialFinalUrl": "https://jaxfixappliance.com/",
+        "officialBodyLength": 9654,
+        "sourceTokenOverlap": 1.0
+      }
     },
     {
       "name": "Persac Lawn & Landscape",
@@ -5100,9 +5969,23 @@
       ],
       "researchId": 600,
       "baselineMainSlug": "persac-lawn-landscape",
-      "status": "validated-awaiting-publication",
+      "status": "live-verified",
       "businessSlug": "persac-lawn-landscape",
-      "placementId": "verified-v1-baton-rouge-la-irrigation-sprinkler-repair-persaclawn-com-drainage-and-irrigation"
+      "placementId": "verified-v1-baton-rouge-la-irrigation-sprinkler-repair-persaclawn-com-drainage-and-irrigation",
+      "liveVerification": {
+        "city": "baton-rouge-la",
+        "category": "irrigation-sprinkler-repair",
+        "businessSlug": "persac-lawn-landscape",
+        "page": "https://whoknowsapro.com/baton-rouge-la/irrigation-sprinkler-repair",
+        "pageStatus": 200,
+        "status": "live-verified",
+        "matchedCards": 1,
+        "publicWebsiteHref": "https://www.persaclawn.com/drainage-and-irrigation",
+        "officialStatus": 200,
+        "officialFinalUrl": "https://www.persaclawn.com/drainage-and-irrigation",
+        "officialBodyLength": 4384,
+        "sourceTokenOverlap": 1.0
+      }
     },
     {
       "name": "Havacar Autobody",
@@ -5133,9 +6016,23 @@
       ],
       "researchId": 607,
       "baselineMainSlug": "havacar-autobody",
-      "status": "validated-awaiting-publication",
+      "status": "live-verified",
       "businessSlug": "havacar-autobody",
-      "placementId": "verified-v1-st-petersburg-fl-auto-body-collision-havacarautobody-com"
+      "placementId": "verified-v1-st-petersburg-fl-auto-body-collision-havacarautobody-com",
+      "liveVerification": {
+        "city": "st-petersburg-fl",
+        "category": "auto-body-collision",
+        "businessSlug": "havacar-autobody",
+        "page": "https://whoknowsapro.com/st-petersburg-fl/auto-body-collision",
+        "pageStatus": 200,
+        "status": "live-verified",
+        "matchedCards": 1,
+        "publicWebsiteHref": "https://www.havacarautobody.com/",
+        "officialStatus": 200,
+        "officialFinalUrl": "https://www.havacarautobody.com/",
+        "officialBodyLength": 5167,
+        "sourceTokenOverlap": 1.0
+      }
     },
     {
       "name": "Shore Acres Pool Co.",
@@ -5166,9 +6063,23 @@
       ],
       "researchId": 275,
       "baselineMainSlug": null,
-      "status": "validated-awaiting-publication",
+      "status": "live-verified",
       "businessSlug": "shore-acres-pool-co",
-      "placementId": "verified-v1-st-petersburg-fl-pool-service-shoreacrespoolco-com"
+      "placementId": "verified-v1-st-petersburg-fl-pool-service-shoreacrespoolco-com",
+      "liveVerification": {
+        "city": "st-petersburg-fl",
+        "category": "pool-service",
+        "businessSlug": "shore-acres-pool-co",
+        "page": "https://whoknowsapro.com/st-petersburg-fl/pool-service",
+        "pageStatus": 200,
+        "status": "live-verified",
+        "matchedCards": 1,
+        "publicWebsiteHref": "https://shoreacrespoolco.com/",
+        "officialStatus": 200,
+        "officialFinalUrl": "https://shoreacrespoolco.com/",
+        "officialBodyLength": 1389,
+        "sourceTokenOverlap": 1.0
+      }
     },
     {
       "name": "Iron Lion Pool Care",
@@ -5199,9 +6110,23 @@
       ],
       "researchId": 448,
       "baselineMainSlug": null,
-      "status": "validated-awaiting-publication",
+      "status": "live-verified",
       "businessSlug": "iron-lion-pool-care",
-      "placementId": "verified-v1-orlando-fl-pool-service-ironlionpoolcare-com-services"
+      "placementId": "verified-v1-orlando-fl-pool-service-ironlionpoolcare-com-services",
+      "liveVerification": {
+        "city": "orlando-fl",
+        "category": "pool-service",
+        "businessSlug": "iron-lion-pool-care",
+        "page": "https://whoknowsapro.com/orlando-fl/pool-service",
+        "pageStatus": 200,
+        "status": "live-verified",
+        "matchedCards": 1,
+        "publicWebsiteHref": "https://ironlionpoolcare.com/services/",
+        "officialStatus": 200,
+        "officialFinalUrl": "https://ironlionpoolcare.com/services/",
+        "officialBodyLength": 7543,
+        "sourceTokenOverlap": 1.0
+      }
     },
     {
       "name": "A+ Dent Medic",
@@ -5232,9 +6157,214 @@
       ],
       "researchId": 6551,
       "baselineMainSlug": "a-dent-medic",
-      "status": "validated-awaiting-publication",
+      "status": "live-verified",
       "businessSlug": "a-dent-medic",
-      "placementId": "verified-v1-daphne-al-auto-body-collision-aplusdentmedic-com-dent-repair-daphne"
+      "placementId": "verified-v1-daphne-al-auto-body-collision-aplusdentmedic-com-dent-repair-daphne",
+      "liveVerification": {
+        "city": "daphne-al",
+        "category": "auto-body-collision",
+        "businessSlug": "a-dent-medic",
+        "page": "https://whoknowsapro.com/daphne-al/auto-body-collision",
+        "pageStatus": 200,
+        "status": "live-verified",
+        "matchedCards": 1,
+        "publicWebsiteHref": "https://aplusdentmedic.com/dent-repair-daphne",
+        "officialStatus": 200,
+        "officialFinalUrl": "https://aplusdentmedic.com/dent-repair-daphne",
+        "officialBodyLength": 9143,
+        "sourceTokenOverlap": 1.0
+      }
     }
-  ]
+  ],
+  "publishedCommit": "2990b18c87b9905b35e2ef4c8a7e180e0323b904",
+  "productionDeployment": "https://vercel.com/gitmark80s-projects/who-knows-a-pro/5bQbDbGgu82Z5gR3GViaZxiLboha",
+  "live": {
+    "activePages": 1120,
+    "displayedPlacements": 16381,
+    "displayedAtLeast20": 288,
+    "displayedBelow20": 832,
+    "displayedEmpty": 0,
+    "displayedDeficit": 6337,
+    "minimumQualifyingDeficitUsingRecentFlags": 6377,
+    "minimumQualifyingDeficitIncludingOlderFlags": 7094,
+    "pagesWithConfirmedShortfallAtLeast": 834,
+    "fullyAuditedPages": 5,
+    "fullyAuditedAt20": 0,
+    "fullyAuditedBelow20": 5,
+    "unauditedExactCoverage": 1115,
+    "exactSitewideDeficit": null
+  },
+  "fullyAuditedPages": [
+    {
+      "city": "crestview-fl",
+      "category": "auto-body-collision",
+      "count": 3
+    },
+    {
+      "city": "daphne-al",
+      "category": "auto-body-collision",
+      "count": 4
+    },
+    {
+      "city": "grayton-beach-fl",
+      "category": "auto-body-collision",
+      "count": 1
+    },
+    {
+      "city": "milton-fl",
+      "category": "auto-body-collision",
+      "count": 4
+    },
+    {
+      "city": "pace-fl",
+      "category": "auto-body-collision",
+      "count": 4
+    }
+  ],
+  "displayedCountDrift": [],
+  "validation": {
+    "build": "passed",
+    "lint": "passed",
+    "existingRowIdentity": "all other 17,903 generated baseline rows matched in every field",
+    "nationalPublicGate": "passed",
+    "confirmation": "Existing public approval and non-test checks passed. Intermediary regression probes rejected matching disclaimers and accepted a contractor that uses subcontractors.",
+    "fiveListingCap": "No five-listing cap affected this import route.",
+    "recheckedHistoricalSourceStatus": {
+      "https://allpropaintandbody.com/": {
+        "status": 200,
+        "final": "https://allpropaintandbody.com/",
+        "contentLength": 2085
+      },
+      "https://allpropaintandbody.com/Accessibility?domain=allpropaintandbody": {
+        "status": 200,
+        "final": "https://allpropaintandbody.com/Accessibility?domain=allpropaintandbody",
+        "contentLength": 6686
+      },
+      "https://cockrellsbodyshop.com/": {
+        "status": 200,
+        "final": "https://cockrellsbodyshop.com/",
+        "contentLength": 11814
+      },
+      "https://cookspaintandbody.com/collision-repair-services/": {
+        "status": 200,
+        "final": "https://cookspaintandbody.com/collision-repair-services/",
+        "contentLength": 679
+      },
+      "https://cookspaintandbody.com/get-to-know-us/": {
+        "status": 200,
+        "final": "https://cookspaintandbody.com/get-to-know-us/",
+        "contentLength": 1692
+      },
+      "https://crestviewpaintandbody.com/": {
+        "status": 200,
+        "final": "https://crestviewpaintandbody.com/",
+        "contentLength": 2439
+      },
+      "https://czdentsolutionsllc.com/": {
+        "status": 200,
+        "final": "https://czdentsolutionsllc.com/",
+        "contentLength": 7441
+      },
+      "https://czdentsolutionsllc.com/service-area/baldwin-county/": {
+        "status": 200,
+        "final": "https://czdentsolutionsllc.com/service-area/baldwin-county/",
+        "contentLength": 4425
+      },
+      "https://ecruffmarine.com/24-hour-emergency-service/": {
+        "status": 200,
+        "final": "https://ecruffmarine.com/24-hour-emergency-service/",
+        "contentLength": 2961
+      },
+      "https://ecruffmarine.com/contact-us/": {
+        "status": 200,
+        "final": "https://ecruffmarine.com/contact-us/",
+        "contentLength": 5122
+      },
+      "https://grossandson.net/": {
+        "status": 200,
+        "final": "https://grossandson.net/",
+        "contentLength": 9132
+      },
+      "https://grossandson.net/services/": {
+        "status": 200,
+        "final": "https://grossandson.net/services/",
+        "contentLength": 9627
+      },
+      "https://legendsautobody.com/": {
+        "status": 200,
+        "final": "https://legendsautobody.com/",
+        "contentLength": 1486
+      },
+      "https://luxlinerefinishing.com/": {
+        "status": 200,
+        "final": "https://luxlinerefinishing.com/",
+        "contentLength": 67
+      },
+      "https://panamacitydentrepair.com/": {
+        "status": 200,
+        "final": "https://panamacitydentrepair.com/",
+        "contentLength": 1947
+      },
+      "https://pensacoladentrepair.com/": {
+        "status": 200,
+        "final": "https://pensacoladentrepair.com/",
+        "contentLength": 1570
+      },
+      "https://rettigcollision.com/": {
+        "status": 200,
+        "final": "https://rettigcollision.com/",
+        "contentLength": 3471
+      },
+      "https://rettigcollision.squarespace.com/contact": {
+        "status": 200,
+        "final": "https://rettigcollision.squarespace.com/contact",
+        "contentLength": 1363
+      },
+      "https://www.cdindmaint.com/residential-garage-doors": {
+        "status": 200,
+        "final": "https://www.cdindmaint.com/residential-garage-doors",
+        "contentLength": 14353
+      },
+      "https://www.cdindmaint.com/sa/dothan-al": {
+        "status": 200,
+        "final": "https://www.cdindmaint.com/sa/dothan-al",
+        "contentLength": 17362
+      },
+      "https://www.cdindmaint.com/sa/huntsville-al": {
+        "status": 200,
+        "final": "https://www.cdindmaint.com/sa/huntsville-al",
+        "contentLength": 17969
+      },
+      "https://www.coastalexcellencemobiledentrepair.com/location/grayton-beach-fl": {
+        "status": 200,
+        "final": "https://www.coastalexcellencemobiledentrepair.com/location/grayton-beach-fl",
+        "contentLength": 3363
+      },
+      "https://www.mikesautocollision.net/": {
+        "status": 200,
+        "final": "https://www.mikesautocollision.net/",
+        "contentLength": 10215
+      },
+      "https://www.mikesautocollision.net/contact": {
+        "status": 200,
+        "final": "https://www.mikesautocollision.net/contact",
+        "contentLength": 1956
+      },
+      "https://www.nosweatautomotive.com/locations": {
+        "status": 200,
+        "final": "https://www.nosweatautomotive.com/locations",
+        "contentLength": 2272
+      },
+      "https://www.outlawdentrepair.com/": {
+        "status": 200,
+        "final": "https://www.outlawdentrepair.com/",
+        "contentLength": 2627
+      },
+      "https://www.outlawdentrepair.com/hail-damage-repair-pensacola-fl": {
+        "status": 200,
+        "final": "https://www.outlawdentrepair.com/hail-damage-repair-pensacola-fl",
+        "contentLength": 2387
+      }
+    }
+  }
 }
