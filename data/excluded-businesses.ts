@@ -12,6 +12,8 @@ export const excludedWebsiteDomains = [
   'leisurepoolsusa.com',
 
   // Dealership locations operating under national manufacturer brands.
+  'turanfoleycadillac.com',
+  'turanfoley.com',
   'mazdafwb.com',
   'timsmithacura.com',
   'johnleenissan.com',
