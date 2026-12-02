@@ -93,6 +93,9 @@ export const excludedWebsiteDomains = [
   'puddlepools.com',
   // Arrow Exterminators reports 200 service centers across 16 states.
   'arrowexterminators.com',
+  // Arrow's Stark brand and the former Davis site now forwarding to its Panama City branch.
+  'starkexterminators.com',
+  'davisextinc.com',
   // National insulation, flooring, and remediation operators confirmed in the November 21 audit.
   'advantaclean.com',
   'usainsulation.net',
