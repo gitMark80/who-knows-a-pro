@@ -7,6 +7,14 @@
  * and billing are preserved. Do not add local-branch exceptions for nationals.
  */
 export const excludedWebsiteDomains = [
+  // Large multi-state pest chain and verified national brand aliases.
+  'masseyservices.com',
+  'precisiondoorneworleans.com',
+  'windowworldhuntsville.com',
+  'windowsourceatlanta.com',
+  'foyengroup.com',
+  'wow1day.com',
+
   // Coastal Mississippi operates under the international Leisure Pools brand.
   'leisurepoolscoastalmississippi.com',
   'leisurepoolsusa.com',
