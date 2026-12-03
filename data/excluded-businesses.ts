@@ -137,6 +137,14 @@ export const excludedWebsiteDomains = [
   '911restorationmississippigulfcoast.com',
   '911restorationsouthalabama.com',
   'ogd.com',
+  // Alternate domain redirects to the national OGD brand.
+  'overheadgaragedoormobile.com',
+  // Birmingham operates publicly under the national Overhead Door ribbon brand.
+  'ohdbirmingham.com',
+  // This South Florida alias identifies itself as Precision Door Service.
+  'flgaragedoor.com',
+  // Red Mountain was acquired by the nationwide Guild Garage Group.
+  'redmountaingaragedoors.com',
   'overheadgaragedoorpensacola.com',
 
   // Confirmed national service brands and their local consumer-facing sites.
@@ -319,6 +327,7 @@ export const excludedWebsiteDomains = [
   'collegehunkshaulingjunk.com',
   'coastquickdry.com',
   'colorsonparade.com',
+  'suncoastcolors.com',
   'conservairrigation.com',
   'crashchampions.com',
   'crittercontrol.com',
@@ -467,6 +476,8 @@ export const excludedWebsiteDomains = [
   'pauldavis.com',
   'pensacolabenjaminfranklin.com',
   'puroclean.com',
+  // Atlanta franchise operates under the national PuroClean brand.
+  'waterfirerestorationatlanta.com',
   'restoration1.com',
   'restoration1jacksonville.com',
   'rotorooter.com',
