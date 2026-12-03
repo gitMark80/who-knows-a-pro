@@ -7,6 +7,7 @@ const thirdPartyMatching = /\b(?:independent matching service|not (?:a |an )?(?:
 const contractorReferral = /\b(?:refers? (?:you|homeowners|customers|your request) to (?:an? )?independent (?:licensed(?: and insured)? )?(?:electricians?|contractors?|technicians?)|connect(?:s|ing)? (?:you|customers|homeowners) (?:to|with) (?:local|independent|participating) (?:service )?contractors|connect(?:s|ing)? you (?:with|to) an appropriate restoration service provider|our partners will (?:be in contact with|contact|reach out to) you|join (?:the|our) waitlist[^.!?\n]{0,140}(?:find|match)[^.!?\n]{0,48}(?:electricians?|contractors?|technicians?))\b/i;
 const outsourcedService = /\b(?:(?:we (?:match|connect) (?:you|homeowners|property owners) (?:with|to) (?:an? )?(?:independent|third-party)[, ]+(?:licensed )?(?:electricians?|contractors?|installers?|technicians?))|we (?:do not|don.t) perform (?:the |any )?(?:electrical |installation |repair |restoration |plumbing )?work ourselves)\b/i;
 const homeownerMatchingDisclaimer = /\b(?:assist(?:s|ing)? homeowners in connecting with (?:local|independent) service providers|(?:we|this site) (?:are|is) not (?:a contractor|a service provider)(?=[.!,:;]|$)|(?:an? (?:informational )?resource), not (?:a contractor|a service provider)(?=[.!,:;]|$)|all contractors(?:\/providers)? are independent and [^.!?\n]{0,100}does not warrant or guarantee any work performed)\b/i;
+const thirdPartyConnectionDisclosure = /\bfacilitat(?:e[sd]?|ing) connections? between (?:users|customers|homeowners) and third[- ]party service providers\b/i;
 const vagueGeography = /\b(nationwide|all 50 states|throughout florida|the southeast)\b/i;
 
 export function validateQualifyingCandidate(candidate, { catalog, finalUrl } = {}) {
@@ -24,7 +25,7 @@ export function validateQualifyingCandidate(candidate, { catalog, finalUrl } = {
 
   const combined = [candidate.evidenceNote, candidate.customerEvidence, candidate.providerEvidence, candidate.officialServiceExcerpt].join(' ');
   assert(!commercialOnly.test(combined), `Commercial-only evidence rejected for ${label}`);
-  assert(!intermediary.test(combined) && !serviceRequestIntermediary.test(combined) && !thirdPartyMatching.test(combined) && !contractorReferral.test(combined) && !outsourcedService.test(combined) && !homeownerMatchingDisclaimer.test(combined), `Intermediary/network evidence rejected for ${label}`);
+  assert(!intermediary.test(combined) && !serviceRequestIntermediary.test(combined) && !thirdPartyMatching.test(combined) && !contractorReferral.test(combined) && !outsourcedService.test(combined) && !homeownerMatchingDisclaimer.test(combined) && !thirdPartyConnectionDisclosure.test(combined), `Intermediary/network evidence rejected for ${label}`);
   if (vagueGeography.test(candidate.geographicEvidence)) {
     assert(/\b(city|county|metro|branch|street address|location|service area)\b/i.test(candidate.geographicEvidence), `Broad geography without a specific local connection rejected for ${label}`);
   }
