@@ -20,22 +20,22 @@
     "minimumQualifyingDeficit": 6089,
     "minimumWithOlderFlags": 6803,
     "pagesKnownBelow20AtLeast": 831,
-    "fullyAuditedPages": 0,
+    "fullyAuditedPages": 3,
     "fullyAuditedAt20": 0,
-    "fullyAuditedBelow20": 0,
+    "fullyAuditedBelow20": 3,
     "fullyAuditedEmpty": 0,
     "qualifyingSitewideExactDeficit": null,
-    "exactCoverageUnknown": 1120
+    "exactCoverageUnknown": 1117
   },
   "prospectiveDistinctNewBusinesses": 35,
   "prospectivePlacements": 47,
-  "verifiedNewBusinesses": 0,
-  "newBusinessPlacements": 0,
-  "existingBusinessPlacements": 0,
-  "shortfall": 1000,
-  "awaitingDeployment": 47,
+  "verifiedNewBusinesses": 35,
+  "newBusinessPlacements": 37,
+  "existingBusinessPlacements": 10,
+  "shortfall": 965,
+  "awaitingDeployment": 0,
   "awaitingLiveVerification": 0,
-  "publicationStatus": "Source checkpoint awaiting production and public verification",
+  "publicationStatus": "Production deployed and listing destinations checked",
   "nationalReview": [
     {
       "name": "Red Mountain Garage Doors",
@@ -56,7 +56,7 @@
           "businessSlug": "red-mountain-garage-doors",
           "website": "https://redmountaingaragedoors.com/",
           "baselinePublic": true,
-          "verifiedRemoved": false
+          "verifiedRemoved": true
         },
         {
           "city": "huntsville-al",
@@ -64,7 +64,7 @@
           "businessSlug": "red-mountain-garage-doors",
           "website": "https://redmountaingaragedoors.com/",
           "baselinePublic": true,
-          "verifiedRemoved": false
+          "verifiedRemoved": true
         },
         {
           "city": "mobile-al",
@@ -72,7 +72,7 @@
           "businessSlug": "red-mountain-garage-doors",
           "website": "https://redmountaingaragedoors.com/",
           "baselinePublic": true,
-          "verifiedRemoved": false
+          "verifiedRemoved": true
         },
         {
           "city": "montgomery-al",
@@ -80,7 +80,7 @@
           "businessSlug": "red-mountain-garage-doors",
           "website": "https://redmountaingaragedoors.com/",
           "baselinePublic": true,
-          "verifiedRemoved": false
+          "verifiedRemoved": true
         }
       ]
     },
@@ -493,11 +493,11 @@
     },
     "retailProfile": 404
   },
-  "nationalVisibilityRemovals": 0,
+  "nationalVisibilityRemovals": 4,
   "nationalFilterDomainsAdded": 6,
   "retailFixIt": {
     "publicProfileStatus": 404,
-    "sourceVerifiedAt": "2026-12-02",
+    "sourceVerifiedAt": "2026-12-03",
     "sourceUrls": [
       "https://www.retailfixit.com/join-the-retail-fix-it-team",
       "https://whoknowsapro.com/business/retail-fix-it"
@@ -509,7 +509,8 @@
       "intermediary_status"
     ],
     "evidence": "The official site describes commercial multi-site facilities maintenance coordinated through a national vendor network. A residential local locksmith placement is unsupported.",
-    "visibilityRecheckedAt": "2026-12-03"
+    "visibilityRecheckedAt": "2026-12-03",
+    "officialWebsiteStatus": 200
   },
   "historicalFlags": [
     {
@@ -3035,7 +3036,90 @@
       "count": 1
     }
   ],
-  "freshHistoricalWebsiteChecks": [],
+  "freshHistoricalWebsiteChecks": [
+    {
+      "city": "grayton-beach-fl",
+      "category": "auto-body-collision",
+      "businessSlug": "coastal-excellence-mobile-dent-repair",
+      "website": "https://www.coastalexcellencemobiledentrepair.com/location/grayton-beach-fl",
+      "final": "https://www.coastalexcellencemobiledentrepair.com/location/grayton-beach-fl",
+      "status": 200,
+      "title": "Grayton Beach FL | Coastal Excellence Mobile Dent Repair",
+      "working": true
+    },
+    {
+      "city": "crestview-fl",
+      "category": "auto-body-collision",
+      "businessSlug": "all-pro-paint-and-body",
+      "website": "https://allpropaintandbody.com/",
+      "final": "https://allpropaintandbody.com/",
+      "status": 200,
+      "title": "All Pro Paint and Body - Fort Walton Beach, FL",
+      "working": true
+    },
+    {
+      "city": "crestview-fl",
+      "category": "auto-body-collision",
+      "businessSlug": "crestview-paint-body",
+      "website": "https://crestviewpaintandbody.com/",
+      "final": "https://crestviewpaintandbody.com/",
+      "status": 200,
+      "title": "Auto Body & Towing in Crestview, FL | Crestview Paint & Body",
+      "working": true
+    },
+    {
+      "city": "crestview-fl",
+      "category": "auto-body-collision",
+      "businessSlug": "transcendent-paintless-dent-removal",
+      "website": "https://pensacoladentrepair.com/",
+      "final": "https://pensacoladentrepair.com/",
+      "status": 200,
+      "title": "Transcendent Paintless Dent Removal Inc.",
+      "working": true
+    },
+    {
+      "city": "daphne-al",
+      "category": "auto-body-collision",
+      "businessSlug": "a-dent-medic",
+      "website": "https://aplusdentmedic.com/dent-repair-daphne",
+      "final": "https://aplusdentmedic.com/dent-repair-daphne",
+      "status": 200,
+      "title": "Affordable Dent Repair Services in Daphne, AL",
+      "working": true
+    },
+    {
+      "city": "daphne-al",
+      "category": "auto-body-collision",
+      "businessSlug": "cockrell-s-body-shop",
+      "website": "https://cockrellsbodyshop.com/",
+      "final": "https://cockrellsbodyshop.com/",
+      "status": 200,
+      "title": "Cockrell's Body Shop – Specializing in Major and Minor Repairs",
+      "working": true
+    },
+    {
+      "city": "daphne-al",
+      "category": "auto-body-collision",
+      "businessSlug": "cz-dent-solutions",
+      "website": "https://czdentsolutionsllc.com/",
+      "final": "https://czdentsolutionsllc.com/",
+      "status": 200,
+      "title": "Paintless Dent Repair in Baldwin County, AL",
+      "working": true
+    },
+    {
+      "city": "daphne-al",
+      "category": "auto-body-collision",
+      "businessSlug": "rettig-auto-body",
+      "website": "https://www.rettigautobody.com/",
+      "final": "https://rettigcollision.com/",
+      "status": 200,
+      "title": "Rettig Collision Pros | Get Your Vehicle Repaired Today",
+      "working": true,
+      "verifiedAliasSource": "https://rettigcollision.com/",
+      "identityEvidence": "The live destination explicitly identifies Rettig Auto Body and Rettig Collision Pros as the same regional operator and names its Daphne collision location."
+    }
+  ],
   "publicProfileBaselineChecks": [
     {
       "slug": "gc-auto-service-and-repair",
@@ -3410,7 +3494,23 @@
       "researchId": "65",
       "baselineMainSlug": null,
       "expectedMainSlug": "gc-auto-service-and-repair",
-      "publicationStatus": "qualified, awaiting deployment"
+      "publicationStatus": "live verified",
+      "liveCheck": {
+        "city": "panama-city-beach-fl",
+        "category": "auto-mechanics",
+        "slug": "gc-auto-service-and-repair",
+        "pageUrl": "https://whoknowsapro.com/panama-city-beach-fl/auto-mechanics",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://www.gcauto-pcb.com/",
+        "officialFinal": "https://www.gcauto-pcb.com/",
+        "officialTextChars": 1296,
+        "overlap": 1.0,
+        "profile": "https://whoknowsapro.com/business/gc-auto-service-and-repair?region=panama-city-beach-fl&trade=auto-mechanics",
+        "blocker": null,
+        "officialStatus": 200
+      }
     },
     {
       "name": "Downey's Tire & Auto",
@@ -3442,7 +3542,23 @@
       "researchId": "124",
       "baselineMainSlug": null,
       "expectedMainSlug": "downey-s-tire-auto",
-      "publicationStatus": "qualified, awaiting deployment"
+      "publicationStatus": "live verified",
+      "liveCheck": {
+        "city": "pace-fl",
+        "category": "auto-mechanics",
+        "slug": "downey-s-tire-auto",
+        "pageUrl": "https://whoknowsapro.com/pace-fl/auto-mechanics",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://www.downeystire.com/",
+        "officialFinal": "https://www.downeystire.com/",
+        "officialTextChars": 4598,
+        "overlap": 1.0,
+        "profile": "https://whoknowsapro.com/business/downey-s-tire-auto?region=pace-fl&trade=auto-mechanics",
+        "blocker": null,
+        "officialStatus": 200
+      }
     },
     {
       "name": "Phoenix Restoration Services",
@@ -3474,7 +3590,23 @@
       "researchId": "176",
       "baselineMainSlug": "phoenix-restoration-services",
       "expectedMainSlug": "phoenix-restoration-services",
-      "publicationStatus": "qualified, awaiting deployment"
+      "publicationStatus": "live verified",
+      "liveCheck": {
+        "city": "gulf-shores-al",
+        "category": "water-damage-mold-remediation",
+        "slug": "phoenix-restoration-services",
+        "pageUrl": "https://whoknowsapro.com/gulf-shores-al/water-damage-mold-remediation",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://www.phoenixrest.com/service-area",
+        "officialFinal": "https://www.phoenixrest.com/service-area",
+        "officialTextChars": 4169,
+        "overlap": 1.0,
+        "profile": "https://whoknowsapro.com/business/phoenix-restoration-services?region=gulf-shores-al&trade=water-damage-mold-remediation",
+        "blocker": null,
+        "officialStatus": 200
+      }
     },
     {
       "name": "Gene’s Floor Covering II",
@@ -3506,7 +3638,23 @@
       "researchId": "198",
       "baselineMainSlug": "gene-s-floor-covering-ii",
       "expectedMainSlug": "gene-s-floor-covering-ii",
-      "publicationStatus": "qualified, awaiting deployment"
+      "publicationStatus": "live verified",
+      "liveCheck": {
+        "city": "orange-beach-al",
+        "category": "flooring",
+        "slug": "gene-s-floor-covering-ii",
+        "pageUrl": "https://whoknowsapro.com/orange-beach-al/flooring",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://www.genesfloorcovering.net/contact",
+        "officialFinal": "https://www.genesfloorcovering.net/contact",
+        "officialTextChars": 1624,
+        "overlap": 1.0,
+        "profile": "https://whoknowsapro.com/business/gene-s-floor-covering-ii?region=orange-beach-al&trade=flooring",
+        "blocker": null,
+        "officialStatus": 200
+      }
     },
     {
       "name": "Garage Door Service 365",
@@ -3538,7 +3686,23 @@
       "researchId": "200",
       "baselineMainSlug": "garage-door-service-365",
       "expectedMainSlug": "garage-door-service-365",
-      "publicationStatus": "qualified, awaiting deployment"
+      "publicationStatus": "live verified",
+      "liveCheck": {
+        "city": "orange-beach-al",
+        "category": "garage-door-repair",
+        "slug": "garage-door-service-365",
+        "pageUrl": "https://whoknowsapro.com/orange-beach-al/garage-door-repair",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://garagedoorservice365.com/locations/gulf-shores-al",
+        "officialFinal": "https://garagedoorservice365.com/locations/gulf-shores-al",
+        "officialTextChars": 13777,
+        "overlap": 1.0,
+        "profile": "https://whoknowsapro.com/business/garage-door-service-365?region=orange-beach-al&trade=garage-door-repair",
+        "blocker": null,
+        "officialStatus": 200
+      }
     },
     {
       "name": "Progressive Insulation",
@@ -3570,7 +3734,23 @@
       "researchId": "272",
       "baselineMainSlug": null,
       "expectedMainSlug": "progressive-insulation",
-      "publicationStatus": "qualified, awaiting deployment"
+      "publicationStatus": "live verified",
+      "liveCheck": {
+        "city": "montgomery-al",
+        "category": "insulation",
+        "slug": "progressive-insulation",
+        "pageUrl": "https://whoknowsapro.com/montgomery-al/insulation",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://www.progressiveinsulationinc.com/contact/",
+        "officialFinal": "https://www.progressiveinsulationinc.com/contact/",
+        "officialTextChars": 1235,
+        "overlap": 1.0,
+        "profile": "https://whoknowsapro.com/business/progressive-insulation?region=montgomery-al&trade=insulation",
+        "blocker": null,
+        "officialStatus": 200
+      }
     },
     {
       "name": "Boudreaux's Auto Service",
@@ -3602,7 +3782,23 @@
       "researchId": "323",
       "baselineMainSlug": null,
       "expectedMainSlug": "boudreaux-s-auto-service",
-      "publicationStatus": "qualified, awaiting deployment"
+      "publicationStatus": "live verified",
+      "liveCheck": {
+        "city": "new-orleans-la",
+        "category": "auto-mechanics",
+        "slug": "boudreaux-s-auto-service",
+        "pageUrl": "https://whoknowsapro.com/new-orleans-la/auto-mechanics",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://www.boudreauxautoservice.com/",
+        "officialFinal": "https://www.boudreauxautoservice.com/",
+        "officialTextChars": 6164,
+        "overlap": 1.0,
+        "profile": "https://whoknowsapro.com/business/boudreaux-s-auto-service?region=new-orleans-la&trade=auto-mechanics",
+        "blocker": null,
+        "officialStatus": 200
+      }
     },
     {
       "name": "Star Auto Service",
@@ -3634,7 +3830,23 @@
       "researchId": "324",
       "baselineMainSlug": null,
       "expectedMainSlug": "star-auto-service",
-      "publicationStatus": "qualified, awaiting deployment"
+      "publicationStatus": "live verified",
+      "liveCheck": {
+        "city": "new-orleans-la",
+        "category": "auto-mechanics",
+        "slug": "star-auto-service",
+        "pageUrl": "https://whoknowsapro.com/new-orleans-la/auto-mechanics",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://starautoservicenola.com/",
+        "officialFinal": "https://starautoservicenola.com/",
+        "officialTextChars": 5018,
+        "overlap": 1.0,
+        "profile": "https://whoknowsapro.com/business/star-auto-service?region=new-orleans-la&trade=auto-mechanics",
+        "blocker": null,
+        "officialStatus": 200
+      }
     },
     {
       "name": "The Radiator Shop",
@@ -3666,7 +3878,23 @@
       "researchId": "326",
       "baselineMainSlug": null,
       "expectedMainSlug": "the-radiator-shop",
-      "publicationStatus": "qualified, awaiting deployment"
+      "publicationStatus": "live verified",
+      "liveCheck": {
+        "city": "new-orleans-la",
+        "category": "auto-mechanics",
+        "slug": "the-radiator-shop",
+        "pageUrl": "https://whoknowsapro.com/new-orleans-la/auto-mechanics",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://radiatorshopnola.com/",
+        "officialFinal": "https://radiatorshopnola.com/",
+        "officialTextChars": 3662,
+        "overlap": 1.0,
+        "profile": "https://whoknowsapro.com/business/the-radiator-shop?region=new-orleans-la&trade=auto-mechanics",
+        "blocker": null,
+        "officialStatus": 200
+      }
     },
     {
       "name": "One Stop Restoration",
@@ -3698,7 +3926,23 @@
       "researchId": "338",
       "baselineMainSlug": null,
       "expectedMainSlug": "one-stop-restoration",
-      "publicationStatus": "qualified, awaiting deployment"
+      "publicationStatus": "live verified",
+      "liveCheck": {
+        "city": "atlanta-ga",
+        "category": "water-damage-mold-remediation",
+        "slug": "one-stop-restoration",
+        "pageUrl": "https://whoknowsapro.com/atlanta-ga/water-damage-mold-remediation",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://onestop-restoration.com/about/",
+        "officialFinal": "https://onestop-restoration.com/about/",
+        "officialTextChars": 7992,
+        "overlap": 1.0,
+        "profile": "https://whoknowsapro.com/business/one-stop-restoration?region=atlanta-ga&trade=water-damage-mold-remediation",
+        "blocker": null,
+        "officialStatus": 200
+      }
     },
     {
       "name": "Leak Proof Restoration",
@@ -3730,7 +3974,23 @@
       "researchId": "339",
       "baselineMainSlug": null,
       "expectedMainSlug": "leak-proof-restoration",
-      "publicationStatus": "qualified, awaiting deployment"
+      "publicationStatus": "live verified",
+      "liveCheck": {
+        "city": "atlanta-ga",
+        "category": "water-damage-mold-remediation",
+        "slug": "leak-proof-restoration",
+        "pageUrl": "https://whoknowsapro.com/atlanta-ga/water-damage-mold-remediation",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://leakproofrestoration.com/about",
+        "officialFinal": "https://leakproofrestoration.com/about",
+        "officialTextChars": 7826,
+        "overlap": 1.0,
+        "profile": "https://whoknowsapro.com/business/leak-proof-restoration?region=atlanta-ga&trade=water-damage-mold-remediation",
+        "blocker": null,
+        "officialStatus": 200
+      }
     },
     {
       "name": "E&K Restore",
@@ -3762,7 +4022,23 @@
       "researchId": "340",
       "baselineMainSlug": null,
       "expectedMainSlug": "e-k-restore",
-      "publicationStatus": "qualified, awaiting deployment"
+      "publicationStatus": "live verified",
+      "liveCheck": {
+        "city": "atlanta-ga",
+        "category": "water-damage-mold-remediation",
+        "slug": "e-k-restore",
+        "pageUrl": "https://whoknowsapro.com/atlanta-ga/water-damage-mold-remediation",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://eandkrestore.com/",
+        "officialFinal": "https://eandkrestore.com/",
+        "officialTextChars": 9626,
+        "overlap": 1.0,
+        "profile": "https://whoknowsapro.com/business/e-k-restore?region=atlanta-ga&trade=water-damage-mold-remediation",
+        "blocker": null,
+        "officialStatus": 200
+      }
     },
     {
       "name": "Advanced Cleaning & Restoration",
@@ -3794,7 +4070,23 @@
       "researchId": "342",
       "baselineMainSlug": null,
       "expectedMainSlug": "advanced-cleaning-restoration",
-      "publicationStatus": "qualified, awaiting deployment"
+      "publicationStatus": "live verified",
+      "liveCheck": {
+        "city": "atlanta-ga",
+        "category": "water-damage-mold-remediation",
+        "slug": "advanced-cleaning-restoration",
+        "pageUrl": "https://whoknowsapro.com/atlanta-ga/water-damage-mold-remediation",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://www.advancedcleaningandrestoration.com/about",
+        "officialFinal": "https://www.advancedcleaningandrestoration.com/about",
+        "officialTextChars": 3705,
+        "overlap": 1.0,
+        "profile": "https://whoknowsapro.com/business/advanced-cleaning-restoration?region=atlanta-ga&trade=water-damage-mold-remediation",
+        "blocker": null,
+        "officialStatus": 200
+      }
     },
     {
       "name": "Safe Home Restoration",
@@ -3826,7 +4118,23 @@
       "researchId": "343",
       "baselineMainSlug": null,
       "expectedMainSlug": "safe-home-restoration",
-      "publicationStatus": "qualified, awaiting deployment"
+      "publicationStatus": "live verified",
+      "liveCheck": {
+        "city": "atlanta-ga",
+        "category": "water-damage-mold-remediation",
+        "slug": "safe-home-restoration",
+        "pageUrl": "https://whoknowsapro.com/atlanta-ga/water-damage-mold-remediation",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://www.safehomerestoration.pro/about",
+        "officialFinal": "https://www.safehomerestoration.pro/about",
+        "officialTextChars": 4925,
+        "overlap": 1.0,
+        "profile": "https://whoknowsapro.com/business/safe-home-restoration?region=atlanta-ga&trade=water-damage-mold-remediation",
+        "blocker": null,
+        "officialStatus": 200
+      }
     },
     {
       "name": "Gutters Plus",
@@ -3858,7 +4166,23 @@
       "researchId": "347",
       "baselineMainSlug": null,
       "expectedMainSlug": "gutters-plus",
-      "publicationStatus": "qualified, awaiting deployment"
+      "publicationStatus": "live verified",
+      "liveCheck": {
+        "city": "atlanta-ga",
+        "category": "gutters",
+        "slug": "gutters-plus",
+        "pageUrl": "https://whoknowsapro.com/atlanta-ga/gutters",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://guttersplus.com/contact-us/",
+        "officialFinal": "https://guttersplus.com/contact-us/",
+        "officialTextChars": 825,
+        "overlap": 1.0,
+        "profile": "https://whoknowsapro.com/business/gutters-plus?region=atlanta-ga&trade=gutters",
+        "blocker": null,
+        "officialStatus": 200
+      }
     },
     {
       "name": "Gutter Bro",
@@ -3890,7 +4214,23 @@
       "researchId": "349",
       "baselineMainSlug": null,
       "expectedMainSlug": "gutter-bro",
-      "publicationStatus": "qualified, awaiting deployment"
+      "publicationStatus": "live verified",
+      "liveCheck": {
+        "city": "atlanta-ga",
+        "category": "gutters",
+        "slug": "gutter-bro",
+        "pageUrl": "https://whoknowsapro.com/atlanta-ga/gutters",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://www.gutterbro.team/",
+        "officialFinal": "https://www.gutterbro.team/",
+        "officialTextChars": 9634,
+        "overlap": 1.0,
+        "profile": "https://whoknowsapro.com/business/gutter-bro?region=atlanta-ga&trade=gutters",
+        "blocker": null,
+        "officialStatus": 200
+      }
     },
     {
       "name": "All American Electrical Contracting",
@@ -3922,7 +4262,23 @@
       "researchId": "351",
       "baselineMainSlug": "all-american-electrical-contracting",
       "expectedMainSlug": "all-american-electrical-contracting",
-      "publicationStatus": "qualified, awaiting deployment"
+      "publicationStatus": "live verified",
+      "liveCheck": {
+        "city": "jacksonville-fl",
+        "category": "generator-installation",
+        "slug": "all-american-electrical-contracting",
+        "pageUrl": "https://whoknowsapro.com/jacksonville-fl/generator-installation",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://aaenfl.com/",
+        "officialFinal": "https://aaenfl.com/",
+        "officialTextChars": 2476,
+        "overlap": 1.0,
+        "profile": "https://whoknowsapro.com/business/all-american-electrical-contracting?region=jacksonville-fl&trade=generator-installation",
+        "blocker": null,
+        "officialStatus": 200
+      }
     },
     {
       "name": "Pure Power Electrical",
@@ -3954,7 +4310,23 @@
       "researchId": "820",
       "baselineMainSlug": "pure-power-electrical",
       "expectedMainSlug": "pure-power-electrical",
-      "publicationStatus": "qualified, awaiting deployment"
+      "publicationStatus": "live verified",
+      "liveCheck": {
+        "city": "jacksonville-fl",
+        "category": "generator-installation",
+        "slug": "pure-power-electrical",
+        "pageUrl": "https://whoknowsapro.com/jacksonville-fl/generator-installation",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://gotpurepower.com/home-generators",
+        "officialFinal": "https://gotpurepower.com/home-generators",
+        "officialTextChars": 20398,
+        "overlap": 1.0,
+        "profile": "https://whoknowsapro.com/business/pure-power-electrical?region=jacksonville-fl&trade=generator-installation",
+        "blocker": null,
+        "officialStatus": 200
+      }
     },
     {
       "name": "PeakFlow Gutters",
@@ -3986,7 +4358,23 @@
       "researchId": "360",
       "baselineMainSlug": null,
       "expectedMainSlug": "peakflow-gutters",
-      "publicationStatus": "qualified, awaiting deployment"
+      "publicationStatus": "live verified",
+      "liveCheck": {
+        "city": "orlando-fl",
+        "category": "gutters",
+        "slug": "peakflow-gutters",
+        "pageUrl": "https://whoknowsapro.com/orlando-fl/gutters",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://peakflowenterprise.com/",
+        "officialFinal": "https://peakflowenterprise.com/",
+        "officialTextChars": 2163,
+        "overlap": 1.0,
+        "profile": "https://whoknowsapro.com/business/peakflow-gutters?region=orlando-fl&trade=gutters",
+        "blocker": null,
+        "officialStatus": 200
+      }
     },
     {
       "name": "Perfect Gutters FL",
@@ -4018,7 +4406,23 @@
       "researchId": "361",
       "baselineMainSlug": null,
       "expectedMainSlug": "perfect-gutters-fl",
-      "publicationStatus": "qualified, awaiting deployment"
+      "publicationStatus": "live verified",
+      "liveCheck": {
+        "city": "orlando-fl",
+        "category": "gutters",
+        "slug": "perfect-gutters-fl",
+        "pageUrl": "https://whoknowsapro.com/orlando-fl/gutters",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://perfectguttersfl.com/about-us/",
+        "officialFinal": "https://perfectguttersfl.com/about-us/",
+        "officialTextChars": 2361,
+        "overlap": 1.0,
+        "profile": "https://whoknowsapro.com/business/perfect-gutters-fl?region=orlando-fl&trade=gutters",
+        "blocker": null,
+        "officialStatus": 200
+      }
     },
     {
       "name": "Sloan's Automotive",
@@ -4050,7 +4454,23 @@
       "researchId": "368",
       "baselineMainSlug": null,
       "expectedMainSlug": "sloan-s-automotive",
-      "publicationStatus": "qualified, awaiting deployment"
+      "publicationStatus": "live verified",
+      "liveCheck": {
+        "city": "orlando-fl",
+        "category": "auto-mechanics",
+        "slug": "sloan-s-automotive",
+        "pageUrl": "https://whoknowsapro.com/orlando-fl/auto-mechanics",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://www.sloansauto.com/",
+        "officialFinal": "https://www.sloansauto.com/",
+        "officialTextChars": 13734,
+        "overlap": 1.0,
+        "profile": "https://whoknowsapro.com/business/sloan-s-automotive?region=orlando-fl&trade=auto-mechanics",
+        "blocker": null,
+        "officialStatus": 200
+      }
     },
     {
       "name": "Exclusive Paintless Dent Repair",
@@ -4082,7 +4502,23 @@
       "researchId": "379",
       "baselineMainSlug": "exclusive-paintless-dent-repair",
       "expectedMainSlug": "exclusive-paintless-dent-repair",
-      "publicationStatus": "qualified, awaiting deployment"
+      "publicationStatus": "live verified",
+      "liveCheck": {
+        "city": "clearwater-fl",
+        "category": "auto-body-collision",
+        "slug": "exclusive-paintless-dent-repair",
+        "pageUrl": "https://whoknowsapro.com/clearwater-fl/auto-body-collision",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://www.exclusivedentrepair.com/",
+        "officialFinal": "https://www.exclusivedentrepair.com/",
+        "officialTextChars": 4829,
+        "overlap": 1.0,
+        "profile": "https://whoknowsapro.com/business/exclusive-paintless-dent-repair?region=clearwater-fl&trade=auto-body-collision",
+        "blocker": null,
+        "officialStatus": 200
+      }
     },
     {
       "name": "Core Built Solutions",
@@ -4114,7 +4550,23 @@
       "researchId": "385",
       "baselineMainSlug": null,
       "expectedMainSlug": "core-built-solutions",
-      "publicationStatus": "qualified, awaiting deployment"
+      "publicationStatus": "live verified",
+      "liveCheck": {
+        "city": "clearwater-fl",
+        "category": "concrete",
+        "slug": "core-built-solutions",
+        "pageUrl": "https://whoknowsapro.com/clearwater-fl/concrete",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://corebuiltsolutions.com/about-us/",
+        "officialFinal": "https://corebuiltsolutions.com/about-us/",
+        "officialTextChars": 3357,
+        "overlap": 1.0,
+        "profile": "https://whoknowsapro.com/business/core-built-solutions?region=clearwater-fl&trade=concrete",
+        "blocker": null,
+        "officialStatus": 200
+      }
     },
     {
       "name": "Far Out Design",
@@ -4146,7 +4598,23 @@
       "researchId": "402",
       "baselineMainSlug": null,
       "expectedMainSlug": "far-out-design",
-      "publicationStatus": "qualified, awaiting deployment"
+      "publicationStatus": "live verified",
+      "liveCheck": {
+        "city": "st-petersburg-fl",
+        "category": "generator-installation",
+        "slug": "far-out-design",
+        "pageUrl": "https://whoknowsapro.com/st-petersburg-fl/generator-installation",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://faroutdesign.us/service-areas/electrician-st-petersburg-fl/",
+        "officialFinal": "https://faroutdesign.us/service-areas/electrician-st-petersburg-fl/",
+        "officialTextChars": 7480,
+        "overlap": 1.0,
+        "profile": "https://whoknowsapro.com/business/far-out-design?region=st-petersburg-fl&trade=generator-installation",
+        "blocker": null,
+        "officialStatus": 200
+      }
     },
     {
       "name": "Firkins Collision Center",
@@ -4178,7 +4646,23 @@
       "researchId": "404",
       "baselineMainSlug": null,
       "expectedMainSlug": "firkins-collision-center",
-      "publicationStatus": "qualified, awaiting deployment"
+      "publicationStatus": "live verified",
+      "liveCheck": {
+        "city": "sarasota-fl",
+        "category": "auto-body-collision",
+        "slug": "firkins-collision-center",
+        "pageUrl": "https://whoknowsapro.com/sarasota-fl/auto-body-collision",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://firkinsautobody.com/service-areas/sarasota/",
+        "officialFinal": "https://firkinsautobody.com/service-areas/sarasota/",
+        "officialTextChars": 9833,
+        "overlap": 1.0,
+        "profile": "https://whoknowsapro.com/business/firkins-collision-center?region=sarasota-fl&trade=auto-body-collision",
+        "blocker": null,
+        "officialStatus": 200
+      }
     },
     {
       "name": "Dents Now",
@@ -4210,7 +4694,23 @@
       "researchId": "405",
       "baselineMainSlug": null,
       "expectedMainSlug": "dents-now",
-      "publicationStatus": "qualified, awaiting deployment"
+      "publicationStatus": "live verified",
+      "liveCheck": {
+        "city": "sarasota-fl",
+        "category": "auto-body-collision",
+        "slug": "dents-now",
+        "pageUrl": "https://whoknowsapro.com/sarasota-fl/auto-body-collision",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://dentsnow.com/about",
+        "officialFinal": "https://dentsnow.com/about",
+        "officialTextChars": 3660,
+        "overlap": 1.0,
+        "profile": "https://whoknowsapro.com/business/dents-now?region=sarasota-fl&trade=auto-body-collision",
+        "blocker": null,
+        "officialStatus": 200
+      }
     },
     {
       "name": "Sam's Tree Service",
@@ -4242,7 +4742,23 @@
       "researchId": "409",
       "baselineMainSlug": null,
       "expectedMainSlug": "sam-s-tree-service",
-      "publicationStatus": "qualified, awaiting deployment"
+      "publicationStatus": "live verified",
+      "liveCheck": {
+        "city": "sarasota-fl",
+        "category": "tree-service",
+        "slug": "sam-s-tree-service",
+        "pageUrl": "https://whoknowsapro.com/sarasota-fl/tree-service",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://www.samstreeservice.com/",
+        "officialFinal": "https://www.samstreeservice.com/",
+        "officialTextChars": 7386,
+        "overlap": 1.0,
+        "profile": "https://whoknowsapro.com/business/sam-s-tree-service?region=sarasota-fl&trade=tree-service",
+        "blocker": null,
+        "officialStatus": 200
+      }
     },
     {
       "name": "Apex Tree and Landscape",
@@ -4274,7 +4790,23 @@
       "researchId": "411",
       "baselineMainSlug": null,
       "expectedMainSlug": "apex-tree-and-landscape",
-      "publicationStatus": "qualified, awaiting deployment"
+      "publicationStatus": "live verified",
+      "liveCheck": {
+        "city": "sarasota-fl",
+        "category": "tree-service",
+        "slug": "apex-tree-and-landscape",
+        "pageUrl": "https://whoknowsapro.com/sarasota-fl/tree-service",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://apextreeandlandscape.com/contact-us/",
+        "officialFinal": "https://apextreeandlandscape.com/contact-us/",
+        "officialTextChars": 1495,
+        "overlap": 0.991,
+        "profile": "https://whoknowsapro.com/business/apex-tree-and-landscape?region=sarasota-fl&trade=tree-service",
+        "blocker": null,
+        "officialStatus": 200
+      }
     },
     {
       "name": "TV Center Electronics and Appliances",
@@ -4306,7 +4838,23 @@
       "researchId": "413",
       "baselineMainSlug": null,
       "expectedMainSlug": "tv-center-electronics-and-appliances",
-      "publicationStatus": "qualified, awaiting deployment"
+      "publicationStatus": "live verified",
+      "liveCheck": {
+        "city": "fort-myers-fl",
+        "category": "appliance-repair",
+        "slug": "tv-center-electronics-and-appliances",
+        "pageUrl": "https://whoknowsapro.com/fort-myers-fl/appliance-repair",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://tvcenterinc.com/",
+        "officialFinal": "https://tvcenterinc.com/",
+        "officialTextChars": 2673,
+        "overlap": 1.0,
+        "profile": "https://whoknowsapro.com/business/tv-center-electronics-and-appliances?region=fort-myers-fl&trade=appliance-repair",
+        "blocker": null,
+        "officialStatus": 200
+      }
     },
     {
       "name": "SW Concrete",
@@ -4338,7 +4886,23 @@
       "researchId": "425",
       "baselineMainSlug": null,
       "expectedMainSlug": "sw-concrete",
-      "publicationStatus": "qualified, awaiting deployment"
+      "publicationStatus": "live verified",
+      "liveCheck": {
+        "city": "fort-myers-fl",
+        "category": "concrete",
+        "slug": "sw-concrete",
+        "pageUrl": "https://whoknowsapro.com/fort-myers-fl/concrete",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://swconcretecorp.com/about",
+        "officialFinal": "https://swconcretecorp.com/about",
+        "officialTextChars": 2927,
+        "overlap": 1.0,
+        "profile": "https://whoknowsapro.com/business/sw-concrete?region=fort-myers-fl&trade=concrete",
+        "blocker": null,
+        "officialStatus": 200
+      }
     },
     {
       "name": "Greystone",
@@ -4370,7 +4934,23 @@
       "researchId": "426",
       "baselineMainSlug": null,
       "expectedMainSlug": "greystone",
-      "publicationStatus": "qualified, awaiting deployment"
+      "publicationStatus": "live verified",
+      "liveCheck": {
+        "city": "fort-myers-fl",
+        "category": "concrete",
+        "slug": "greystone",
+        "pageUrl": "https://whoknowsapro.com/fort-myers-fl/concrete",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://greystoneswfl.com/",
+        "officialFinal": "https://greystoneswfl.com/",
+        "officialTextChars": 5843,
+        "overlap": 1.0,
+        "profile": "https://whoknowsapro.com/business/greystone?region=fort-myers-fl&trade=concrete",
+        "blocker": null,
+        "officialStatus": 200
+      }
     },
     {
       "name": "CHC Concrete",
@@ -4402,7 +4982,23 @@
       "researchId": "427",
       "baselineMainSlug": null,
       "expectedMainSlug": "chc-concrete",
-      "publicationStatus": "qualified, awaiting deployment"
+      "publicationStatus": "live verified",
+      "liveCheck": {
+        "city": "fort-myers-fl",
+        "category": "concrete",
+        "slug": "chc-concrete",
+        "pageUrl": "https://whoknowsapro.com/fort-myers-fl/concrete",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://chcconcrete.net/about-us/",
+        "officialFinal": "https://chcconcrete.net/about-us/",
+        "officialTextChars": 6186,
+        "overlap": 1.0,
+        "profile": "https://whoknowsapro.com/business/chc-concrete?region=fort-myers-fl&trade=concrete",
+        "blocker": null,
+        "officialStatus": 200
+      }
     },
     {
       "name": "Crystal Yards",
@@ -4434,7 +5030,23 @@
       "researchId": "439",
       "baselineMainSlug": null,
       "expectedMainSlug": "crystal-yards",
-      "publicationStatus": "qualified, awaiting deployment"
+      "publicationStatus": "live verified",
+      "liveCheck": {
+        "city": "west-palm-beach-fl",
+        "category": "pool-installation",
+        "slug": "crystal-yards",
+        "pageUrl": "https://whoknowsapro.com/west-palm-beach-fl/pool-installation",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://www.crystalyards.com/about",
+        "officialFinal": "https://www.crystalyards.com/about",
+        "officialTextChars": 1808,
+        "overlap": 1.0,
+        "profile": "https://whoknowsapro.com/business/crystal-yards?region=west-palm-beach-fl&trade=pool-installation",
+        "blocker": null,
+        "officialStatus": 200
+      }
     },
     {
       "name": "Pool Builders Inc.",
@@ -4466,7 +5078,23 @@
       "researchId": "443",
       "baselineMainSlug": "pool-builders-inc",
       "expectedMainSlug": "pool-builders-inc",
-      "publicationStatus": "qualified, awaiting deployment"
+      "publicationStatus": "live verified",
+      "liveCheck": {
+        "city": "west-palm-beach-fl",
+        "category": "pool-installation",
+        "slug": "pool-builders-inc",
+        "pageUrl": "https://whoknowsapro.com/west-palm-beach-fl/pool-installation",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://poolbuildersinc.com/",
+        "officialFinal": "https://poolbuildersinc.com/",
+        "officialTextChars": 18322,
+        "overlap": 1.0,
+        "profile": "https://whoknowsapro.com/business/pool-builders-inc?region=west-palm-beach-fl&trade=pool-installation",
+        "blocker": null,
+        "officialStatus": 200
+      }
     },
     {
       "name": "Pennacchi Industries",
@@ -4498,7 +5126,23 @@
       "researchId": "450",
       "baselineMainSlug": null,
       "expectedMainSlug": "pennacchi-industries",
-      "publicationStatus": "qualified, awaiting deployment"
+      "publicationStatus": "live verified",
+      "liveCheck": {
+        "city": "west-palm-beach-fl",
+        "category": "concrete",
+        "slug": "pennacchi-industries",
+        "pageUrl": "https://whoknowsapro.com/west-palm-beach-fl/concrete",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://pennacchiindustries.com/west-palm-beach/residential-concrete-repair",
+        "officialFinal": "https://pennacchiindustries.com/west-palm-beach/residential-concrete-repair",
+        "officialTextChars": 20150,
+        "overlap": 1.0,
+        "profile": "https://whoknowsapro.com/business/pennacchi-industries?region=west-palm-beach-fl&trade=concrete",
+        "blocker": null,
+        "officialStatus": 200
+      }
     },
     {
       "name": "USA Tires & Auto Repairs",
@@ -4530,7 +5174,23 @@
       "researchId": "458",
       "baselineMainSlug": null,
       "expectedMainSlug": "usa-tires-auto-repairs",
-      "publicationStatus": "qualified, awaiting deployment"
+      "publicationStatus": "live verified",
+      "liveCheck": {
+        "city": "fort-lauderdale-fl",
+        "category": "auto-mechanics",
+        "slug": "usa-tires-auto-repairs",
+        "pageUrl": "https://whoknowsapro.com/fort-lauderdale-fl/auto-mechanics",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://usatiresandautorepairs.com/",
+        "officialFinal": "https://usatiresandautorepairs.com/",
+        "officialTextChars": 11449,
+        "overlap": 1.0,
+        "profile": "https://whoknowsapro.com/business/usa-tires-auto-repairs?region=fort-lauderdale-fl&trade=auto-mechanics",
+        "blocker": null,
+        "officialStatus": 200
+      }
     },
     {
       "name": "Prestige Insulation Solutions",
@@ -4562,7 +5222,23 @@
       "researchId": "480",
       "baselineMainSlug": "prestige-insulation-solutions",
       "expectedMainSlug": "prestige-insulation-solutions",
-      "publicationStatus": "qualified, awaiting deployment"
+      "publicationStatus": "live verified",
+      "liveCheck": {
+        "city": "daphne-al",
+        "category": "insulation",
+        "slug": "prestige-insulation-solutions",
+        "pageUrl": "https://whoknowsapro.com/daphne-al/insulation",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://prestigeinsulationsolutions.com/spray-foam-insulation-in-daphne-al/",
+        "officialFinal": "https://prestigeinsulationsolutions.com/spray-foam-insulation-in-daphne-al/",
+        "officialTextChars": 7661,
+        "overlap": 1.0,
+        "profile": "https://whoknowsapro.com/business/prestige-insulation-solutions?region=daphne-al&trade=insulation",
+        "blocker": null,
+        "officialStatus": 200
+      }
     },
     {
       "name": "Paz of Mind",
@@ -4594,7 +5270,23 @@
       "researchId": "487",
       "baselineMainSlug": "paz-of-mind",
       "expectedMainSlug": "paz-of-mind",
-      "publicationStatus": "qualified, awaiting deployment"
+      "publicationStatus": "live verified",
+      "liveCheck": {
+        "city": "panama-city-beach-fl",
+        "category": "irrigation-sprinkler-repair",
+        "slug": "paz-of-mind",
+        "pageUrl": "https://whoknowsapro.com/panama-city-beach-fl/irrigation-sprinkler-repair",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://pazofmindservices.com/services/irrigation-and-lawn",
+        "officialFinal": "https://pazofmindservices.com/services/irrigation-and-lawn",
+        "officialTextChars": 2734,
+        "overlap": 1.0,
+        "profile": "https://whoknowsapro.com/business/paz-of-mind?region=panama-city-beach-fl&trade=irrigation-sprinkler-repair",
+        "blocker": null,
+        "officialStatus": 200
+      }
     },
     {
       "name": "In and Out Flooring",
@@ -4626,7 +5318,23 @@
       "researchId": "504",
       "baselineMainSlug": null,
       "expectedMainSlug": "in-and-out-flooring",
-      "publicationStatus": "qualified, awaiting deployment"
+      "publicationStatus": "live verified",
+      "liveCheck": {
+        "city": "birmingham-al",
+        "category": "flooring",
+        "slug": "in-and-out-flooring",
+        "pageUrl": "https://whoknowsapro.com/birmingham-al/flooring",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://www.inandoutflooring.com/flooring/carpet/installation/",
+        "officialFinal": "https://www.inandoutflooring.com/flooring/carpet/installation/",
+        "officialTextChars": 4445,
+        "overlap": 1.0,
+        "profile": "https://whoknowsapro.com/business/in-and-out-flooring?region=birmingham-al&trade=flooring",
+        "blocker": null,
+        "officialStatus": 200
+      }
     },
     {
       "name": "DentWorks Paintless Dent Repair",
@@ -4658,7 +5366,31 @@
       "researchId": "823",
       "baselineMainSlug": null,
       "expectedMainSlug": "dentworks-paintless-dent-repair",
-      "publicationStatus": "qualified, awaiting deployment"
+      "publicationStatus": "live verified",
+      "liveCheck": {
+        "city": "clearwater-fl",
+        "category": "auto-body-collision",
+        "slug": "dentworks-paintless-dent-repair",
+        "pageUrl": "https://whoknowsapro.com/clearwater-fl/auto-body-collision",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://dentworks-pdr.com/faq/",
+        "officialFinal": "https://dentworks-pdr.com/faq/",
+        "officialTextChars": 12094,
+        "overlap": null,
+        "profile": "https://whoknowsapro.com/business/dentworks-paintless-dent-repair?region=clearwater-fl&trade=auto-body-collision",
+        "blocker": null,
+        "retryEvidence": {
+          "url": "https://dentworks-pdr.com/faq/",
+          "status": 200,
+          "final": "https://dentworks-pdr.com/faq/",
+          "title": "Paintless Dent Repair FAQ — DentWorks Dent Repair Pinellas Park FL",
+          "size": 12094,
+          "named": true
+        },
+        "officialStatus": 200
+      }
     },
     {
       "name": "DentWorks Paintless Dent Repair",
@@ -4690,7 +5422,31 @@
       "researchId": "394",
       "baselineMainSlug": null,
       "expectedMainSlug": "dentworks-paintless-dent-repair",
-      "publicationStatus": "qualified, awaiting deployment"
+      "publicationStatus": "live verified",
+      "liveCheck": {
+        "city": "st-petersburg-fl",
+        "category": "auto-body-collision",
+        "slug": "dentworks-paintless-dent-repair",
+        "pageUrl": "https://whoknowsapro.com/st-petersburg-fl/auto-body-collision",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://dentworks-pdr.com/faq/",
+        "officialFinal": "https://dentworks-pdr.com/faq/",
+        "officialTextChars": 12094,
+        "overlap": null,
+        "profile": "https://whoknowsapro.com/business/dentworks-paintless-dent-repair?region=st-petersburg-fl&trade=auto-body-collision",
+        "blocker": null,
+        "retryEvidence": {
+          "url": "https://dentworks-pdr.com/faq/",
+          "status": 200,
+          "final": "https://dentworks-pdr.com/faq/",
+          "title": "Paintless Dent Repair FAQ — DentWorks Dent Repair Pinellas Park FL",
+          "size": 12094,
+          "named": true
+        },
+        "officialStatus": 200
+      }
     },
     {
       "name": "Southern Exposure Landscapes",
@@ -4722,7 +5478,23 @@
       "researchId": "819",
       "baselineMainSlug": "southern-exposure-landscapes",
       "expectedMainSlug": "southern-exposure-landscapes",
-      "publicationStatus": "qualified, awaiting deployment"
+      "publicationStatus": "live verified",
+      "liveCheck": {
+        "city": "orange-beach-al",
+        "category": "irrigation-sprinkler-repair",
+        "slug": "southern-exposure-landscapes",
+        "pageUrl": "https://whoknowsapro.com/orange-beach-al/irrigation-sprinkler-repair",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://www.southernexposurelandscapes.net/",
+        "officialFinal": "https://www.southernexposurelandscapes.net/",
+        "officialTextChars": 7616,
+        "overlap": 1.0,
+        "profile": "https://whoknowsapro.com/business/southern-exposure-landscapes?region=orange-beach-al&trade=irrigation-sprinkler-repair",
+        "blocker": null,
+        "officialStatus": 200
+      }
     },
     {
       "name": "A & M Auto Body",
@@ -4754,7 +5526,23 @@
       "researchId": "821",
       "baselineMainSlug": null,
       "expectedMainSlug": "a-m-auto-body",
-      "publicationStatus": "qualified, awaiting deployment"
+      "publicationStatus": "live verified",
+      "liveCheck": {
+        "city": "sarasota-fl",
+        "category": "auto-body-collision",
+        "slug": "a-m-auto-body",
+        "pageUrl": "https://whoknowsapro.com/sarasota-fl/auto-body-collision",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://www.aandmautobodyfl.com/service-area/sarasota/",
+        "officialFinal": "https://www.aandmautobodyfl.com/service-area/sarasota/",
+        "officialTextChars": 5929,
+        "overlap": 1.0,
+        "profile": "https://whoknowsapro.com/business/a-m-auto-body?region=sarasota-fl&trade=auto-body-collision",
+        "blocker": null,
+        "officialStatus": 200
+      }
     },
     {
       "name": "CJ's Greenery Services",
@@ -4786,7 +5574,23 @@
       "researchId": "822",
       "baselineMainSlug": null,
       "expectedMainSlug": "cj-s-greenery-services",
-      "publicationStatus": "qualified, awaiting deployment"
+      "publicationStatus": "live verified",
+      "liveCheck": {
+        "city": "fort-lauderdale-fl",
+        "category": "landscaping",
+        "slug": "cj-s-greenery-services",
+        "pageUrl": "https://whoknowsapro.com/fort-lauderdale-fl/landscaping",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://www.cjsgreeneryservices.com/",
+        "officialFinal": "https://www.cjsgreeneryservices.com/",
+        "officialTextChars": 2237,
+        "overlap": 1.0,
+        "profile": "https://whoknowsapro.com/business/cj-s-greenery-services?region=fort-lauderdale-fl&trade=landscaping",
+        "blocker": null,
+        "officialStatus": 200
+      }
     },
     {
       "name": "Bold Water Custom Pools",
@@ -4819,7 +5623,23 @@
       "researchId": "824",
       "baselineMainSlug": null,
       "expectedMainSlug": "bold-water-custom-pools",
-      "publicationStatus": "qualified, awaiting deployment"
+      "publicationStatus": "live verified",
+      "liveCheck": {
+        "city": "west-palm-beach-fl",
+        "category": "pool-installation",
+        "slug": "bold-water-custom-pools",
+        "pageUrl": "https://whoknowsapro.com/west-palm-beach-fl/pool-installation",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://boldwaterpools.com/service-areas/",
+        "officialFinal": "https://boldwaterpools.com/service-areas/",
+        "officialTextChars": 2396,
+        "overlap": 1.0,
+        "profile": "https://whoknowsapro.com/business/bold-water-custom-pools?region=west-palm-beach-fl&trade=pool-installation",
+        "blocker": null,
+        "officialStatus": 200
+      }
     },
     {
       "name": "Castle Concrete",
@@ -4852,7 +5672,23 @@
       "researchId": "825",
       "baselineMainSlug": null,
       "expectedMainSlug": "castle-concrete",
-      "publicationStatus": "qualified, awaiting deployment"
+      "publicationStatus": "live verified",
+      "liveCheck": {
+        "city": "fort-myers-fl",
+        "category": "concrete",
+        "slug": "castle-concrete",
+        "pageUrl": "https://whoknowsapro.com/fort-myers-fl/concrete",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://castleconcretefl.com/",
+        "officialFinal": "https://castleconcretefl.com/",
+        "officialTextChars": 3510,
+        "overlap": 1.0,
+        "profile": "https://whoknowsapro.com/business/castle-concrete?region=fort-myers-fl&trade=concrete",
+        "blocker": null,
+        "officialStatus": 200
+      }
     },
     {
       "name": "Downey's Tire & Auto",
@@ -4884,17 +5720,33 @@
       "researchId": "828",
       "baselineMainSlug": null,
       "expectedMainSlug": "downey-s-tire-auto",
-      "publicationStatus": "qualified, awaiting deployment"
+      "publicationStatus": "live verified",
+      "liveCheck": {
+        "city": "milton-fl",
+        "category": "auto-mechanics",
+        "slug": "downey-s-tire-auto",
+        "pageUrl": "https://whoknowsapro.com/milton-fl/auto-mechanics",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://www.downeystire.com/",
+        "officialFinal": "https://www.downeystire.com/",
+        "officialTextChars": 4598,
+        "overlap": 1.0,
+        "profile": "https://whoknowsapro.com/business/downey-s-tire-auto?region=milton-fl&trade=auto-mechanics",
+        "blocker": null,
+        "officialStatus": 200
+      }
     }
   ],
   "research": {
-    "queries": 175,
-    "rawSearchResults": 1800,
-    "distinctSourceUrlsAttempted": 510,
-    "placementDecisions": 97,
-    "currentPendingDecisions": 29,
-    "closedDecisions": 21,
-    "pendingPlacementsInLedger": 264
+    "queries": 188,
+    "rawSearchResults": 1854,
+    "distinctSourceUrlsAttempted": 516,
+    "placementDecisions": 102,
+    "currentPendingDecisions": 32,
+    "closedDecisions": 23,
+    "pendingPlacementsInLedger": 267
   },
   "pendingCandidates": [
     {
@@ -5144,6 +5996,28 @@
       "officialStatus": 200,
       "status": "pending",
       "reason": "The Birmingham mobile repair landing page names a team. The official location list omits Alabama. Confirm actual Birmingham field operations."
+    },
+    {
+      "name": "Adams Paint and Body",
+      "city": "destin-fl",
+      "category": "auto-body-collision",
+      "sourceUrl": "https://destincommercialwarehouses.com/our-tenants/",
+      "officialDestination": "https://destincommercialwarehouses.com/our-tenants/",
+      "officialStatus": 403,
+      "status": "pending",
+      "reason": "Property records point to the local shop. A current first-party collision repair website remains unavailable.",
+      "sourceVerifiedAt": "2026-12-03"
+    },
+    {
+      "name": "Affordable Collision",
+      "city": "destin-fl",
+      "category": "auto-body-collision",
+      "sourceUrl": "https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResultDetail?aggregateId=domp-p20000041403-c5899b31-7a91-4c75-baf8-0812783ac581&directionType=CurrentList&inquirytype=EntityName&listNameOrder=AFFORDABLECOASTALCHIC+L170002535230&searchNameOrder=AFFORDABLECOLLISION+P200000414030&searchTerm=AFFORDABLE+COMMERCIAL+PROPERTIES%2C+LLC",
+      "officialDestination": "https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResultDetail?aggregateId=domp-p20000041403-c5899b31-7a91-4c75-baf8-0812783ac581&directionType=CurrentList&inquirytype=EntityName&listNameOrder=AFFORDABLECOASTALCHIC+L170002535230&searchNameOrder=AFFORDABLECOLLISION+P200000414030&searchTerm=AFFORDABLE+COMMERCIAL+PROPERTIES%2C+LLC",
+      "officialStatus": 403,
+      "status": "pending",
+      "reason": "Florida corporate records support a Destin identity but cannot establish a working official service website or current homeowner-facing work.",
+      "sourceVerifiedAt": "2026-12-03"
     },
     {
       "name": "Dent-Trix",
@@ -6835,6 +7709,17 @@
       "reason": "The apparent Panhandle Insulation official domain returned Forbidden. Florida corporate records corroborate identity and address only."
     },
     {
+      "name": "A-1 by Insulation by Davis",
+      "city": "panama-city-fl",
+      "category": "insulation",
+      "sourceUrl": "https://floridapros.org/pro/panama-city/a-1-by-insulation-by-davis-llc/",
+      "officialDestination": "https://floridapros.org/pro/panama-city/a-1-by-insulation-by-davis-llc/",
+      "officialStatus": 403,
+      "status": "pending",
+      "reason": "Public references name a Panama City operation. A working official site establishing residential insulation service remains missing.",
+      "sourceVerifiedAt": "2026-12-03"
+    },
+    {
       "name": "comfortinsulator.com",
       "city": "panama-city-fl",
       "category": "insulation",
@@ -8280,6 +9165,61 @@
       "status": "closed",
       "reason": "The About page claims direct restoration, but the linked privacy policy says RestorationPros can connect a homeowner with another restoration service provider. The direct Mobile operator remains unverified.",
       "sourceVerifiedAt": "2026-12-03"
+    },
+    {
+      "name": "Destin Collision",
+      "city": "destin-fl",
+      "category": "auto-body-collision",
+      "sourceUrl": "https://www.gerbercollision.com/locations/destin-fl",
+      "officialDestination": "https://www.gerbercollision.com/locations/destin-fl",
+      "officialStatus": 200,
+      "status": "closed",
+      "reason": "The official site for the cited 338 Mountain Drive repair facility now identifies Gerber Collision & Glass. A separate current independent Destin Collision operation and official site are unverified.",
+      "sourceVerifiedAt": "2026-12-03"
+    },
+    {
+      "name": "Adams Paint and Body",
+      "city": "destin-fl",
+      "category": "auto-body-collision",
+      "sourceUrl": "https://destincommercialwarehouses.com/our-tenants/",
+      "officialDestination": "https://destincommercialwarehouses.com/our-tenants/",
+      "officialStatus": 403,
+      "status": "pending",
+      "reason": "Property records point to the local shop. A current first-party collision repair website remains unavailable.",
+      "sourceVerifiedAt": "2026-12-03"
+    },
+    {
+      "name": "Affordable Collision",
+      "city": "destin-fl",
+      "category": "auto-body-collision",
+      "sourceUrl": "https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResultDetail?aggregateId=domp-p20000041403-c5899b31-7a91-4c75-baf8-0812783ac581&directionType=CurrentList&inquirytype=EntityName&listNameOrder=AFFORDABLECOASTALCHIC+L170002535230&searchNameOrder=AFFORDABLECOLLISION+P200000414030&searchTerm=AFFORDABLE+COMMERCIAL+PROPERTIES%2C+LLC",
+      "officialDestination": "https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResultDetail?aggregateId=domp-p20000041403-c5899b31-7a91-4c75-baf8-0812783ac581&directionType=CurrentList&inquirytype=EntityName&listNameOrder=AFFORDABLECOASTALCHIC+L170002535230&searchNameOrder=AFFORDABLECOLLISION+P200000414030&searchTerm=AFFORDABLE+COMMERCIAL+PROPERTIES%2C+LLC",
+      "officialStatus": 403,
+      "status": "pending",
+      "reason": "Florida corporate records support a Destin identity but cannot establish a working official service website or current homeowner-facing work.",
+      "sourceVerifiedAt": "2026-12-03"
+    },
+    {
+      "name": "Patriot Spray Foam",
+      "city": "panama-city-fl",
+      "category": "insulation",
+      "sourceUrl": "https://www.patriotfoam.com/warranty",
+      "officialDestination": "https://www.patriotfoam.com/warranty",
+      "officialStatus": 200,
+      "status": "closed",
+      "reason": "The official warranty identifies Patriot as the foam manufacturer and assigns installation responsibility to dealers. The Panama City address does not establish residential installation service.",
+      "sourceVerifiedAt": "2026-12-03"
+    },
+    {
+      "name": "A-1 by Insulation by Davis",
+      "city": "panama-city-fl",
+      "category": "insulation",
+      "sourceUrl": "https://floridapros.org/pro/panama-city/a-1-by-insulation-by-davis-llc/",
+      "officialDestination": "https://floridapros.org/pro/panama-city/a-1-by-insulation-by-davis-llc/",
+      "officialStatus": 403,
+      "status": "pending",
+      "reason": "Public references name a Panama City operation. A working official site establishing residential insulation service remains missing.",
+      "sourceVerifiedAt": "2026-12-03"
     }
   ],
   "validation": [
@@ -8287,6 +9227,55 @@
     "Public snapshot compared with fixed baseline",
     "Candidate qualification and duplicate checks",
     "A routing disclaimer check rejects matching sites and preserves contractors responsible for their subcontractors",
-    "Production build and public approval/national brand checks"
+    "Production build and public approval/national brand checks",
+    "GitHub Actions CI passed on the directory commit"
+  ],
+  "githubCI": "https://github.com/gitMark80/who-knows-a-pro/actions/runs/47091304475",
+  "publishedCommit": "ae6408d31ae50dc9592e46a66f9660905535d70d",
+  "productionDeployment": "https://vercel.com/gitmark80s-projects/who-knows-a-pro/CewMcw4gpCf3hzk8UhXQyTsMk8er",
+  "live": {
+    "activePages": 1120,
+    "displayedPlacements": 16720,
+    "displayedAtLeast20": 293,
+    "displayedBelow20": 827,
+    "displayedEmpty": 0,
+    "displayedDeficit": 5998,
+    "minimumQualifyingDeficit": 6042,
+    "minimumWithOlderFlags": 6756,
+    "pagesKnownBelow20AtLeast": 831,
+    "fullyAuditedPages": 3,
+    "fullyAuditedAt20": 0,
+    "fullyAuditedBelow20": 3,
+    "fullyAuditedEmpty": 0,
+    "qualifyingSitewideExactDeficit": null,
+    "exactCoverageUnknown": 1117
+  },
+  "nationalProfileChecks": {
+    "red-mountain-garage-doors": {
+      "status": 404,
+      "url": "https://whoknowsapro.com/business/red-mountain-garage-doors"
+    },
+    "retail-fix-it": {
+      "status": 404,
+      "url": "https://whoknowsapro.com/business/retail-fix-it"
+    }
+  },
+  "displayedCountDrift": [],
+  "fullyAuditedPages": [
+    {
+      "city": "crestview-fl",
+      "category": "auto-body-collision",
+      "count": 3
+    },
+    {
+      "city": "daphne-al",
+      "category": "auto-body-collision",
+      "count": 4
+    },
+    {
+      "city": "grayton-beach-fl",
+      "category": "auto-body-collision",
+      "count": 1
+    }
   ]
 }
