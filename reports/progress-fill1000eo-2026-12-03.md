@@ -2,7 +2,7 @@
 
 Fixed run-start main commit `ff94e46a5efe199d99cfdb40bc7f1bc9160ba652`. The current catalog includes 40 active cities, including Grayton Beach, and 28 visible categories. Twelve categories remain hidden.
 
-The source checkpoint contains 75 qualified placements and 47 prospective new business identities. Production and live verification remain pending.
+The source checkpoint contains 78 qualified placements and 47 prospective new business identities. Production and live verification remain pending.
 
 | Public coverage | Baseline | Current |
 | --- | ---: | ---: |
@@ -17,6 +17,6 @@ Displayed counts and documented disqualifications establish a **minimum qualifyi
 
 The filter adds 6 national-brand domains. Massey Services had 27 public placements at baseline and 0 were verified removed from public display this run. Its own materials describe over 180 locations and service operations spanning ten states. Records, claims, billing, and the existing approval and non-test gates were preserved. Retail Fix It's public profile returned HTTP 404, and its official site describes commercial facilities maintenance through a nationwide provider network.
 
-The run reviewed 1,975 discovery results and attempted 478 distinct source URLs. It logged 130 placement decisions and carries 294 pending candidate placements, 48 historical flags, and 9 unresolved historical scope reviews. Several priority gaps remain constrained by inaccessible first-party sites, repeated baseline identities, and unconfirmed local service or direct provision.
+The run reviewed 2,078 discovery results and attempted 490 distinct source URLs. It logged 140 placement decisions and carries 297 pending candidate placements, 48 historical flags, and 9 unresolved historical scope reviews. Several priority gaps remain constrained by inaccessible first-party sites, repeated baseline identities, and unconfirmed local service or direct provision.
 
 [Evidence and pending queue](evidence-fill1000eo-2026-12-03.json) · [Prior checkpoint](evidence-fill1000en-2026-12-03.json)
