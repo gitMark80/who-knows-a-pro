@@ -80,6 +80,9 @@ export const excludedWebsiteDomains = [
   'americaninsulationalabama.com',
   'clearpestpros.com',
   'floorstogo.com',
+  // The Gulfport store is listed on the national Floor Trader brand locator.
+  'floortrader.com',
+  'floortradergulfport.com',
   'overheaddoorstallahassee.com',
   // Independently owned locations trading under national franchise or retail cooperative brands.
   'maloufcarpetone.com',
@@ -467,6 +470,8 @@ export const excludedWebsiteDomains = [
   'restoration1.com',
   'restoration1jacksonville.com',
   'rotorooter.com',
+  // Mobile trades under the Roto-Rooter franchise brand on its own domain.
+  'rotorootermobile.com',
   'screenmobile.com',
   'searshomeservices.com',
   'servpro.com',
