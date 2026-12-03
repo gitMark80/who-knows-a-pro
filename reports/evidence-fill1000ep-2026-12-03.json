@@ -29,26 +29,52 @@
   },
   "previousCheckpoint": "evidence-fill1000eo-2026-12-03.json",
   "publication": {
-    "status": "Verified sources and baseline; publication and live checks pending",
-    "placementsAwaitingDeployment": 29,
-    "placementsAwaitingLiveVerification": 0
+    "status": "Production deployed and checked",
+    "placementsAwaitingDeployment": 0,
+    "placementsAwaitingLiveVerification": 0,
+    "codeCommit": "a61d0ccbf6d1876ac777d8e49f9445f6ae455a30",
+    "productionDeployment": "https://vercel.com/gitmark80s-projects/who-knows-a-pro/HZg8eUxPZW8QjGXH4Vp1wWXchTxB",
+    "githubCiRun": 47223713668,
+    "githubCiStatus": "success"
   },
   "research": {
     "discoveryQueries": 226,
     "searchResultsInNumberedBatches": 1480,
-    "distinctSourceUrlsAttempted": 446,
+    "distinctSourceUrlsAttempted": 454,
     "placementDecisions": 66,
     "candidateDecisions": 37,
     "newPendingDecisions": 28,
     "closedDecisions": 9,
     "pendingPlacementsInLedger": 312
   },
-  "live": null,
+  "live": {
+    "activePages": 1120,
+    "displayedPlacements": 16800,
+    "displayedAtLeast20": 294,
+    "displayedBelow20": 826,
+    "displayedEmpty": 0,
+    "displayedDeficit": 5918,
+    "minimumQualifyingDeficit": 5997,
+    "minimumWithEarlierFlags": 6688,
+    "pagesKnownBelow20AtLeast": 839,
+    "exactSitewideDeficit": null,
+    "fullyAuditedPages": 3,
+    "fullyAuditedAt20": 0,
+    "fullyAuditedBelow20": 3,
+    "fullyAuditedEmpty": 0,
+    "exactCoverageUnknown": 1117
+  },
   "prospectiveDistinctNewBusinesses": 13,
-  "verifiedNewBusinesses": 0,
-  "newBusinessPlacements": 0,
-  "existingBusinessPlacements": 0,
-  "shortfall": 1000,
+  "verifiedNewBusinesses": 13,
+  "newBusinessPlacements": 17,
+  "existingBusinessPlacements": 12,
+  "shortfall": 987,
+  "validation": [
+    "Production build and targeted lint passed",
+    "Public approval and national-brand exclusion regression tests passed",
+    "Generated directory seed preserved all 18,355 baseline rows and added exactly 29 rows matching source evidence",
+    "The updated qualification rule rejects the observed third-party connection disclosure"
+  ],
   "nationalVisibilityRemovals": 0,
   "nationalReview": [
     {
@@ -66,6 +92,14 @@
         "https://www.rollins.com/investors/press-releases/detail/98/rollins-agrees-to-purchase-northwest-exterminating-co-inc"
       ],
       "evidence": "Operates as its own brand with service centers in six Southeastern states. National parent ownership alone does not establish a nationwide brand; remains under regional scope review."
+    },
+    {
+      "name": "A1A Overhead Door Company and America’s Garage Doors",
+      "sourceUrls": [
+        "https://www.a1aoverheaddoors.com/about/",
+        "https://www.americasgaragedoors.com/about/"
+      ],
+      "evidence": "Both first-party sites identify their operators as family-owned Jacksonville-area businesses independent of a national franchise."
     },
     {
       "name": "Gerber Collision, Critter Control, Clear Pest Pros, GenerX and Poolwerx",
@@ -1179,9 +1213,553 @@
         "https://whoknowsapro.com/perdido-key-fl/insulation"
       ],
       "evidence": "The current official homepage explicitly limits the advertised operation to Broward, Miami-Dade and Palm Beach. Former Walton and Santa Rosa location URLs returned HTTP 410. Current residential insulation coverage in this Panhandle city is unsupported. The business site remains active for South Florida."
+    },
+    {
+      "name": "Total Building Solutions, Inc.",
+      "city": "clearwater-fl",
+      "category": "hvac",
+      "businessSlug": "total-building-solutions-inc",
+      "reasonCodes": [
+        "unsupported_residential_service",
+        "unsupported_geography",
+        "incorrect_category"
+      ],
+      "observedVisible": true,
+      "sourceVerifiedAt": "2026-12-03",
+      "visibilityRecheckedAt": "2026-12-03",
+      "sourceUrls": [
+        "https://totalbuilding.solutions/about",
+        "https://totalbuilding.solutions/services",
+        "https://whoknowsapro.com/clearwater-fl/hvac"
+      ],
+      "evidence": "The company describes facility work, including commercial HVAC, healthcare, schools and institutional projects. The general plumbing offering concerns facilities. Its current official material does not document household work or city-specific household service. Historical visibility is preserved."
+    },
+    {
+      "name": "Total Building Solutions, Inc.",
+      "city": "clearwater-fl",
+      "category": "plumbing",
+      "businessSlug": "total-building-solutions-inc",
+      "reasonCodes": [
+        "unsupported_residential_service",
+        "unsupported_geography"
+      ],
+      "observedVisible": true,
+      "sourceVerifiedAt": "2026-12-03",
+      "visibilityRecheckedAt": "2026-12-03",
+      "sourceUrls": [
+        "https://totalbuilding.solutions/about",
+        "https://totalbuilding.solutions/services",
+        "https://whoknowsapro.com/clearwater-fl/plumbing"
+      ],
+      "evidence": "The company describes facility work, including commercial HVAC, healthcare, schools and institutional projects. The general plumbing offering concerns facilities. Its current official material does not document household work or city-specific household service. Historical visibility is preserved."
+    },
+    {
+      "name": "Total Building Solutions, Inc.",
+      "city": "crestview-fl",
+      "category": "plumbing",
+      "businessSlug": "total-building-solutions-inc",
+      "reasonCodes": [
+        "unsupported_residential_service",
+        "unsupported_geography"
+      ],
+      "observedVisible": true,
+      "sourceVerifiedAt": "2026-12-03",
+      "visibilityRecheckedAt": "2026-12-03",
+      "sourceUrls": [
+        "https://totalbuilding.solutions/about",
+        "https://totalbuilding.solutions/services",
+        "https://whoknowsapro.com/crestview-fl/plumbing"
+      ],
+      "evidence": "The company describes facility work, including commercial HVAC, healthcare, schools and institutional projects. The general plumbing offering concerns facilities. Its current official material does not document household work or city-specific household service. Historical visibility is preserved."
+    },
+    {
+      "name": "Total Building Solutions, Inc.",
+      "city": "destin-fl",
+      "category": "plumbing",
+      "businessSlug": "total-building-solutions-inc",
+      "reasonCodes": [
+        "unsupported_residential_service",
+        "unsupported_geography"
+      ],
+      "observedVisible": true,
+      "sourceVerifiedAt": "2026-12-03",
+      "visibilityRecheckedAt": "2026-12-03",
+      "sourceUrls": [
+        "https://totalbuilding.solutions/about",
+        "https://totalbuilding.solutions/services",
+        "https://whoknowsapro.com/destin-fl/plumbing"
+      ],
+      "evidence": "The company describes facility work, including commercial HVAC, healthcare, schools and institutional projects. The general plumbing offering concerns facilities. Its current official material does not document household work or city-specific household service. Historical visibility is preserved."
+    },
+    {
+      "name": "Total Building Solutions, Inc.",
+      "city": "fort-lauderdale-fl",
+      "category": "hvac",
+      "businessSlug": "total-building-solutions-inc",
+      "reasonCodes": [
+        "unsupported_residential_service",
+        "unsupported_geography",
+        "incorrect_category"
+      ],
+      "observedVisible": true,
+      "sourceVerifiedAt": "2026-12-03",
+      "visibilityRecheckedAt": "2026-12-03",
+      "sourceUrls": [
+        "https://totalbuilding.solutions/about",
+        "https://totalbuilding.solutions/services",
+        "https://whoknowsapro.com/fort-lauderdale-fl/hvac"
+      ],
+      "evidence": "The company describes facility work, including commercial HVAC, healthcare, schools and institutional projects. The general plumbing offering concerns facilities. Its current official material does not document household work or city-specific household service. Historical visibility is preserved."
+    },
+    {
+      "name": "Total Building Solutions, Inc.",
+      "city": "fort-lauderdale-fl",
+      "category": "plumbing",
+      "businessSlug": "total-building-solutions-inc",
+      "reasonCodes": [
+        "unsupported_residential_service",
+        "unsupported_geography"
+      ],
+      "observedVisible": true,
+      "sourceVerifiedAt": "2026-12-03",
+      "visibilityRecheckedAt": "2026-12-03",
+      "sourceUrls": [
+        "https://totalbuilding.solutions/about",
+        "https://totalbuilding.solutions/services",
+        "https://whoknowsapro.com/fort-lauderdale-fl/plumbing"
+      ],
+      "evidence": "The company describes facility work, including commercial HVAC, healthcare, schools and institutional projects. The general plumbing offering concerns facilities. Its current official material does not document household work or city-specific household service. Historical visibility is preserved."
+    },
+    {
+      "name": "Total Building Solutions, Inc.",
+      "city": "fort-myers-fl",
+      "category": "hvac",
+      "businessSlug": "total-building-solutions-inc",
+      "reasonCodes": [
+        "unsupported_residential_service",
+        "unsupported_geography",
+        "incorrect_category"
+      ],
+      "observedVisible": true,
+      "sourceVerifiedAt": "2026-12-03",
+      "visibilityRecheckedAt": "2026-12-03",
+      "sourceUrls": [
+        "https://totalbuilding.solutions/about",
+        "https://totalbuilding.solutions/services",
+        "https://whoknowsapro.com/fort-myers-fl/hvac"
+      ],
+      "evidence": "The company describes facility work, including commercial HVAC, healthcare, schools and institutional projects. The general plumbing offering concerns facilities. Its current official material does not document household work or city-specific household service. Historical visibility is preserved."
+    },
+    {
+      "name": "Total Building Solutions, Inc.",
+      "city": "fort-myers-fl",
+      "category": "plumbing",
+      "businessSlug": "total-building-solutions-inc",
+      "reasonCodes": [
+        "unsupported_residential_service",
+        "unsupported_geography"
+      ],
+      "observedVisible": true,
+      "sourceVerifiedAt": "2026-12-03",
+      "visibilityRecheckedAt": "2026-12-03",
+      "sourceUrls": [
+        "https://totalbuilding.solutions/about",
+        "https://totalbuilding.solutions/services",
+        "https://whoknowsapro.com/fort-myers-fl/plumbing"
+      ],
+      "evidence": "The company describes facility work, including commercial HVAC, healthcare, schools and institutional projects. The general plumbing offering concerns facilities. Its current official material does not document household work or city-specific household service. Historical visibility is preserved."
+    },
+    {
+      "name": "Total Building Solutions, Inc.",
+      "city": "fort-walton-beach-fl",
+      "category": "plumbing",
+      "businessSlug": "total-building-solutions-inc",
+      "reasonCodes": [
+        "unsupported_residential_service",
+        "unsupported_geography"
+      ],
+      "observedVisible": true,
+      "sourceVerifiedAt": "2026-12-03",
+      "visibilityRecheckedAt": "2026-12-03",
+      "sourceUrls": [
+        "https://totalbuilding.solutions/about",
+        "https://totalbuilding.solutions/services",
+        "https://whoknowsapro.com/fort-walton-beach-fl/plumbing"
+      ],
+      "evidence": "The company describes facility work, including commercial HVAC, healthcare, schools and institutional projects. The general plumbing offering concerns facilities. Its current official material does not document household work or city-specific household service. Historical visibility is preserved."
+    },
+    {
+      "name": "Total Building Solutions, Inc.",
+      "city": "grayton-beach-fl",
+      "category": "plumbing",
+      "businessSlug": "total-building-solutions-inc",
+      "reasonCodes": [
+        "unsupported_residential_service",
+        "unsupported_geography"
+      ],
+      "observedVisible": true,
+      "sourceVerifiedAt": "2026-12-03",
+      "visibilityRecheckedAt": "2026-12-03",
+      "sourceUrls": [
+        "https://totalbuilding.solutions/about",
+        "https://totalbuilding.solutions/services",
+        "https://whoknowsapro.com/grayton-beach-fl/plumbing"
+      ],
+      "evidence": "The company describes facility work, including commercial HVAC, healthcare, schools and institutional projects. The general plumbing offering concerns facilities. Its current official material does not document household work or city-specific household service. Historical visibility is preserved."
+    },
+    {
+      "name": "Total Building Solutions, Inc.",
+      "city": "jacksonville-fl",
+      "category": "hvac",
+      "businessSlug": "total-building-solutions-inc",
+      "reasonCodes": [
+        "unsupported_residential_service",
+        "unsupported_geography",
+        "incorrect_category"
+      ],
+      "observedVisible": true,
+      "sourceVerifiedAt": "2026-12-03",
+      "visibilityRecheckedAt": "2026-12-03",
+      "sourceUrls": [
+        "https://totalbuilding.solutions/about",
+        "https://totalbuilding.solutions/services",
+        "https://whoknowsapro.com/jacksonville-fl/hvac"
+      ],
+      "evidence": "The company describes facility work, including commercial HVAC, healthcare, schools and institutional projects. The general plumbing offering concerns facilities. Its current official material does not document household work or city-specific household service. Historical visibility is preserved."
+    },
+    {
+      "name": "Total Building Solutions, Inc.",
+      "city": "jacksonville-fl",
+      "category": "plumbing",
+      "businessSlug": "total-building-solutions-inc",
+      "reasonCodes": [
+        "unsupported_residential_service",
+        "unsupported_geography"
+      ],
+      "observedVisible": true,
+      "sourceVerifiedAt": "2026-12-03",
+      "visibilityRecheckedAt": "2026-12-03",
+      "sourceUrls": [
+        "https://totalbuilding.solutions/about",
+        "https://totalbuilding.solutions/services",
+        "https://whoknowsapro.com/jacksonville-fl/plumbing"
+      ],
+      "evidence": "The company describes facility work, including commercial HVAC, healthcare, schools and institutional projects. The general plumbing offering concerns facilities. Its current official material does not document household work or city-specific household service. Historical visibility is preserved."
+    },
+    {
+      "name": "Total Building Solutions, Inc.",
+      "city": "naples-fl",
+      "category": "hvac",
+      "businessSlug": "total-building-solutions-inc",
+      "reasonCodes": [
+        "unsupported_residential_service",
+        "unsupported_geography",
+        "incorrect_category"
+      ],
+      "observedVisible": true,
+      "sourceVerifiedAt": "2026-12-03",
+      "visibilityRecheckedAt": "2026-12-03",
+      "sourceUrls": [
+        "https://totalbuilding.solutions/about",
+        "https://totalbuilding.solutions/services",
+        "https://whoknowsapro.com/naples-fl/hvac"
+      ],
+      "evidence": "The company describes facility work, including commercial HVAC, healthcare, schools and institutional projects. The general plumbing offering concerns facilities. Its current official material does not document household work or city-specific household service. Historical visibility is preserved."
+    },
+    {
+      "name": "Total Building Solutions, Inc.",
+      "city": "naples-fl",
+      "category": "plumbing",
+      "businessSlug": "total-building-solutions-inc",
+      "reasonCodes": [
+        "unsupported_residential_service",
+        "unsupported_geography"
+      ],
+      "observedVisible": true,
+      "sourceVerifiedAt": "2026-12-03",
+      "visibilityRecheckedAt": "2026-12-03",
+      "sourceUrls": [
+        "https://totalbuilding.solutions/about",
+        "https://totalbuilding.solutions/services",
+        "https://whoknowsapro.com/naples-fl/plumbing"
+      ],
+      "evidence": "The company describes facility work, including commercial HVAC, healthcare, schools and institutional projects. The general plumbing offering concerns facilities. Its current official material does not document household work or city-specific household service. Historical visibility is preserved."
+    },
+    {
+      "name": "Total Building Solutions, Inc.",
+      "city": "orlando-fl",
+      "category": "hvac",
+      "businessSlug": "total-building-solutions-inc",
+      "reasonCodes": [
+        "unsupported_residential_service",
+        "unsupported_geography",
+        "incorrect_category"
+      ],
+      "observedVisible": true,
+      "sourceVerifiedAt": "2026-12-03",
+      "visibilityRecheckedAt": "2026-12-03",
+      "sourceUrls": [
+        "https://totalbuilding.solutions/about",
+        "https://totalbuilding.solutions/services",
+        "https://whoknowsapro.com/orlando-fl/hvac"
+      ],
+      "evidence": "The company describes facility work, including commercial HVAC, healthcare, schools and institutional projects. The general plumbing offering concerns facilities. Its current official material does not document household work or city-specific household service. Historical visibility is preserved."
+    },
+    {
+      "name": "Total Building Solutions, Inc.",
+      "city": "orlando-fl",
+      "category": "plumbing",
+      "businessSlug": "total-building-solutions-inc",
+      "reasonCodes": [
+        "unsupported_residential_service",
+        "unsupported_geography"
+      ],
+      "observedVisible": true,
+      "sourceVerifiedAt": "2026-12-03",
+      "visibilityRecheckedAt": "2026-12-03",
+      "sourceUrls": [
+        "https://totalbuilding.solutions/about",
+        "https://totalbuilding.solutions/services",
+        "https://whoknowsapro.com/orlando-fl/plumbing"
+      ],
+      "evidence": "The company describes facility work, including commercial HVAC, healthcare, schools and institutional projects. The general plumbing offering concerns facilities. Its current official material does not document household work or city-specific household service. Historical visibility is preserved."
+    },
+    {
+      "name": "Total Building Solutions, Inc.",
+      "city": "panama-city-beach-fl",
+      "category": "plumbing",
+      "businessSlug": "total-building-solutions-inc",
+      "reasonCodes": [
+        "unsupported_residential_service",
+        "unsupported_geography"
+      ],
+      "observedVisible": true,
+      "sourceVerifiedAt": "2026-12-03",
+      "visibilityRecheckedAt": "2026-12-03",
+      "sourceUrls": [
+        "https://totalbuilding.solutions/about",
+        "https://totalbuilding.solutions/services",
+        "https://whoknowsapro.com/panama-city-beach-fl/plumbing"
+      ],
+      "evidence": "The company describes facility work, including commercial HVAC, healthcare, schools and institutional projects. The general plumbing offering concerns facilities. Its current official material does not document household work or city-specific household service. Historical visibility is preserved."
+    },
+    {
+      "name": "Total Building Solutions, Inc.",
+      "city": "panama-city-fl",
+      "category": "plumbing",
+      "businessSlug": "total-building-solutions-inc",
+      "reasonCodes": [
+        "unsupported_residential_service",
+        "unsupported_geography"
+      ],
+      "observedVisible": true,
+      "sourceVerifiedAt": "2026-12-03",
+      "visibilityRecheckedAt": "2026-12-03",
+      "sourceUrls": [
+        "https://totalbuilding.solutions/about",
+        "https://totalbuilding.solutions/services",
+        "https://whoknowsapro.com/panama-city-fl/plumbing"
+      ],
+      "evidence": "The company describes facility work, including commercial HVAC, healthcare, schools and institutional projects. The general plumbing offering concerns facilities. Its current official material does not document household work or city-specific household service. Historical visibility is preserved."
+    },
+    {
+      "name": "Total Building Solutions, Inc.",
+      "city": "sarasota-fl",
+      "category": "hvac",
+      "businessSlug": "total-building-solutions-inc",
+      "reasonCodes": [
+        "unsupported_residential_service",
+        "unsupported_geography",
+        "incorrect_category"
+      ],
+      "observedVisible": true,
+      "sourceVerifiedAt": "2026-12-03",
+      "visibilityRecheckedAt": "2026-12-03",
+      "sourceUrls": [
+        "https://totalbuilding.solutions/about",
+        "https://totalbuilding.solutions/services",
+        "https://whoknowsapro.com/sarasota-fl/hvac"
+      ],
+      "evidence": "The company describes facility work, including commercial HVAC, healthcare, schools and institutional projects. The general plumbing offering concerns facilities. Its current official material does not document household work or city-specific household service. Historical visibility is preserved."
+    },
+    {
+      "name": "Total Building Solutions, Inc.",
+      "city": "sarasota-fl",
+      "category": "plumbing",
+      "businessSlug": "total-building-solutions-inc",
+      "reasonCodes": [
+        "unsupported_residential_service",
+        "unsupported_geography"
+      ],
+      "observedVisible": true,
+      "sourceVerifiedAt": "2026-12-03",
+      "visibilityRecheckedAt": "2026-12-03",
+      "sourceUrls": [
+        "https://totalbuilding.solutions/about",
+        "https://totalbuilding.solutions/services",
+        "https://whoknowsapro.com/sarasota-fl/plumbing"
+      ],
+      "evidence": "The company describes facility work, including commercial HVAC, healthcare, schools and institutional projects. The general plumbing offering concerns facilities. Its current official material does not document household work or city-specific household service. Historical visibility is preserved."
+    },
+    {
+      "name": "Total Building Solutions, Inc.",
+      "city": "st-petersburg-fl",
+      "category": "hvac",
+      "businessSlug": "total-building-solutions-inc",
+      "reasonCodes": [
+        "unsupported_residential_service",
+        "unsupported_geography",
+        "incorrect_category"
+      ],
+      "observedVisible": true,
+      "sourceVerifiedAt": "2026-12-03",
+      "visibilityRecheckedAt": "2026-12-03",
+      "sourceUrls": [
+        "https://totalbuilding.solutions/about",
+        "https://totalbuilding.solutions/services",
+        "https://whoknowsapro.com/st-petersburg-fl/hvac"
+      ],
+      "evidence": "The company describes facility work, including commercial HVAC, healthcare, schools and institutional projects. The general plumbing offering concerns facilities. Its current official material does not document household work or city-specific household service. Historical visibility is preserved."
+    },
+    {
+      "name": "Total Building Solutions, Inc.",
+      "city": "st-petersburg-fl",
+      "category": "plumbing",
+      "businessSlug": "total-building-solutions-inc",
+      "reasonCodes": [
+        "unsupported_residential_service",
+        "unsupported_geography"
+      ],
+      "observedVisible": true,
+      "sourceVerifiedAt": "2026-12-03",
+      "visibilityRecheckedAt": "2026-12-03",
+      "sourceUrls": [
+        "https://totalbuilding.solutions/about",
+        "https://totalbuilding.solutions/services",
+        "https://whoknowsapro.com/st-petersburg-fl/plumbing"
+      ],
+      "evidence": "The company describes facility work, including commercial HVAC, healthcare, schools and institutional projects. The general plumbing offering concerns facilities. Its current official material does not document household work or city-specific household service. Historical visibility is preserved."
+    },
+    {
+      "name": "Total Building Solutions, Inc.",
+      "city": "tallahassee-fl",
+      "category": "hvac",
+      "businessSlug": "total-building-solutions-inc",
+      "reasonCodes": [
+        "unsupported_residential_service",
+        "unsupported_geography",
+        "incorrect_category"
+      ],
+      "observedVisible": true,
+      "sourceVerifiedAt": "2026-12-03",
+      "visibilityRecheckedAt": "2026-12-03",
+      "sourceUrls": [
+        "https://totalbuilding.solutions/about",
+        "https://totalbuilding.solutions/services",
+        "https://whoknowsapro.com/tallahassee-fl/hvac"
+      ],
+      "evidence": "The company describes facility work, including commercial HVAC, healthcare, schools and institutional projects. The general plumbing offering concerns facilities. Its current official material does not document household work or city-specific household service. Historical visibility is preserved."
+    },
+    {
+      "name": "Total Building Solutions, Inc.",
+      "city": "tallahassee-fl",
+      "category": "plumbing",
+      "businessSlug": "total-building-solutions-inc",
+      "reasonCodes": [
+        "unsupported_residential_service",
+        "unsupported_geography"
+      ],
+      "observedVisible": true,
+      "sourceVerifiedAt": "2026-12-03",
+      "visibilityRecheckedAt": "2026-12-03",
+      "sourceUrls": [
+        "https://totalbuilding.solutions/about",
+        "https://totalbuilding.solutions/services",
+        "https://whoknowsapro.com/tallahassee-fl/plumbing"
+      ],
+      "evidence": "The company describes facility work, including commercial HVAC, healthcare, schools and institutional projects. The general plumbing offering concerns facilities. Its current official material does not document household work or city-specific household service. Historical visibility is preserved."
+    },
+    {
+      "name": "Total Building Solutions, Inc.",
+      "city": "tampa-fl",
+      "category": "hvac",
+      "businessSlug": "total-building-solutions-inc",
+      "reasonCodes": [
+        "unsupported_residential_service",
+        "unsupported_geography",
+        "incorrect_category"
+      ],
+      "observedVisible": true,
+      "sourceVerifiedAt": "2026-12-03",
+      "visibilityRecheckedAt": "2026-12-03",
+      "sourceUrls": [
+        "https://totalbuilding.solutions/about",
+        "https://totalbuilding.solutions/services",
+        "https://whoknowsapro.com/tampa-fl/hvac"
+      ],
+      "evidence": "The company describes facility work, including commercial HVAC, healthcare, schools and institutional projects. The general plumbing offering concerns facilities. Its current official material does not document household work or city-specific household service. Historical visibility is preserved."
+    },
+    {
+      "name": "Total Building Solutions, Inc.",
+      "city": "tampa-fl",
+      "category": "plumbing",
+      "businessSlug": "total-building-solutions-inc",
+      "reasonCodes": [
+        "unsupported_residential_service",
+        "unsupported_geography"
+      ],
+      "observedVisible": true,
+      "sourceVerifiedAt": "2026-12-03",
+      "visibilityRecheckedAt": "2026-12-03",
+      "sourceUrls": [
+        "https://totalbuilding.solutions/about",
+        "https://totalbuilding.solutions/services",
+        "https://whoknowsapro.com/tampa-fl/plumbing"
+      ],
+      "evidence": "The company describes facility work, including commercial HVAC, healthcare, schools and institutional projects. The general plumbing offering concerns facilities. Its current official material does not document household work or city-specific household service. Historical visibility is preserved."
+    },
+    {
+      "name": "Total Building Solutions, Inc.",
+      "city": "west-palm-beach-fl",
+      "category": "hvac",
+      "businessSlug": "total-building-solutions-inc",
+      "reasonCodes": [
+        "unsupported_residential_service",
+        "unsupported_geography",
+        "incorrect_category"
+      ],
+      "observedVisible": true,
+      "sourceVerifiedAt": "2026-12-03",
+      "visibilityRecheckedAt": "2026-12-03",
+      "sourceUrls": [
+        "https://totalbuilding.solutions/about",
+        "https://totalbuilding.solutions/services",
+        "https://whoknowsapro.com/west-palm-beach-fl/hvac"
+      ],
+      "evidence": "The company describes facility work, including commercial HVAC, healthcare, schools and institutional projects. The general plumbing offering concerns facilities. Its current official material does not document household work or city-specific household service. Historical visibility is preserved."
+    },
+    {
+      "name": "Total Building Solutions, Inc.",
+      "city": "west-palm-beach-fl",
+      "category": "plumbing",
+      "businessSlug": "total-building-solutions-inc",
+      "reasonCodes": [
+        "unsupported_residential_service",
+        "unsupported_geography"
+      ],
+      "observedVisible": true,
+      "sourceVerifiedAt": "2026-12-03",
+      "visibilityRecheckedAt": "2026-12-03",
+      "sourceUrls": [
+        "https://totalbuilding.solutions/about",
+        "https://totalbuilding.solutions/services",
+        "https://whoknowsapro.com/west-palm-beach-fl/plumbing"
+      ],
+      "evidence": "The company describes facility work, including commercial HVAC, healthcare, schools and institutional projects. The general plumbing offering concerns facilities. Its current official material does not document household work or city-specific household service. Historical visibility is preserved."
     }
   ],
   "newHistoricalFlags": 12,
+  "commercialFacilitiesPlacementsRechecked": 28,
   "historicalScopeReview": [
     {
       "name": "C&D Industrial Maintenance",
@@ -1314,8 +1892,118 @@
       "evidence": "The baseline source for this placement describes residential pool construction in Huntsville. The refreshed Walton County page supports the separate Grayton Beach placement. City-specific evidence for this existing Alabama placement remains unresolved."
     }
   ],
-  "freshHistoricalWebsiteChecks": [],
-  "fullyAuditedPages": [],
+  "freshHistoricalWebsiteChecks": [
+    {
+      "city": "grayton-beach-fl",
+      "category": "auto-body-collision",
+      "businessSlug": "coastal-excellence-mobile-dent-repair",
+      "website": "https://www.coastalexcellencemobiledentrepair.com/location/grayton-beach-fl",
+      "final": "https://www.coastalexcellencemobiledentrepair.com/location/grayton-beach-fl",
+      "status": 200,
+      "title": "Grayton Beach FL | Coastal Excellence Mobile Dent Repair",
+      "working": true
+    },
+    {
+      "city": "crestview-fl",
+      "category": "auto-body-collision",
+      "businessSlug": "all-pro-paint-and-body",
+      "website": "https://allpropaintandbody.com/",
+      "final": "https://allpropaintandbody.com/",
+      "status": 200,
+      "title": "All Pro Paint and Body - Fort Walton Beach, FL",
+      "working": true
+    },
+    {
+      "city": "crestview-fl",
+      "category": "auto-body-collision",
+      "businessSlug": "crestview-paint-body",
+      "website": "https://crestviewpaintandbody.com/",
+      "final": "https://crestviewpaintandbody.com/",
+      "status": 200,
+      "title": "Auto Body & Towing in Crestview, FL | Crestview Paint & Body",
+      "working": true
+    },
+    {
+      "city": "crestview-fl",
+      "category": "auto-body-collision",
+      "businessSlug": "transcendent-paintless-dent-removal",
+      "website": "https://pensacoladentrepair.com/",
+      "final": "https://pensacoladentrepair.com/",
+      "status": 200,
+      "title": "Transcendent Paintless Dent Removal Inc.",
+      "working": true
+    },
+    {
+      "city": "daphne-al",
+      "category": "auto-body-collision",
+      "businessSlug": "a-dent-medic",
+      "website": "https://aplusdentmedic.com/dent-repair-daphne",
+      "final": "https://aplusdentmedic.com/dent-repair-daphne",
+      "status": 200,
+      "title": "Affordable Dent Repair Services in Daphne, AL",
+      "working": true
+    },
+    {
+      "city": "daphne-al",
+      "category": "auto-body-collision",
+      "businessSlug": "cockrell-s-body-shop",
+      "website": "https://cockrellsbodyshop.com/",
+      "final": "https://cockrellsbodyshop.com/",
+      "status": 200,
+      "title": "Cockrell's Body Shop – Specializing in Major and Minor Repairs",
+      "working": true
+    },
+    {
+      "city": "daphne-al",
+      "category": "auto-body-collision",
+      "businessSlug": "cz-dent-solutions",
+      "website": "https://czdentsolutionsllc.com/",
+      "final": "https://czdentsolutionsllc.com/",
+      "status": 200,
+      "title": "Paintless Dent Repair in Baldwin County, AL",
+      "working": true
+    },
+    {
+      "city": "daphne-al",
+      "category": "auto-body-collision",
+      "businessSlug": "rettig-auto-body",
+      "website": "https://www.rettigautobody.com/",
+      "final": "https://rettigcollision.com/",
+      "status": 200,
+      "title": "Rettig Collision Pros | Get Your Vehicle Repaired Today",
+      "working": true,
+      "verifiedAliasSource": "https://rettigcollision.com/",
+      "identityEvidence": "The live destination explicitly identifies Rettig Auto Body and Rettig Collision Pros as the same regional operator and names its Daphne collision location."
+    }
+  ],
+  "fullyAuditedPages": [
+    {
+      "city": "crestview-fl",
+      "category": "auto-body-collision",
+      "count": 3
+    },
+    {
+      "city": "daphne-al",
+      "category": "auto-body-collision",
+      "count": 4
+    },
+    {
+      "city": "grayton-beach-fl",
+      "category": "auto-body-collision",
+      "count": 1
+    }
+  ],
+  "duplicateWebsiteReview": [
+    {
+      "name": "Rettig Auto Body / Rettig Collision Pros",
+      "sourceUrls": [
+        "https://www.rettigautobody.com/contact",
+        "https://rettigcollision.squarespace.com/contact"
+      ],
+      "evidence": "Both official contact destinations returned the same Daphne location and telephone.",
+      "sourceVerifiedAt": "2026-12-03"
+    }
+  ],
   "placements": [
     {
       "name": "Carter & Sons Septic Tank Service",
@@ -1335,7 +2023,24 @@
       "officialDestinationAtResearch": "https://www.carterseptictankservice.com/",
       "baselineMainSlug": "carter-sons-septic-tank-service",
       "expectedMainSlug": "carter-sons-septic-tank-service",
-      "researchId": "a10"
+      "researchId": "a10",
+      "liveCheck": {
+        "city": "crestview-fl",
+        "category": "septic-services",
+        "slug": "carter-sons-septic-tank-service",
+        "pageUrl": "https://whoknowsapro.com/crestview-fl/septic-services",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://www.carterseptictankservice.com/",
+        "profile": "https://whoknowsapro.com/business/carter-sons-septic-tank-service?region=crestview-fl&trade=septic-services",
+        "officialFinal": "https://www.carterseptictankservice.com/",
+        "officialStatus": 200,
+        "officialTextChars": 14044,
+        "contentOverlap": 1.0,
+        "blocker": null
+      },
+      "publicationStatus": "live verified"
     },
     {
       "name": "Carter & Sons Septic Tank Service",
@@ -1356,7 +2061,24 @@
       "officialDestinationAtResearch": "https://www.carterseptictankservice.com/",
       "baselineMainSlug": "carter-sons-septic-tank-service",
       "expectedMainSlug": "carter-sons-septic-tank-service",
-      "researchId": "a10"
+      "researchId": "a10",
+      "liveCheck": {
+        "city": "destin-fl",
+        "category": "septic-services",
+        "slug": "carter-sons-septic-tank-service",
+        "pageUrl": "https://whoknowsapro.com/destin-fl/septic-services",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://www.carterseptictankservice.com/",
+        "profile": "https://whoknowsapro.com/business/carter-sons-septic-tank-service?region=destin-fl&trade=septic-services",
+        "officialFinal": "https://www.carterseptictankservice.com/",
+        "officialStatus": 200,
+        "officialTextChars": 14044,
+        "contentOverlap": 1.0,
+        "blocker": null
+      },
+      "publicationStatus": "live verified"
     },
     {
       "name": "DeFranco Gas",
@@ -1376,7 +2098,24 @@
       "officialDestinationAtResearch": "https://www.defrancogas.com/gas-services/wholehome-standby-generators",
       "baselineMainSlug": "defranco-gas",
       "expectedMainSlug": "defranco-gas",
-      "researchId": "b216"
+      "researchId": "b216",
+      "liveCheck": {
+        "city": "crestview-fl",
+        "category": "generator-installation",
+        "slug": "defranco-gas",
+        "pageUrl": "https://whoknowsapro.com/crestview-fl/generator-installation",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://www.defrancogas.com/gas-services/wholehome-standby-generators",
+        "profile": "https://whoknowsapro.com/business/defranco-gas?region=crestview-fl&trade=generator-installation",
+        "officialFinal": "https://www.defrancogas.com/gas-services/wholehome-standby-generators",
+        "officialStatus": 200,
+        "officialTextChars": 10852,
+        "contentOverlap": 1.0,
+        "blocker": null
+      },
+      "publicationStatus": "live verified"
     },
     {
       "name": "Premier Electric",
@@ -1397,7 +2136,24 @@
       "officialDestinationAtResearch": "https://premierelectricservicesfl.com/standby-generators",
       "baselineMainSlug": null,
       "expectedMainSlug": "premier-electric",
-      "researchId": "b917"
+      "researchId": "b917",
+      "liveCheck": {
+        "city": "crestview-fl",
+        "category": "generator-installation",
+        "slug": "premier-electric",
+        "pageUrl": "https://whoknowsapro.com/crestview-fl/generator-installation",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://premierelectricservicesfl.com/standby-generators",
+        "profile": "https://whoknowsapro.com/business/premier-electric?region=crestview-fl&trade=generator-installation",
+        "officialFinal": "https://premierelectricservicesfl.com/standby-generators",
+        "officialStatus": 200,
+        "officialTextChars": 2131,
+        "contentOverlap": 1.0,
+        "blocker": null
+      },
+      "publicationStatus": "live verified"
     },
     {
       "name": "Eco Three",
@@ -1417,7 +2173,24 @@
       "officialDestinationAtResearch": "https://www.eco-three.com/contact/gulf-coast-area/",
       "baselineMainSlug": "eco-three",
       "expectedMainSlug": "eco-three",
-      "researchId": "b431"
+      "researchId": "b431",
+      "liveCheck": {
+        "city": "daphne-al",
+        "category": "insulation",
+        "slug": "eco-three",
+        "pageUrl": "https://whoknowsapro.com/daphne-al/insulation",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://www.eco-three.com/contact/gulf-coast-area/",
+        "profile": "https://whoknowsapro.com/business/eco-three?region=daphne-al&trade=insulation",
+        "officialFinal": "https://www.eco-three.com/contact/gulf-coast-area/",
+        "officialStatus": 200,
+        "officialTextChars": 2348,
+        "contentOverlap": 1.0,
+        "blocker": null
+      },
+      "publicationStatus": "live verified"
     },
     {
       "name": "Eco Three",
@@ -1437,7 +2210,24 @@
       "officialDestinationAtResearch": "https://www.eco-three.com/contact/gulf-coast-area/",
       "baselineMainSlug": "eco-three",
       "expectedMainSlug": "eco-three",
-      "researchId": "b431"
+      "researchId": "b431",
+      "liveCheck": {
+        "city": "fairhope-al",
+        "category": "insulation",
+        "slug": "eco-three",
+        "pageUrl": "https://whoknowsapro.com/fairhope-al/insulation",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://www.eco-three.com/contact/gulf-coast-area/",
+        "profile": "https://whoknowsapro.com/business/eco-three?region=fairhope-al&trade=insulation",
+        "officialFinal": "https://www.eco-three.com/contact/gulf-coast-area/",
+        "officialStatus": 200,
+        "officialTextChars": 2348,
+        "contentOverlap": 1.0,
+        "blocker": null
+      },
+      "publicationStatus": "live verified"
     },
     {
       "name": "Insul8",
@@ -1457,7 +2247,24 @@
       "officialDestinationAtResearch": "https://insul8al.com/",
       "baselineMainSlug": "insul8",
       "expectedMainSlug": "insul8",
-      "researchId": "b432"
+      "researchId": "b432",
+      "liveCheck": {
+        "city": "daphne-al",
+        "category": "insulation",
+        "slug": "insul8",
+        "pageUrl": "https://whoknowsapro.com/daphne-al/insulation",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://insul8al.com/",
+        "profile": "https://whoknowsapro.com/business/insul8?region=daphne-al&trade=insulation",
+        "officialFinal": "https://insul8al.com/",
+        "officialStatus": 200,
+        "officialTextChars": 7592,
+        "contentOverlap": 1.0,
+        "blocker": null
+      },
+      "publicationStatus": "live verified"
     },
     {
       "name": "Superior Septic Sewer",
@@ -1478,7 +2285,24 @@
       "officialDestinationAtResearch": "https://www.superiorsepticsewer.com/septic-tank-repair-maintenance",
       "baselineMainSlug": "superior-septic-sewer",
       "expectedMainSlug": "superior-septic-sewer",
-      "researchId": "b75"
+      "researchId": "b75",
+      "liveCheck": {
+        "city": "panama-city-beach-fl",
+        "category": "septic-services",
+        "slug": "superior-septic-sewer",
+        "pageUrl": "https://whoknowsapro.com/panama-city-beach-fl/septic-services",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://www.superiorsepticsewer.com/septic-tank-repair-maintenance",
+        "profile": "https://whoknowsapro.com/business/superior-septic-sewer?region=panama-city-beach-fl&trade=septic-services",
+        "officialFinal": "https://www.superiorsepticsewer.com/septic-tank-repair-maintenance",
+        "officialStatus": 200,
+        "officialTextChars": 2181,
+        "contentOverlap": 1.0,
+        "blocker": null
+      },
+      "publicationStatus": "live verified"
     },
     {
       "name": "Breeze Pest Control",
@@ -1498,7 +2322,24 @@
       "officialDestinationAtResearch": "https://breezepestcontrol.co/",
       "baselineMainSlug": "breeze-pest-control",
       "expectedMainSlug": "breeze-pest-control",
-      "researchId": "b258"
+      "researchId": "b258",
+      "liveCheck": {
+        "city": "pace-fl",
+        "category": "pest-control",
+        "slug": "breeze-pest-control",
+        "pageUrl": "https://whoknowsapro.com/pace-fl/pest-control",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://breezepestcontrol.co/",
+        "profile": "https://whoknowsapro.com/business/breeze-pest-control?region=pace-fl&trade=pest-control",
+        "officialFinal": "https://breezepestcontrol.co/",
+        "officialStatus": 200,
+        "officialTextChars": 9341,
+        "contentOverlap": 1.0,
+        "blocker": null
+      },
+      "publicationStatus": "live verified"
     },
     {
       "name": "Maverick Septic Service",
@@ -1519,7 +2360,24 @@
       "officialDestinationAtResearch": "https://www.mavericksepticservice.com/septic-pumping",
       "baselineMainSlug": "maverick-septic-service",
       "expectedMainSlug": "maverick-septic-service",
-      "researchId": "c3"
+      "researchId": "c3",
+      "liveCheck": {
+        "city": "perdido-key-fl",
+        "category": "septic-services",
+        "slug": "maverick-septic-service",
+        "pageUrl": "https://whoknowsapro.com/perdido-key-fl/septic-services",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://www.mavericksepticservice.com/septic-pumping",
+        "profile": "https://whoknowsapro.com/business/maverick-septic-service?region=perdido-key-fl&trade=septic-services",
+        "officialFinal": "https://www.mavericksepticservice.com/septic-pumping",
+        "officialStatus": 200,
+        "officialTextChars": 8416,
+        "contentOverlap": 1.0,
+        "blocker": null
+      },
+      "publicationStatus": "live verified"
     },
     {
       "name": "Breeze Pest Control",
@@ -1539,7 +2397,24 @@
       "officialDestinationAtResearch": "https://breezepestcontrol.co/",
       "baselineMainSlug": "breeze-pest-control",
       "expectedMainSlug": "breeze-pest-control",
-      "researchId": "b258"
+      "researchId": "b258",
+      "liveCheck": {
+        "city": "milton-fl",
+        "category": "pest-control",
+        "slug": "breeze-pest-control",
+        "pageUrl": "https://whoknowsapro.com/milton-fl/pest-control",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://breezepestcontrol.co/",
+        "profile": "https://whoknowsapro.com/business/breeze-pest-control?region=milton-fl&trade=pest-control",
+        "officialFinal": "https://breezepestcontrol.co/",
+        "officialStatus": 200,
+        "officialTextChars": 9341,
+        "contentOverlap": 1.0,
+        "blocker": null
+      },
+      "publicationStatus": "live verified"
     },
     {
       "name": "LCI Plumbing & Septic",
@@ -1559,7 +2434,24 @@
       "officialDestinationAtResearch": "https://lciplumbingandseptic.com/west-palm-beach/",
       "baselineMainSlug": null,
       "expectedMainSlug": "lci-plumbing-septic",
-      "researchId": "c34"
+      "researchId": "c34",
+      "liveCheck": {
+        "city": "west-palm-beach-fl",
+        "category": "septic-services",
+        "slug": "lci-plumbing-septic",
+        "pageUrl": "https://whoknowsapro.com/west-palm-beach-fl/septic-services",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://lciplumbingandseptic.com/west-palm-beach/",
+        "profile": "https://whoknowsapro.com/business/lci-plumbing-septic?region=west-palm-beach-fl&trade=septic-services",
+        "officialFinal": "https://lciplumbingandseptic.com/west-palm-beach/",
+        "officialStatus": 200,
+        "officialTextChars": 23103,
+        "contentOverlap": 1.0,
+        "blocker": null
+      },
+      "publicationStatus": "live verified"
     },
     {
       "name": "South Florida Fabrication and Fencing",
@@ -1579,7 +2471,24 @@
       "officialDestinationAtResearch": "https://southfloridafencing.com/",
       "baselineMainSlug": null,
       "expectedMainSlug": "south-florida-fabrication-and-fencing",
-      "researchId": "b759"
+      "researchId": "b759",
+      "liveCheck": {
+        "city": "miami-fl",
+        "category": "fence-builders",
+        "slug": "south-florida-fabrication-and-fencing",
+        "pageUrl": "https://whoknowsapro.com/miami-fl/fence-builders",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://southfloridafencing.com/",
+        "profile": "https://whoknowsapro.com/business/south-florida-fabrication-and-fencing?region=miami-fl&trade=fence-builders",
+        "officialFinal": "https://southfloridafencing.com/",
+        "officialStatus": 200,
+        "officialTextChars": 10781,
+        "contentOverlap": 1.0,
+        "blocker": null
+      },
+      "publicationStatus": "live verified"
     },
     {
       "name": "Cero's Fence Contractors",
@@ -1600,7 +2509,24 @@
       "officialDestinationAtResearch": "https://cerosfencecontractors.com/residential/",
       "baselineMainSlug": null,
       "expectedMainSlug": "cero-s-fence-contractors",
-      "researchId": "b760"
+      "researchId": "b760",
+      "liveCheck": {
+        "city": "miami-fl",
+        "category": "fence-builders",
+        "slug": "cero-s-fence-contractors",
+        "pageUrl": "https://whoknowsapro.com/miami-fl/fence-builders",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://cerosfencecontractors.com/residential/",
+        "profile": "https://whoknowsapro.com/business/cero-s-fence-contractors?region=miami-fl&trade=fence-builders",
+        "officialFinal": "https://cerosfencecontractors.com/residential/",
+        "officialStatus": 200,
+        "officialTextChars": 16279,
+        "contentOverlap": 1.0,
+        "blocker": null
+      },
+      "publicationStatus": "live verified"
     },
     {
       "name": "Jr. Concrete Contractors",
@@ -1620,7 +2546,24 @@
       "officialDestinationAtResearch": "https://www.juniorconcreteworks.com/jr-concrete-contractors",
       "baselineMainSlug": null,
       "expectedMainSlug": "jr-concrete-contractors",
-      "researchId": "b768"
+      "researchId": "b768",
+      "liveCheck": {
+        "city": "miami-fl",
+        "category": "concrete",
+        "slug": "jr-concrete-contractors",
+        "pageUrl": "https://whoknowsapro.com/miami-fl/concrete",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://www.juniorconcreteworks.com/jr-concrete-contractors",
+        "profile": "https://whoknowsapro.com/business/jr-concrete-contractors?region=miami-fl&trade=concrete",
+        "officialFinal": "https://www.juniorconcreteworks.com/jr-concrete-contractors",
+        "officialStatus": 200,
+        "officialTextChars": 7997,
+        "contentOverlap": 1.0,
+        "blocker": null
+      },
+      "publicationStatus": "live verified"
     },
     {
       "name": "Orlando Spray Foam",
@@ -1640,7 +2583,24 @@
       "officialDestinationAtResearch": "https://orlandosprayfoaminsulation.com/",
       "baselineMainSlug": null,
       "expectedMainSlug": "orlando-spray-foam",
-      "researchId": "b463"
+      "researchId": "b463",
+      "liveCheck": {
+        "city": "orlando-fl",
+        "category": "insulation",
+        "slug": "orlando-spray-foam",
+        "pageUrl": "https://whoknowsapro.com/orlando-fl/insulation",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://orlandosprayfoaminsulation.com/",
+        "profile": "https://whoknowsapro.com/business/orlando-spray-foam?region=orlando-fl&trade=insulation",
+        "officialFinal": "https://orlandosprayfoaminsulation.com/",
+        "officialStatus": 200,
+        "officialTextChars": 7861,
+        "contentOverlap": 1.0,
+        "blocker": null
+      },
+      "publicationStatus": "live verified"
     },
     {
       "name": "Grow With The Flow Irrigation",
@@ -1661,7 +2621,24 @@
       "officialDestinationAtResearch": "https://www.growflowirrigation.com/contact/",
       "baselineMainSlug": null,
       "expectedMainSlug": "grow-with-the-flow-irrigation",
-      "researchId": "b705"
+      "researchId": "b705",
+      "liveCheck": {
+        "city": "orlando-fl",
+        "category": "irrigation-sprinkler-repair",
+        "slug": "grow-with-the-flow-irrigation",
+        "pageUrl": "https://whoknowsapro.com/orlando-fl/irrigation-sprinkler-repair",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://www.growflowirrigation.com/contact/",
+        "profile": "https://whoknowsapro.com/business/grow-with-the-flow-irrigation?region=orlando-fl&trade=irrigation-sprinkler-repair",
+        "officialFinal": "https://www.growflowirrigation.com/contact/",
+        "officialStatus": 200,
+        "officialTextChars": 2210,
+        "contentOverlap": 1.0,
+        "blocker": null
+      },
+      "publicationStatus": "live verified"
     },
     {
       "name": "Central Florida Spray Foam",
@@ -1683,7 +2660,24 @@
       "officialDestinationAtResearch": "https://centralfloridasprayfoam.com/service-area/",
       "baselineMainSlug": null,
       "expectedMainSlug": "central-florida-spray-foam",
-      "researchId": "c17"
+      "researchId": "c17",
+      "liveCheck": {
+        "city": "orlando-fl",
+        "category": "insulation",
+        "slug": "central-florida-spray-foam",
+        "pageUrl": "https://whoknowsapro.com/orlando-fl/insulation",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://centralfloridasprayfoam.com/service-area/",
+        "profile": "https://whoknowsapro.com/business/central-florida-spray-foam?region=orlando-fl&trade=insulation",
+        "officialFinal": "https://centralfloridasprayfoam.com/service-area/",
+        "officialStatus": 200,
+        "officialTextChars": 2359,
+        "contentOverlap": 1.0,
+        "blocker": null
+      },
+      "publicationStatus": "live verified"
     },
     {
       "name": "Catterton's Property Maintenance",
@@ -1704,7 +2698,24 @@
       "officialDestinationAtResearch": "https://www.cpmtampa.com/irrigation",
       "baselineMainSlug": null,
       "expectedMainSlug": "catterton-s-property-maintenance",
-      "researchId": "c32"
+      "researchId": "c32",
+      "liveCheck": {
+        "city": "tampa-fl",
+        "category": "irrigation-sprinkler-repair",
+        "slug": "catterton-s-property-maintenance",
+        "pageUrl": "https://whoknowsapro.com/tampa-fl/irrigation-sprinkler-repair",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://www.cpmtampa.com/irrigation",
+        "profile": "https://whoknowsapro.com/business/catterton-s-property-maintenance?region=tampa-fl&trade=irrigation-sprinkler-repair",
+        "officialFinal": "https://www.cpmtampa.com/irrigation",
+        "officialStatus": 200,
+        "officialTextChars": 1736,
+        "contentOverlap": 1.0,
+        "blocker": null
+      },
+      "publicationStatus": "live verified"
     },
     {
       "name": "30A Delta Pavers",
@@ -1724,7 +2735,24 @@
       "officialDestinationAtResearch": "https://30adeltapavers.com/service-areas/grayton-beach-fl/",
       "baselineMainSlug": null,
       "expectedMainSlug": "30a-delta-pavers",
-      "researchId": "b154"
+      "researchId": "b154",
+      "liveCheck": {
+        "city": "grayton-beach-fl",
+        "category": "concrete",
+        "slug": "30a-delta-pavers",
+        "pageUrl": "https://whoknowsapro.com/grayton-beach-fl/concrete",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://30adeltapavers.com/service-areas/grayton-beach-fl/",
+        "profile": "https://whoknowsapro.com/business/30a-delta-pavers?region=grayton-beach-fl&trade=concrete",
+        "officialFinal": "https://30adeltapavers.com/service-areas/grayton-beach-fl/",
+        "officialStatus": 200,
+        "officialTextChars": 7535,
+        "contentOverlap": 1.0,
+        "blocker": null
+      },
+      "publicationStatus": "live verified"
     },
     {
       "name": "DeFranco Gas",
@@ -1744,7 +2772,24 @@
       "officialDestinationAtResearch": "https://www.defrancogas.com/gas-services/wholehome-standby-generators",
       "baselineMainSlug": "defranco-gas",
       "expectedMainSlug": "defranco-gas",
-      "researchId": "b216"
+      "researchId": "b216",
+      "liveCheck": {
+        "city": "pace-fl",
+        "category": "generator-installation",
+        "slug": "defranco-gas",
+        "pageUrl": "https://whoknowsapro.com/pace-fl/generator-installation",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://www.defrancogas.com/gas-services/wholehome-standby-generators",
+        "profile": "https://whoknowsapro.com/business/defranco-gas?region=pace-fl&trade=generator-installation",
+        "officialFinal": "https://www.defrancogas.com/gas-services/wholehome-standby-generators",
+        "officialStatus": 200,
+        "officialTextChars": 10852,
+        "contentOverlap": 1.0,
+        "blocker": null
+      },
+      "publicationStatus": "live verified"
     },
     {
       "name": "DeFranco Gas",
@@ -1764,7 +2809,24 @@
       "officialDestinationAtResearch": "https://www.defrancogas.com/gas-services/wholehome-standby-generators",
       "baselineMainSlug": "defranco-gas",
       "expectedMainSlug": "defranco-gas",
-      "researchId": "b216"
+      "researchId": "b216",
+      "liveCheck": {
+        "city": "milton-fl",
+        "category": "generator-installation",
+        "slug": "defranco-gas",
+        "pageUrl": "https://whoknowsapro.com/milton-fl/generator-installation",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://www.defrancogas.com/gas-services/wholehome-standby-generators",
+        "profile": "https://whoknowsapro.com/business/defranco-gas?region=milton-fl&trade=generator-installation",
+        "officialFinal": "https://www.defrancogas.com/gas-services/wholehome-standby-generators",
+        "officialStatus": 200,
+        "officialTextChars": 10852,
+        "contentOverlap": 1.0,
+        "blocker": null
+      },
+      "publicationStatus": "live verified"
     },
     {
       "name": "Tropical Pools Jacksonville",
@@ -1784,7 +2846,24 @@
       "officialDestinationAtResearch": "https://tropicalpoolsjacksonville.com/",
       "baselineMainSlug": null,
       "expectedMainSlug": "tropical-pools-jacksonville",
-      "researchId": "b781"
+      "researchId": "b781",
+      "liveCheck": {
+        "city": "jacksonville-fl",
+        "category": "pool-service",
+        "slug": "tropical-pools-jacksonville",
+        "pageUrl": "https://whoknowsapro.com/jacksonville-fl/pool-service",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://tropicalpoolsjacksonville.com/",
+        "profile": "https://whoknowsapro.com/business/tropical-pools-jacksonville?region=jacksonville-fl&trade=pool-service",
+        "officialFinal": "https://tropicalpoolsjacksonville.com/",
+        "officialStatus": 200,
+        "officialTextChars": 6831,
+        "contentOverlap": 1.0,
+        "blocker": null
+      },
+      "publicationStatus": "live verified"
     },
     {
       "name": "Premier Electric",
@@ -1805,7 +2884,24 @@
       "officialDestinationAtResearch": "https://premierelectricservicesfl.com/standby-generators",
       "baselineMainSlug": null,
       "expectedMainSlug": "premier-electric",
-      "researchId": "b917"
+      "researchId": "b917",
+      "liveCheck": {
+        "city": "pace-fl",
+        "category": "generator-installation",
+        "slug": "premier-electric",
+        "pageUrl": "https://whoknowsapro.com/pace-fl/generator-installation",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://premierelectricservicesfl.com/standby-generators",
+        "profile": "https://whoknowsapro.com/business/premier-electric?region=pace-fl&trade=generator-installation",
+        "officialFinal": "https://premierelectricservicesfl.com/standby-generators",
+        "officialStatus": 200,
+        "officialTextChars": 2131,
+        "contentOverlap": 1.0,
+        "blocker": null
+      },
+      "publicationStatus": "live verified"
     },
     {
       "name": "Premier Electric",
@@ -1826,7 +2922,24 @@
       "officialDestinationAtResearch": "https://premierelectricservicesfl.com/standby-generators",
       "baselineMainSlug": null,
       "expectedMainSlug": "premier-electric",
-      "researchId": "b917"
+      "researchId": "b917",
+      "liveCheck": {
+        "city": "milton-fl",
+        "category": "generator-installation",
+        "slug": "premier-electric",
+        "pageUrl": "https://whoknowsapro.com/milton-fl/generator-installation",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://premierelectricservicesfl.com/standby-generators",
+        "profile": "https://whoknowsapro.com/business/premier-electric?region=milton-fl&trade=generator-installation",
+        "officialFinal": "https://premierelectricservicesfl.com/standby-generators",
+        "officialStatus": 200,
+        "officialTextChars": 2131,
+        "contentOverlap": 1.0,
+        "blocker": null
+      },
+      "publicationStatus": "live verified"
     },
     {
       "name": "The Sodfather Lawn Care & Landscape",
@@ -1846,7 +2959,24 @@
       "officialDestinationAtResearch": "https://thesodfather.net/",
       "baselineMainSlug": null,
       "expectedMainSlug": "the-sodfather-lawn-care-landscape",
-      "researchId": "b714"
+      "researchId": "b714",
+      "liveCheck": {
+        "city": "fort-myers-fl",
+        "category": "landscaping",
+        "slug": "the-sodfather-lawn-care-landscape",
+        "pageUrl": "https://whoknowsapro.com/fort-myers-fl/landscaping",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://thesodfather.net/",
+        "profile": "https://whoknowsapro.com/business/the-sodfather-lawn-care-landscape?region=fort-myers-fl&trade=landscaping",
+        "officialFinal": "https://thesodfather.net/",
+        "officialStatus": 200,
+        "officialTextChars": 1756,
+        "contentOverlap": 1.0,
+        "blocker": null
+      },
+      "publicationStatus": "live verified"
     },
     {
       "name": "LCI Plumbing & Septic",
@@ -1866,7 +2996,24 @@
       "officialDestinationAtResearch": "https://lciplumbingandseptic.com/west-palm-beach/",
       "baselineMainSlug": null,
       "expectedMainSlug": "lci-plumbing-septic",
-      "researchId": "c34"
+      "researchId": "c34",
+      "liveCheck": {
+        "city": "west-palm-beach-fl",
+        "category": "plumbing",
+        "slug": "lci-plumbing-septic",
+        "pageUrl": "https://whoknowsapro.com/west-palm-beach-fl/plumbing",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://lciplumbingandseptic.com/west-palm-beach/",
+        "profile": "https://whoknowsapro.com/business/lci-plumbing-septic?region=west-palm-beach-fl&trade=plumbing",
+        "officialFinal": "https://lciplumbingandseptic.com/west-palm-beach/",
+        "officialStatus": 200,
+        "officialTextChars": 23103,
+        "contentOverlap": 1.0,
+        "blocker": null
+      },
+      "publicationStatus": "live verified"
     },
     {
       "name": "TCI Sod & Landscape",
@@ -1886,7 +3033,24 @@
       "officialDestinationAtResearch": "https://www.tcisod.com/",
       "baselineMainSlug": null,
       "expectedMainSlug": "tci-sod-landscape",
-      "researchId": "b709"
+      "researchId": "b709",
+      "liveCheck": {
+        "city": "fort-myers-fl",
+        "category": "landscaping",
+        "slug": "tci-sod-landscape",
+        "pageUrl": "https://whoknowsapro.com/fort-myers-fl/landscaping",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://www.tcisod.com/",
+        "profile": "https://whoknowsapro.com/business/tci-sod-landscape?region=fort-myers-fl&trade=landscaping",
+        "officialFinal": "https://www.tcisod.com/",
+        "officialStatus": 200,
+        "officialTextChars": 1948,
+        "contentOverlap": 1.0,
+        "blocker": null
+      },
+      "publicationStatus": "live verified"
     },
     {
       "name": "Premier Electric",
@@ -1907,7 +3071,24 @@
       "officialDestinationAtResearch": "https://premierelectricservicesfl.com/standby-generators",
       "baselineMainSlug": null,
       "expectedMainSlug": "premier-electric",
-      "researchId": "b917"
+      "researchId": "b917",
+      "liveCheck": {
+        "city": "navarre-fl",
+        "category": "generator-installation",
+        "slug": "premier-electric",
+        "pageUrl": "https://whoknowsapro.com/navarre-fl/generator-installation",
+        "pageStatus": 200,
+        "matchingCards": 1,
+        "verified": true,
+        "website": "https://premierelectricservicesfl.com/standby-generators",
+        "profile": "https://whoknowsapro.com/business/premier-electric?region=navarre-fl&trade=generator-installation",
+        "officialFinal": "https://premierelectricservicesfl.com/standby-generators",
+        "officialStatus": 200,
+        "officialTextChars": 2131,
+        "contentOverlap": 1.0,
+        "blocker": null
+      },
+      "publicationStatus": "live verified"
     }
   ],
   "candidateDecisions": [
@@ -5742,5 +6923,6 @@
       "status": 404,
       "url": "https://whoknowsapro.com/business/tropical-pools-jacksonville"
     }
-  }
+  },
+  "displayedCountDrift": []
 }
