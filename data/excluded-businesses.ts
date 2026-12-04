@@ -74,8 +74,11 @@ export const excludedWebsiteDomains = [
   'greasemonkey.com',
   // The Tampa office trades under the VetCor franchise brand.
   'vetcorservices.com',
-  // Turner is an Anticimex North America company. Arrow Environmental is owned by Rentokil North America.
+  // These US offices operate under Anticimex, which also operates internationally.
   'turnerpest.com',
+  'callwaynes.com',
+  'peachtreepestcontrol.com',
+  // Arrow Environmental is owned by Rentokil North America.
   'arrowservices.com',
   // National pest-control, painting, and garage-door operator and franchise brands.
   '360painting.com',

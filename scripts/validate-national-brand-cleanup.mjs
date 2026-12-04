@@ -35,6 +35,17 @@ check(
 );
 
 check(
+  'approved Waynes Pest Control is excluded across the Anticimex network',
+  !isPublicDirectoryBusiness({ approved: 1, is_test: 0, website: 'https://callwaynes.com/florida/' }),
+  'the domain rule applies to local branch URLs',
+);
+check(
+  'approved Peachtree Pest Control is excluded across the Anticimex network',
+  !isPublicDirectoryBusiness({ approved: 1, is_test: 0, website: 'https://www.peachtreepestcontrol.com/' }),
+  'the domain rule applies to approved legacy profiles',
+);
+
+check(
   'claimed Arrow Exterminators is excluded from public surfaces',
   !isPublicDirectoryBusiness({ approved: 1, is_test: 0, website: 'https://www.arrowexterminators.com/alabama/' }),
   'the public filter applies to approved legacy profiles',
