@@ -175,6 +175,7 @@ export const excludedWebsiteDomains = [
   'restopros.co',
   'rhodes-flooringamerica.com',
   'tuffy.com',
+  'cottman.com',
   'tuffygulfbreeze.com',
   'tuffygunn.com',
 
