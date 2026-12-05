@@ -29,6 +29,11 @@ check(
   'approved/claimed status does not bypass the website policy',
 );
 check(
+  'approved EcoView dealer remains excluded from public surfaces',
+  !isPublicDirectoryBusiness({ approved: 1, is_test: 0, website: 'https://www.ecoview.com/dealers/birmingham-al/' }),
+  'the public domain filter applies to branded dealer locations',
+);
+check(
   'regional row remains eligible',
   isPublicDirectoryBusiness({ approved: 1, is_test: 0, website: 'https://example-regional-pro.test/', region: 'pensacola-fl', trade: 'plumbing' }),
   'non-excluded approved regional website passes',
