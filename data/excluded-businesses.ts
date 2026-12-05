@@ -510,6 +510,7 @@ export const excludedWebsiteDomains = [
   // EcoView trades under one nationwide dealer brand.
   'ecoview.com',
   'stormtightwindows.com',
+  'theshutterhouse.com',
   'poolready.com',
   'windowworld.com',
   'windowworlddothan.com',
