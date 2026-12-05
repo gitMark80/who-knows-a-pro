@@ -512,6 +512,8 @@ export const excludedWebsiteDomains = [
   'stormtightwindows.com',
   'theshutterhouse.com',
   'poolready.com',
+  // Florida corporate records identify We Care as an Apex operating company.
+  'wecareheatandair.com',
   'windowworld.com',
   'windowworlddothan.com',
   'accessdoorcompany.com',
