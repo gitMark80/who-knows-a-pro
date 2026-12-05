@@ -509,6 +509,8 @@ export const excludedWebsiteDomains = [
   'trulynolen.com',
   // EcoView trades under one nationwide dealer brand.
   'ecoview.com',
+  'stormtightwindows.com',
+  'poolready.com',
   'windowworld.com',
   'windowworlddothan.com',
   'accessdoorcompany.com',
