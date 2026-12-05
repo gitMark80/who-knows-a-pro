@@ -514,6 +514,8 @@ export const excludedWebsiteDomains = [
   'poolready.com',
   // Florida corporate records identify We Care as an Apex operating company.
   'wecareheatandair.com',
+  // The New Orleans territory of House Call's national inspection franchise.
+  'housecallnola.com',
   'windowworld.com',
   'windowworlddothan.com',
   'accessdoorcompany.com',
