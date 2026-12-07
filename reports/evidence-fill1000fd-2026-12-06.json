@@ -185,22 +185,22 @@
  },
  "live": {
   "pages": 1120,
-  "placements": 16970,
+  "placements": 16979,
   "pagesAt20": 301,
   "pagesBelow20": 819,
   "empty": 0,
-  "displayedDeficit": 5736,
-  "qualifyingDeficitMinimum": 5935,
+  "displayedDeficit": 5727,
+  "qualifyingDeficitMinimum": 5926,
   "confirmedPagesBelow20": 851,
   "exactQualifiedAt20": 0,
   "exactQualifiedBelow20": 3,
   "exactQualifiedEmpty": 0,
   "exactQualifiedUnknown": 1117
  },
- "verifiedNewBusinesses": 0,
- "newBusinessPlacements": 0,
+ "verifiedNewBusinesses": 5,
+ "newBusinessPlacements": 9,
  "existingBusinessPlacements": 0,
- "shortfall": 1000,
+ "shortfall": 995,
  "placements": [
   {
    "name": "PRO Roofing",
@@ -216,7 +216,36 @@
    "sourceVerifiedAt": "2026-12-06",
    "websiteServiceMarker": "Gutter Installation",
    "sourceCorroboration": [],
-   "status": "pending_commit"
+   "cityCategoryUrl": "https://whoknowsapro.com/tallahassee-fl/gutters",
+   "httpStatus": 200,
+   "matchedCards": 1,
+   "matches": [
+    [
+     "/business/pro-roofing?region=tallahassee-fl&trade=gutters",
+     "https://roofsbypro.com/gutters-3/",
+     "PRO Roofing"
+    ]
+   ],
+   "profile": "/business/pro-roofing?region=tallahassee-fl&trade=gutters",
+   "profileStatus": 200,
+   "profileOfficialWebsite": {
+    "url": "https://roofsbypro.com/gutters-3/",
+    "final": "https://roofsbypro.com/gutters-3/",
+    "status": 200,
+    "title": "Gutters - PRO Roofing - Tallahassee Florida Roofing Company",
+    "identityConfirmed": true
+   },
+   "liveWebsite": "https://roofsbypro.com/gutters-3/",
+   "official": {
+    "url": "https://roofsbypro.com/gutters-3/",
+    "final": "https://roofsbypro.com/gutters-3/",
+    "status": 200,
+    "title": "Gutters - PRO Roofing - Tallahassee Florida Roofing Company",
+    "identityAndServiceConfirmed": true,
+    "renderedContentBundle": null
+   },
+   "passed": true,
+   "status": "live_verified"
   },
   {
    "name": "H&L Electrical Contractors",
@@ -235,7 +264,40 @@
     "https://hl-electricalcontractors.com/generator-installation",
     "https://www.myfloridalicense.com/portalsearches/VerifyLicensee/Results?LicNbr=EC13013552&SearchType=SearchByLicenseNumber"
    ],
-   "status": "pending_commit"
+   "cityCategoryUrl": "https://whoknowsapro.com/tampa-fl/generator-installation",
+   "httpStatus": 200,
+   "matchedCards": 1,
+   "matches": [
+    [
+     "/business/h-l-electrical-contractors?region=tampa-fl&trade=generator-installation",
+     "https://hl-electricalcontractors.com/generator-installation",
+     "H&L Electrical Contractors"
+    ]
+   ],
+   "profile": "/business/h-l-electrical-contractors?region=tampa-fl&trade=generator-installation",
+   "profileStatus": 200,
+   "profileOfficialWebsite": {
+    "url": "https://hl-electricalcontractors.com/generator-installation",
+    "final": "https://hl-electricalcontractors.com/generator-installation",
+    "status": 200,
+    "title": "Generator Installation Tampa, FL | Generac Standby Generators | H&L Electrical",
+    "identityConfirmed": true
+   },
+   "liveWebsite": "https://hl-electricalcontractors.com/generator-installation",
+   "official": {
+    "url": "https://hl-electricalcontractors.com/generator-installation",
+    "final": "https://hl-electricalcontractors.com/generator-installation",
+    "status": 200,
+    "title": "Generator Installation Tampa, FL | Generac Standby Generators | H&L Electrical",
+    "identityAndServiceConfirmed": true,
+    "renderedContentBundle": {
+     "url": "https://hl-electricalcontractors.com/assets/index-D4FP6SF-.js",
+     "status": 200,
+     "containsProviderServiceAndCity": true
+    }
+   },
+   "passed": true,
+   "status": "live_verified"
   },
   {
    "name": "Elevation Electrical",
@@ -251,7 +313,36 @@
    "sourceVerifiedAt": "2026-12-06",
    "websiteServiceMarker": "Whole-Home Generator Installation",
    "sourceCorroboration": [],
-   "status": "pending_commit"
+   "cityCategoryUrl": "https://whoknowsapro.com/orlando-fl/generator-installation",
+   "httpStatus": 200,
+   "matchedCards": 1,
+   "matches": [
+    [
+     "/business/elevation-electrical?region=orlando-fl&trade=generator-installation",
+     "https://www.elevationelectricalfl.com/services/generators",
+     "Elevation Electrical"
+    ]
+   ],
+   "profile": "/business/elevation-electrical?region=orlando-fl&trade=generator-installation",
+   "profileStatus": 200,
+   "profileOfficialWebsite": {
+    "url": "https://www.elevationelectricalfl.com/services/generators",
+    "final": "https://www.elevationelectricalfl.com/services/generators",
+    "status": 200,
+    "title": "Whole-Home Generator Installation in Central Florida | Generac Dealer",
+    "identityConfirmed": true
+   },
+   "liveWebsite": "https://www.elevationelectricalfl.com/services/generators",
+   "official": {
+    "url": "https://www.elevationelectricalfl.com/services/generators",
+    "final": "https://www.elevationelectricalfl.com/services/generators",
+    "status": 200,
+    "title": "Whole-Home Generator Installation in Central Florida | Generac Dealer",
+    "identityAndServiceConfirmed": true,
+    "renderedContentBundle": null
+   },
+   "passed": true,
+   "status": "live_verified"
   },
   {
    "name": "Elevation Electrical",
@@ -267,7 +358,36 @@
    "sourceVerifiedAt": "2026-12-06",
    "websiteServiceMarker": "Electrician in Orlando",
    "sourceCorroboration": [],
-   "status": "pending_commit"
+   "cityCategoryUrl": "https://whoknowsapro.com/orlando-fl/electrical",
+   "httpStatus": 200,
+   "matchedCards": 1,
+   "matches": [
+    [
+     "/business/elevation-electrical?region=orlando-fl&trade=electrical",
+     "https://www.elevationelectricalfl.com/locations/orlando",
+     "Elevation Electrical"
+    ]
+   ],
+   "profile": "/business/elevation-electrical?region=orlando-fl&trade=electrical",
+   "profileStatus": 200,
+   "profileOfficialWebsite": {
+    "url": "https://www.elevationelectricalfl.com/services/generators",
+    "final": "https://www.elevationelectricalfl.com/services/generators",
+    "status": 200,
+    "title": "Whole-Home Generator Installation in Central Florida | Generac Dealer",
+    "identityConfirmed": true
+   },
+   "liveWebsite": "https://www.elevationelectricalfl.com/locations/orlando",
+   "official": {
+    "url": "https://www.elevationelectricalfl.com/locations/orlando",
+    "final": "https://www.elevationelectricalfl.com/locations/orlando",
+    "status": 200,
+    "title": "Electrician in Orlando, FL | Tesla & EV Charger Experts | Licensed & Insured",
+    "identityAndServiceConfirmed": true,
+    "renderedContentBundle": null
+   },
+   "passed": true,
+   "status": "live_verified"
   },
   {
    "name": "Plumbing Solutions of Central Florida",
@@ -283,7 +403,36 @@
    "sourceVerifiedAt": "2026-12-06",
    "websiteServiceMarker": "Backup Generators",
    "sourceCorroboration": [],
-   "status": "pending_commit"
+   "cityCategoryUrl": "https://whoknowsapro.com/orlando-fl/generator-installation",
+   "httpStatus": 200,
+   "matchedCards": 1,
+   "matches": [
+    [
+     "/business/plumbing-solutions-of-central-florida?region=orlando-fl&trade=generator-installation",
+     "https://plumbingsolutionsfl.com/generators/",
+     "Plumbing Solutions of Central Florida"
+    ]
+   ],
+   "profile": "/business/plumbing-solutions-of-central-florida?region=orlando-fl&trade=generator-installation",
+   "profileStatus": 200,
+   "profileOfficialWebsite": {
+    "url": "https://plumbingsolutionsfl.com/generators/",
+    "final": "https://plumbingsolutionsfl.com/generators/",
+    "status": 200,
+    "title": "Generac Backup Generators in Central Florida Hazard Stripe Hazard Stripe Hazard Stripe",
+    "identityConfirmed": true
+   },
+   "liveWebsite": "https://plumbingsolutionsfl.com/generators/",
+   "official": {
+    "url": "https://plumbingsolutionsfl.com/generators/",
+    "final": "https://plumbingsolutionsfl.com/generators/",
+    "status": 200,
+    "title": "Generac Backup Generators in Central Florida Hazard Stripe Hazard Stripe Hazard Stripe",
+    "identityAndServiceConfirmed": true,
+    "renderedContentBundle": null
+   },
+   "passed": true,
+   "status": "live_verified"
   },
   {
    "name": "Plumbing Solutions of Central Florida",
@@ -299,7 +448,36 @@
    "sourceVerifiedAt": "2026-12-06",
    "websiteServiceMarker": "Plumber | Orlando",
    "sourceCorroboration": [],
-   "status": "pending_commit"
+   "cityCategoryUrl": "https://whoknowsapro.com/orlando-fl/plumbing",
+   "httpStatus": 200,
+   "matchedCards": 1,
+   "matches": [
+    [
+     "/business/plumbing-solutions-of-central-florida?region=orlando-fl&trade=plumbing",
+     "https://plumbingsolutionsfl.com/service-areas/orange-county-fl/orlando/",
+     "Plumbing Solutions of Central Florida"
+    ]
+   ],
+   "profile": "/business/plumbing-solutions-of-central-florida?region=orlando-fl&trade=plumbing",
+   "profileStatus": 200,
+   "profileOfficialWebsite": {
+    "url": "https://plumbingsolutionsfl.com/generators/",
+    "final": "https://plumbingsolutionsfl.com/generators/",
+    "status": 200,
+    "title": "Generac Backup Generators in Central Florida Hazard Stripe Hazard Stripe Hazard Stripe",
+    "identityConfirmed": true
+   },
+   "liveWebsite": "https://plumbingsolutionsfl.com/service-areas/orange-county-fl/orlando/",
+   "official": {
+    "url": "https://plumbingsolutionsfl.com/service-areas/orange-county-fl/orlando/",
+    "final": "https://plumbingsolutionsfl.com/service-areas/orange-county-fl/orlando/",
+    "status": 200,
+    "title": "Plumber | Orlando, FL | Plumbing Solutions of Central Florida Inc Hazard Stripe Hazard Stripe Hazard Stripe",
+    "identityAndServiceConfirmed": true,
+    "renderedContentBundle": null
+   },
+   "passed": true,
+   "status": "live_verified"
   },
   {
    "name": "F & C Electric Services",
@@ -318,7 +496,36 @@
    "sourceCorroboration": [
     "https://www.myfloridalicense.com/portalsearches/VerifyLicensee/Results?LicNbr=EC13016456&SearchType=SearchByLicenseNumber"
    ],
-   "status": "pending_commit"
+   "cityCategoryUrl": "https://whoknowsapro.com/miami-fl/generator-installation",
+   "httpStatus": 200,
+   "matchedCards": 1,
+   "matches": [
+    [
+     "/business/f-c-electric-services?region=miami-fl&trade=generator-installation",
+     "https://www.fandcelectric.com/services/generator-installation/",
+     "F & C Electric Services"
+    ]
+   ],
+   "profile": "/business/f-c-electric-services?region=miami-fl&trade=generator-installation",
+   "profileStatus": 200,
+   "profileOfficialWebsite": {
+    "url": "https://www.fandcelectric.com/services/generator-installation/",
+    "final": "https://www.fandcelectric.com/services/generator-installation/",
+    "status": 200,
+    "title": "Generator Installation in South Florida | F & C Electric",
+    "identityConfirmed": true
+   },
+   "liveWebsite": "https://www.fandcelectric.com/services/generator-installation/",
+   "official": {
+    "url": "https://www.fandcelectric.com/services/generator-installation/",
+    "final": "https://www.fandcelectric.com/services/generator-installation/",
+    "status": 200,
+    "title": "Generator Installation in South Florida | F & C Electric",
+    "identityAndServiceConfirmed": true,
+    "renderedContentBundle": null
+   },
+   "passed": true,
+   "status": "live_verified"
   },
   {
    "name": "F & C Electric Services",
@@ -336,7 +543,36 @@
    "sourceCorroboration": [
     "https://www.myfloridalicense.com/portalsearches/VerifyLicensee/Results?LicNbr=EC13016456&SearchType=SearchByLicenseNumber"
    ],
-   "status": "pending_commit"
+   "cityCategoryUrl": "https://whoknowsapro.com/fort-lauderdale-fl/generator-installation",
+   "httpStatus": 200,
+   "matchedCards": 1,
+   "matches": [
+    [
+     "/business/f-c-electric-services?region=fort-lauderdale-fl&trade=generator-installation",
+     "https://www.fandcelectric.com/services/generator-installation/",
+     "F & C Electric Services"
+    ]
+   ],
+   "profile": "/business/f-c-electric-services?region=fort-lauderdale-fl&trade=generator-installation",
+   "profileStatus": 200,
+   "profileOfficialWebsite": {
+    "url": "https://www.fandcelectric.com/services/generator-installation/",
+    "final": "https://www.fandcelectric.com/services/generator-installation/",
+    "status": 200,
+    "title": "Generator Installation in South Florida | F & C Electric",
+    "identityConfirmed": true
+   },
+   "liveWebsite": "https://www.fandcelectric.com/services/generator-installation/",
+   "official": {
+    "url": "https://www.fandcelectric.com/services/generator-installation/",
+    "final": "https://www.fandcelectric.com/services/generator-installation/",
+    "status": 200,
+    "title": "Generator Installation in South Florida | F & C Electric",
+    "identityAndServiceConfirmed": true,
+    "renderedContentBundle": null
+   },
+   "passed": true,
+   "status": "live_verified"
   },
   {
    "name": "F & C Electric Services",
@@ -354,7 +590,36 @@
    "sourceCorroboration": [
     "https://www.myfloridalicense.com/portalsearches/VerifyLicensee/Results?LicNbr=EC13016456&SearchType=SearchByLicenseNumber"
    ],
-   "status": "pending_commit"
+   "cityCategoryUrl": "https://whoknowsapro.com/west-palm-beach-fl/generator-installation",
+   "httpStatus": 200,
+   "matchedCards": 1,
+   "matches": [
+    [
+     "/business/f-c-electric-services?region=west-palm-beach-fl&trade=generator-installation",
+     "https://www.fandcelectric.com/services/generator-installation/",
+     "F & C Electric Services"
+    ]
+   ],
+   "profile": "/business/f-c-electric-services?region=west-palm-beach-fl&trade=generator-installation",
+   "profileStatus": 200,
+   "profileOfficialWebsite": {
+    "url": "https://www.fandcelectric.com/services/generator-installation/",
+    "final": "https://www.fandcelectric.com/services/generator-installation/",
+    "status": 200,
+    "title": "Generator Installation in South Florida | F & C Electric",
+    "identityConfirmed": true
+   },
+   "liveWebsite": "https://www.fandcelectric.com/services/generator-installation/",
+   "official": {
+    "url": "https://www.fandcelectric.com/services/generator-installation/",
+    "final": "https://www.fandcelectric.com/services/generator-installation/",
+    "status": 200,
+    "title": "Generator Installation in South Florida | F & C Electric",
+    "identityAndServiceConfirmed": true,
+    "renderedContentBundle": null
+   },
+   "passed": true,
+   "status": "live_verified"
   }
  ],
  "nationalVisibilityRemovals": [],
@@ -14139,15 +14404,16 @@
  ],
  "displayedCountDrift": [],
  "publication": {
-  "dataCommit": null,
-  "productionDeployment": null,
-  "workflowRun": null,
-  "committedPlacements": 0,
-  "deployedPlacements": 0,
-  "liveVerifiedPlacements": 0,
-  "awaitingCommit": 9,
+  "dataCommit": "e766b8cba46ba078bedd288711932f3fcc2c0360",
+  "productionDeployment": "dpl_2HjuaqgEJj7CNmVirbSAn6FaSiuK",
+  "workflowRun": "47753054085",
+  "committedPlacements": 9,
+  "deployedPlacements": 9,
+  "liveVerifiedPlacements": 9,
+  "awaitingCommit": 0,
   "awaitingDeployment": 0,
-  "awaitingLiveVerification": 0
+  "awaitingLiveVerification": 0,
+  "workflowConclusion": "success"
  },
  "research": {
   "namedCandidateDecisions": 47,
@@ -14164,6 +14430,9 @@
  "validation": [
   "Fixed main baseline and matching live starting counts",
   "Current active-city and visible-category slugs, per-placement qualification and deficits",
-  "Existing approval, non-test, national-brand, claims and billing tests"
+  "Existing approval, non-test, national-brand, claims and billing tests",
+  "Local build and lint passed",
+  "Generated seed comparison retained every baseline record exactly",
+  "GitHub CI passed"
  ]
 }
