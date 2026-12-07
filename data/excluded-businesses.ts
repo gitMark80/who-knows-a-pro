@@ -9,6 +9,8 @@
 export const excludedWebsiteDomains = [
   // Large multi-state pest chain and verified national brand aliases.
   'masseyservices.com',
+  // ClearDefense's consumer brand operates across the Southeast, Midwest, and Texas.
+  'cleardefensepest.com',
   'precisiondoorneworleans.com',
   'windowworldhuntsville.com',
   'windowsourceatlanta.com',
