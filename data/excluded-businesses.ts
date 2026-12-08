@@ -7,6 +7,8 @@
  * and billing are preserved. Do not add local-branch exceptions for nationals.
  */
 export const excludedWebsiteDomains = [
+  // Call Allen presents one nationwide appliance repair brand across multiple US regions.
+  'callallenapplianceservices.com',
   // Large multi-state pest chain and verified national brand aliases.
   'masseyservices.com',
   // ClearDefense's consumer brand operates across the Southeast, Midwest, and Texas.
