@@ -7,6 +7,10 @@
  * and billing are preserved. Do not add local-branch exceptions for nationals.
  */
 export const excludedWebsiteDomains = [
+  // Carter’s local installer publicly rebranded under the national Sunspace dealer network.
+  'sunspacesouthatlanta.com',
+  'sunspacesunrooms.com',
+
   // Call Allen presents one nationwide appliance repair brand across multiple US regions.
   'callallenapplianceservices.com',
   // Large multi-state pest chain and verified national brand aliases.
