@@ -26,12 +26,12 @@
     "pages": 1120
   },
   "qualifyingCoverage": {
-    "deficitLowerBound": 5866,
+    "deficitLowerBound": 5867,
     "pagesWithPositiveDeficitLowerBound": 849,
     "fullyAuditedPagesAtTarget": 0,
-    "fullyAuditedPagesBelowTarget": 8,
+    "fullyAuditedPagesBelowTarget": 11,
     "fullyAuditedPagesEmpty": 1,
-    "unknownPages": 1112,
+    "unknownPages": 1109,
     "exactDeficit": null
   },
   "fullyAuditedPages": [
@@ -82,6 +82,24 @@
       "category": "irrigation-sprinkler-repair",
       "count": 3,
       "stage": "previous_full_audit"
+    },
+    {
+      "city": "panama-city-beach-fl",
+      "category": "auto-body-collision",
+      "count": 1,
+      "stage": "fresh_full_audit"
+    },
+    {
+      "city": "panama-city-fl",
+      "category": "auto-body-collision",
+      "count": 4,
+      "stage": "fresh_full_audit"
+    },
+    {
+      "city": "perdido-key-fl",
+      "category": "auto-body-collision",
+      "count": 2,
+      "stage": "fresh_full_audit"
     }
   ],
   "freshFullPageAudits": [
@@ -122,6 +140,116 @@
           "reason": "The family-owned Crestview shop explicitly offers consumer collision repair and identifies its location.",
           "sources": [
             "https://crestviewpaintandbody.com/"
+          ]
+        }
+      ]
+    },
+    {
+      "city": "panama-city-fl",
+      "category": "auto-body-collision",
+      "count": 4,
+      "displayed": 5,
+      "sourceVerifiedAt": "2026-12-09",
+      "evidence": [
+        {
+          "name": "LuxLine Automotive Refinishing",
+          "qualifies": true,
+          "reason": "The official page identifies a local shop and its front-end content explicitly offers minor collision repair and serves Panama City Beach. The official site separately names Panama City and commercial identity remains unchanged.",
+          "sources": [
+            "https://luxlinerefinishing.com/",
+            "https://luxlinerefinishing.com/assets/index-MIhdtjhC.js"
+          ]
+        },
+        {
+          "name": "Legends Body Shop & Classic Car Restoration",
+          "qualifies": false,
+          "reason": "Its service page describes classic-car and specialty restorations, fiberglass and rust work. Current evidence does not establish general consumer collision repair.",
+          "sources": [
+            "https://legendsautobody.com/services/"
+          ]
+        },
+        {
+          "name": "Mike's Auto Collision",
+          "qualifies": true,
+          "reason": "The official site identifies a Panama City shop and documents direct auto collision work for local drivers.",
+          "sources": [
+            "https://www.mikesautocollision.net/"
+          ]
+        },
+        {
+          "name": "Outlaw Dent Repair",
+          "qualifies": true,
+          "reason": "The mobile operator explicitly includes Panama City in its footprint and directly repairs dents and hail damage to private vehicles.",
+          "sources": [
+            "https://www.outlawdentrepair.com/"
+          ]
+        },
+        {
+          "name": "The Dent-ist Paintless Dent Repair",
+          "qualifies": true,
+          "reason": "The first-party site names The Dent-ist, explicitly serves Panama City, and performs mobile repairs on vehicles at homes and workplaces.",
+          "sources": [
+            "https://panamacitydentrepair.com/"
+          ]
+        }
+      ]
+    },
+    {
+      "city": "panama-city-beach-fl",
+      "category": "auto-body-collision",
+      "count": 1,
+      "displayed": 2,
+      "sourceVerifiedAt": "2026-12-09",
+      "evidence": [
+        {
+          "name": "LuxLine Automotive Refinishing",
+          "qualifies": true,
+          "reason": "The official page identifies a local shop and its front-end content explicitly offers minor collision repair and serves Panama City Beach. The official site separately names Panama City and commercial identity remains unchanged.",
+          "sources": [
+            "https://luxlinerefinishing.com/",
+            "https://luxlinerefinishing.com/assets/index-MIhdtjhC.js"
+          ]
+        },
+        {
+          "name": "Legends Body Shop & Classic Car Restoration",
+          "qualifies": false,
+          "reason": "Its service page describes classic-car and specialty restorations, fiberglass and rust work. Current evidence does not establish general consumer collision repair.",
+          "sources": [
+            "https://legendsautobody.com/services/"
+          ]
+        }
+      ]
+    },
+    {
+      "city": "perdido-key-fl",
+      "category": "auto-body-collision",
+      "count": 2,
+      "displayed": 3,
+      "sourceVerifiedAt": "2026-12-09",
+      "evidence": [
+        {
+          "name": "CZ Dent Solutions",
+          "qualifies": true,
+          "reason": "The operator advertises paintless dent removal across Escambia County, which the county documents as including Perdido Key. The county service page specifically lists mobile dent repair and hail repairs.",
+          "sources": [
+            "https://czdentsolutionsllc.com/service-area/escambia-county/",
+            "https://myescambia.com/our-services/parks-and-recreation"
+          ]
+        },
+        {
+          "name": "Escambia Collision Center",
+          "qualifies": false,
+          "reason": "The shop advertises consumer collision repairs at its Pensacola address. Its official page has no explicit Perdido Key service or all-county service commitment.",
+          "sources": [
+            "https://www.escambiacollision.com/"
+          ]
+        },
+        {
+          "name": "No Sweat Automotive",
+          "qualifies": true,
+          "reason": "The family-owned operator has a city-specific collision page describing auto body work and direct pickup and delivery for Perdido Key drivers.",
+          "sources": [
+            "https://www.nosweatautomotive.com/locations/perdido-key"
           ]
         }
       ]
@@ -1547,6 +1675,11 @@
     }
   ],
   "officialSourceChecks": {
+    "https://145cs.com/": {
+      "status": 503,
+      "final": "https://145cs.com/",
+      "title": ""
+    },
     "https://a1collisionshop.com/collision-repair-crestview-fl": {
       "status": 200,
       "final": "https://a1collisionshop.com/collision-repair-crestview-fl",
@@ -1571,6 +1704,11 @@
       "status": 200,
       "final": "https://arrowps.com/about-us/",
       "title": "Pest Control Experts in Panama, FL | Arrow Pest Service"
+    },
+    "https://bamaflooring.com/": {
+      "status": 200,
+      "final": "https://bamaflooring.com/",
+      "title": "Bama Flooring Store - Sales and Professional Installations - Foley, AL"
     },
     "https://bluecollarautorepairfl.com/": {
       "status": 0,
@@ -1602,6 +1740,11 @@
       "final": "https://dothan-al.southriverrestoration.com/",
       "title": "Dothan Water Damage & Flood Cleanup | South River Restoration"
     },
+    "https://elbrusconsulting.wordpress.com/": {
+      "status": 200,
+      "final": "https://elbrusconsulting.wordpress.com/",
+      "title": "Florida Septic and Sewer | Septic Tank work serving Destin, Fort Walton Beach, Okaloosa and Walton Counties"
+    },
     "https://flneedsprayfoam.com/": {
       "status": 200,
       "final": "https://flneedsprayfoam.com/",
@@ -1612,10 +1755,20 @@
       "final": "https://flneedsprayfoam.com/about-us",
       "title": "About Us | Blue Line Insulation – A+ BBB Rated Experts"
     },
+    "https://floridamanresidential.com/": {
+      "status": 200,
+      "final": "https://floridamanresidential.com/",
+      "title": "Appliance Repair in Pensacola, FL | Florida Man Residential"
+    },
     "https://floridawindowcoverings.com/service-area/bay_county/": {
       "status": 200,
       "final": "https://floridawindowcoverings.com/service-area/bay_county/",
       "title": "Hurricane & Storm Shutters Panama City Beach"
+    },
+    "https://garagedoordoctorfl.com/about-us.php": {
+      "status": 503,
+      "final": "https://garagedoordoctorfl.com/about-us.php",
+      "title": ""
     },
     "https://gepool.com/": {
       "status": 200,
@@ -1687,6 +1840,11 @@
       "final": "https://jvfencingservice.com/contact-jv/",
       "title": "Contact – J&V Fencing Service LLC"
     },
+    "https://legendsautobody.com/services/": {
+      "status": 200,
+      "final": "https://legendsautobody.com/services/",
+      "title": "Services - Legends"
+    },
     "https://liquidassetsms.com/": {
       "status": 200,
       "final": "https://liquidassetsms.com/",
@@ -1711,6 +1869,11 @@
       "status": 200,
       "final": "https://luxlinerefinishing.com/",
       "title": "Auto Body Shop Panama City | Car Paint & Collision Repair - LuxLine"
+    },
+    "https://luxlinerefinishing.com/assets/index-MIhdtjhC.js": {
+      "status": 200,
+      "final": "https://luxlinerefinishing.com/assets/index-MIhdtjhC.js",
+      "title": ""
     },
     "https://merckleplumbing.com/about/": {
       "status": 200,
@@ -1742,15 +1905,30 @@
       "final": "https://nobleappliancerepairatlanta.com/about-us/",
       "title": "About Us - Noble BHS"
     },
+    "https://orangebeach.floorstogo.com/AboutUs.aspx": {
+      "status": 200,
+      "final": "https://orangebeach.floorstogo.com/AboutUs.aspx",
+      "title": "About Oak Mountain Flooring - Orange Beach, Al - Oak Mountain Flooring"
+    },
     "https://pensacoladentrepair.com/": {
       "status": 200,
       "final": "https://pensacoladentrepair.com/",
       "title": "Transcendent Paintless Dent Removal Inc."
     },
+    "https://phoenixservicellc.com/pool-maintenance-plans/": {
+      "status": 200,
+      "final": "https://phoenixservicellc.com/pool-maintenance-plans/",
+      "title": "Pool Maintenance Plans | Crestview, Destin & Fort Walton"
+    },
     "https://prestigeinsulationsolutions.com/contact/": {
       "status": 200,
       "final": "https://prestigeinsulationsolutions.com/contact/",
       "title": "Contact Us - Prestige Insulation Solutions L.L.C"
+    },
+    "https://purvisappliancerepair.com/": {
+      "status": 200,
+      "final": "https://purvisappliancerepair.com/",
+      "title": ""
     },
     "https://rainforestpoolsusa.com/locations/": {
       "status": 200,
@@ -1767,10 +1945,25 @@
       "final": "https://weirmobileautorepair.com/about-us/",
       "title": "About Chase Weir | ASE Certified Mobile Mechanic | Navarre, FL"
     },
+    "https://whittakerelectric.com/residential-electrical.htm": {
+      "status": 200,
+      "final": "https://whittakerelectric.com/residential-electrical.htm",
+      "title": "Residential Electrician Panama City, FL | Whittaker Electric"
+    },
+    "https://whittonworks.com/pool-cleaning/": {
+      "status": 200,
+      "final": "https://whittonworks.com/pool-cleaning/",
+      "title": "Pool Service & Cleaning in Crestview, FL | Whitton Works"
+    },
     "https://www.carterinsulation.com/crestview-fl": {
       "status": 200,
       "final": "https://www.carterinsulation.com/crestview-fl",
       "title": "Crestview, FL | Local Insulation Company | Carter Insulation LLC"
+    },
+    "https://www.escambiacollision.com/": {
+      "status": 200,
+      "final": "https://www.escambiacollision.com/",
+      "title": "Auto Repair and Collision Specialists in Escambia County, FL | Escambia Collision Center"
     },
     "https://www.foxcreteconstruction.com/": {
       "status": 200,
@@ -1792,10 +1985,30 @@
       "final": "https://www.gerbercollision.com/locations/ft-walton-beach-fl",
       "title": "Ft Walton Beach FL Collision Repair"
     },
+    "https://www.gulfshoresautorepair.com/": {
+      "status": 200,
+      "final": "https://www.gulfshoresautorepair.com/",
+      "title": "Auto Repair | Gulf Shores Service Center INC | Gulf Shores"
+    },
+    "https://www.hometowngaragedoorsnf.com/": {
+      "status": 200,
+      "final": "https://www.hometowngaragedoorsnf.com/",
+      "title": "Residential Garage Doors - Crestview, FL - HOMETOWN GARAGE DOORS, Co."
+    },
     "https://www.mullinsautobody850.com/": {
       "status": 200,
       "final": "https://www.mullinsautobody850.com/",
       "title": "HOME | Mullins Auto Body"
+    },
+    "https://www.nosweatautomotive.com/locations/pace": {
+      "status": 200,
+      "final": "https://www.nosweatautomotive.com/locations/pace",
+      "title": "Collision Repair & Body Shop for Pace, FL | No Sweat Automotive"
+    },
+    "https://www.nosweatautomotive.com/locations/perdido-key": {
+      "status": 200,
+      "final": "https://www.nosweatautomotive.com/locations/perdido-key",
+      "title": "Collision Repair & Body Shop for Perdido Key, FL | No Sweat Automotive"
     },
     "https://www.outlawdentrepair.com/": {
       "status": 200,
@@ -1806,6 +2019,16 @@
       "status": 200,
       "final": "https://panamapoolsandspas.com/",
       "title": "Home - Panama Pools & Spas"
+    },
+    "https://www.parkersepticpanamacity.com/": {
+      "status": 200,
+      "final": "https://www.parkersepticpanamacity.com/",
+      "title": "Septic Pumping | Panama City, FL | Parker Septic"
+    },
+    "https://www.rivieratire.com/": {
+      "status": 200,
+      "final": "https://www.rivieratire.com/",
+      "title": "Riviera Tire & Automotive | Auto repair in Gulf Shores | 3791 Gulf Shores Parkway, Gulf Shores, AL, USA"
     },
     "https://www.seasideautocare.com/service-booking": {
       "status": 200,
@@ -1834,12 +2057,12 @@
     }
   },
   "research": {
-    "websiteUrlsChecked": 442,
-    "domainsChecked": 276,
-    "namedCandidatesResearched": 45,
-    "freshPendingPlacements": 11,
+    "websiteUrlsChecked": 470,
+    "domainsChecked": 290,
+    "namedCandidatesResearched": 65,
+    "freshPendingPlacements": 16,
     "historicalVerificationBlockers": 5,
-    "totalPendingPlacements": 697,
+    "totalPendingPlacements": 700,
     "marketShortageExhaustivelyVerified": false
   },
   "runCandidateDecisions": [
@@ -2372,22 +2595,6 @@
       }
     },
     {
-      "name": "LuxLine Automotive Refinishing",
-      "city": "panama-city-fl",
-      "category": "auto-body-collision",
-      "sourceUrl": "https://luxlinerefinishing.com/",
-      "officialDestination": "https://luxlinerefinishing.com/",
-      "officialStatus": 200,
-      "sourceVerifiedAt": "2026-12-09",
-      "status": "historical_pending",
-      "reason": "The current accessible response again exposes a title but does not substantiate location and collision repair particulars.",
-      "sourceCheck": {
-        "status": 200,
-        "final": "https://luxlinerefinishing.com/",
-        "title": "Auto Body Shop Panama City | Car Paint & Collision Repair - LuxLine"
-      }
-    },
-    {
       "name": "Outlaw Dent Repair",
       "city": "panama-city-fl",
       "category": "auto-body-collision",
@@ -2561,6 +2768,369 @@
         "status": 200,
         "final": "https://liquidassetsms.com/",
         "title": "Liquid Assets MS | Custom Pools & Pool Service on the Mississippi Gulf Coast"
+      }
+    },
+    {
+      "name": "14:FIVE",
+      "city": "fairhope-al",
+      "category": "water-damage-mold-remediation",
+      "sourceUrl": "https://145cs.com/",
+      "sourceVerifiedAt": "2026-12-09",
+      "status": "pending",
+      "reason": "The prior first-party lead was rechecked. The apex and www homepages and about and contact routes all returned an upstream HTTP 503. Current local operator and homeowner service details require a reachable official site.",
+      "officialDestination": "https://145cs.com/",
+      "officialStatus": 503,
+      "sourceCheck": {
+        "status": 503,
+        "final": "https://145cs.com/",
+        "title": ""
+      }
+    },
+    {
+      "name": "Triple Guard Restoration",
+      "city": "fairhope-al",
+      "category": "water-damage-mold-remediation",
+      "sourceUrl": null,
+      "sourceVerifiedAt": "2026-12-09",
+      "status": "pending",
+      "reason": "The candidate name surfaced in discovery. A first-party site and qualifying residential water-damage service are still unverified."
+    },
+    {
+      "name": "JR’s Paint & Body Shop",
+      "city": "milton-fl",
+      "category": "auto-body-collision",
+      "sourceUrl": null,
+      "sourceVerifiedAt": "2026-12-09",
+      "status": "pending",
+      "reason": "Discovery produced a Milton business name but no identifiable working first-party site. No directory profile was used as qualification evidence."
+    },
+    {
+      "name": "Perdido Garage Door Repairs",
+      "city": "perdido-key-fl",
+      "category": "garage-door-repair",
+      "sourceUrl": null,
+      "sourceVerifiedAt": "2026-12-09",
+      "status": "pending",
+      "reason": "Discovery produced a business name but no working official provider site. The local operation, residential service, and potential affiliation remain unverified."
+    },
+    {
+      "name": "Whittaker Electric",
+      "city": "panama-city-fl",
+      "category": "generator-installation",
+      "sourceUrl": "https://whittakerelectric.com/residential-electrical.htm",
+      "sourceVerifiedAt": "2026-12-09",
+      "status": "pending",
+      "reason": "The family contractor explicitly installs residential transfer switches and handles generator hookups in Panama City. Its current sales pages do not clearly establish installing the standby generator unit itself.",
+      "officialDestination": "https://whittakerelectric.com/residential-electrical.htm",
+      "officialStatus": 200,
+      "sourceCheck": {
+        "status": 200,
+        "final": "https://whittakerelectric.com/residential-electrical.htm",
+        "title": "Residential Electrician Panama City, FL | Whittaker Electric"
+      }
+    },
+    {
+      "name": "Purvis Appliance Repair LLC",
+      "city": "crestview-fl",
+      "category": "appliance-repair",
+      "sourceUrl": "https://purvisappliancerepair.com/",
+      "sourceVerifiedAt": "2026-12-09",
+      "status": "baseline_review",
+      "reason": "The domain and provider were already listed in Crestview. The current curl response rendered limited text.",
+      "officialDestination": "https://purvisappliancerepair.com/",
+      "officialStatus": 200,
+      "sourceCheck": {
+        "status": 200,
+        "final": "https://purvisappliancerepair.com/",
+        "title": ""
+      }
+    },
+    {
+      "name": "Hometown Garage Doors LLC",
+      "city": "crestview-fl",
+      "category": "garage-door-repair",
+      "sourceUrl": "https://www.hometowngaragedoorsnf.com/",
+      "sourceVerifiedAt": "2026-12-09",
+      "status": "baseline_review",
+      "reason": "Both local sites use the same official phone number and identify Crestview home garage-door repair. Treat them as the same existing business to avoid a duplicate.",
+      "officialDestination": "https://www.hometowngaragedoorsnf.com/",
+      "officialStatus": 200,
+      "sourceCheck": {
+        "status": 200,
+        "final": "https://www.hometowngaragedoorsnf.com/",
+        "title": "Residential Garage Doors - Crestview, FL - HOMETOWN GARAGE DOORS, Co."
+      }
+    },
+    {
+      "name": "Whitton Works",
+      "city": "crestview-fl",
+      "category": "pool-service",
+      "sourceUrl": "https://whittonworks.com/pool-cleaning/",
+      "sourceVerifiedAt": "2026-12-09",
+      "status": "baseline_review",
+      "reason": "The family-operated provider advertises weekly service to Crestview pool owners. Its www home redirects to the same destination and the placement was already in the baseline.",
+      "officialDestination": "https://whittonworks.com/pool-cleaning/",
+      "officialStatus": 200,
+      "sourceCheck": {
+        "status": 200,
+        "final": "https://whittonworks.com/pool-cleaning/",
+        "title": "Pool Service & Cleaning in Crestview, FL | Whitton Works"
+      }
+    },
+    {
+      "name": "Phoenix Services LLC",
+      "city": "destin-fl",
+      "category": "pool-service",
+      "sourceUrl": "https://phoenixservicellc.com/pool-maintenance-plans/",
+      "sourceVerifiedAt": "2026-12-09",
+      "status": "qualified_gap_unconfirmed",
+      "reason": "The local team advertises homeowner pool care and describes the Crestview, Destin, and Fort Walton service area. No qualifying deficit was established on the 20-record Destin page.",
+      "officialDestination": "https://phoenixservicellc.com/pool-maintenance-plans/",
+      "officialStatus": 200,
+      "sourceCheck": {
+        "status": 200,
+        "final": "https://phoenixservicellc.com/pool-maintenance-plans/",
+        "title": "Pool Maintenance Plans | Crestview, Destin & Fort Walton"
+      }
+    },
+    {
+      "name": "Parker Septic",
+      "city": "panama-city-fl",
+      "category": "septic-services",
+      "sourceUrl": "https://www.parkersepticpanamacity.com/",
+      "sourceVerifiedAt": "2026-12-09",
+      "status": "baseline_review",
+      "reason": "The same site and business identity were already present on Panama City’s residential septic page.",
+      "officialDestination": "https://www.parkersepticpanamacity.com/",
+      "officialStatus": 200,
+      "sourceCheck": {
+        "status": 200,
+        "final": "https://www.parkersepticpanamacity.com/",
+        "title": "Septic Pumping | Panama City, FL | Parker Septic"
+      }
+    },
+    {
+      "name": "Garage Door Doctor",
+      "city": "panama-city-fl",
+      "category": "garage-door-repair",
+      "sourceUrl": "https://garagedoordoctorfl.com/about-us.php",
+      "sourceVerifiedAt": "2026-12-09",
+      "status": "historical_pending",
+      "reason": "The established official about page returned HTTP 503 during the run. Preserve as a historical verification blocker.",
+      "officialDestination": "https://garagedoordoctorfl.com/about-us.php",
+      "officialStatus": 503,
+      "sourceCheck": {
+        "status": 503,
+        "final": "https://garagedoordoctorfl.com/about-us.php",
+        "title": ""
+      }
+    },
+    {
+      "name": "Florida Man Residential",
+      "city": "pensacola-fl",
+      "category": "appliance-repair",
+      "sourceUrl": "https://floridamanresidential.com/",
+      "sourceVerifiedAt": "2026-12-09",
+      "status": "baseline_review",
+      "reason": "The existing operator’s official site describes Pensacola household appliance repairs. Its Pensacola placement was already present.",
+      "officialDestination": "https://floridamanresidential.com/",
+      "officialStatus": 200,
+      "sourceCheck": {
+        "status": 200,
+        "final": "https://floridamanresidential.com/",
+        "title": "Appliance Repair in Pensacola, FL | Florida Man Residential"
+      }
+    },
+    {
+      "name": "Florida Septic & Sewer Service, Inc.",
+      "city": "fort-walton-beach-fl",
+      "category": "septic-services",
+      "sourceUrl": "https://elbrusconsulting.wordpress.com/",
+      "sourceVerifiedAt": "2026-12-09",
+      "status": "baseline_review",
+      "reason": "The company’s official site names Fort Walton Beach and household septic services. The same business and placement were in the baseline.",
+      "officialDestination": "https://elbrusconsulting.wordpress.com/",
+      "officialStatus": 200,
+      "sourceCheck": {
+        "status": 200,
+        "final": "https://elbrusconsulting.wordpress.com/",
+        "title": "Florida Septic and Sewer | Septic Tank work serving Destin, Fort Walton Beach, Okaloosa and Walton Counties"
+      }
+    },
+    {
+      "name": "Riviera Tire & Automotive",
+      "city": "gulf-shores-al",
+      "category": "auto-mechanics",
+      "sourceUrl": "https://www.rivieratire.com/",
+      "sourceVerifiedAt": "2026-12-09",
+      "status": "baseline_review",
+      "reason": "The local official auto-repair site and its Gulf Shores placement were already listed.",
+      "officialDestination": "https://www.rivieratire.com/",
+      "officialStatus": 200,
+      "sourceCheck": {
+        "status": 200,
+        "final": "https://www.rivieratire.com/",
+        "title": "Riviera Tire & Automotive | Auto repair in Gulf Shores | 3791 Gulf Shores Parkway, Gulf Shores, AL, USA"
+      }
+    },
+    {
+      "name": "Gulf Shores Service Center Inc.",
+      "city": "gulf-shores-al",
+      "category": "auto-mechanics",
+      "sourceUrl": "https://www.gulfshoresautorepair.com/",
+      "sourceVerifiedAt": "2026-12-09",
+      "status": "baseline_review",
+      "reason": "The official site names Gulf Shores and directly advertises public vehicle repair. The placement already existed.",
+      "officialDestination": "https://www.gulfshoresautorepair.com/",
+      "officialStatus": 200,
+      "sourceCheck": {
+        "status": 200,
+        "final": "https://www.gulfshoresautorepair.com/",
+        "title": "Auto Repair | Gulf Shores Service Center INC | Gulf Shores"
+      }
+    },
+    {
+      "name": "No Sweat Automotive",
+      "city": "pace-fl",
+      "category": "auto-body-collision",
+      "sourceUrl": "https://www.nosweatautomotive.com/locations/pace",
+      "sourceVerifiedAt": "2026-12-09",
+      "status": "baseline_review",
+      "reason": "The regional operator’s official location page describes collision work for Pace drivers. The service is already represented on the public page.",
+      "officialDestination": "https://www.nosweatautomotive.com/locations/pace",
+      "officialStatus": 200,
+      "sourceCheck": {
+        "status": 200,
+        "final": "https://www.nosweatautomotive.com/locations/pace",
+        "title": "Collision Repair & Body Shop for Pace, FL | No Sweat Automotive"
+      }
+    },
+    {
+      "name": "Oak Mountain Flooring",
+      "city": "orange-beach-al",
+      "category": "flooring",
+      "sourceUrl": "https://orangebeach.floorstogo.com/AboutUs.aspx",
+      "sourceVerifiedAt": "2026-12-09",
+      "status": "rejected",
+      "reason": "The branch site uses the national Floors To Go brand, which is already covered by the national domain exclusion.",
+      "officialDestination": "https://orangebeach.floorstogo.com/AboutUs.aspx",
+      "officialStatus": 200,
+      "sourceCheck": {
+        "status": 200,
+        "final": "https://orangebeach.floorstogo.com/AboutUs.aspx",
+        "title": "About Oak Mountain Flooring - Orange Beach, Al - Oak Mountain Flooring"
+      }
+    },
+    {
+      "name": "Bama Flooring",
+      "city": "orange-beach-al",
+      "category": "flooring",
+      "sourceUrl": "https://bamaflooring.com/",
+      "sourceVerifiedAt": "2026-12-09",
+      "status": "baseline_review",
+      "reason": "The business and the Orange Beach flooring placement were established in the baseline.",
+      "officialDestination": "https://bamaflooring.com/",
+      "officialStatus": 200,
+      "sourceCheck": {
+        "status": 200,
+        "final": "https://bamaflooring.com/",
+        "title": "Bama Flooring Store - Sales and Professional Installations - Foley, AL"
+      }
+    },
+    {
+      "name": "LuxLine Automotive Refinishing",
+      "city": "panama-city-fl",
+      "category": "auto-body-collision",
+      "sourceUrl": "https://luxlinerefinishing.com/",
+      "sourceVerifiedAt": "2026-12-09",
+      "status": "historical_recheck",
+      "reason": "The first-party HTML includes a structured AutoRepair description, shop address and city coverage. Its site’s application content confirms private-vehicle minor collision repair and the same shop identity.",
+      "officialDestination": "https://luxlinerefinishing.com/",
+      "officialStatus": 200,
+      "sourceCheck": {
+        "status": 200,
+        "final": "https://luxlinerefinishing.com/",
+        "title": "Auto Body Shop Panama City | Car Paint & Collision Repair - LuxLine"
+      }
+    },
+    {
+      "name": "LuxLine Automotive Refinishing",
+      "city": "panama-city-beach-fl",
+      "category": "auto-body-collision",
+      "sourceUrl": "https://luxlinerefinishing.com/assets/index-MIhdtjhC.js",
+      "sourceVerifiedAt": "2026-12-09",
+      "status": "historical_recheck",
+      "reason": "The content loaded by the official homepage explicitly lists minor collision repair and Panama City Beach service. The directory website link reaches the official homepage.",
+      "officialDestination": "https://luxlinerefinishing.com/assets/index-MIhdtjhC.js",
+      "officialStatus": 200,
+      "sourceCheck": {
+        "status": 200,
+        "final": "https://luxlinerefinishing.com/assets/index-MIhdtjhC.js",
+        "title": ""
+      }
+    },
+    {
+      "name": "Legends Body Shop & Classic Car Restoration",
+      "city": "panama-city-fl",
+      "category": "auto-body-collision",
+      "sourceUrl": "https://legendsautobody.com/services/",
+      "sourceVerifiedAt": "2026-12-09",
+      "status": "historical_recheck",
+      "reason": "The current first-party service list covers specialty and classic restoration jobs. It provides no specific evidence for general consumer collision work.",
+      "officialDestination": "https://legendsautobody.com/services/",
+      "officialStatus": 200,
+      "sourceCheck": {
+        "status": 200,
+        "final": "https://legendsautobody.com/services/",
+        "title": "Services - Legends"
+      }
+    },
+    {
+      "name": "Legends Body Shop & Classic Car Restoration",
+      "city": "panama-city-beach-fl",
+      "category": "auto-body-collision",
+      "sourceUrl": "https://legendsautobody.com/services/",
+      "sourceVerifiedAt": "2026-12-09",
+      "status": "historical_recheck",
+      "reason": "The company’s city reach is supported. The detailed service list still supports classic and specialty restoration more clearly than general collision work.",
+      "officialDestination": "https://legendsautobody.com/services/",
+      "officialStatus": 200,
+      "sourceCheck": {
+        "status": 200,
+        "final": "https://legendsautobody.com/services/",
+        "title": "Services - Legends"
+      }
+    },
+    {
+      "name": "No Sweat Automotive",
+      "city": "perdido-key-fl",
+      "category": "auto-body-collision",
+      "sourceUrl": "https://www.nosweatautomotive.com/locations/perdido-key",
+      "sourceVerifiedAt": "2026-12-09",
+      "status": "baseline_review",
+      "reason": "The company names Perdido Key for collision and dent repair and provides direct estimates and pickup for Key drivers.",
+      "officialDestination": "https://www.nosweatautomotive.com/locations/perdido-key",
+      "officialStatus": 200,
+      "sourceCheck": {
+        "status": 200,
+        "final": "https://www.nosweatautomotive.com/locations/perdido-key",
+        "title": "Collision Repair & Body Shop for Perdido Key, FL | No Sweat Automotive"
+      }
+    },
+    {
+      "name": "Escambia Collision Center",
+      "city": "perdido-key-fl",
+      "category": "auto-body-collision",
+      "sourceUrl": "https://www.escambiacollision.com/",
+      "sourceVerifiedAt": "2026-12-09",
+      "status": "historical_recheck",
+      "reason": "The shop describes collision repair for customers at its Pensacola address. The county in its heading describes its location and does not specify coverage across the whole county or in Perdido Key.",
+      "officialDestination": "https://www.escambiacollision.com/",
+      "officialStatus": 200,
+      "sourceCheck": {
+        "status": 200,
+        "final": "https://www.escambiacollision.com/",
+        "title": "Auto Repair and Collision Specialists in Escambia County, FL | Escambia Collision Center"
       }
     }
   ],
@@ -2870,15 +3440,20 @@
       "sourceVerifiedAt": "2026-12-01"
     },
     {
+      "name": "14:FIVE",
       "city": "fairhope-al",
       "category": "water-damage-mold-remediation",
-      "name": "14:FIVE",
       "sourceUrl": "https://145cs.com/",
+      "sourceVerifiedAt": "2026-12-09",
+      "status": "pending",
+      "reason": "The prior first-party lead was rechecked. The apex and www homepages and about and contact routes all returned an upstream HTTP 503. Current local operator and homeowner service details require a reachable official site.",
       "officialDestination": "https://145cs.com/",
       "officialStatus": 503,
-      "reason": "Official URL returned 503. Retry the official host before evaluating local homeowner restoration.",
-      "status": "pending",
-      "sourceVerifiedAt": "2026-12-04"
+      "sourceCheck": {
+        "status": 503,
+        "final": "https://145cs.com/",
+        "title": ""
+      }
     },
     {
       "name": "FC Design Center",
@@ -5058,11 +5633,16 @@
       "city": "panama-city-fl",
       "category": "generator-installation",
       "sourceUrl": "https://whittakerelectric.com/residential-electrical.htm",
+      "sourceVerifiedAt": "2026-12-09",
+      "status": "pending",
+      "reason": "The family contractor explicitly installs residential transfer switches and handles generator hookups in Panama City. Its current sales pages do not clearly establish installing the standby generator unit itself.",
       "officialDestination": "https://whittakerelectric.com/residential-electrical.htm",
       "officialStatus": 200,
-      "status": "pending",
-      "reason": "The local residential electrician explicitly installs automatic transfer switches and inlets. Its reviewed sources do not clearly establish installing the generator itself for this category.",
-      "sourceVerifiedAt": "2026-12-03"
+      "sourceCheck": {
+        "status": 200,
+        "final": "https://whittakerelectric.com/residential-electrical.htm",
+        "title": "Residential Electrician Panama City, FL | Whittaker Electric"
+      }
     },
     {
       "name": "That Garage Door Guy",
@@ -10322,6 +10902,33 @@
         "final": "https://liquidassetsms.com/",
         "title": "Liquid Assets MS | Custom Pools & Pool Service on the Mississippi Gulf Coast"
       }
+    },
+    {
+      "name": "Triple Guard Restoration",
+      "city": "fairhope-al",
+      "category": "water-damage-mold-remediation",
+      "sourceUrl": null,
+      "sourceVerifiedAt": "2026-12-09",
+      "status": "pending",
+      "reason": "The candidate name surfaced in discovery. A first-party site and qualifying residential water-damage service are still unverified."
+    },
+    {
+      "name": "JR’s Paint & Body Shop",
+      "city": "milton-fl",
+      "category": "auto-body-collision",
+      "sourceUrl": null,
+      "sourceVerifiedAt": "2026-12-09",
+      "status": "pending",
+      "reason": "Discovery produced a Milton business name but no identifiable working first-party site. No directory profile was used as qualification evidence."
+    },
+    {
+      "name": "Perdido Garage Door Repairs",
+      "city": "perdido-key-fl",
+      "category": "garage-door-repair",
+      "sourceUrl": null,
+      "sourceVerifiedAt": "2026-12-09",
+      "status": "pending",
+      "reason": "Discovery produced a business name but no working official provider site. The local operation, residential service, and potential affiliation remain unverified."
     }
   ],
   "nationalVisibilityRemovals": [],
@@ -12006,9 +12613,9 @@
         "https://legendsautobody.com/",
         "https://whoknowsapro.com/panama-city-fl/auto-body-collision"
       ],
-      "sourceVerifiedAt": "2026-12-05",
-      "visibilityRecheckedAt": "2026-12-05",
-      "evidence": "The site describes classic car restoration and advertises body work. Current general collision service is unconfirmed."
+      "sourceVerifiedAt": "2026-12-09",
+      "visibilityRecheckedAt": "2026-12-09",
+      "evidence": "The current first-party service list covers specialty and classic restoration jobs. It provides no specific evidence for general consumer collision work."
     },
     {
       "city": "tampa-fl",
@@ -12516,11 +13123,11 @@
       "sourceUrls": [
         "https://www.escambiacollision.com/"
       ],
-      "sourceVerifiedAt": "2026-12-04",
-      "visibilityRecheckedAt": "2026-12-05",
+      "sourceVerifiedAt": "2026-12-09",
+      "visibilityRecheckedAt": "2026-12-09",
       "observedVisible": true,
       "qualificationStatus": "pending",
-      "evidence": "The official site supports a local Pensacola collision shop and identifies Escambia County. Explicit service for Perdido Key or countywide service remains unconfirmed."
+      "evidence": "The shop describes collision repair for customers at its Pensacola address. The county in its heading describes its location and does not specify coverage across the whole county or in Perdido Key."
     },
     {
       "name": "Storm Tight Windows",
@@ -12718,13 +13325,13 @@
         "incorrect_category"
       ],
       "observedVisible": true,
-      "sourceVerifiedAt": "2026-12-05",
-      "visibilityRecheckedAt": "2026-12-05",
+      "sourceVerifiedAt": "2026-12-09",
+      "visibilityRecheckedAt": "2026-12-09",
       "sourceUrls": [
         "https://legendsautobody.com/",
         "https://whoknowsapro.com/panama-city-beach-fl/auto-body-collision"
       ],
-      "evidence": "The hometown shop explicitly serves Panama City Beach and advertises specialty restoration and body work. General collision repairs remain unsupported by the service evidence reviewed."
+      "evidence": "The company’s city reach is supported. The detailed service list still supports classic and specialty restoration more clearly than general collision work."
     },
     {
       "name": "Clark Gas Company",
@@ -16729,6 +17336,57 @@
       "sourceVerifiedAt": "2026-12-09",
       "visibilityRecheckedAt": "2026-12-09",
       "evidence": "Official evidence establishes Crestview collision repair. Destin-specific service coverage remains unsupported."
+    },
+    {
+      "name": "Legends Body Shop & Classic Car Restoration",
+      "city": "panama-city-fl",
+      "category": "auto-body-collision",
+      "businessSlug": "legends-body-shop-classic-car-restoration",
+      "reasonCodes": [
+        "incorrect_category"
+      ],
+      "observedVisible": true,
+      "sourceUrls": [
+        "https://legendsautobody.com/",
+        "https://whoknowsapro.com/panama-city-fl/auto-body-collision"
+      ],
+      "sourceVerifiedAt": "2026-12-09",
+      "visibilityRecheckedAt": "2026-12-09",
+      "evidence": "The current first-party service list covers specialty and classic restoration jobs. It provides no specific evidence for general consumer collision work."
+    },
+    {
+      "name": "Legends Body Shop & Classic Car Restoration",
+      "city": "panama-city-beach-fl",
+      "category": "auto-body-collision",
+      "businessSlug": "legends-body-shop-classic-car-restoration",
+      "reasonCodes": [
+        "incorrect_category"
+      ],
+      "observedVisible": true,
+      "sourceVerifiedAt": "2026-12-09",
+      "visibilityRecheckedAt": "2026-12-09",
+      "sourceUrls": [
+        "https://legendsautobody.com/",
+        "https://whoknowsapro.com/panama-city-beach-fl/auto-body-collision"
+      ],
+      "evidence": "The company’s city reach is supported. The detailed service list still supports classic and specialty restoration more clearly than general collision work."
+    },
+    {
+      "name": "Escambia Collision Center",
+      "city": "perdido-key-fl",
+      "category": "auto-body-collision",
+      "businessSlug": "escambia-collision-center",
+      "reasonCodes": [
+        "unsupported_geography"
+      ],
+      "sourceUrls": [
+        "https://www.escambiacollision.com/"
+      ],
+      "sourceVerifiedAt": "2026-12-09",
+      "visibilityRecheckedAt": "2026-12-09",
+      "observedVisible": true,
+      "qualificationStatus": "pending",
+      "evidence": "The shop describes collision repair for customers at its Pensacola address. The county in its heading describes its location and does not specify coverage across the whole county or in Perdido Key."
     }
   ],
   "resolvedHistoricalFlags": [
