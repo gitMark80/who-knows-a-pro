@@ -19,11 +19,11 @@
   },
   "live": {
     "pages": 1120,
-    "displayedListings": 17074,
+    "displayedListings": 17084,
     "atTarget": 308,
     "belowTarget": 812,
     "empty": 0,
-    "displayedDeficit": 5643
+    "displayedDeficit": 5634
   },
   "baselinePublicIdentitySearch": [
     {
@@ -417,12 +417,48 @@
           ]
         }
       ]
+    },
+    {
+      "name": "Moss Construction",
+      "city": "dothan-al",
+      "trade": "fence-builders",
+      "cityCategoryUrl": "https://whoknowsapro.com/dothan-al/fence-builders",
+      "httpStatus": 200,
+      "cards": 0,
+      "officialSources": [
+        {
+          "url": "https://www.mossbuilds.com/fences",
+          "status": 200,
+          "final": "https://www.mossbuilds.com/fences",
+          "title": "Fence Contractor | Enterprise & Dothan, AL | Moss Construction"
+        },
+        {
+          "url": "https://www.mossbuilds.com/",
+          "status": 200,
+          "final": "https://www.mossbuilds.com/",
+          "title": "Moss Construction | Enterprise & Dothan, AL | Porch & Pole Barn Builders"
+        },
+        {
+          "url": "https://www.mossbuilds.com/contact-us",
+          "status": 200,
+          "final": "https://www.mossbuilds.com/contact-us",
+          "title": "Contact Moss Construction | Pole Barn Builder, Fence Contractor & Porch Builder"
+        }
+      ],
+      "passed": true,
+      "searches": [
+        {
+          "query": "Moss Construction",
+          "status": 200,
+          "results": []
+        }
+      ]
     }
   ],
-  "verifiedNewBusinesses": 0,
-  "newBusinessPlacements": 0,
-  "existingBusinessPlacements": 0,
-  "shortfall": 1000,
+  "verifiedNewBusinesses": 4,
+  "newBusinessPlacements": 4,
+  "existingBusinessPlacements": 6,
+  "shortfall": 996,
   "placements": [
     {
       "name": "Oceanside Service Co.",
@@ -448,8 +484,41 @@
           "title": "Oceanside Service Co.: Appliance Repair & Home Services | Gulf Breeze, FL"
         }
       ],
-      "status": "validated_for_main",
-      "passed": false
+      "status": "live_verified",
+      "passed": true,
+      "liveCheck": {
+        "name": "Oceanside Service Co.",
+        "city": "destin-fl",
+        "trade": "appliance-repair",
+        "cityCategoryUrl": "https://whoknowsapro.com/destin-fl/appliance-repair",
+        "httpStatus": 200,
+        "cards": 1,
+        "officialSources": [
+          {
+            "url": "https://www.oceansideserviceco.com/",
+            "status": 200,
+            "final": "https://www.oceansideserviceco.com/",
+            "title": "Oceanside Service Co.: Appliance Repair & Home Services | Gulf Breeze, FL"
+          }
+        ],
+        "passed": true,
+        "profileUrl": "https://whoknowsapro.com/business/oceanside-service-co?region=destin-fl&trade=appliance-repair",
+        "profileStatus": 200,
+        "profileContext": true,
+        "profileIdentity": true,
+        "website": {
+          "url": "https://www.oceansideserviceco.com/",
+          "status": 200,
+          "final": "https://www.oceansideserviceco.com/",
+          "title": "Oceanside Service Co.: Appliance Repair & Home Services | Gulf Breeze, FL"
+        },
+        "profileWebsite": {
+          "url": "https://www.oceansideserviceco.com/",
+          "status": 200,
+          "final": "https://www.oceansideserviceco.com/",
+          "title": "Oceanside Service Co.: Appliance Repair & Home Services | Gulf Breeze, FL"
+        }
+      }
     },
     {
       "name": "Oceanside Service Co.",
@@ -482,8 +551,47 @@
           "title": "Grayton Beach"
         }
       ],
-      "status": "validated_for_main",
-      "passed": false
+      "status": "live_verified",
+      "passed": true,
+      "liveCheck": {
+        "name": "Oceanside Service Co.",
+        "city": "grayton-beach-fl",
+        "trade": "appliance-repair",
+        "cityCategoryUrl": "https://whoknowsapro.com/grayton-beach-fl/appliance-repair",
+        "httpStatus": 200,
+        "cards": 1,
+        "officialSources": [
+          {
+            "url": "https://www.oceansideserviceco.com/",
+            "status": 200,
+            "final": "https://www.oceansideserviceco.com/",
+            "title": "Oceanside Service Co.: Appliance Repair & Home Services | Gulf Breeze, FL"
+          },
+          {
+            "url": "https://www.visitsouthwalton.com/neighborhoods/grayton-beach/",
+            "status": 200,
+            "final": "https://www.visitsouthwalton.com/neighborhoods/grayton-beach/",
+            "title": "Grayton Beach"
+          }
+        ],
+        "passed": true,
+        "profileUrl": "https://whoknowsapro.com/business/oceanside-service-co?region=grayton-beach-fl&trade=appliance-repair",
+        "profileStatus": 200,
+        "profileContext": true,
+        "profileIdentity": true,
+        "website": {
+          "url": "https://www.oceansideserviceco.com/",
+          "status": 200,
+          "final": "https://www.oceansideserviceco.com/",
+          "title": "Oceanside Service Co.: Appliance Repair & Home Services | Gulf Breeze, FL"
+        },
+        "profileWebsite": {
+          "url": "https://www.oceansideserviceco.com/",
+          "status": 200,
+          "final": "https://www.oceansideserviceco.com/",
+          "title": "Oceanside Service Co.: Appliance Repair & Home Services | Gulf Breeze, FL"
+        }
+      }
     },
     {
       "name": "Colson's Electrical Services",
@@ -516,8 +624,47 @@
           "title": "Electrician in Crestview, FL | Colson's Electrical Services"
         }
       ],
-      "status": "validated_for_main",
-      "passed": false
+      "status": "live_verified",
+      "passed": true,
+      "liveCheck": {
+        "name": "Colson's Electrical Services",
+        "city": "crestview-fl",
+        "trade": "electrical",
+        "cityCategoryUrl": "https://whoknowsapro.com/crestview-fl/electrical",
+        "httpStatus": 200,
+        "cards": 1,
+        "officialSources": [
+          {
+            "url": "https://www.colsonselectric.com/service-area",
+            "status": 200,
+            "final": "https://www.colsonselectric.com/electrician-crestview",
+            "title": "Electrician in Crestview, FL — Colson's Electric"
+          },
+          {
+            "url": "https://www.colsonselectric.com/",
+            "status": 200,
+            "final": "https://www.colsonselectric.com/",
+            "title": "Electrician in Crestview, FL | Colson's Electrical Services"
+          }
+        ],
+        "passed": true,
+        "profileUrl": "https://whoknowsapro.com/business/colson-s-electrical-services?region=crestview-fl&trade=electrical",
+        "profileStatus": 200,
+        "profileContext": true,
+        "profileIdentity": true,
+        "website": {
+          "url": "https://www.colsonselectric.com/service-area",
+          "status": 200,
+          "final": "https://www.colsonselectric.com/electrician-crestview",
+          "title": "Electrician in Crestview, FL — Colson's Electric"
+        },
+        "profileWebsite": {
+          "url": "https://www.colsonselectric.com/service-area",
+          "status": 200,
+          "final": "https://www.colsonselectric.com/electrician-crestview",
+          "title": "Electrician in Crestview, FL — Colson's Electric"
+        }
+      }
     },
     {
       "name": "Brandow's Lawn & Landscape",
@@ -557,8 +704,53 @@
           "title": "Residential Landscaping Northwest Florida | Brandow’s"
         }
       ],
-      "status": "validated_for_main",
-      "passed": false
+      "status": "live_verified",
+      "passed": true,
+      "liveCheck": {
+        "name": "Brandow's Lawn & Landscape",
+        "city": "panama-city-beach-fl",
+        "trade": "irrigation-sprinkler-repair",
+        "cityCategoryUrl": "https://whoknowsapro.com/panama-city-beach-fl/irrigation-sprinkler-repair",
+        "httpStatus": 200,
+        "cards": 1,
+        "officialSources": [
+          {
+            "url": "https://brandowslandscaping.com/services/irrigation",
+            "status": 200,
+            "final": "https://brandowslandscaping.com/services/irrigation",
+            "title": "Irrigation Repair Northwest Florida | Brandow’s"
+          },
+          {
+            "url": "https://brandowslandscaping.com/locations/panama-city-beach",
+            "status": 200,
+            "final": "https://brandowslandscaping.com/locations/panama-city-beach",
+            "title": "Panama City Beach Landscaping | Brandow’s"
+          },
+          {
+            "url": "https://brandowslandscaping.com/residential",
+            "status": 200,
+            "final": "https://brandowslandscaping.com/residential",
+            "title": "Residential Landscaping Northwest Florida | Brandow’s"
+          }
+        ],
+        "passed": true,
+        "profileUrl": "https://whoknowsapro.com/business/brandow-s-lawn-landscape?region=panama-city-beach-fl&trade=irrigation-sprinkler-repair",
+        "profileStatus": 200,
+        "profileContext": true,
+        "profileIdentity": true,
+        "website": {
+          "url": "https://brandowslandscaping.com/services/irrigation",
+          "status": 200,
+          "final": "https://brandowslandscaping.com/services/irrigation",
+          "title": "Irrigation Repair Northwest Florida | Brandow’s"
+        },
+        "profileWebsite": {
+          "url": "https://brandowslandscaping.com/services/irrigation",
+          "status": 200,
+          "final": "https://brandowslandscaping.com/services/irrigation",
+          "title": "Irrigation Repair Northwest Florida | Brandow’s"
+        }
+      }
     },
     {
       "name": "Able Services of Northwest Florida",
@@ -598,8 +790,53 @@
           "title": "Home – Able Services of NWFL"
         }
       ],
-      "status": "validated_for_main",
-      "passed": false
+      "status": "live_verified",
+      "passed": true,
+      "liveCheck": {
+        "name": "Able Services of Northwest Florida",
+        "city": "panama-city-beach-fl",
+        "trade": "tree-service",
+        "cityCategoryUrl": "https://whoknowsapro.com/panama-city-beach-fl/tree-service",
+        "httpStatus": 200,
+        "cards": 1,
+        "officialSources": [
+          {
+            "url": "https://ableservicesnwfl.com/services/",
+            "status": 200,
+            "final": "https://ableservicesnwfl.com/services/",
+            "title": "Our Services – Able Services of NWFL"
+          },
+          {
+            "url": "https://ableservicesnwfl.com/about",
+            "status": 200,
+            "final": "https://ableservicesnwfl.com/about/",
+            "title": "About Us – Able Services of NWFL"
+          },
+          {
+            "url": "https://ableservicesnwfl.com/",
+            "status": 200,
+            "final": "https://ableservicesnwfl.com/",
+            "title": "Home – Able Services of NWFL"
+          }
+        ],
+        "passed": true,
+        "profileUrl": "https://whoknowsapro.com/business/able-services-of-northwest-florida?region=panama-city-beach-fl&trade=tree-service",
+        "profileStatus": 200,
+        "profileContext": true,
+        "profileIdentity": true,
+        "website": {
+          "url": "https://ableservicesnwfl.com/services/",
+          "status": 200,
+          "final": "https://ableservicesnwfl.com/services/",
+          "title": "Our Services – Able Services of NWFL"
+        },
+        "profileWebsite": {
+          "url": "https://ableservicesnwfl.com/services/",
+          "status": 200,
+          "final": "https://ableservicesnwfl.com/services/",
+          "title": "Our Services – Able Services of NWFL"
+        }
+      }
     },
     {
       "name": "Autosport Bodyworks",
@@ -639,8 +876,53 @@
           "title": "Contact — Autosport Bodyworks"
         }
       ],
-      "status": "validated_for_main",
-      "passed": false
+      "status": "live_verified",
+      "passed": true,
+      "liveCheck": {
+        "name": "Autosport Bodyworks",
+        "city": "auburn-al",
+        "trade": "auto-body-collision",
+        "cityCategoryUrl": "https://whoknowsapro.com/auburn-al/auto-body-collision",
+        "httpStatus": 200,
+        "cards": 1,
+        "officialSources": [
+          {
+            "url": "https://www.betterfasterrepairs.com/",
+            "status": 200,
+            "final": "https://www.betterfasterrepairs.com/",
+            "title": "Autosport Bodyworks"
+          },
+          {
+            "url": "https://www.betterfasterrepairs.com/about",
+            "status": 200,
+            "final": "https://www.betterfasterrepairs.com/about",
+            "title": "About — Autosport Bodyworks"
+          },
+          {
+            "url": "https://www.betterfasterrepairs.com/contact",
+            "status": 200,
+            "final": "https://www.betterfasterrepairs.com/contact",
+            "title": "Contact — Autosport Bodyworks"
+          }
+        ],
+        "passed": true,
+        "profileUrl": "https://whoknowsapro.com/business/autosport-bodyworks?region=auburn-al&trade=auto-body-collision",
+        "profileStatus": 200,
+        "profileContext": true,
+        "profileIdentity": true,
+        "website": {
+          "url": "https://www.betterfasterrepairs.com/",
+          "status": 200,
+          "final": "https://www.betterfasterrepairs.com/",
+          "title": "Autosport Bodyworks"
+        },
+        "profileWebsite": {
+          "url": "https://www.betterfasterrepairs.com/",
+          "status": 200,
+          "final": "https://www.betterfasterrepairs.com/",
+          "title": "Autosport Bodyworks"
+        }
+      }
     },
     {
       "name": "All-Day Construction, LLC",
@@ -680,8 +962,53 @@
           "title": "All Day Construction, LLC — About"
         }
       ],
-      "status": "validated_for_main",
-      "passed": false
+      "status": "live_verified",
+      "passed": true,
+      "liveCheck": {
+        "name": "All-Day Construction, LLC",
+        "city": "biloxi-ms",
+        "trade": "concrete",
+        "cityCategoryUrl": "https://whoknowsapro.com/biloxi-ms/concrete",
+        "httpStatus": 200,
+        "cards": 1,
+        "officialSources": [
+          {
+            "url": "https://www.alldayconstructionllc.com/",
+            "status": 200,
+            "final": "https://www.alldayconstructionllc.com/",
+            "title": "All Day Construction, LLC"
+          },
+          {
+            "url": "https://www.alldayconstructionllc.com/contact",
+            "status": 200,
+            "final": "https://www.alldayconstructionllc.com/contact",
+            "title": "All Day Construction, LLC — Contact | All Day Construction, LLC Gulfport, Biloxi, D'Iberville, Long Beach, Mississippi"
+          },
+          {
+            "url": "https://alldayconstruction.squarespace.com/about",
+            "status": 200,
+            "final": "https://alldayconstruction.squarespace.com/about",
+            "title": "All Day Construction, LLC — About"
+          }
+        ],
+        "passed": true,
+        "profileUrl": "https://whoknowsapro.com/business/all-day-construction-llc?region=biloxi-ms&trade=concrete",
+        "profileStatus": 200,
+        "profileContext": true,
+        "profileIdentity": true,
+        "website": {
+          "url": "https://www.alldayconstructionllc.com/",
+          "status": 200,
+          "final": "https://www.alldayconstructionllc.com/",
+          "title": "All Day Construction, LLC"
+        },
+        "profileWebsite": {
+          "url": "https://www.alldayconstructionllc.com/",
+          "status": 200,
+          "final": "https://www.alldayconstructionllc.com/",
+          "title": "All Day Construction, LLC"
+        }
+      }
     },
     {
       "name": "Gulfport Pools",
@@ -721,8 +1048,53 @@
           "title": "What Cleaning Services does the Best Pool Company in Gulfport, MS offer?"
         }
       ],
-      "status": "validated_for_main",
-      "passed": false
+      "status": "live_verified",
+      "passed": true,
+      "liveCheck": {
+        "name": "Gulfport Pools",
+        "city": "gulfport-ms",
+        "trade": "pool-service",
+        "cityCategoryUrl": "https://whoknowsapro.com/gulfport-ms/pool-service",
+        "httpStatus": 200,
+        "cards": 1,
+        "officialSources": [
+          {
+            "url": "https://www.gulfportpools.com/",
+            "status": 200,
+            "final": "https://www.gulfportpools.com/",
+            "title": "Pool Cleaning and Pool Building. Gulfport Pools. We Do Pools"
+          },
+          {
+            "url": "https://www.gulfportpools.com/about.html",
+            "status": 200,
+            "final": "https://www.gulfportpools.com/about.html",
+            "title": "Read the story of the best pool company on the MS Gulf Coast"
+          },
+          {
+            "url": "https://www.gulfportpools.com/services.html",
+            "status": 200,
+            "final": "https://www.gulfportpools.com/services.html",
+            "title": "What Cleaning Services does the Best Pool Company in Gulfport, MS offer?"
+          }
+        ],
+        "passed": true,
+        "profileUrl": "https://whoknowsapro.com/business/gulfport-pools?region=gulfport-ms&trade=pool-service",
+        "profileStatus": 200,
+        "profileContext": true,
+        "profileIdentity": true,
+        "website": {
+          "url": "https://www.gulfportpools.com/",
+          "status": 200,
+          "final": "https://www.gulfportpools.com/",
+          "title": "Pool Cleaning and Pool Building. Gulfport Pools. We Do Pools"
+        },
+        "profileWebsite": {
+          "url": "https://www.gulfportpools.com/",
+          "status": 200,
+          "final": "https://www.gulfportpools.com/",
+          "title": "Pool Cleaning and Pool Building. Gulfport Pools. We Do Pools"
+        }
+      }
     },
     {
       "name": "Magnolia Outdoor Living",
@@ -748,8 +1120,127 @@
           "title": "Irrigation Install & Repair Fairhope AL 36532 - Free Estimate"
         }
       ],
-      "status": "validated_for_main",
-      "passed": false
+      "status": "live_verified",
+      "passed": true,
+      "liveCheck": {
+        "name": "Magnolia Outdoor Living",
+        "city": "fairhope-al",
+        "trade": "irrigation-sprinkler-repair",
+        "cityCategoryUrl": "https://whoknowsapro.com/fairhope-al/irrigation-sprinkler-repair",
+        "httpStatus": 200,
+        "cards": 1,
+        "officialSources": [
+          {
+            "url": "https://magnolia-outdoor-living.com/irrigation-install-repair-fairhope-al-36532/",
+            "status": 200,
+            "final": "https://magnolia-outdoor-living.com/irrigation-install-repair-fairhope-al-36532/",
+            "title": "Irrigation Install & Repair Fairhope AL 36532 - Free Estimate"
+          }
+        ],
+        "passed": true,
+        "profileUrl": "https://whoknowsapro.com/business/magnolia-outdoor-living?region=fairhope-al&trade=irrigation-sprinkler-repair",
+        "profileStatus": 200,
+        "profileContext": true,
+        "profileIdentity": true,
+        "website": {
+          "url": "https://magnolia-outdoor-living.com/irrigation-install-repair-fairhope-al-36532/",
+          "status": 200,
+          "final": "https://magnolia-outdoor-living.com/irrigation-install-repair-fairhope-al-36532/",
+          "title": "Irrigation Install & Repair Fairhope AL 36532 - Free Estimate"
+        },
+        "profileWebsite": {
+          "url": "https://magnolia-outdoor-living.com/irrigation-install-repair-fairhope-al-36532/",
+          "status": 200,
+          "final": "https://magnolia-outdoor-living.com/irrigation-install-repair-fairhope-al-36532/",
+          "title": "Irrigation Install & Repair Fairhope AL 36532 - Free Estimate"
+        }
+      }
+    },
+    {
+      "name": "Moss Construction",
+      "city": "dothan-al",
+      "trade": "fence-builders",
+      "website": "https://www.mossbuilds.com/fences",
+      "sources": [
+        "https://www.mossbuilds.com/fences",
+        "https://www.mossbuilds.com/",
+        "https://www.mossbuilds.com/contact-us"
+      ],
+      "note": "The locally owned Southeast Alabama contractor builds residential fences for privacy and property boundaries. Its fence and company pages explicitly name Dothan and describe installation performed by its own crew.",
+      "baselineBusiness": false,
+      "sourceVerifiedAt": "2026-12-09",
+      "officialSource": {
+        "status": 200,
+        "title": "Fence Contractor | Enterprise & Dothan, AL | Moss Construction",
+        "final": "https://www.mossbuilds.com/fences"
+      },
+      "officialSources": [
+        {
+          "url": "https://www.mossbuilds.com/fences",
+          "status": 200,
+          "final": "https://www.mossbuilds.com/fences",
+          "title": "Fence Contractor | Enterprise & Dothan, AL | Moss Construction"
+        },
+        {
+          "url": "https://www.mossbuilds.com/",
+          "status": 200,
+          "final": "https://www.mossbuilds.com/",
+          "title": "Moss Construction | Enterprise & Dothan, AL | Porch & Pole Barn Builders"
+        },
+        {
+          "url": "https://www.mossbuilds.com/contact-us",
+          "status": 200,
+          "final": "https://www.mossbuilds.com/contact-us",
+          "title": "Contact Moss Construction | Pole Barn Builder, Fence Contractor & Porch Builder"
+        }
+      ],
+      "status": "live_verified",
+      "passed": true,
+      "liveCheck": {
+        "name": "Moss Construction",
+        "city": "dothan-al",
+        "trade": "fence-builders",
+        "cityCategoryUrl": "https://whoknowsapro.com/dothan-al/fence-builders",
+        "httpStatus": 200,
+        "cards": 1,
+        "officialSources": [
+          {
+            "url": "https://www.mossbuilds.com/fences",
+            "status": 200,
+            "final": "https://www.mossbuilds.com/fences",
+            "title": "Fence Contractor | Enterprise & Dothan, AL | Moss Construction"
+          },
+          {
+            "url": "https://www.mossbuilds.com/",
+            "status": 200,
+            "final": "https://www.mossbuilds.com/",
+            "title": "Moss Construction | Enterprise & Dothan, AL | Porch & Pole Barn Builders"
+          },
+          {
+            "url": "https://www.mossbuilds.com/contact-us",
+            "status": 200,
+            "final": "https://www.mossbuilds.com/contact-us",
+            "title": "Contact Moss Construction | Pole Barn Builder, Fence Contractor & Porch Builder"
+          }
+        ],
+        "passed": true,
+        "profileUrl": "https://whoknowsapro.com/business/moss-construction?region=dothan-al&trade=fence-builders",
+        "profileStatus": 200,
+        "profileContext": true,
+        "profileIdentity": true,
+        "website": {
+          "url": "https://www.mossbuilds.com/fences",
+          "status": 200,
+          "final": "https://www.mossbuilds.com/fences",
+          "title": "Fence Contractor | Enterprise & Dothan, AL | Moss Construction"
+        },
+        "profileWebsite": {
+          "url": "https://www.mossbuilds.com/fences",
+          "status": 200,
+          "final": "https://www.mossbuilds.com/fences",
+          "title": "Fence Contractor | Enterprise & Dothan, AL | Moss Construction"
+        }
+      }
     }
   ],
   "nationalVisibilityRemovals": [],
@@ -6685,17 +7176,19 @@
       "category": "hurricane-shutters-impact-windows",
       "businessSlug": "hometown-contractors",
       "sourceUrls": [
+        "https://www.hometowncontractorsinc.com/dothan/replacement-windows/",
+        "https://www.hometowncontractorsinc.com/dothan/shutters/",
         "https://hometowncontractorsinc.com/replacement-windows/hurricane-shutters/",
-        "https://hometowncontractorsinc.com/service-areas/",
+        "https://www.hometowncontractorsinc.com/service-areas/",
         "https://whoknowsapro.com/dothan-al/hurricane-shutters-impact-windows"
       ],
       "reasonCodes": [
-        "unsupported_geography"
+        "incorrect_category"
       ],
       "observedVisible": true,
-      "evidence": "Official pages establish homeowner shutter installation and describe coverage in Northwest Florida and Baldwin County, Alabama. The historical Dothan placement lacks official city-specific service-area evidence.",
-      "visibilityRecheckedAt": "2026-12-08",
-      "sourceVerifiedAt": "2026-12-08"
+      "evidence": "The current official site explicitly supports standard residential window installation in Dothan, superseding the earlier general geographic concern. The Dothan window page does not give an impact rating and the Dothan shutters URL serves a Brewton page. Specific impact-window or storm-shutter service remains unverified.",
+      "visibilityRecheckedAt": "2026-12-09",
+      "sourceVerifiedAt": "2026-12-09"
     },
     {
       "name": "Hathcock Home Services",
@@ -7115,9 +7608,26 @@
       "evidence": "The fetched current service page identifies Fort Lauderdale. Broad Northwest Florida wording does not establish household service in Panama City Beach.",
       "sourceVerifiedAt": "2026-12-09",
       "visibilityRecheckedAt": "2026-12-09"
+    },
+    {
+      "name": "Cox Swimming Pools, Inc.",
+      "city": "gulfport-ms",
+      "category": "pool-service",
+      "businessSlug": "cox-swimming-pools-inc",
+      "sourceUrls": [
+        "https://www.coxpoolsse.com/pool-repairs-maintenance/",
+        "https://whoknowsapro.com/gulfport-ms/pool-service"
+      ],
+      "reasonCodes": [
+        "unsupported_geography"
+      ],
+      "observedVisible": true,
+      "evidence": "The official service page offers pool repair and maintenance and lists Dothan and Orange Beach, Alabama. Gulfport, Mississippi coverage was not established for this visible placement.",
+      "sourceVerifiedAt": "2026-12-09",
+      "visibilityRecheckedAt": "2026-12-09"
     }
   ],
-  "freshHistoricalFlagCount": 10,
+  "freshHistoricalFlagCount": 11,
   "freshFullPageAudits": [
     {
       "city": "grayton-beach-fl",
@@ -7142,7 +7652,7 @@
     "duplicate_identity": 5,
     "unsupported_geography": 290,
     "intermediary_status": 4,
-    "incorrect_category": 41,
+    "incorrect_category": 42,
     "national_brand": 17,
     "unsupported_local_operator": 4,
     "invalid_official_website": 9
@@ -13089,14 +13599,18 @@
       "sourceCheck": null
     },
     {
-      "status": "pending",
       "name": "Dothan Concrete Company",
       "city": "dothan-al",
       "category": "concrete",
       "sourceUrl": "https://www.dothanconcretecontractor.com/",
-      "sourceVerifiedAt": "2026-12-07",
-      "reason": "The website's telephone is also associated with an unrelated mortgage operation in the HUD public lender record. Confirm current ownership and the actual crew before adding.",
-      "sourceCheck": null
+      "sourceVerifiedAt": "2026-12-09",
+      "status": "pending",
+      "reason": "Company-like website lists Dothan driveways and patios. Its phone also appears in a historical HUD record for an unrelated lender. Current local contractor identity remains unresolved.",
+      "sourceCheck": {
+        "status": 200,
+        "title": "Professional Concrete Contractor Dothan AL | Dothan Concrete Company",
+        "final": "https://www.dothanconcretecontractor.com/"
+      }
     },
     {
       "status": "pending",
@@ -14623,7 +15137,7 @@
       "sourceUrl": "https://dothanpools.com/",
       "sourceVerifiedAt": "2026-12-09",
       "status": "pending",
-      "reason": "The candidate official domain returned HTTP 503. Ownership, active operations, and residential installations still need a working first-party source.",
+      "reason": "The first-party candidate domain still returned 503, blocking direct residential installer and location verification.",
       "sourceCheck": {
         "status": 503,
         "title": "",
@@ -14788,6 +15302,48 @@
         "status": 200,
         "title": "Professional Marine Engineering Services | Owen Marine Service",
         "final": "https://owenmarineservice.com/"
+      }
+    },
+    {
+      "name": "Southern Window Supply",
+      "city": "birmingham-al",
+      "category": "hurricane-shutters-impact-windows",
+      "sourceUrl": "https://southernwindowsupply.com/shutters/",
+      "sourceVerifiedAt": "2026-12-09",
+      "status": "pending",
+      "reason": "Reachable first-party material relates to supplying shutters. A homeowner storm-shutter installation offering remains unverified.",
+      "sourceCheck": {
+        "status": 200,
+        "title": "Shutters – Southern Window Supply AL",
+        "final": "https://southernwindowsupply.com/shutters/"
+      }
+    },
+    {
+      "name": "WaterSports Central",
+      "city": "montgomery-al",
+      "category": "marine-services",
+      "sourceUrl": "https://www.watersportscentral.com/montgomery-al-mobile-boat-repair-service/",
+      "sourceVerifiedAt": "2026-12-09",
+      "status": "pending",
+      "reason": "The first-party Montgomery service page returned 403. Direct private boat mechanic coverage needs rechecking.",
+      "sourceCheck": {
+        "status": 403,
+        "title": "Error 403 Forbidden",
+        "final": "https://www.watersportscentral.com/montgomery-al-mobile-boat-repair-service/"
+      }
+    },
+    {
+      "name": "Jordan Construction",
+      "city": "gulfport-ms",
+      "category": "pool-service",
+      "sourceUrl": "https://www.jordanconstructionms.com/locations-served/gulfport-ms",
+      "sourceVerifiedAt": "2026-12-09",
+      "status": "pending",
+      "reason": "The Gulfport official page supports pool and spa installation and generically references pool services. Explicit ongoing maintenance or repair remains unverified.",
+      "sourceCheck": {
+        "status": 200,
+        "title": "Gulfport, MS | Jordan Construction",
+        "final": "https://www.jordanconstructionms.com/locations-served/gulfport-ms"
       }
     }
   ],
@@ -15334,7 +15890,11 @@
       "sourceVerifiedAt": "2026-12-09",
       "status": "baseline_review",
       "reason": "The local company trades as Cox and is distinct from national franchise branding. Its Dothan placement already exists.",
-      "sourceCheck": null
+      "sourceCheck": {
+        "status": 200,
+        "title": "Luxury Swimming Pool Builders Dothan, Orange Beach, Alabama - Cox Pools",
+        "final": "https://www.coxpoolsse.com/"
+      }
     },
     {
       "name": "All Brand Appliance Repair",
@@ -15404,6 +15964,146 @@
         "status": 200,
         "title": "Locations - Whole House Generators by Heritage Generator",
         "final": "https://heritagegenerator.com/locations/"
+      }
+    },
+    {
+      "name": "Byars Service Company",
+      "city": "panama-city-fl",
+      "category": "hvac",
+      "sourceUrl": "https://byarsservicecompany.com/about/",
+      "sourceVerifiedAt": "2026-12-09",
+      "status": "at_target",
+      "reason": "The independently operated Panama City HVAC company confirms residential service and identifies its local operator. The public page displays 24 without an established qualifying gap.",
+      "sourceCheck": {
+        "status": 200,
+        "title": "Heating & Cooling Company | Byars Service Company Panama City, Florida",
+        "final": "https://byarsservicecompany.com/about/"
+      }
+    },
+    {
+      "name": "Dothan Concrete Company",
+      "city": "dothan-al",
+      "category": "concrete",
+      "sourceUrl": "https://www.dothanconcretecontractor.com/",
+      "sourceVerifiedAt": "2026-12-09",
+      "status": "pending",
+      "reason": "Company-like website lists Dothan driveways and patios. Its phone also appears in a historical HUD record for an unrelated lender. Current local contractor identity remains unresolved.",
+      "sourceCheck": {
+        "status": 200,
+        "title": "Professional Concrete Contractor Dothan AL | Dothan Concrete Company",
+        "final": "https://www.dothanconcretecontractor.com/"
+      }
+    },
+    {
+      "name": "Decked Out Docks LLC",
+      "city": "crestview-fl",
+      "category": "marine-services",
+      "sourceUrl": "https://www.dock-construction.com/about-marine-construction-in-fort-walton-beach",
+      "sourceVerifiedAt": "2026-12-09",
+      "status": "baseline_review",
+      "reason": "Regional dock contractor already renders in Crestview. The reviewed local source concerns its Fort Walton Beach operation.",
+      "sourceCheck": {
+        "status": 200,
+        "title": "About | Decked Out Docks | Marine Construction",
+        "final": "https://www.dock-construction.com/about-marine-construction-in-fort-walton-beach"
+      }
+    },
+    {
+      "name": "Dothan Pools",
+      "city": "dothan-al",
+      "category": "pool-installation",
+      "sourceUrl": "https://dothanpools.com/",
+      "sourceVerifiedAt": "2026-12-09",
+      "status": "pending",
+      "reason": "The first-party candidate domain still returned 503, blocking direct residential installer and location verification.",
+      "sourceCheck": {
+        "status": 503,
+        "title": "",
+        "final": "https://dothanpools.com/"
+      }
+    },
+    {
+      "name": "Southern Window Supply",
+      "city": "birmingham-al",
+      "category": "hurricane-shutters-impact-windows",
+      "sourceUrl": "https://southernwindowsupply.com/shutters/",
+      "sourceVerifiedAt": "2026-12-09",
+      "status": "pending",
+      "reason": "Reachable first-party material relates to supplying shutters. A homeowner storm-shutter installation offering remains unverified.",
+      "sourceCheck": {
+        "status": 200,
+        "title": "Shutters – Southern Window Supply AL",
+        "final": "https://southernwindowsupply.com/shutters/"
+      }
+    },
+    {
+      "name": "Tennessee Valley Marine",
+      "city": "huntsville-al",
+      "category": "marine-services",
+      "sourceUrl": "https://tvmarine.com/",
+      "sourceVerifiedAt": "2026-12-09",
+      "status": "baseline_review",
+      "reason": "No new identity was found. The existing Huntsville placement already uses the same service domain.",
+      "sourceCheck": {
+        "status": 200,
+        "title": "Tennessee Valley Marine | Just another WordPress site",
+        "final": "https://tvmarine.com/"
+      }
+    },
+    {
+      "name": "WaterSports Central",
+      "city": "montgomery-al",
+      "category": "marine-services",
+      "sourceUrl": "https://www.watersportscentral.com/montgomery-al-mobile-boat-repair-service/",
+      "sourceVerifiedAt": "2026-12-09",
+      "status": "pending",
+      "reason": "The first-party Montgomery service page returned 403. Direct private boat mechanic coverage needs rechecking.",
+      "sourceCheck": {
+        "status": 403,
+        "title": "Error 403 Forbidden",
+        "final": "https://www.watersportscentral.com/montgomery-al-mobile-boat-repair-service/"
+      }
+    },
+    {
+      "name": "Cox Swimming Pools, Inc.",
+      "city": "gulfport-ms",
+      "category": "pool-service",
+      "sourceUrl": "https://www.coxpoolsse.com/pool-repairs-maintenance/",
+      "sourceVerifiedAt": "2026-12-09",
+      "status": "baseline_review",
+      "reason": "The company's official maintenance page names Dothan and Orange Beach and does not establish Gulfport, Mississippi coverage for the historical placement.",
+      "sourceCheck": {
+        "status": 200,
+        "title": "Pool Maintenance | Pool Repairs In Dothan, Orange Beach, Alabama - Cox Pools",
+        "final": "https://www.coxpoolsse.com/pool-repairs-maintenance/"
+      }
+    },
+    {
+      "name": "Hometown Contractors",
+      "city": "dothan-al",
+      "category": "hurricane-shutters-impact-windows",
+      "sourceUrl": "https://www.hometowncontractorsinc.com/dothan/replacement-windows/",
+      "sourceVerifiedAt": "2026-12-09",
+      "status": "baseline_review",
+      "reason": "Current official evidence establishes Dothan home window installation generally. Its Dothan shutters URL displays a Brewton page and impact-rated products are still unverified for Dothan.",
+      "sourceCheck": {
+        "status": 200,
+        "title": "Replacement Windows In Dothan | Hometown Contractors, Inc.",
+        "final": "https://hometowncontractorsinc.com/dothan/replacement-windows/"
+      }
+    },
+    {
+      "name": "Jordan Construction",
+      "city": "gulfport-ms",
+      "category": "pool-service",
+      "sourceUrl": "https://www.jordanconstructionms.com/locations-served/gulfport-ms",
+      "sourceVerifiedAt": "2026-12-09",
+      "status": "pending",
+      "reason": "The Gulfport official page supports pool and spa installation and generically references pool services. Explicit ongoing maintenance or repair remains unverified.",
+      "sourceCheck": {
+        "status": 200,
+        "title": "Gulfport, MS | Jordan Construction",
+        "final": "https://www.jordanconstructionms.com/locations-served/gulfport-ms"
       }
     },
     {
@@ -15530,6 +16230,20 @@
         "status": 200,
         "title": "Irrigation Install & Repair Fairhope AL 36532 - Free Estimate",
         "final": "https://magnolia-outdoor-living.com/irrigation-install-repair-fairhope-al-36532/"
+      }
+    },
+    {
+      "name": "Moss Construction",
+      "city": "dothan-al",
+      "category": "fence-builders",
+      "sourceUrl": "https://www.mossbuilds.com/fences",
+      "sourceVerifiedAt": "2026-12-09",
+      "status": "new_business_placement",
+      "reason": "The locally owned Southeast Alabama contractor builds residential fences for privacy and property boundaries. Its fence and company pages explicitly name Dothan and describe installation performed by its own crew.",
+      "sourceCheck": {
+        "status": 200,
+        "title": "Fence Contractor | Enterprise & Dothan, AL | Moss Construction",
+        "final": "https://www.mossbuilds.com/fences"
       }
     }
   ],
@@ -15669,6 +16383,11 @@
       "title": "All Pro Paint and Body - Fort Walton Beach, FL",
       "final": "https://allpropaintandbody.com/"
     },
+    "https://americanwallzone.net/": {
+      "status": 200,
+      "title": "American Wallzone Supply",
+      "final": "https://americanwallzone.net/"
+    },
     "https://annistonrestoration.com/auburn/": {
       "status": 200,
       "title": "Water Damage Restoration in Auburn, AL | Anniston Restoration",
@@ -15789,6 +16508,26 @@
       "title": "Irrigation - Buds N Blossoms Nursery & Landscaping",
       "final": "https://buds-n-blossoms.com/landscaping/irrigation/"
     },
+    "https://byarsservicecompany.com/": {
+      "status": 200,
+      "title": "Heating & Cooling Experts | Byars Service Company Panama City",
+      "final": "https://byarsservicecompany.com/"
+    },
+    "https://byarsservicecompany.com/about/": {
+      "status": 200,
+      "title": "Heating & Cooling Company | Byars Service Company Panama City, Florida",
+      "final": "https://byarsservicecompany.com/about/"
+    },
+    "https://byarsservicecompany.com/contact/": {
+      "status": 200,
+      "title": "Contact Your Heating & Cooling Company | Byars Service Company",
+      "final": "https://byarsservicecompany.com/contact/"
+    },
+    "https://cdhomesolutions.com/": {
+      "status": 200,
+      "title": "C&D Home Solutions | Windows, Entry Doors, Vinyl Siding",
+      "final": "https://cdhomesolutions.com/"
+    },
     "https://city.brla.gov/dept/purchase/loadbidresults.asp?GetBid=19074#page=1": {
       "status": 200,
       "title": "",
@@ -15799,10 +16538,20 @@
       "title": "Attention Required! | Cloudflare",
       "final": "https://classiccollision.com/news/classic-collision-is-expanding-once-again-in-florida/"
     },
+    "https://clearpointpoolcare.com/service-areas/": {
+      "status": 200,
+      "title": "Pool Service Areas | Cities We Serve on the Coast",
+      "final": "https://clearpointpoolcare.com/service-areas/"
+    },
     "https://coastaloverheaddoor.org/Navarre/Garage_Door.html": {
       "status": 200,
       "title": "PENSACOLA GARAGE DOOR REPAIR - COASTAL OVERHEAD DOOR",
       "final": "https://coastaloverheaddoor.org/Navarre/Garage_Door.html"
+    },
+    "https://cochranpools.com/services/": {
+      "status": 200,
+      "title": "Services | Cochran Pools",
+      "final": "https://cochranpools.com/services/"
     },
     "https://cockrellsbodyshop.com/": {
       "status": 200,
@@ -15834,6 +16583,11 @@
       "title": "About Cornerstone Property Services | Panama City Beach FL",
       "final": "https://cornerstone.enterprises/about/"
     },
+    "https://coxpools.com/": {
+      "status": 403,
+      "title": "Forbidden",
+      "final": "https://coxpools.com/"
+    },
     "https://crestview-fl.garagedoorsrepairs.us/": {
       "status": 200,
       "title": "Garage Door Repair in Crestview, FL | Same-Day Service | (833) 435-8883",
@@ -15848,6 +16602,11 @@
       "status": 200,
       "title": "Auto Body & Towing in Crestview, FL | Crestview Paint & Body",
       "final": "https://crestviewpaintandbody.com/"
+    },
+    "https://crestviewshutters.com/": {
+      "status": 403,
+      "title": "CNAME Cross-User Banned | Cloudflare",
+      "final": "https://crestviewshutters.com/"
     },
     "https://csi-restorationandcleaning.com/firewater-damage/water-damage/": {
       "status": 403,
@@ -15869,10 +16628,20 @@
       "title": "Panama City Electrician | DFS Electric Since 1995",
       "final": "https://dfselectricalservices.com/"
     },
+    "https://directsourceweb.com/hurricane-shutter-direct-source-renovations/": {
+      "status": 200,
+      "title": "Hurricane Shutters by Direct Source",
+      "final": "https://directsourceweb.com/hurricane-shutter-direct-source-renovations/"
+    },
     "https://doorresponders.com/": {
       "status": 200,
       "title": "Garage Door Repair - Door Responders",
       "final": "https://doorresponders.com/"
+    },
+    "https://dothanpools.com/": {
+      "status": 503,
+      "title": "",
+      "final": "https://dothanpools.com/"
     },
     "https://dvlawncarehousekeepingsvcs.com/": {
       "status": 200,
@@ -15929,6 +16698,11 @@
       "title": "",
       "final": "https://www.kohlerhomeenergy.rehlko.com/find-a-dealer"
     },
+    "https://entp.hud.gov/sfnw/public/lendinfo.cfm?lender_type=t2&lendlist=21502": {
+      "status": 200,
+      "title": "LENDER SUMMARY",
+      "final": "https://entp.hud.gov/sfnw/public/lendinfo.cfm?lender_type=t2&lendlist=21502"
+    },
     "https://espgenerators.com/maintenance/": {
       "status": 404,
       "title": "404 Error - Page Not Found",
@@ -15978,6 +16752,11 @@
       "status": 200,
       "title": "Insulation Company Panama City, FL | Spray Foam & Fiberglass Insulation",
       "final": "https://flneedsprayfoam.com/"
+    },
+    "https://folkers.com/fort-walton-beach-fl/": {
+      "status": 200,
+      "title": "Fort Walton Beach Hurricane Impact Windows | Folkers Window Company",
+      "final": "https://folkers.com/fort-walton-beach-fl/"
     },
     "https://garage.army/": {
       "status": 200,
@@ -16079,6 +16858,16 @@
       "title": "Locations - Whole House Generators by Heritage Generator",
       "final": "https://heritagegenerator.com/locations/"
     },
+    "https://hometowncontractorsinc.com/all-extras/private-fencing/": {
+      "status": 200,
+      "title": "Privacy Fencing | Outdoor Living Contractors",
+      "final": "https://hometowncontractorsinc.com/all-extras/private-fencing/"
+    },
+    "https://hometowncontractorsinc.com/replacement-windows/hurricane-shutters/": {
+      "status": 200,
+      "title": "Hurricane Shutters & Hurricane Window Panels | Window Protection",
+      "final": "https://hometowncontractorsinc.com/replacement-windows/hurricane-shutters/"
+    },
     "https://house2houselawns.com/": {
       "status": 200,
       "title": "House 2 House Lawns | Lawn Care in Crestview & Niceville, FL",
@@ -16139,10 +16928,20 @@
       "title": "Kingdom Marine - Boat Mechanic - Columbiana, Alabama",
       "final": "https://kingdommarine.co/"
     },
+    "https://landworxexcavating.com/": {
+      "status": 200,
+      "title": "Excavation & Septic Contractor Robertsdale AL | Landworx",
+      "final": "https://landworxexcavating.com/"
+    },
     "https://laserappliancefl.com/services": {
       "status": 200,
       "title": "Services | LASER APPLIANCE REPAIR LLC | Appliance Repair Service in Fort Lauderdale, FL",
       "final": "https://laserappliancefl.com/services"
+    },
+    "https://leeswimmingpools.com/": {
+      "status": 200,
+      "title": "Gulf Coast Pool Builders | Bay St. Louis, MS | Lee Swimming Pools",
+      "final": "https://leeswimmingpools.com/"
     },
     "https://legacy-garage-doors.com/contact": {
       "status": 200,
@@ -16173,6 +16972,11 @@
       "status": 200,
       "title": "Concrete Cost Montgomery, AL 2026: $2,250–$5,450 per 400 sq ft",
       "final": "https://localgoingrate.com/concrete-cost-montgomery"
+    },
+    "https://lucysbranch.com/": {
+      "status": 200,
+      "title": "Lucy's Branch Marina on Wheeler Lake in Athens, AL",
+      "final": "https://lucysbranch.com/"
     },
     "https://luxlinerefinishing.com/": {
       "status": 200,
@@ -16283,6 +17087,11 @@
       "status": 200,
       "title": "Professional Marine Engineering Services | Owen Marine Service",
       "final": "https://owenmarineservice.com/"
+    },
+    "https://panamacityac.com/": {
+      "status": 200,
+      "title": "Reputable HVAC & Electrical Specialists | Parker Services",
+      "final": "https://panamacityac.com/"
     },
     "https://panamacityac.com/electrical/": {
       "status": 200,
@@ -16398,6 +17207,11 @@
       "status": 200,
       "title": "About Precision Garage Door Service Pensacola | Repair, Openers & New Garage Doors",
       "final": "https://precisiondoorpensacola.com/about"
+    },
+    "https://precisionpoolandpatio.com/": {
+      "status": 200,
+      "title": "- Precision Pool & Patio",
+      "final": "https://precisionpoolandpatio.com/"
     },
     "https://preferredmechanic.com/auto-body-repairs/pensacola-escambia-fl/": {
       "status": 403,
@@ -16594,10 +17408,20 @@
       "title": "Pool Service in Grayton Beach, FL | Weekly 30A Care",
       "final": "https://signaturepoolcare.com/location/pool-services-in-grayton-beach-fl/"
     },
+    "https://southernindustries.com/high-impact-windows/": {
+      "status": 200,
+      "title": "High-Impact Windows for Coastal Homes",
+      "final": "https://southernindustries.com/high-impact-windows/"
+    },
     "https://southernpoolscapes.com/locations/panama-city/": {
       "status": 403,
       "title": "Attention Required! | Cloudflare",
       "final": "https://southernpoolscapes.com/locations/panama-city/"
+    },
+    "https://southernwindowsupply.com/shutters/": {
+      "status": 200,
+      "title": "Shutters – Southern Window Supply AL",
+      "final": "https://southernwindowsupply.com/shutters/"
     },
     "https://southlandpoolandlawn.com/": {
       "status": 200,
@@ -16659,6 +17483,16 @@
       "title": "Seamless Gutter Installation in Florida | State Upgrades",
       "final": "https://stateupgrades.com/services/gutters/"
     },
+    "https://stevenbseptic.com/": {
+      "status": 200,
+      "title": "Baldwin County AL Septic Tank Service | Steven Boyett's",
+      "final": "https://stevenbseptic.com/"
+    },
+    "https://stormforcehurricaneshutters.com/faqs": {
+      "status": 200,
+      "title": "Frequently Asked Questions |",
+      "final": "https://stormforcehurricaneshutters.com/faqs"
+    },
     "https://stumpdepot.com/about/": {
       "status": 200,
       "title": "Tree Removal & Land Clearing | Panama City & Destin | Stump Depot",
@@ -16673,6 +17507,16 @@
       "status": 200,
       "title": "Contact Sunshine Irrigation Co for Your Irrigation Solutions",
       "final": "https://sunshineirrigationco.com/contact"
+    },
+    "https://superiorconcretedothan.com/": {
+      "status": 200,
+      "title": "Superior Concrete Dothan | Concrete Contractors | Dothan, AL, Alabama",
+      "final": "https://superiorconcretedothan.com/"
+    },
+    "https://superiorconcretesolutions.net/about-us": {
+      "status": 503,
+      "title": "",
+      "final": "https://superiorconcretesolutions.net/about-us"
     },
     "https://superiorscapesgulfcoast.com/irrigation-sprinkler-repair": {
       "status": 200,
@@ -16748,6 +17592,11 @@
       "status": 403,
       "title": "Just a moment...",
       "final": "https://truckvault.com/dealer/fort-walton-beach-fl-us/restylers"
+    },
+    "https://tvmarine.com/": {
+      "status": 200,
+      "title": "Tennessee Valley Marine | Just another WordPress site",
+      "final": "https://tvmarine.com/"
     },
     "https://usa-stores.worldorgs.com/catalog/crestview/appliance-parts-supplier/southern-home-appliance-services-llc": {
       "status": 403,
@@ -16874,6 +17723,11 @@
       "title": "",
       "final": "https://www.baycountyfl.gov/DocumentCenter/View/6621/OCTOBER-2020#page=42"
     },
+    "https://www.bellslawncare.com/irrigation-services": {
+      "status": 200,
+      "title": "Irrigation Services in Navarre, FL | Bell's Lawncare",
+      "final": "https://www.bellslawncare.com/irrigation-services"
+    },
     "https://www.betterfasterrepairs.com/": {
       "status": 200,
       "title": "Autosport Bodyworks",
@@ -16944,6 +17798,11 @@
       "title": "Not Acceptable!",
       "final": "https://www.carmedic.biz/find-a-carmedic/florida/miami-dade-county/"
     },
+    "https://www.clarkhvacpros.com/about/": {
+      "status": 200,
+      "title": "About Us | Clark Heating & Air Conditioning — Panama City, FL",
+      "final": "https://www.clarkhvacpros.com/about/"
+    },
     "https://www.cmasonconcrete.com/": {
       "status": 200,
       "title": "Biloxi Concrete Contractor | Biloxi, MS | C Mason Concrete",
@@ -17004,6 +17863,21 @@
       "title": "Contractors in Crestview, FL (2026): 34 Trades Ranked",
       "final": "https://www.contractorsranked.com/contractors/crestview-fl"
     },
+    "https://www.coxpoolsse.com/": {
+      "status": 200,
+      "title": "Luxury Swimming Pool Builders Dothan, Orange Beach, Alabama - Cox Pools",
+      "final": "https://www.coxpoolsse.com/"
+    },
+    "https://www.coxpoolsse.com/contact/": {
+      "status": 404,
+      "title": "Page not found - Cox Pools",
+      "final": "https://www.coxpoolsse.com/contact/"
+    },
+    "https://www.coxpoolsse.com/pool-repairs-maintenance/": {
+      "status": 200,
+      "title": "Pool Maintenance | Pool Repairs In Dothan, Orange Beach, Alabama - Cox Pools",
+      "final": "https://www.coxpoolsse.com/pool-repairs-maintenance/"
+    },
     "https://www.crittercontrol.com/office-finder/florida/critter-control-in-santa-rosa-beach/": {
       "status": 403,
       "title": "Attention Required! | Cloudflare",
@@ -17023,6 +17897,21 @@
       "status": 200,
       "title": "Gulf Breeze, FL | Dempsey's Tree & Land Development, LLC | Tree Service",
       "final": "https://www.dempseystreeandland.com/gulf-breeze-fl"
+    },
+    "https://www.dock-construction.com/about-marine-construction-in-fort-walton-beach": {
+      "status": 200,
+      "title": "About | Decked Out Docks | Marine Construction",
+      "final": "https://www.dock-construction.com/about-marine-construction-in-fort-walton-beach"
+    },
+    "https://www.dothanconcretecontractor.com/": {
+      "status": 200,
+      "title": "Professional Concrete Contractor Dothan AL | Dothan Concrete Company",
+      "final": "https://www.dothanconcretecontractor.com/"
+    },
+    "https://www.dothanconcretecontractor.com/terms-and-conditions": {
+      "status": 200,
+      "title": "Terms and Conditions | Dothan Concrete Company",
+      "final": "https://www.dothanconcretecontractor.com/terms-and-conditions"
     },
     "https://www.dothaninsulation.com/": {
       "status": 200,
@@ -17169,6 +18058,31 @@
       "title": "Laminate Floor Installation in Biloxi, MS at The Home Depot",
       "final": "https://www.homedepot.com/services/l/MS/biloxi/laminate-floor-installation/2942f0527"
     },
+    "https://www.hometowncontractorsinc.com/dothan/": {
+      "status": 200,
+      "title": "Home Remodeling In Dothan, AL | Dothan Remodelers",
+      "final": "https://hometowncontractorsinc.com/dothan/"
+    },
+    "https://www.hometowncontractorsinc.com/dothan/replacement-windows/": {
+      "status": 200,
+      "title": "Replacement Windows In Dothan | Hometown Contractors, Inc.",
+      "final": "https://hometowncontractorsinc.com/dothan/replacement-windows/"
+    },
+    "https://www.hometowncontractorsinc.com/dothan/shutters/": {
+      "status": 200,
+      "title": "Brewton Window Shutters | Window Replacement Company",
+      "final": "https://hometowncontractorsinc.com/brewton/shutters/"
+    },
+    "https://www.hometowncontractorsinc.com/milton/shutters/": {
+      "status": 200,
+      "title": "Milton Window Shutters | Window Replacement Company",
+      "final": "https://hometowncontractorsinc.com/milton/shutters/"
+    },
+    "https://www.hometowncontractorsinc.com/service-areas/": {
+      "status": 200,
+      "title": "Service Areas | Hometown Contractors",
+      "final": "https://hometowncontractorsinc.com/service-areas/"
+    },
     "https://www.hometowngaragedoorsnf.com/": {
       "status": 200,
       "title": "Residential Garage Doors - Crestview, FL - HOMETOWN GARAGE DOORS, Co.",
@@ -17224,6 +18138,21 @@
       "title": "Paintless Dent Repair Saint Augustine, FL | Invision PDR LLC",
       "final": "https://www.invisionpdr.com/services"
     },
+    "https://www.jordanconstructionms.com/": {
+      "status": 200,
+      "title": "Jordan Construction, Inc. in Vancleave, MS",
+      "final": "https://www.jordanconstructionms.com/"
+    },
+    "https://www.jordanconstructionms.com/locations-served/gulfport-ms": {
+      "status": 200,
+      "title": "Gulfport, MS | Jordan Construction",
+      "final": "https://www.jordanconstructionms.com/locations-served/gulfport-ms"
+    },
+    "https://www.jordanconstructionms.com/pool-repair": {
+      "status": 404,
+      "title": "",
+      "final": "https://www.jordanconstructionms.com/pool-repair"
+    },
     "https://www.kcnummyconcrete.net/": {
       "status": 200,
       "title": "K. C. Nummy Concrete | Concrete Services | Montgomery, AL",
@@ -17273,6 +18202,21 @@
       "status": 404,
       "title": "Page not found | Mississippi Development Authority",
       "final": "https://mississippi.org/communities/biloxi/"
+    },
+    "https://www.mossbuilds.com/": {
+      "status": 200,
+      "title": "Moss Construction | Enterprise & Dothan, AL | Porch & Pole Barn Builders",
+      "final": "https://www.mossbuilds.com/"
+    },
+    "https://www.mossbuilds.com/contact-us": {
+      "status": 200,
+      "title": "Contact Moss Construction | Pole Barn Builder, Fence Contractor & Porch Builder",
+      "final": "https://www.mossbuilds.com/contact-us"
+    },
+    "https://www.mossbuilds.com/fences": {
+      "status": 200,
+      "title": "Fence Contractor | Enterprise & Dothan, AL | Moss Construction",
+      "final": "https://www.mossbuilds.com/fences"
     },
     "https://www.msgreatergrounds.com/home": {
       "status": 200,
@@ -17596,24 +18540,32 @@
     }
   },
   "research": {
-    "candidateWebsiteUrlsChecked": 412,
-    "domainsChecked": 263,
-    "namedCandidatesResearched": 51,
-    "freshPendingPlacements": 15,
-    "totalPendingPlacements": 689,
+    "candidateWebsiteUrlsChecked": 458,
+    "domainsChecked": 293,
+    "namedCandidatesResearched": 61,
+    "freshPendingPlacements": 20,
+    "totalPendingPlacements": 692,
     "marketShortageExhaustivelyVerified": false
   },
   "publication": {
-    "stage": "validated_for_main",
-    "dataCommit": null,
-    "productionDeployment": null,
-    "deploymentUrl": null,
-    "workflowRun": null,
-    "workflowConclusion": null,
-    "committedPlacements": 0,
-    "deployedPlacements": 0,
-    "liveVerifiedPlacements": 0,
-    "awaitingCommit": 9,
+    "earlierProductionBatch": {
+      "dataCommit": "2e41648ada4073c41a5d2978aa41006b55fde136",
+      "productionDeployment": "dpl_3iHRbTyHWvdso4NdLi1c6ijNNDJQ",
+      "deploymentUrl": "https://vercel.com/gitmark80s-projects/who-knows-a-pro/3iHRbTyHWvdso4NdLi1c6ijNNDJQ",
+      "workflowRun": 48356363877,
+      "workflowConclusion": "success",
+      "liveVerifiedPlacements": 9
+    },
+    "stage": "live_verified",
+    "dataCommit": "3ce818bdc905d3378f74c8cee31a755fddec29ce",
+    "productionDeployment": "dpl_Cu71aufm75hbkSg9DrEY8Vd6pAN2",
+    "deploymentUrl": "https://vercel.com/gitmark80s-projects/who-knows-a-pro/Cu71aufm75hbkSg9DrEY8Vd6pAN2",
+    "workflowRun": 48357066697,
+    "workflowConclusion": "success",
+    "committedPlacements": 10,
+    "deployedPlacements": 10,
+    "liveVerifiedPlacements": 10,
+    "awaitingCommit": 0,
     "awaitingDeployment": 0,
     "awaitingLiveVerification": 0,
     "committedNationalVisibilityChanges": 0,
@@ -17629,14 +18581,429 @@
     "placementSchemaAndEvidence": "passed",
     "baselineRecordComparison": "passed",
     "approvedStaticRowsPreserved": 18658,
-    "validatedPlacements": 9
+    "validatedPlacements": 10
   },
   "displayedCountDrift": [],
   "drift": [],
-  "publicProfileChecks": [],
+  "publicProfileChecks": [
+    {
+      "name": "Oceanside Service Co.",
+      "city": "destin-fl",
+      "trade": "appliance-repair",
+      "cityCategoryUrl": "https://whoknowsapro.com/destin-fl/appliance-repair",
+      "httpStatus": 200,
+      "cards": 1,
+      "officialSources": [
+        {
+          "url": "https://www.oceansideserviceco.com/",
+          "status": 200,
+          "final": "https://www.oceansideserviceco.com/",
+          "title": "Oceanside Service Co.: Appliance Repair & Home Services | Gulf Breeze, FL"
+        }
+      ],
+      "passed": true,
+      "profileUrl": "https://whoknowsapro.com/business/oceanside-service-co?region=destin-fl&trade=appliance-repair",
+      "profileStatus": 200,
+      "profileContext": true,
+      "profileIdentity": true,
+      "website": {
+        "url": "https://www.oceansideserviceco.com/",
+        "status": 200,
+        "final": "https://www.oceansideserviceco.com/",
+        "title": "Oceanside Service Co.: Appliance Repair & Home Services | Gulf Breeze, FL"
+      },
+      "profileWebsite": {
+        "url": "https://www.oceansideserviceco.com/",
+        "status": 200,
+        "final": "https://www.oceansideserviceco.com/",
+        "title": "Oceanside Service Co.: Appliance Repair & Home Services | Gulf Breeze, FL"
+      }
+    },
+    {
+      "name": "Oceanside Service Co.",
+      "city": "grayton-beach-fl",
+      "trade": "appliance-repair",
+      "cityCategoryUrl": "https://whoknowsapro.com/grayton-beach-fl/appliance-repair",
+      "httpStatus": 200,
+      "cards": 1,
+      "officialSources": [
+        {
+          "url": "https://www.oceansideserviceco.com/",
+          "status": 200,
+          "final": "https://www.oceansideserviceco.com/",
+          "title": "Oceanside Service Co.: Appliance Repair & Home Services | Gulf Breeze, FL"
+        },
+        {
+          "url": "https://www.visitsouthwalton.com/neighborhoods/grayton-beach/",
+          "status": 200,
+          "final": "https://www.visitsouthwalton.com/neighborhoods/grayton-beach/",
+          "title": "Grayton Beach"
+        }
+      ],
+      "passed": true,
+      "profileUrl": "https://whoknowsapro.com/business/oceanside-service-co?region=grayton-beach-fl&trade=appliance-repair",
+      "profileStatus": 200,
+      "profileContext": true,
+      "profileIdentity": true,
+      "website": {
+        "url": "https://www.oceansideserviceco.com/",
+        "status": 200,
+        "final": "https://www.oceansideserviceco.com/",
+        "title": "Oceanside Service Co.: Appliance Repair & Home Services | Gulf Breeze, FL"
+      },
+      "profileWebsite": {
+        "url": "https://www.oceansideserviceco.com/",
+        "status": 200,
+        "final": "https://www.oceansideserviceco.com/",
+        "title": "Oceanside Service Co.: Appliance Repair & Home Services | Gulf Breeze, FL"
+      }
+    },
+    {
+      "name": "Colson's Electrical Services",
+      "city": "crestview-fl",
+      "trade": "electrical",
+      "cityCategoryUrl": "https://whoknowsapro.com/crestview-fl/electrical",
+      "httpStatus": 200,
+      "cards": 1,
+      "officialSources": [
+        {
+          "url": "https://www.colsonselectric.com/service-area",
+          "status": 200,
+          "final": "https://www.colsonselectric.com/electrician-crestview",
+          "title": "Electrician in Crestview, FL — Colson's Electric"
+        },
+        {
+          "url": "https://www.colsonselectric.com/",
+          "status": 200,
+          "final": "https://www.colsonselectric.com/",
+          "title": "Electrician in Crestview, FL | Colson's Electrical Services"
+        }
+      ],
+      "passed": true,
+      "profileUrl": "https://whoknowsapro.com/business/colson-s-electrical-services?region=crestview-fl&trade=electrical",
+      "profileStatus": 200,
+      "profileContext": true,
+      "profileIdentity": true,
+      "website": {
+        "url": "https://www.colsonselectric.com/service-area",
+        "status": 200,
+        "final": "https://www.colsonselectric.com/electrician-crestview",
+        "title": "Electrician in Crestview, FL — Colson's Electric"
+      },
+      "profileWebsite": {
+        "url": "https://www.colsonselectric.com/service-area",
+        "status": 200,
+        "final": "https://www.colsonselectric.com/electrician-crestview",
+        "title": "Electrician in Crestview, FL — Colson's Electric"
+      }
+    },
+    {
+      "name": "Brandow's Lawn & Landscape",
+      "city": "panama-city-beach-fl",
+      "trade": "irrigation-sprinkler-repair",
+      "cityCategoryUrl": "https://whoknowsapro.com/panama-city-beach-fl/irrigation-sprinkler-repair",
+      "httpStatus": 200,
+      "cards": 1,
+      "officialSources": [
+        {
+          "url": "https://brandowslandscaping.com/services/irrigation",
+          "status": 200,
+          "final": "https://brandowslandscaping.com/services/irrigation",
+          "title": "Irrigation Repair Northwest Florida | Brandow’s"
+        },
+        {
+          "url": "https://brandowslandscaping.com/locations/panama-city-beach",
+          "status": 200,
+          "final": "https://brandowslandscaping.com/locations/panama-city-beach",
+          "title": "Panama City Beach Landscaping | Brandow’s"
+        },
+        {
+          "url": "https://brandowslandscaping.com/residential",
+          "status": 200,
+          "final": "https://brandowslandscaping.com/residential",
+          "title": "Residential Landscaping Northwest Florida | Brandow’s"
+        }
+      ],
+      "passed": true,
+      "profileUrl": "https://whoknowsapro.com/business/brandow-s-lawn-landscape?region=panama-city-beach-fl&trade=irrigation-sprinkler-repair",
+      "profileStatus": 200,
+      "profileContext": true,
+      "profileIdentity": true,
+      "website": {
+        "url": "https://brandowslandscaping.com/services/irrigation",
+        "status": 200,
+        "final": "https://brandowslandscaping.com/services/irrigation",
+        "title": "Irrigation Repair Northwest Florida | Brandow’s"
+      },
+      "profileWebsite": {
+        "url": "https://brandowslandscaping.com/services/irrigation",
+        "status": 200,
+        "final": "https://brandowslandscaping.com/services/irrigation",
+        "title": "Irrigation Repair Northwest Florida | Brandow’s"
+      }
+    },
+    {
+      "name": "Able Services of Northwest Florida",
+      "city": "panama-city-beach-fl",
+      "trade": "tree-service",
+      "cityCategoryUrl": "https://whoknowsapro.com/panama-city-beach-fl/tree-service",
+      "httpStatus": 200,
+      "cards": 1,
+      "officialSources": [
+        {
+          "url": "https://ableservicesnwfl.com/services/",
+          "status": 200,
+          "final": "https://ableservicesnwfl.com/services/",
+          "title": "Our Services – Able Services of NWFL"
+        },
+        {
+          "url": "https://ableservicesnwfl.com/about",
+          "status": 200,
+          "final": "https://ableservicesnwfl.com/about/",
+          "title": "About Us – Able Services of NWFL"
+        },
+        {
+          "url": "https://ableservicesnwfl.com/",
+          "status": 200,
+          "final": "https://ableservicesnwfl.com/",
+          "title": "Home – Able Services of NWFL"
+        }
+      ],
+      "passed": true,
+      "profileUrl": "https://whoknowsapro.com/business/able-services-of-northwest-florida?region=panama-city-beach-fl&trade=tree-service",
+      "profileStatus": 200,
+      "profileContext": true,
+      "profileIdentity": true,
+      "website": {
+        "url": "https://ableservicesnwfl.com/services/",
+        "status": 200,
+        "final": "https://ableservicesnwfl.com/services/",
+        "title": "Our Services – Able Services of NWFL"
+      },
+      "profileWebsite": {
+        "url": "https://ableservicesnwfl.com/services/",
+        "status": 200,
+        "final": "https://ableservicesnwfl.com/services/",
+        "title": "Our Services – Able Services of NWFL"
+      }
+    },
+    {
+      "name": "Autosport Bodyworks",
+      "city": "auburn-al",
+      "trade": "auto-body-collision",
+      "cityCategoryUrl": "https://whoknowsapro.com/auburn-al/auto-body-collision",
+      "httpStatus": 200,
+      "cards": 1,
+      "officialSources": [
+        {
+          "url": "https://www.betterfasterrepairs.com/",
+          "status": 200,
+          "final": "https://www.betterfasterrepairs.com/",
+          "title": "Autosport Bodyworks"
+        },
+        {
+          "url": "https://www.betterfasterrepairs.com/about",
+          "status": 200,
+          "final": "https://www.betterfasterrepairs.com/about",
+          "title": "About — Autosport Bodyworks"
+        },
+        {
+          "url": "https://www.betterfasterrepairs.com/contact",
+          "status": 200,
+          "final": "https://www.betterfasterrepairs.com/contact",
+          "title": "Contact — Autosport Bodyworks"
+        }
+      ],
+      "passed": true,
+      "profileUrl": "https://whoknowsapro.com/business/autosport-bodyworks?region=auburn-al&trade=auto-body-collision",
+      "profileStatus": 200,
+      "profileContext": true,
+      "profileIdentity": true,
+      "website": {
+        "url": "https://www.betterfasterrepairs.com/",
+        "status": 200,
+        "final": "https://www.betterfasterrepairs.com/",
+        "title": "Autosport Bodyworks"
+      },
+      "profileWebsite": {
+        "url": "https://www.betterfasterrepairs.com/",
+        "status": 200,
+        "final": "https://www.betterfasterrepairs.com/",
+        "title": "Autosport Bodyworks"
+      }
+    },
+    {
+      "name": "All-Day Construction, LLC",
+      "city": "biloxi-ms",
+      "trade": "concrete",
+      "cityCategoryUrl": "https://whoknowsapro.com/biloxi-ms/concrete",
+      "httpStatus": 200,
+      "cards": 1,
+      "officialSources": [
+        {
+          "url": "https://www.alldayconstructionllc.com/",
+          "status": 200,
+          "final": "https://www.alldayconstructionllc.com/",
+          "title": "All Day Construction, LLC"
+        },
+        {
+          "url": "https://www.alldayconstructionllc.com/contact",
+          "status": 200,
+          "final": "https://www.alldayconstructionllc.com/contact",
+          "title": "All Day Construction, LLC — Contact | All Day Construction, LLC Gulfport, Biloxi, D'Iberville, Long Beach, Mississippi"
+        },
+        {
+          "url": "https://alldayconstruction.squarespace.com/about",
+          "status": 200,
+          "final": "https://alldayconstruction.squarespace.com/about",
+          "title": "All Day Construction, LLC — About"
+        }
+      ],
+      "passed": true,
+      "profileUrl": "https://whoknowsapro.com/business/all-day-construction-llc?region=biloxi-ms&trade=concrete",
+      "profileStatus": 200,
+      "profileContext": true,
+      "profileIdentity": true,
+      "website": {
+        "url": "https://www.alldayconstructionllc.com/",
+        "status": 200,
+        "final": "https://www.alldayconstructionllc.com/",
+        "title": "All Day Construction, LLC"
+      },
+      "profileWebsite": {
+        "url": "https://www.alldayconstructionllc.com/",
+        "status": 200,
+        "final": "https://www.alldayconstructionllc.com/",
+        "title": "All Day Construction, LLC"
+      }
+    },
+    {
+      "name": "Gulfport Pools",
+      "city": "gulfport-ms",
+      "trade": "pool-service",
+      "cityCategoryUrl": "https://whoknowsapro.com/gulfport-ms/pool-service",
+      "httpStatus": 200,
+      "cards": 1,
+      "officialSources": [
+        {
+          "url": "https://www.gulfportpools.com/",
+          "status": 200,
+          "final": "https://www.gulfportpools.com/",
+          "title": "Pool Cleaning and Pool Building. Gulfport Pools. We Do Pools"
+        },
+        {
+          "url": "https://www.gulfportpools.com/about.html",
+          "status": 200,
+          "final": "https://www.gulfportpools.com/about.html",
+          "title": "Read the story of the best pool company on the MS Gulf Coast"
+        },
+        {
+          "url": "https://www.gulfportpools.com/services.html",
+          "status": 200,
+          "final": "https://www.gulfportpools.com/services.html",
+          "title": "What Cleaning Services does the Best Pool Company in Gulfport, MS offer?"
+        }
+      ],
+      "passed": true,
+      "profileUrl": "https://whoknowsapro.com/business/gulfport-pools?region=gulfport-ms&trade=pool-service",
+      "profileStatus": 200,
+      "profileContext": true,
+      "profileIdentity": true,
+      "website": {
+        "url": "https://www.gulfportpools.com/",
+        "status": 200,
+        "final": "https://www.gulfportpools.com/",
+        "title": "Pool Cleaning and Pool Building. Gulfport Pools. We Do Pools"
+      },
+      "profileWebsite": {
+        "url": "https://www.gulfportpools.com/",
+        "status": 200,
+        "final": "https://www.gulfportpools.com/",
+        "title": "Pool Cleaning and Pool Building. Gulfport Pools. We Do Pools"
+      }
+    },
+    {
+      "name": "Magnolia Outdoor Living",
+      "city": "fairhope-al",
+      "trade": "irrigation-sprinkler-repair",
+      "cityCategoryUrl": "https://whoknowsapro.com/fairhope-al/irrigation-sprinkler-repair",
+      "httpStatus": 200,
+      "cards": 1,
+      "officialSources": [
+        {
+          "url": "https://magnolia-outdoor-living.com/irrigation-install-repair-fairhope-al-36532/",
+          "status": 200,
+          "final": "https://magnolia-outdoor-living.com/irrigation-install-repair-fairhope-al-36532/",
+          "title": "Irrigation Install & Repair Fairhope AL 36532 - Free Estimate"
+        }
+      ],
+      "passed": true,
+      "profileUrl": "https://whoknowsapro.com/business/magnolia-outdoor-living?region=fairhope-al&trade=irrigation-sprinkler-repair",
+      "profileStatus": 200,
+      "profileContext": true,
+      "profileIdentity": true,
+      "website": {
+        "url": "https://magnolia-outdoor-living.com/irrigation-install-repair-fairhope-al-36532/",
+        "status": 200,
+        "final": "https://magnolia-outdoor-living.com/irrigation-install-repair-fairhope-al-36532/",
+        "title": "Irrigation Install & Repair Fairhope AL 36532 - Free Estimate"
+      },
+      "profileWebsite": {
+        "url": "https://magnolia-outdoor-living.com/irrigation-install-repair-fairhope-al-36532/",
+        "status": 200,
+        "final": "https://magnolia-outdoor-living.com/irrigation-install-repair-fairhope-al-36532/",
+        "title": "Irrigation Install & Repair Fairhope AL 36532 - Free Estimate"
+      }
+    },
+    {
+      "name": "Moss Construction",
+      "city": "dothan-al",
+      "trade": "fence-builders",
+      "cityCategoryUrl": "https://whoknowsapro.com/dothan-al/fence-builders",
+      "httpStatus": 200,
+      "cards": 1,
+      "officialSources": [
+        {
+          "url": "https://www.mossbuilds.com/fences",
+          "status": 200,
+          "final": "https://www.mossbuilds.com/fences",
+          "title": "Fence Contractor | Enterprise & Dothan, AL | Moss Construction"
+        },
+        {
+          "url": "https://www.mossbuilds.com/",
+          "status": 200,
+          "final": "https://www.mossbuilds.com/",
+          "title": "Moss Construction | Enterprise & Dothan, AL | Porch & Pole Barn Builders"
+        },
+        {
+          "url": "https://www.mossbuilds.com/contact-us",
+          "status": 200,
+          "final": "https://www.mossbuilds.com/contact-us",
+          "title": "Contact Moss Construction | Pole Barn Builder, Fence Contractor & Porch Builder"
+        }
+      ],
+      "passed": true,
+      "profileUrl": "https://whoknowsapro.com/business/moss-construction?region=dothan-al&trade=fence-builders",
+      "profileStatus": 200,
+      "profileContext": true,
+      "profileIdentity": true,
+      "website": {
+        "url": "https://www.mossbuilds.com/fences",
+        "status": 200,
+        "final": "https://www.mossbuilds.com/fences",
+        "title": "Fence Contractor | Enterprise & Dothan, AL | Moss Construction"
+      },
+      "profileWebsite": {
+        "url": "https://www.mossbuilds.com/fences",
+        "status": 200,
+        "final": "https://www.mossbuilds.com/fences",
+        "title": "Fence Contractor | Enterprise & Dothan, AL | Moss Construction"
+      }
+    }
+  ],
   "qualifyingCoverage": {
-    "deficitLowerBound": 5883,
-    "pagesWithPositiveDeficitLowerBound": 851,
+    "deficitLowerBound": 5874,
+    "pagesWithPositiveDeficitLowerBound": 850,
     "fullyAuditedPagesAtTarget": 0,
     "fullyAuditedPagesBelowTarget": 7,
     "unknownPages": 1113,
@@ -17836,6 +19203,43 @@
       ],
       "observedVisible": true,
       "evidence": "The currently reachable official terms describe a referral and lead-matching service and assign the field work to independent contractors.",
+      "sourceVerifiedAt": "2026-12-09",
+      "visibilityRecheckedAt": "2026-12-09"
+    },
+    {
+      "name": "Cox Swimming Pools, Inc.",
+      "city": "gulfport-ms",
+      "category": "pool-service",
+      "businessSlug": "cox-swimming-pools-inc",
+      "sourceUrls": [
+        "https://www.coxpoolsse.com/pool-repairs-maintenance/",
+        "https://whoknowsapro.com/gulfport-ms/pool-service"
+      ],
+      "reasonCodes": [
+        "unsupported_geography"
+      ],
+      "observedVisible": true,
+      "evidence": "The official service page offers pool repair and maintenance and lists Dothan and Orange Beach, Alabama. Gulfport, Mississippi coverage was not established for this visible placement.",
+      "sourceVerifiedAt": "2026-12-09",
+      "visibilityRecheckedAt": "2026-12-09"
+    },
+    {
+      "name": "Hometown Contractors",
+      "city": "dothan-al",
+      "category": "hurricane-shutters-impact-windows",
+      "businessSlug": "hometown-contractors",
+      "sourceUrls": [
+        "https://www.hometowncontractorsinc.com/dothan/replacement-windows/",
+        "https://www.hometowncontractorsinc.com/dothan/shutters/",
+        "https://hometowncontractorsinc.com/replacement-windows/hurricane-shutters/",
+        "https://www.hometowncontractorsinc.com/service-areas/",
+        "https://whoknowsapro.com/dothan-al/hurricane-shutters-impact-windows"
+      ],
+      "reasonCodes": [
+        "incorrect_category"
+      ],
+      "observedVisible": true,
+      "evidence": "The current official site explicitly supports standard residential window installation in Dothan, superseding the earlier general geographic concern. The Dothan window page does not give an impact rating and the Dothan shutters URL serves a Brewton page. Specific impact-window or storm-shutter service remains unverified.",
       "sourceVerifiedAt": "2026-12-09",
       "visibilityRecheckedAt": "2026-12-09"
     }
