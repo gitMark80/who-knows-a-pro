@@ -87,6 +87,9 @@ check(
 );
 
 for (const website of [
+  'https://www.legendarymarine.com/service-destin-fl',
+  'https://www.rambomarine.com/service-center',
+  'https://www.onewatermarine.com/location/legendary-marine-panama-city/',
   'https://badgerbobs.com/electrical/generator-installation',
   'https://reliableair.com/',
   'https://www.bobtylertoyota.com/',

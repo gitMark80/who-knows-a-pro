@@ -7,6 +7,11 @@
  * and billing are preserved. Do not add local-branch exceptions for nationals.
  */
 export const excludedWebsiteDomains = [
+  // These dealerships operate as brands of the national OneWater Marine network.
+  'legendarymarine.com',
+  'rambomarine.com',
+  'onewatermarine.com',
+
   // These U.S. operating companies are part of the multinational Reliance Home Comfort group.
   'badgerbobs.com',
   'reliableair.com',
