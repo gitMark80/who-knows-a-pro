@@ -25,8 +25,11 @@ export function validateQualifyingCandidate(candidate, { catalog, finalUrl } = {
   assert(typeof candidate.evidenceNote === 'string' && candidate.evidenceNote.length >= 100, `Joint placement evidence missing for ${label}`);
 
   const combined = [candidate.evidenceNote, candidate.customerEvidence, candidate.providerEvidence, candidate.officialServiceExcerpt].join(' ');
+  const refersQuotationsToPartners = /\bpartner companies to fulfill some or all of the services\b/i.test(combined);
+  const disclaimsResponsibilityForProviders = /\bno guarantees? of the quality of the service professionals who may contact you\b/i.test(combined);
   assert(!commercialOnly.test(combined), `Commercial-only evidence rejected for ${label}`);
   assert(!intermediary.test(combined) && !serviceRequestIntermediary.test(combined) && !thirdPartyMatching.test(combined) && !contractorReferral.test(combined) && !outsourcedService.test(combined) && !homeownerMatchingDisclaimer.test(combined) && !thirdPartyConnectionDisclosure.test(combined) && !referralDirectoryDisclosure.test(combined), `Intermediary/network evidence rejected for ${label}`);
+  assert(!(refersQuotationsToPartners && disclaimsResponsibilityForProviders), `Third-party service quote disclosure rejected for ${label}`);
   if (vagueGeography.test(candidate.geographicEvidence)) {
     assert(/\b(city|county|metro|branch|street address|location|service area)\b/i.test(candidate.geographicEvidence), `Broad geography without a specific local connection rejected for ${label}`);
   }
