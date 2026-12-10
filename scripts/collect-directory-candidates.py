@@ -200,7 +200,8 @@ def main():
         parser.error('Unmapped categories: ' + ', '.join(sorted(unknown)))
     if args.region and args.region not in {p['city_slug'] for p in all_pairs}:
         parser.error('Unknown city slug')
-    pairs = [p for p in all_pairs if int(p['listing_count']) < 5
+    target = 20
+    pairs = [p for p in all_pairs if int(p['listing_count']) < target
              and (not args.region or p['city_slug'] == args.region)]
     # Empty pages first, then the largest remaining gaps, with stable ordering.
     pairs.sort(key=lambda p: (int(p['listing_count']), p['city_slug'], p['category_slug']))
@@ -208,7 +209,7 @@ def main():
                       'cities': len({p['city_slug'] for p in all_pairs}),
                       'categories': len({p['category_slug'] for p in all_pairs}),
                       'pairsToResearch': len(pairs),
-                      'missingPlacements': sum(5-int(p['listing_count']) for p in pairs),
+                      'missingPlacements': sum(target - int(p['listing_count']) for p in pairs),
                       'maxNewRequests': args.max_requests}, indent=2))
     if not args.max_requests:
         return 0
