@@ -1,9 +1,21 @@
 {
   "runDate": "2026-12-10",
   "baselineCommit": "fa503d48995e6c914cadb171a3853b270fb7fd79",
-  "publicationStatus": "Prepared for main, awaiting deployment and live verification",
-  "proposedNewBusinesses": 8,
-  "proposedExistingBusinessPlacements": 12,
+  "publicationStatus": "Committed to main, deployed to production and verified live",
+  "publication": {
+    "commitSha": "a60a66089ad91621f2ba396c13fd316c60a1812e",
+    "productionDeploymentId": "dpl_cqvzpz1p5LtAo6hhq9EHPRRbe8h1",
+    "deploymentState": "READY",
+    "deploymentUrl": "https://vercel.com/gitmark80s-projects/who-knows-a-pro/cqvzpz1p5LtAo6hhq9EHPRRbe8h1",
+    "ciRunId": 48606057154,
+    "ciState": "completed",
+    "awaitingMainPublication": 0,
+    "awaitingDeployment": 0,
+    "awaitingLiveVerification": 0,
+    "ciConclusion": "success"
+  },
+  "newBusinessesLiveVerified": 8,
+  "existingBusinessPlacementsLiveVerified": 12,
   "placements": [
     {
       "name": "Allgood Outdoor Services",
@@ -36,7 +48,57 @@
         "https://allgoodoutdoorservices.com/services/irrigation",
         "https://allgoodoutdoorservices.com/about"
       ],
-      "baselineBusiness": true
+      "baselineBusiness": true,
+      "liveVerification": {
+        "name": "Allgood Outdoor Services",
+        "city": "panama-city-fl",
+        "category": "irrigation-sprinkler-repair",
+        "cityCategoryUrl": "https://whoknowsapro.com/panama-city-fl/irrigation-sprinkler-repair",
+        "httpStatus": 200,
+        "cards": 1,
+        "profileUrl": "https://whoknowsapro.com/business/allgood-outdoor-services?region=panama-city-fl&trade=irrigation-sprinkler-repair",
+        "profileStatus": 200,
+        "profileIdentity": true,
+        "profileContext": true,
+        "displayedCardName": "Allgood Outdoor Services",
+        "website": {
+          "url": "https://allgoodoutdoorservices.com/areas/panama-city",
+          "status": 200,
+          "final": "https://allgoodoutdoorservices.com/areas/panama-city",
+          "title": "Landscaping & Pavers in Panama City, Florida | Allgood Outdoor Services",
+          "missingContentMarkers": [],
+          "confirmedIdentityAndService": true
+        },
+        "profileWebsite": {
+          "url": "https://allgoodoutdoorservices.com/areas/panama-city",
+          "status": 200,
+          "final": "https://allgoodoutdoorservices.com/areas/panama-city",
+          "title": "Landscaping & Pavers in Panama City, Florida | Allgood Outdoor Services",
+          "missingContentMarkers": [],
+          "confirmedIdentityAndService": true
+        },
+        "officialSources": [
+          {
+            "url": "https://allgoodoutdoorservices.com/areas/panama-city",
+            "status": 200,
+            "final": "https://allgoodoutdoorservices.com/areas/panama-city",
+            "title": "Landscaping & Pavers in Panama City, Florida | Allgood Outdoor Services"
+          },
+          {
+            "url": "https://allgoodoutdoorservices.com/services/irrigation",
+            "status": 200,
+            "final": "https://allgoodoutdoorservices.com/services/irrigation",
+            "title": "Irrigation Repair & Installation | Niceville & 30A | Allgood Outdoor Services"
+          },
+          {
+            "url": "https://allgoodoutdoorservices.com/about",
+            "status": 200,
+            "final": "https://allgoodoutdoorservices.com/about",
+            "title": "About Allgood Outdoor Services | Allgood Outdoor Services"
+          }
+        ],
+        "passed": true
+      }
     },
     {
       "name": "Allgood Outdoor Services",
@@ -69,7 +131,57 @@
         "https://allgoodoutdoorservices.com/services/irrigation",
         "https://allgoodoutdoorservices.com/about"
       ],
-      "baselineBusiness": true
+      "baselineBusiness": true,
+      "liveVerification": {
+        "name": "Allgood Outdoor Services",
+        "city": "panama-city-beach-fl",
+        "category": "irrigation-sprinkler-repair",
+        "cityCategoryUrl": "https://whoknowsapro.com/panama-city-beach-fl/irrigation-sprinkler-repair",
+        "httpStatus": 200,
+        "cards": 1,
+        "profileUrl": "https://whoknowsapro.com/business/allgood-outdoor-services?region=panama-city-beach-fl&trade=irrigation-sprinkler-repair",
+        "profileStatus": 200,
+        "profileIdentity": true,
+        "profileContext": true,
+        "displayedCardName": "Allgood Outdoor Services",
+        "website": {
+          "url": "https://allgoodoutdoorservices.com/areas/panama-city-beach",
+          "status": 200,
+          "final": "https://allgoodoutdoorservices.com/areas/panama-city-beach",
+          "title": "Landscaping & Pavers in Panama City Beach, FL | Allgood Outdoor Services",
+          "missingContentMarkers": [],
+          "confirmedIdentityAndService": true
+        },
+        "profileWebsite": {
+          "url": "https://allgoodoutdoorservices.com/areas/panama-city",
+          "status": 200,
+          "final": "https://allgoodoutdoorservices.com/areas/panama-city",
+          "title": "Landscaping & Pavers in Panama City, Florida | Allgood Outdoor Services",
+          "missingContentMarkers": [],
+          "confirmedIdentityAndService": true
+        },
+        "officialSources": [
+          {
+            "url": "https://allgoodoutdoorservices.com/areas/panama-city-beach",
+            "status": 200,
+            "final": "https://allgoodoutdoorservices.com/areas/panama-city-beach",
+            "title": "Landscaping & Pavers in Panama City Beach, FL | Allgood Outdoor Services"
+          },
+          {
+            "url": "https://allgoodoutdoorservices.com/services/irrigation",
+            "status": 200,
+            "final": "https://allgoodoutdoorservices.com/services/irrigation",
+            "title": "Irrigation Repair & Installation | Niceville & 30A | Allgood Outdoor Services"
+          },
+          {
+            "url": "https://allgoodoutdoorservices.com/about",
+            "status": 200,
+            "final": "https://allgoodoutdoorservices.com/about",
+            "title": "About Allgood Outdoor Services | Allgood Outdoor Services"
+          }
+        ],
+        "passed": true
+      }
     },
     {
       "name": "Ameripro Garage Doors",
@@ -101,7 +213,51 @@
         "https://www.ameriprogaragedoors.com/emergency-garage-door-repair-panama-city-beach-fl",
         "https://www.ameriprogaragedoors.com/"
       ],
-      "baselineBusiness": true
+      "baselineBusiness": true,
+      "liveVerification": {
+        "name": "Ameripro Garage Doors",
+        "city": "panama-city-beach-fl",
+        "category": "garage-door-repair",
+        "cityCategoryUrl": "https://whoknowsapro.com/panama-city-beach-fl/garage-door-repair",
+        "httpStatus": 200,
+        "cards": 1,
+        "profileUrl": "https://whoknowsapro.com/business/ameripro-garage-doors?region=panama-city-beach-fl&trade=garage-door-repair",
+        "profileStatus": 200,
+        "profileIdentity": true,
+        "profileContext": true,
+        "displayedCardName": "Ameripro Garage Doors",
+        "website": {
+          "url": "https://www.ameriprogaragedoors.com/emergency-garage-door-repair-panama-city-beach-fl",
+          "status": 200,
+          "final": "https://www.ameriprogaragedoors.com/emergency-garage-door-repair-panama-city-beach-fl",
+          "title": "Emergency Garage Door Repair | Panama City Beach, FL",
+          "missingContentMarkers": [],
+          "confirmedIdentityAndService": true
+        },
+        "profileWebsite": {
+          "url": "https://www.ameriprogaragedoors.com/emergency-garage-door-repair-panama-city-beach-fl",
+          "status": 200,
+          "final": "https://www.ameriprogaragedoors.com/emergency-garage-door-repair-panama-city-beach-fl",
+          "title": "Emergency Garage Door Repair | Panama City Beach, FL",
+          "missingContentMarkers": [],
+          "confirmedIdentityAndService": true
+        },
+        "officialSources": [
+          {
+            "url": "https://www.ameriprogaragedoors.com/emergency-garage-door-repair-panama-city-beach-fl",
+            "status": 200,
+            "final": "https://www.ameriprogaragedoors.com/emergency-garage-door-repair-panama-city-beach-fl",
+            "title": "Emergency Garage Door Repair | Panama City Beach, FL"
+          },
+          {
+            "url": "https://www.ameriprogaragedoors.com/",
+            "status": 200,
+            "final": "https://www.ameriprogaragedoors.com/",
+            "title": "Local Garage Door Contractor, Overhead Door, Residential, Commercial Garage Door Repair & Custom Garage Door Installation Panama City, Lynn Haven, Panama City Beach, Port St. Joe, FL - Ameripro Garage Doors"
+          }
+        ],
+        "passed": true
+      }
     },
     {
       "name": "Salty Air Landscaping & Maintenance",
@@ -134,7 +290,57 @@
         "https://www.saltyairco.com/service-areas",
         "https://www.saltyairco.com/"
       ],
-      "baselineBusiness": true
+      "baselineBusiness": true,
+      "liveVerification": {
+        "name": "Salty Air Landscaping & Maintenance",
+        "city": "panama-city-beach-fl",
+        "category": "irrigation-sprinkler-repair",
+        "cityCategoryUrl": "https://whoknowsapro.com/panama-city-beach-fl/irrigation-sprinkler-repair",
+        "httpStatus": 200,
+        "cards": 1,
+        "profileUrl": "https://whoknowsapro.com/business/salty-air-landscaping-maintenance?region=panama-city-beach-fl&trade=irrigation-sprinkler-repair",
+        "profileStatus": 200,
+        "profileIdentity": true,
+        "profileContext": true,
+        "displayedCardName": "Salty Air Landscaping & Maintenance",
+        "website": {
+          "url": "https://www.saltyairco.com/services/irrigation-and-drainage",
+          "status": 200,
+          "final": "https://www.saltyairco.com/services/irrigation-and-drainage",
+          "title": "Irrigation & Drainage in Santa Rosa Beach, FL | Salty Air",
+          "missingContentMarkers": [],
+          "confirmedIdentityAndService": true
+        },
+        "profileWebsite": {
+          "url": "https://www.saltyairco.com/services/irrigation-and-drainage",
+          "status": 200,
+          "final": "https://www.saltyairco.com/services/irrigation-and-drainage",
+          "title": "Irrigation & Drainage in Santa Rosa Beach, FL | Salty Air",
+          "missingContentMarkers": [],
+          "confirmedIdentityAndService": true
+        },
+        "officialSources": [
+          {
+            "url": "https://www.saltyairco.com/services/irrigation-and-drainage",
+            "status": 200,
+            "final": "https://www.saltyairco.com/services/irrigation-and-drainage",
+            "title": "Irrigation & Drainage in Santa Rosa Beach, FL | Salty Air"
+          },
+          {
+            "url": "https://www.saltyairco.com/service-areas",
+            "status": 200,
+            "final": "https://www.saltyairco.com/service-areas",
+            "title": "Service Areas: 30A and the Emerald Coast | Salty Air"
+          },
+          {
+            "url": "https://www.saltyairco.com/",
+            "status": 200,
+            "final": "https://www.saltyairco.com/",
+            "title": "Landscaping in Santa Rosa Beach, FL | Salty Air Landscaping"
+          }
+        ],
+        "passed": true
+      }
     },
     {
       "name": "Alliance Roofing LLC",
@@ -166,7 +372,51 @@
         "https://www.alliancellc.org/",
         "https://www.alliancellc.org/about-roofing"
       ],
-      "baselineBusiness": true
+      "baselineBusiness": true,
+      "liveVerification": {
+        "name": "Alliance Roofing LLC",
+        "city": "daphne-al",
+        "category": "roofing",
+        "cityCategoryUrl": "https://whoknowsapro.com/daphne-al/roofing",
+        "httpStatus": 200,
+        "cards": 1,
+        "profileUrl": "https://whoknowsapro.com/business/alliance-roofing-llc?region=daphne-al&trade=roofing",
+        "profileStatus": 200,
+        "profileIdentity": true,
+        "profileContext": true,
+        "displayedCardName": "Alliance Roofing LLC",
+        "website": {
+          "url": "https://www.alliancellc.org/",
+          "status": 200,
+          "final": "https://www.alliancellc.org/",
+          "title": "Roofing Contractor | Mobile AL  | Alliance Roofing LLC",
+          "missingContentMarkers": [],
+          "confirmedIdentityAndService": true
+        },
+        "profileWebsite": {
+          "url": "https://www.alliancellc.org/",
+          "status": 200,
+          "final": "https://www.alliancellc.org/",
+          "title": "Roofing Contractor | Mobile AL  | Alliance Roofing LLC",
+          "missingContentMarkers": [],
+          "confirmedIdentityAndService": true
+        },
+        "officialSources": [
+          {
+            "url": "https://www.alliancellc.org/",
+            "status": 200,
+            "final": "https://www.alliancellc.org/",
+            "title": "Roofing Contractor | Mobile AL  | Alliance Roofing LLC"
+          },
+          {
+            "url": "https://www.alliancellc.org/about-roofing",
+            "status": 200,
+            "final": "https://www.alliancellc.org/about-roofing",
+            "title": "Expert Roofers in Mobile, AL | Alliance Roofing LLC"
+          }
+        ],
+        "passed": true
+      }
     },
     {
       "name": "South Side Pools Alabama",
@@ -201,7 +451,57 @@
         "https://www.southsidepool.com/get-a-quote",
         "https://www.southsidepool.com/blank-2"
       ],
-      "baselineBusiness": false
+      "baselineBusiness": false,
+      "liveVerification": {
+        "name": "South Side Pools Alabama",
+        "city": "daphne-al",
+        "category": "pool-installation",
+        "cityCategoryUrl": "https://whoknowsapro.com/daphne-al/pool-installation",
+        "httpStatus": 200,
+        "cards": 1,
+        "profileUrl": "https://whoknowsapro.com/business/south-side-pools-alabama?region=daphne-al&trade=pool-installation",
+        "profileStatus": 200,
+        "profileIdentity": true,
+        "profileContext": true,
+        "displayedCardName": "South Side Pools Alabama",
+        "website": {
+          "url": "https://www.southsidepool.com/",
+          "status": 200,
+          "final": "https://www.southsidepool.com/",
+          "title": "South Side Pool | Plunge | Daphne, AL, United States, Alabama",
+          "missingContentMarkers": [],
+          "confirmedIdentityAndService": true
+        },
+        "profileWebsite": {
+          "url": "https://www.southsidepool.com/",
+          "status": 200,
+          "final": "https://www.southsidepool.com/",
+          "title": "South Side Pool | Plunge | Daphne, AL, United States, Alabama",
+          "missingContentMarkers": [],
+          "confirmedIdentityAndService": true
+        },
+        "officialSources": [
+          {
+            "url": "https://www.southsidepool.com/",
+            "status": 200,
+            "final": "https://www.southsidepool.com/",
+            "title": "South Side Pool | Plunge | Daphne, AL, United States, Alabama"
+          },
+          {
+            "url": "https://www.southsidepool.com/get-a-quote",
+            "status": 200,
+            "final": "https://www.southsidepool.com/get-a-quote",
+            "title": "CONTACT US | South Side Pool"
+          },
+          {
+            "url": "https://www.southsidepool.com/blank-2",
+            "status": 200,
+            "final": "https://www.southsidepool.com/blank-2",
+            "title": "PREMIUM PRECAST POOL | South Side Pool"
+          }
+        ],
+        "passed": true
+      }
     },
     {
       "name": "Precision Pools LLC",
@@ -234,7 +534,62 @@
         "https://www.precisionpoolsllc.com/services/pool-installation",
         "https://www.precisionpoolsllc.com/about"
       ],
-      "baselineBusiness": true
+      "baselineBusiness": true,
+      "liveVerification": {
+        "name": "Precision Pools LLC",
+        "city": "daphne-al",
+        "category": "pool-installation",
+        "cityCategoryUrl": "https://whoknowsapro.com/daphne-al/pool-installation",
+        "httpStatus": 200,
+        "cards": 1,
+        "profileUrl": "https://whoknowsapro.com/business/precision-pools-llc?region=daphne-al&trade=pool-installation",
+        "profileStatus": 200,
+        "profileIdentity": true,
+        "profileContext": true,
+        "displayedCardName": "Precision Pools LLC",
+        "website": {
+          "url": "https://www.precisionpoolsllc.com/locations/daphne",
+          "status": 200,
+          "final": "https://www.precisionpoolsllc.com/locations/daphne",
+          "title": "Pool Service in Daphne, AL | Precision Pools LLC",
+          "missingContentMarkers": [],
+          "confirmedIdentityAndService": true
+        },
+        "profileWebsite": {
+          "url": "https://www.precisionpoolsllc.com/",
+          "status": 200,
+          "final": "https://www.precisionpoolsllc.com/",
+          "title": "Precision Pools | Pool Cleaning & Repair | Gulf Shores, AL",
+          "missingContentMarkers": [
+            "pool cleaning, repair & installation",
+            "daphne"
+          ],
+          "confirmedIdentityAndService": false,
+          "confirmedBusinessIdentity": true,
+          "scopeNote": "The linked homepage is the same Gulf Shores company and phone number and describes pool maintenance. The card links to the Daphne first-party page for pool installation, which is corroborated by the linked official installation evidence in this ledger."
+        },
+        "officialSources": [
+          {
+            "url": "https://www.precisionpoolsllc.com/locations/daphne",
+            "status": 200,
+            "final": "https://www.precisionpoolsllc.com/locations/daphne",
+            "title": "Pool Service in Daphne, AL | Precision Pools LLC"
+          },
+          {
+            "url": "https://www.precisionpoolsllc.com/services/pool-installation",
+            "status": 200,
+            "final": "https://www.precisionpoolsllc.com/services/pool-installation",
+            "title": "Pool Installation & New Pool Construction | Gulf Shores AL | Precision Pools | Gulf Shores, AL"
+          },
+          {
+            "url": "https://www.precisionpoolsllc.com/about",
+            "status": 200,
+            "final": "https://www.precisionpoolsllc.com/about",
+            "title": "About Precision Pools | Locally Owned Pool Experts | Gulf Shores, AL"
+          }
+        ],
+        "passed": true
+      }
     },
     {
       "name": "Hadley Termite & Pest Control",
@@ -267,7 +622,57 @@
         "https://www.hadleypestcontrol.com/gulf-shores/",
         "https://www.hadleypestcontrol.com/about-us/"
       ],
-      "baselineBusiness": true
+      "baselineBusiness": true,
+      "liveVerification": {
+        "name": "Hadley Termite & Pest Control",
+        "city": "gulf-shores-al",
+        "category": "pest-control",
+        "cityCategoryUrl": "https://whoknowsapro.com/gulf-shores-al/pest-control",
+        "httpStatus": 200,
+        "cards": 1,
+        "profileUrl": "https://whoknowsapro.com/business/hadley-termite-pest-control?region=gulf-shores-al&trade=pest-control",
+        "profileStatus": 200,
+        "profileIdentity": true,
+        "profileContext": true,
+        "displayedCardName": "Hadley Termite & Pest Control",
+        "website": {
+          "url": "https://www.hadleypestcontrol.com/pest-control/",
+          "status": 200,
+          "final": "https://www.hadleypestcontrol.com/pest-control/",
+          "title": "Pest Control Services in Gulf Shores and Lillian Areas - Hadley Termite & Pest Control",
+          "missingContentMarkers": [],
+          "confirmedIdentityAndService": true
+        },
+        "profileWebsite": {
+          "url": "https://www.hadleypestcontrol.com/",
+          "status": 200,
+          "final": "https://www.hadleypestcontrol.com/",
+          "title": "Hadley Termite & Pest Control",
+          "missingContentMarkers": [],
+          "confirmedIdentityAndService": true
+        },
+        "officialSources": [
+          {
+            "url": "https://www.hadleypestcontrol.com/pest-control/",
+            "status": 200,
+            "final": "https://www.hadleypestcontrol.com/pest-control/",
+            "title": "Pest Control Services in Gulf Shores and Lillian Areas - Hadley Termite & Pest Control"
+          },
+          {
+            "url": "https://www.hadleypestcontrol.com/gulf-shores/",
+            "status": 200,
+            "final": "https://www.hadleypestcontrol.com/gulf-shores/",
+            "title": "Termite Inspections, Pest, and Mosquito Control Services in Gulf Shores, AL - Hadley Termite & Pest Control"
+          },
+          {
+            "url": "https://www.hadleypestcontrol.com/about-us/",
+            "status": 200,
+            "final": "https://www.hadleypestcontrol.com/about-us/",
+            "title": "About Hadley Termite & Pest Control - Hadley Termite & Pest Control"
+          }
+        ],
+        "passed": true
+      }
     },
     {
       "name": "Danny Miller Plumbing",
@@ -300,7 +705,57 @@
         "https://www.dannymillerplumbing.com/service-areas/",
         "https://www.dannymillerplumbing.com/"
       ],
-      "baselineBusiness": true
+      "baselineBusiness": true,
+      "liveVerification": {
+        "name": "Danny Miller Plumbing",
+        "city": "gulfport-ms",
+        "category": "septic-services",
+        "cityCategoryUrl": "https://whoknowsapro.com/gulfport-ms/septic-services",
+        "httpStatus": 200,
+        "cards": 1,
+        "profileUrl": "https://whoknowsapro.com/business/danny-miller-plumbing?region=gulfport-ms&trade=septic-services",
+        "profileStatus": 200,
+        "profileIdentity": true,
+        "profileContext": true,
+        "displayedCardName": "Danny Miller Plumbing",
+        "website": {
+          "url": "https://www.dannymillerplumbing.com/residential-services/",
+          "status": 200,
+          "final": "https://www.dannymillerplumbing.com/residential-services/",
+          "title": "Residential Services | Danny Miller Plumbing",
+          "missingContentMarkers": [],
+          "confirmedIdentityAndService": true
+        },
+        "profileWebsite": {
+          "url": "https://www.dannymillerplumbing.com/residential-services/",
+          "status": 200,
+          "final": "https://www.dannymillerplumbing.com/residential-services/",
+          "title": "Residential Services | Danny Miller Plumbing",
+          "missingContentMarkers": [],
+          "confirmedIdentityAndService": true
+        },
+        "officialSources": [
+          {
+            "url": "https://www.dannymillerplumbing.com/residential-services/",
+            "status": 200,
+            "final": "https://www.dannymillerplumbing.com/residential-services/",
+            "title": "Residential Services | Danny Miller Plumbing"
+          },
+          {
+            "url": "https://www.dannymillerplumbing.com/service-areas/",
+            "status": 200,
+            "final": "https://www.dannymillerplumbing.com/service-areas/",
+            "title": "The Gulf Coast’s Plumbing Experts | Danny Miller Plumbing"
+          },
+          {
+            "url": "https://www.dannymillerplumbing.com/",
+            "status": 200,
+            "final": "https://www.dannymillerplumbing.com/",
+            "title": "Dependable Gulf Coast Plumbing Services | Danny Miller Plumbing"
+          }
+        ],
+        "passed": true
+      }
     },
     {
       "name": "Daniels Landscape & Irrigation",
@@ -333,7 +788,51 @@
         "https://www.danielslandscapefl.com/sprinkler-repair-and-install/",
         "https://www.danielslandscapefl.com/"
       ],
-      "baselineBusiness": true
+      "baselineBusiness": true,
+      "liveVerification": {
+        "name": "Daniels Landscape & Irrigation",
+        "city": "jacksonville-fl",
+        "category": "irrigation-sprinkler-repair",
+        "cityCategoryUrl": "https://whoknowsapro.com/jacksonville-fl/irrigation-sprinkler-repair",
+        "httpStatus": 200,
+        "cards": 1,
+        "profileUrl": "https://whoknowsapro.com/business/daniels-landscape-irrigation?region=jacksonville-fl&trade=irrigation-sprinkler-repair",
+        "profileStatus": 200,
+        "profileIdentity": true,
+        "profileContext": true,
+        "displayedCardName": "Daniels Landscape & Irrigation",
+        "website": {
+          "url": "https://www.danielslandscapefl.com/sprinkler-repair-and-install/",
+          "status": 200,
+          "final": "https://www.danielslandscapefl.com/sprinkler-repair-and-install/",
+          "title": "Sprinkler Repair and Install - Daniels Landscape & Irrigation LLC - Jacksonville FL - (904) 467-9358",
+          "missingContentMarkers": [],
+          "confirmedIdentityAndService": true
+        },
+        "profileWebsite": {
+          "url": "https://www.danielslandscapefl.com/sprinkler-repair-and-install/",
+          "status": 200,
+          "final": "https://www.danielslandscapefl.com/sprinkler-repair-and-install/",
+          "title": "Sprinkler Repair and Install - Daniels Landscape & Irrigation LLC - Jacksonville FL - (904) 467-9358",
+          "missingContentMarkers": [],
+          "confirmedIdentityAndService": true
+        },
+        "officialSources": [
+          {
+            "url": "https://www.danielslandscapefl.com/sprinkler-repair-and-install/",
+            "status": 200,
+            "final": "https://www.danielslandscapefl.com/sprinkler-repair-and-install/",
+            "title": "Sprinkler Repair and Install - Daniels Landscape & Irrigation LLC - Jacksonville FL - (904) 467-9358"
+          },
+          {
+            "url": "https://www.danielslandscapefl.com/",
+            "status": 200,
+            "final": "https://www.danielslandscapefl.com/",
+            "title": "Lawn Sod Installation, Sprinkler Repair and Install, Yard Drainage Contractors - Jacksonville FL - Daniels Landscape & Irrigation LLC - (904) 467-9358"
+          }
+        ],
+        "passed": true
+      }
     },
     {
       "name": "Kilpex Pest Solutions",
@@ -367,7 +866,57 @@
         "https://kilpex.com/services/",
         "https://kilpex.com/about/"
       ],
-      "baselineBusiness": false
+      "baselineBusiness": false,
+      "liveVerification": {
+        "name": "Kilpex Pest Solutions",
+        "city": "orlando-fl",
+        "category": "pest-control",
+        "cityCategoryUrl": "https://whoknowsapro.com/orlando-fl/pest-control",
+        "httpStatus": 200,
+        "cards": 1,
+        "profileUrl": "https://whoknowsapro.com/business/kilpex-pest-solutions?region=orlando-fl&trade=pest-control",
+        "profileStatus": 200,
+        "profileIdentity": true,
+        "profileContext": true,
+        "displayedCardName": "Kilpex Pest Solutions",
+        "website": {
+          "url": "https://kilpex.com/",
+          "status": 200,
+          "final": "https://kilpex.com/",
+          "title": "Lake Nona Pest Control Near Me | Orlando Exterminator | Kilpex Pest Solutions",
+          "missingContentMarkers": [],
+          "confirmedIdentityAndService": true
+        },
+        "profileWebsite": {
+          "url": "https://kilpex.com/",
+          "status": 200,
+          "final": "https://kilpex.com/",
+          "title": "Lake Nona Pest Control Near Me | Orlando Exterminator | Kilpex Pest Solutions",
+          "missingContentMarkers": [],
+          "confirmedIdentityAndService": true
+        },
+        "officialSources": [
+          {
+            "url": "https://kilpex.com/",
+            "status": 200,
+            "final": "https://kilpex.com/",
+            "title": "Lake Nona Pest Control Near Me | Orlando Exterminator | Kilpex Pest Solutions"
+          },
+          {
+            "url": "https://kilpex.com/services/",
+            "status": 200,
+            "final": "https://kilpex.com/services/",
+            "title": "Pest Control Services | Kilpex Pest Solutions"
+          },
+          {
+            "url": "https://kilpex.com/about/",
+            "status": 200,
+            "final": "https://kilpex.com/about/",
+            "title": "About Our Family | Kilpex Pest Solutions"
+          }
+        ],
+        "passed": true
+      }
     },
     {
       "name": "Mitchell Windows & Doors",
@@ -401,7 +950,57 @@
         "https://www.mitchellwindowsanddoorsllc.com/impact-windows/",
         "https://www.mitchellwindowsanddoorsllc.com/about/"
       ],
-      "baselineBusiness": true
+      "baselineBusiness": true,
+      "liveVerification": {
+        "name": "Mitchell Windows & Doors",
+        "city": "st-petersburg-fl",
+        "category": "hurricane-shutters-impact-windows",
+        "cityCategoryUrl": "https://whoknowsapro.com/st-petersburg-fl/hurricane-shutters-impact-windows",
+        "httpStatus": 200,
+        "cards": 1,
+        "profileUrl": "https://whoknowsapro.com/business/mitchell-windows-doors?region=st-petersburg-fl&trade=hurricane-shutters-impact-windows",
+        "profileStatus": 200,
+        "profileIdentity": true,
+        "profileContext": true,
+        "displayedCardName": "Mitchell Windows & Doors",
+        "website": {
+          "url": "https://www.mitchellwindowsanddoorsllc.com/",
+          "status": 200,
+          "final": "https://www.mitchellwindowsanddoorsllc.com/",
+          "title": "Windows and Doors | Hurricane Windows | Impact Doors St Petersburg",
+          "missingContentMarkers": [],
+          "confirmedIdentityAndService": true
+        },
+        "profileWebsite": {
+          "url": "https://www.mitchellwindowsanddoorsllc.com/",
+          "status": 200,
+          "final": "https://www.mitchellwindowsanddoorsllc.com/",
+          "title": "Windows and Doors | Hurricane Windows | Impact Doors St Petersburg",
+          "missingContentMarkers": [],
+          "confirmedIdentityAndService": true
+        },
+        "officialSources": [
+          {
+            "url": "https://www.mitchellwindowsanddoorsllc.com/",
+            "status": 200,
+            "final": "https://www.mitchellwindowsanddoorsllc.com/",
+            "title": "Windows and Doors | Hurricane Windows | Impact Doors St Petersburg"
+          },
+          {
+            "url": "https://www.mitchellwindowsanddoorsllc.com/impact-windows/",
+            "status": 200,
+            "final": "https://www.mitchellwindowsanddoorsllc.com/impact-windows/",
+            "title": "Impact Windows - Mitchell Windows and Doors"
+          },
+          {
+            "url": "https://www.mitchellwindowsanddoorsllc.com/about/",
+            "status": 200,
+            "final": "https://www.mitchellwindowsanddoorsllc.com/about/",
+            "title": "About Us | Mitchell Windows & Doors | Hurricane Windows"
+          }
+        ],
+        "passed": true
+      }
     },
     {
       "name": "Clearwater Window & Door",
@@ -433,7 +1032,51 @@
         "https://www.clearwaterwindowanddoor.com/hurricane-windows-st-petersburg-fl/",
         "https://www.clearwaterwindowanddoor.com/"
       ],
-      "baselineBusiness": true
+      "baselineBusiness": true,
+      "liveVerification": {
+        "name": "Clearwater Window & Door",
+        "city": "st-petersburg-fl",
+        "category": "hurricane-shutters-impact-windows",
+        "cityCategoryUrl": "https://whoknowsapro.com/st-petersburg-fl/hurricane-shutters-impact-windows",
+        "httpStatus": 200,
+        "cards": 1,
+        "profileUrl": "https://whoknowsapro.com/business/clearwater-window-door?region=st-petersburg-fl&trade=hurricane-shutters-impact-windows",
+        "profileStatus": 200,
+        "profileIdentity": true,
+        "profileContext": true,
+        "displayedCardName": "Clearwater Window & Door",
+        "website": {
+          "url": "https://www.clearwaterwindowanddoor.com/hurricane-windows-st-petersburg-fl/",
+          "status": 200,
+          "final": "https://www.clearwaterwindowanddoor.com/hurricane-windows-st-petersburg-fl/",
+          "title": "Top Hurricane Windows St. Petersburg, FL - Certified Experts",
+          "missingContentMarkers": [],
+          "confirmedIdentityAndService": true
+        },
+        "profileWebsite": {
+          "url": "https://www.clearwaterwindowanddoor.com/hurricane-windows-st-petersburg-fl/",
+          "status": 200,
+          "final": "https://www.clearwaterwindowanddoor.com/hurricane-windows-st-petersburg-fl/",
+          "title": "Top Hurricane Windows St. Petersburg, FL - Certified Experts",
+          "missingContentMarkers": [],
+          "confirmedIdentityAndService": true
+        },
+        "officialSources": [
+          {
+            "url": "https://www.clearwaterwindowanddoor.com/hurricane-windows-st-petersburg-fl/",
+            "status": 200,
+            "final": "https://www.clearwaterwindowanddoor.com/hurricane-windows-st-petersburg-fl/",
+            "title": "Top Hurricane Windows St. Petersburg, FL - Certified Experts"
+          },
+          {
+            "url": "https://www.clearwaterwindowanddoor.com/",
+            "status": 200,
+            "final": "https://www.clearwaterwindowanddoor.com/",
+            "title": "Doors & Hurricane Impact Windows - Clearwater Window & Door"
+          }
+        ],
+        "passed": true
+      }
     },
     {
       "name": "Devoted Restoration",
@@ -466,7 +1109,57 @@
         "https://www.devotedrestoration.com/",
         "https://www.devotedrestoration.com/about-us"
       ],
-      "baselineBusiness": false
+      "baselineBusiness": false,
+      "liveVerification": {
+        "name": "Devoted Restoration",
+        "city": "fort-myers-fl",
+        "category": "water-damage-mold-remediation",
+        "cityCategoryUrl": "https://whoknowsapro.com/fort-myers-fl/water-damage-mold-remediation",
+        "httpStatus": 200,
+        "cards": 1,
+        "profileUrl": "https://whoknowsapro.com/business/devoted-restoration?region=fort-myers-fl&trade=water-damage-mold-remediation",
+        "profileStatus": 200,
+        "profileIdentity": true,
+        "profileContext": true,
+        "displayedCardName": "Devoted Restoration",
+        "website": {
+          "url": "https://www.devotedrestoration.com/water-damage",
+          "status": 200,
+          "final": "https://www.devotedrestoration.com/water-damage",
+          "title": "WATER DAMAGE | Devoted Restoration",
+          "missingContentMarkers": [],
+          "confirmedIdentityAndService": true
+        },
+        "profileWebsite": {
+          "url": "https://www.devotedrestoration.com/water-damage",
+          "status": 200,
+          "final": "https://www.devotedrestoration.com/water-damage",
+          "title": "WATER DAMAGE | Devoted Restoration",
+          "missingContentMarkers": [],
+          "confirmedIdentityAndService": true
+        },
+        "officialSources": [
+          {
+            "url": "https://www.devotedrestoration.com/water-damage",
+            "status": 200,
+            "final": "https://www.devotedrestoration.com/water-damage",
+            "title": "WATER DAMAGE | Devoted Restoration"
+          },
+          {
+            "url": "https://www.devotedrestoration.com/",
+            "status": 200,
+            "final": "https://www.devotedrestoration.com/",
+            "title": "Waterdamage | Devoted Restoration | Fort Myers"
+          },
+          {
+            "url": "https://www.devotedrestoration.com/about-us",
+            "status": 200,
+            "final": "https://www.devotedrestoration.com/about-us",
+            "title": "ABOUT US | Devoted Restoration"
+          }
+        ],
+        "passed": true
+      }
     },
     {
       "name": "Emergency & Mold Specialists",
@@ -499,7 +1192,57 @@
         "https://emergencyandmoldfl.com/contact/",
         "https://emergencyandmoldfl.com/terms-conditions/"
       ],
-      "baselineBusiness": false
+      "baselineBusiness": false,
+      "liveVerification": {
+        "name": "Emergency & Mold Specialists",
+        "city": "fort-myers-fl",
+        "category": "water-damage-mold-remediation",
+        "cityCategoryUrl": "https://whoknowsapro.com/fort-myers-fl/water-damage-mold-remediation",
+        "httpStatus": 200,
+        "cards": 1,
+        "profileUrl": "https://whoknowsapro.com/business/emergency-mold-specialists?region=fort-myers-fl&trade=water-damage-mold-remediation",
+        "profileStatus": 200,
+        "profileIdentity": true,
+        "profileContext": true,
+        "displayedCardName": "Emergency & Mold Specialists",
+        "website": {
+          "url": "https://emergencyandmoldfl.com/water-damage-restoration-services/",
+          "status": 200,
+          "final": "https://emergencyandmoldfl.com/water-damage-restoration-services/",
+          "title": "24/7 Water Damage Restoration Services | Emergency & Mold Specialists",
+          "missingContentMarkers": [],
+          "confirmedIdentityAndService": true
+        },
+        "profileWebsite": {
+          "url": "https://emergencyandmoldfl.com/water-damage-restoration-services/",
+          "status": 200,
+          "final": "https://emergencyandmoldfl.com/water-damage-restoration-services/",
+          "title": "24/7 Water Damage Restoration Services | Emergency & Mold Specialists",
+          "missingContentMarkers": [],
+          "confirmedIdentityAndService": true
+        },
+        "officialSources": [
+          {
+            "url": "https://emergencyandmoldfl.com/water-damage-restoration-services/",
+            "status": 200,
+            "final": "https://emergencyandmoldfl.com/water-damage-restoration-services/",
+            "title": "24/7 Water Damage Restoration Services | Emergency & Mold Specialists"
+          },
+          {
+            "url": "https://emergencyandmoldfl.com/contact/",
+            "status": 200,
+            "final": "https://emergencyandmoldfl.com/contact/",
+            "title": "Get Restoration Help | Emergency & Mold Specialists"
+          },
+          {
+            "url": "https://emergencyandmoldfl.com/terms-conditions/",
+            "status": 200,
+            "final": "https://emergencyandmoldfl.com/terms-conditions/",
+            "title": "Terms & Conditions - Emergency & Mold Specialists"
+          }
+        ],
+        "passed": true
+      }
     },
     {
       "name": "CAT 3 Recovery",
@@ -533,7 +1276,57 @@
         "https://cat3recovery.com/",
         "https://cat3recovery.com/contact-us/"
       ],
-      "baselineBusiness": false
+      "baselineBusiness": false,
+      "liveVerification": {
+        "name": "CAT 3 Recovery",
+        "city": "fort-myers-fl",
+        "category": "water-damage-mold-remediation",
+        "cityCategoryUrl": "https://whoknowsapro.com/fort-myers-fl/water-damage-mold-remediation",
+        "httpStatus": 200,
+        "cards": 1,
+        "profileUrl": "https://whoknowsapro.com/business/cat-3-recovery?region=fort-myers-fl&trade=water-damage-mold-remediation",
+        "profileStatus": 200,
+        "profileIdentity": true,
+        "profileContext": true,
+        "displayedCardName": "CAT 3 Recovery",
+        "website": {
+          "url": "https://cat3recovery.com/water-damage-mitigation/",
+          "status": 200,
+          "final": "https://cat3recovery.com/water-damage-mitigation/",
+          "title": "24/7 Water Damage Restoration Fort Myers | CAT 3 Recovery",
+          "missingContentMarkers": [],
+          "confirmedIdentityAndService": true
+        },
+        "profileWebsite": {
+          "url": "https://cat3recovery.com/water-damage-mitigation/",
+          "status": 200,
+          "final": "https://cat3recovery.com/water-damage-mitigation/",
+          "title": "24/7 Water Damage Restoration Fort Myers | CAT 3 Recovery",
+          "missingContentMarkers": [],
+          "confirmedIdentityAndService": true
+        },
+        "officialSources": [
+          {
+            "url": "https://cat3recovery.com/water-damage-mitigation/",
+            "status": 200,
+            "final": "https://cat3recovery.com/water-damage-mitigation/",
+            "title": "24/7 Water Damage Restoration Fort Myers | CAT 3 Recovery"
+          },
+          {
+            "url": "https://cat3recovery.com/",
+            "status": 200,
+            "final": "https://cat3recovery.com/",
+            "title": "CAT 3 Recovery - Fort Myers Fire, Mold, & Water Damage"
+          },
+          {
+            "url": "https://cat3recovery.com/contact-us/",
+            "status": 200,
+            "final": "https://cat3recovery.com/contact-us/",
+            "title": "Contact Our Restoration Specialists - CAT 3 Recovery LLC"
+          }
+        ],
+        "passed": true
+      }
     },
     {
       "name": "First Choice Restoration of SWFL",
@@ -567,7 +1360,57 @@
         "https://www.firstchoicerestorationflorida.com/contact-us",
         "https://www.firstchoicerestorationflorida.com/about-us"
       ],
-      "baselineBusiness": false
+      "baselineBusiness": false,
+      "liveVerification": {
+        "name": "First Choice Restoration of SWFL",
+        "city": "fort-myers-fl",
+        "category": "water-damage-mold-remediation",
+        "cityCategoryUrl": "https://whoknowsapro.com/fort-myers-fl/water-damage-mold-remediation",
+        "httpStatus": 200,
+        "cards": 1,
+        "profileUrl": "https://whoknowsapro.com/business/first-choice-restoration-of-swfl?region=fort-myers-fl&trade=water-damage-mold-remediation",
+        "profileStatus": 200,
+        "profileIdentity": true,
+        "profileContext": true,
+        "displayedCardName": "First Choice Restoration of SWFL",
+        "website": {
+          "url": "https://www.firstchoicerestorationflorida.com/water-damage-mitigation",
+          "status": 200,
+          "final": "https://www.firstchoicerestorationflorida.com/water-damage-mitigation",
+          "title": "Expert Water Damage Restoration in Southwest Florida",
+          "missingContentMarkers": [],
+          "confirmedIdentityAndService": true
+        },
+        "profileWebsite": {
+          "url": "https://www.firstchoicerestorationflorida.com/water-damage-mitigation",
+          "status": 200,
+          "final": "https://www.firstchoicerestorationflorida.com/water-damage-mitigation",
+          "title": "Expert Water Damage Restoration in Southwest Florida",
+          "missingContentMarkers": [],
+          "confirmedIdentityAndService": true
+        },
+        "officialSources": [
+          {
+            "url": "https://www.firstchoicerestorationflorida.com/water-damage-mitigation",
+            "status": 200,
+            "final": "https://www.firstchoicerestorationflorida.com/water-damage-mitigation",
+            "title": "Expert Water Damage Restoration in Southwest Florida"
+          },
+          {
+            "url": "https://www.firstchoicerestorationflorida.com/contact-us",
+            "status": 200,
+            "final": "https://www.firstchoicerestorationflorida.com/contact-us",
+            "title": "First Choice Restoration of SWFL ✓ Available 24/7"
+          },
+          {
+            "url": "https://www.firstchoicerestorationflorida.com/about-us",
+            "status": 200,
+            "final": "https://www.firstchoicerestorationflorida.com/about-us",
+            "title": "About Us"
+          }
+        ],
+        "passed": true
+      }
     },
     {
       "name": "Next Level Garage Doors",
@@ -602,7 +1445,57 @@
         "https://thenextlevelgarage.com/terms/"
       ],
       "baselineBusiness": false,
-      "identityPublicRecord": "https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResults?Detail=FL.DOS.Corporations.Shared.Contracts.FilingRecord&InquiryDirectionType=PreviousRecord&InquiryType=EntityName&ListNameOrder=NEXTLEVELG5+L210001300730&SearchNameOrder=NEXTLEVELGARAGEDOORSERVICE+P120000709660"
+      "identityPublicRecord": "https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResults?Detail=FL.DOS.Corporations.Shared.Contracts.FilingRecord&InquiryDirectionType=PreviousRecord&InquiryType=EntityName&ListNameOrder=NEXTLEVELG5+L210001300730&SearchNameOrder=NEXTLEVELGARAGEDOORSERVICE+P120000709660",
+      "liveVerification": {
+        "name": "Next Level Garage Doors",
+        "city": "orlando-fl",
+        "category": "garage-door-repair",
+        "cityCategoryUrl": "https://whoknowsapro.com/orlando-fl/garage-door-repair",
+        "httpStatus": 200,
+        "cards": 1,
+        "profileUrl": "https://whoknowsapro.com/business/next-level-garage-doors?region=orlando-fl&trade=garage-door-repair",
+        "profileStatus": 200,
+        "profileIdentity": true,
+        "profileContext": true,
+        "displayedCardName": "Next Level Garage Doors",
+        "website": {
+          "url": "https://thenextlevelgarage.com/garage-door-repair/",
+          "status": 200,
+          "final": "https://thenextlevelgarage.com/garage-door-repair/",
+          "title": "Garage Door Repair Services in Orlando , FL | Next Level",
+          "missingContentMarkers": [],
+          "confirmedIdentityAndService": true
+        },
+        "profileWebsite": {
+          "url": "https://thenextlevelgarage.com/garage-door-repair/",
+          "status": 200,
+          "final": "https://thenextlevelgarage.com/garage-door-repair/",
+          "title": "Garage Door Repair Services in Orlando , FL | Next Level",
+          "missingContentMarkers": [],
+          "confirmedIdentityAndService": true
+        },
+        "officialSources": [
+          {
+            "url": "https://thenextlevelgarage.com/garage-door-repair/",
+            "status": 200,
+            "final": "https://thenextlevelgarage.com/garage-door-repair/",
+            "title": "Garage Door Repair Services in Orlando , FL | Next Level"
+          },
+          {
+            "url": "https://thenextlevelgarage.com/about/",
+            "status": 200,
+            "final": "https://thenextlevelgarage.com/about/",
+            "title": "About Freedom Garage Door Repair | Trusted Garage Door Experts"
+          },
+          {
+            "url": "https://thenextlevelgarage.com/terms/",
+            "status": 200,
+            "final": "https://thenextlevelgarage.com/terms/",
+            "title": "Terms of Service | Next Level Garage Doors"
+          }
+        ],
+        "passed": true
+      }
     },
     {
       "name": "U.S. Window & Door",
@@ -639,7 +1532,57 @@
         "https://us-windowanddoor.com/about",
         "https://www.myfloridalicense.com/licenseRelation.asp?SID=&licid=5847111"
       ],
-      "baselineBusiness": false
+      "baselineBusiness": false,
+      "liveVerification": {
+        "name": "U.S. Window & Door",
+        "city": "jacksonville-fl",
+        "category": "hurricane-shutters-impact-windows",
+        "cityCategoryUrl": "https://whoknowsapro.com/jacksonville-fl/hurricane-shutters-impact-windows",
+        "httpStatus": 200,
+        "cards": 1,
+        "profileUrl": "https://whoknowsapro.com/business/u-s-window-door?region=jacksonville-fl&trade=hurricane-shutters-impact-windows",
+        "profileStatus": 200,
+        "profileIdentity": true,
+        "profileContext": true,
+        "displayedCardName": "U.S. Window & Door",
+        "website": {
+          "url": "https://us-windowanddoor.com/",
+          "status": 200,
+          "final": "https://us-windowanddoor.com/",
+          "title": "Hurricane Impact Windows & Doors in Florida | U.S. Window & Door",
+          "missingContentMarkers": [],
+          "confirmedIdentityAndService": true
+        },
+        "profileWebsite": {
+          "url": "https://us-windowanddoor.com/",
+          "status": 200,
+          "final": "https://us-windowanddoor.com/",
+          "title": "Hurricane Impact Windows & Doors in Florida | U.S. Window & Door",
+          "missingContentMarkers": [],
+          "confirmedIdentityAndService": true
+        },
+        "officialSources": [
+          {
+            "url": "https://us-windowanddoor.com/",
+            "status": 200,
+            "final": "https://us-windowanddoor.com/",
+            "title": "Hurricane Impact Windows & Doors in Florida | U.S. Window & Door"
+          },
+          {
+            "url": "https://us-windowanddoor.com/about",
+            "status": 200,
+            "final": "https://us-windowanddoor.com/about",
+            "title": "About U.S. Window & Door | Florida Impact Window Installers"
+          },
+          {
+            "url": "https://www.myfloridalicense.com/licenseRelation.asp?SID=&licid=5847111",
+            "status": 200,
+            "final": "https://www.myfloridalicense.com/licenseRelation.asp?SID=&licid=5847111",
+            "title": "Date From"
+          }
+        ],
+        "passed": true
+      }
     },
     {
       "name": "National Restore",
@@ -672,7 +1615,57 @@
         "https://www.nationalrestore.net/water-damage-restoration",
         "https://www.nationalrestore.net/areas-we-serve"
       ],
-      "baselineBusiness": true
+      "baselineBusiness": true,
+      "liveVerification": {
+        "name": "National Restore",
+        "city": "mobile-al",
+        "category": "water-damage-mold-remediation",
+        "cityCategoryUrl": "https://whoknowsapro.com/mobile-al/water-damage-mold-remediation",
+        "httpStatus": 200,
+        "cards": 1,
+        "profileUrl": "https://whoknowsapro.com/business/national-restore?region=mobile-al&trade=water-damage-mold-remediation",
+        "profileStatus": 200,
+        "profileIdentity": true,
+        "profileContext": true,
+        "displayedCardName": "National Restore",
+        "website": {
+          "url": "https://www.nationalrestore.net/service-area/water-damage-and-mold-remediation-and-removal-services-mobile-fl",
+          "status": 200,
+          "final": "https://www.nationalrestore.net/service-area/water-damage-and-mold-remediation-and-removal-services-mobile-fl",
+          "title": "Water Damage & Mold Remediation & Removal Services in Mobile, AL",
+          "missingContentMarkers": [],
+          "confirmedIdentityAndService": true
+        },
+        "profileWebsite": {
+          "url": "https://www.nationalrestore.net/service-area/water-damage-and-mold-remediation-and-removal-services-mobile-fl",
+          "status": 200,
+          "final": "https://www.nationalrestore.net/service-area/water-damage-and-mold-remediation-and-removal-services-mobile-fl",
+          "title": "Water Damage & Mold Remediation & Removal Services in Mobile, AL",
+          "missingContentMarkers": [],
+          "confirmedIdentityAndService": true
+        },
+        "officialSources": [
+          {
+            "url": "https://www.nationalrestore.net/service-area/water-damage-and-mold-remediation-and-removal-services-mobile-fl",
+            "status": 200,
+            "final": "https://www.nationalrestore.net/service-area/water-damage-and-mold-remediation-and-removal-services-mobile-fl",
+            "title": "Water Damage & Mold Remediation & Removal Services in Mobile, AL"
+          },
+          {
+            "url": "https://www.nationalrestore.net/water-damage-restoration",
+            "status": 200,
+            "final": "https://www.nationalrestore.net/water-damage-restoration",
+            "title": "Water Damage Restoration | Foley & Gulf Shores, Alabama"
+          },
+          {
+            "url": "https://www.nationalrestore.net/areas-we-serve",
+            "status": 200,
+            "final": "https://www.nationalrestore.net/areas-we-serve",
+            "title": "Areas We Serve | Foley & Gulf Shores, Alabama"
+          }
+        ],
+        "passed": true
+      }
     }
   ]
 }
