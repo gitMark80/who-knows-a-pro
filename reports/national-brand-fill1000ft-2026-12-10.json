@@ -21,12 +21,18 @@
       "publicProfileUrl": "https://whoknowsapro.com/business/legendary-marine",
       "contextProfileUrl": "https://whoknowsapro.com/business/legendary-marine?region=panama-city-beach-fl&trade=marine-services",
       "sourceVerifiedAt": "2026-12-10",
-      "status": "awaiting_publish",
+      "status": "deployed_and_live_verified",
       "baselineProfileStatus": 200,
       "baselineContextProfileStatus": 200,
       "baselineCardCount": 1,
       "officialWebsiteStatus": 200,
-      "finalOfficialDestination": "https://www.legendarymarine.com/service-destin-fl"
+      "finalOfficialDestination": "https://www.legendarymarine.com/service-destin-fl",
+      "afterPageStatus": 200,
+      "afterPublicProfileStatus": 404,
+      "afterContextProfileStatus": 404,
+      "afterCardCount": 0,
+      "presentInSitemap": false,
+      "visibilityRecheckedAt": "2026-12-10"
     },
     {
       "name": "Rambo Marine",
@@ -45,12 +51,18 @@
       "publicProfileUrl": "https://whoknowsapro.com/business/rambo-marine",
       "contextProfileUrl": "https://whoknowsapro.com/business/rambo-marine?region=birmingham-al&trade=marine-services",
       "sourceVerifiedAt": "2026-12-10",
-      "status": "awaiting_publish",
+      "status": "deployed_and_live_verified",
       "baselineProfileStatus": 200,
       "baselineContextProfileStatus": 200,
       "baselineCardCount": 1,
       "officialWebsiteStatus": 200,
-      "finalOfficialDestination": "https://www.rambomarine.com/service-center"
+      "finalOfficialDestination": "https://www.rambomarine.com/service-center",
+      "afterPageStatus": 200,
+      "afterPublicProfileStatus": 404,
+      "afterContextProfileStatus": 404,
+      "afterCardCount": 0,
+      "presentInSitemap": false,
+      "visibilityRecheckedAt": "2026-12-10"
     },
     {
       "name": "Rambo Marine",
@@ -69,12 +81,18 @@
       "publicProfileUrl": "https://whoknowsapro.com/business/rambo-marine",
       "contextProfileUrl": "https://whoknowsapro.com/business/rambo-marine?region=huntsville-al&trade=marine-services",
       "sourceVerifiedAt": "2026-12-10",
-      "status": "awaiting_publish",
+      "status": "deployed_and_live_verified",
       "baselineProfileStatus": 200,
       "baselineContextProfileStatus": 200,
       "baselineCardCount": 1,
       "officialWebsiteStatus": 200,
-      "finalOfficialDestination": "https://www.rambomarine.com/service-center"
+      "finalOfficialDestination": "https://www.rambomarine.com/service-center",
+      "afterPageStatus": 200,
+      "afterPublicProfileStatus": 404,
+      "afterContextProfileStatus": 404,
+      "afterCardCount": 0,
+      "presentInSitemap": false,
+      "visibilityRecheckedAt": "2026-12-10"
     }
   ],
   "independentLookalike": {
@@ -83,5 +101,17 @@
     "pageUrl": "https://whoknowsapro.com/fort-walton-beach-fl/marine-services",
     "retained": true,
     "reason": "The similarly named OneWater dealership is Captain’s Choice Marine in South Carolina. The Florida listing has a distinct official domain and operation."
+  },
+  "publication": {
+    "commitSha": "27c7e1d125e6d696d93e9bc2d4597b2218bfe69e",
+    "productionDeploymentId": "dpl_EiQxcgqQiKmn2Hr4tdXpuT5v935f",
+    "deploymentState": "READY",
+    "deploymentUrl": "https://vercel.com/gitmark80s-projects/who-knows-a-pro/EiQxcgqQiKmn2Hr4tdXpuT5v935f",
+    "ciRunId": 48668691555,
+    "ciState": "completed",
+    "ciConclusion": "success",
+    "awaitingMainPublication": 0,
+    "awaitingDeployment": 0,
+    "awaitingLiveVerification": 0
   }
 }

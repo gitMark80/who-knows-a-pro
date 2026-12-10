@@ -1,0 +1,1263 @@
+{
+  "runDate": "2026-12-10",
+  "baselineCommit": "ad28e167052f331e1c2ddf82c2f58ffc91710f0c",
+  "baselineTree": "fd9b9b99b262947ddda749f293ca11e389f9ef25",
+  "previousCheckpoint": "evidence-fill1000fs-2026-12-10.json",
+  "activeCatalog": {
+    "cityCount": 40,
+    "visibleCategoryCount": 28,
+    "hiddenCategoryCount": 12,
+    "pages": 1120
+  },
+  "baseline": {
+    "pages": 1120,
+    "displayedListings": 17137,
+    "atTarget": 313,
+    "belowTarget": 807,
+    "empty": 0,
+    "displayedDeficit": 5586
+  },
+  "live": {
+    "pages": 1120,
+    "displayedListings": 17144,
+    "atTarget": 313,
+    "belowTarget": 807,
+    "empty": 0,
+    "displayedDeficit": 5579
+  },
+  "displayedCountDrift": [],
+  "publication": {
+    "commitSha": "27c7e1d125e6d696d93e9bc2d4597b2218bfe69e",
+    "productionDeploymentId": "dpl_EiQxcgqQiKmn2Hr4tdXpuT5v935f",
+    "deploymentState": "READY",
+    "deploymentUrl": "https://vercel.com/gitmark80s-projects/who-knows-a-pro/EiQxcgqQiKmn2Hr4tdXpuT5v935f",
+    "ciRunId": 48668691555,
+    "ciState": "completed",
+    "ciConclusion": "success",
+    "awaitingMainPublication": 0,
+    "awaitingDeployment": 0,
+    "awaitingLiveVerification": 0
+  },
+  "validation": {
+    "build": "pass",
+    "eslint": "pass",
+    "approvalAndNonTestGate": "pass",
+    "nationalDomainGate": "pass",
+    "nationalDomainRules": 474,
+    "baselineExistingSeedSourceRowsPreserved": 18721,
+    "unrelatedBaselinePublicSeedRowsPreserved": 18718,
+    "addedSeedRows": 10,
+    "qualifyingNewBusinessDomains": 3,
+    "collectorTarget": 20,
+    "collectorDryRunRequests": 0,
+    "independentContractorDispatchRegression": "pass",
+    "livePagesAudited": 1120
+  },
+  "verifiedNewBusinesses": 3,
+  "newBusinessPlacements": 5,
+  "existingBusinessPlacements": 5,
+  "shortfall": 997,
+  "qualifyingCoverage": {
+    "deficitLowerBound": 5828,
+    "pagesWithPositiveDeficitLowerBound": 846,
+    "fullyAuditedPagesAtTarget": 0,
+    "fullyAuditedPagesBelowTarget": 11,
+    "fullyAuditedPagesEmpty": 1,
+    "unknownPages": 1109,
+    "exactDeficit": null
+  },
+  "fullyAuditedPages": [
+    {
+      "city": "auburn-al",
+      "category": "hurricane-shutters-impact-windows",
+      "count": 0,
+      "stage": "previous_full_audit"
+    },
+    {
+      "city": "biloxi-ms",
+      "category": "auto-body-collision",
+      "count": 4,
+      "stage": "previous_full_audit"
+    },
+    {
+      "city": "birmingham-al",
+      "category": "hurricane-shutters-impact-windows",
+      "count": 1,
+      "stage": "previous_full_audit"
+    },
+    {
+      "city": "crestview-fl",
+      "category": "auto-body-collision",
+      "count": 4,
+      "stage": "previous_full_audit",
+      "sourceVerifiedAt": "2026-12-10",
+      "businesses": [
+        {
+          "name": "A1 Collision Repair",
+          "sources": [
+            "https://a1collisionshop.com/collision-repair-crestview-fl",
+            "https://a1collisionshop.com/assets/index-_-vAXhgT.js"
+          ],
+          "evidence": "The Fort Walton Beach shop names Crestview motorists and describes vehicle collision repair, painting, panel and dent work."
+        },
+        {
+          "name": "All Pro Paint and Body",
+          "sources": [
+            "https://allpropaintandbody.com/",
+            "https://allpropaintandbody.com/Accessibility?domain=allpropaintandbody"
+          ],
+          "evidence": "The full-service local body shop lists Crestview in its service area and offers private-car collision repair and refinishing."
+        },
+        {
+          "name": "Crestview Paint & Body",
+          "sources": [
+            "https://crestviewpaintandbody.com/"
+          ],
+          "evidence": "This family-run shop identifies its Crestview facility and repairs private vehicles after collisions, including frame and body work."
+        },
+        {
+          "name": "Transcendent Paintless Dent Removal",
+          "sources": [
+            "https://pensacoladentrepair.com/"
+          ],
+          "evidence": "The local mobile operator explicitly names Crestview for consumer-vehicle dent and hail-damage repair."
+        }
+      ],
+      "publicUrl": "https://whoknowsapro.com/crestview-fl/auto-body-collision"
+    },
+    {
+      "city": "daphne-al",
+      "category": "auto-body-collision",
+      "count": 4,
+      "stage": "previous_full_audit"
+    },
+    {
+      "city": "fairhope-al",
+      "category": "auto-body-collision",
+      "count": 3,
+      "stage": "previous_full_audit"
+    },
+    {
+      "city": "grayton-beach-fl",
+      "category": "auto-body-collision",
+      "count": 1,
+      "stage": "previous_full_audit",
+      "sourceVerifiedAt": "2026-12-10",
+      "publicUrl": "https://whoknowsapro.com/grayton-beach-fl/auto-body-collision",
+      "businesses": [
+        {
+          "name": "Coastal Excellence Mobile Dent Repair",
+          "sources": [
+            "https://www.coastalexcellencemobiledentrepair.com/location/grayton-beach-fl",
+            "https://www.coastalexcellencemobiledentrepair.com/"
+          ],
+          "evidence": "The official Grayton Beach page names local on-site dent removal for consumer cars and describes repair of shopping-cart or hail dents."
+        }
+      ],
+      "excluded": []
+    },
+    {
+      "city": "gulfport-ms",
+      "category": "irrigation-sprinkler-repair",
+      "count": 3,
+      "stage": "previous_full_audit"
+    },
+    {
+      "city": "panama-city-beach-fl",
+      "category": "auto-body-collision",
+      "count": 1,
+      "stage": "previous_full_audit",
+      "sourceVerifiedAt": "2026-12-10",
+      "publicUrl": "https://whoknowsapro.com/panama-city-beach-fl/auto-body-collision",
+      "businesses": [
+        {
+          "name": "LuxLine Automotive Refinishing",
+          "sources": [
+            "https://luxlinerefinishing.com/",
+            "https://luxlinerefinishing.com/assets/index-MIhdtjhC.js"
+          ],
+          "evidence": "The official service page explicitly names Panama City Beach and describes minor collisions, private-vehicle bodywork and dent repair."
+        }
+      ],
+      "excluded": [
+        {
+          "name": "Legends Body Shop & Classic Car Restoration",
+          "sources": [
+            "https://legendsautobody.com/services/"
+          ],
+          "evidence": "Specialty restoration and fiberglass repairs are documented. General collision service remains unsupported."
+        }
+      ]
+    },
+    {
+      "city": "panama-city-fl",
+      "category": "auto-body-collision",
+      "count": 4,
+      "stage": "previous_full_audit",
+      "sourceVerifiedAt": "2026-12-10",
+      "publicUrl": "https://whoknowsapro.com/panama-city-fl/auto-body-collision",
+      "businesses": [
+        {
+          "name": "LuxLine Automotive Refinishing",
+          "sources": [
+            "https://luxlinerefinishing.com/",
+            "https://luxlinerefinishing.com/assets/index-MIhdtjhC.js",
+            "https://www.baycountyfl.gov/498/Bay-County-Municipality-Contacts"
+          ],
+          "evidence": "The shop documents private-car paint, minor collision and dent repair. Its first-party site names Bay County and the county lists Panama City as a municipality."
+        },
+        {
+          "name": "Mike's Auto Collision",
+          "sources": [
+            "https://www.mikesautocollision.net/"
+          ],
+          "evidence": "The Panama City shop offers collision repair, paint refinishing and frame straightening for private motorists."
+        },
+        {
+          "name": "Outlaw Dent Repair",
+          "sources": [
+            "https://www.outlawdentrepair.com/",
+            "https://www.outlawdentrepair.com/hail-damage-repair-pensacola-fl"
+          ],
+          "evidence": "The official hail damage page names Panama City for mobile paintless repair of privately owned vehicles."
+        },
+        {
+          "name": "The Dent-ist Paintless Dent Repair",
+          "sources": [
+            "https://panamacitydentrepair.com/"
+          ],
+          "evidence": "The local Panama City provider performs mobile body dent repair on cars and trucks at the customer’s home or workplace."
+        }
+      ],
+      "excluded": [
+        {
+          "name": "Legends Body Shop & Classic Car Restoration",
+          "sources": [
+            "https://legendsautobody.com/services/"
+          ],
+          "evidence": "Specialty restoration and fiberglass repairs are documented. General collision service remains unsupported."
+        }
+      ]
+    },
+    {
+      "city": "perdido-key-fl",
+      "category": "auto-body-collision",
+      "count": 2,
+      "stage": "previous_full_audit"
+    }
+  ],
+  "freshFullPageAudits": [],
+  "priorityShortages": [
+    {
+      "city": "crestview-fl",
+      "category": "auto-body-collision",
+      "qualified": 4,
+      "shortfall": 16,
+      "decision": "The audited directory has this many qualifying businesses. Discovery did not verify enough additional eligible identities with working sites to fill the page.",
+      "stage": "carried_forward_exact"
+    },
+    {
+      "city": "panama-city-fl",
+      "category": "auto-body-collision",
+      "qualified": 4,
+      "shortfall": 16,
+      "decision": "The audited directory has this many qualifying businesses. Discovery did not verify enough additional eligible identities with working sites to fill the page.",
+      "stage": "carried_forward_exact"
+    },
+    {
+      "city": "panama-city-beach-fl",
+      "category": "auto-body-collision",
+      "qualified": 1,
+      "shortfall": 19,
+      "decision": "The audited directory has this many qualifying businesses. Discovery did not verify enough additional eligible identities with working sites to fill the page.",
+      "stage": "carried_forward_exact"
+    },
+    {
+      "city": "grayton-beach-fl",
+      "category": "auto-body-collision",
+      "qualified": 1,
+      "shortfall": 19,
+      "decision": "The audited directory has this many qualifying businesses. Discovery did not verify enough additional eligible identities with working sites to fill the page.",
+      "stage": "carried_forward_exact"
+    }
+  ],
+  "partialPriorityAudits": [
+    {
+      "city": "destin-fl",
+      "category": "auto-body-collision",
+      "sourceVerifiedAt": "2026-12-10",
+      "displayed": 7,
+      "verifiedQualifyingLowerBound": 5,
+      "verifiedBusinesses": [
+        {
+          "name": "A1 Collision Repair",
+          "sourceUrls": [
+            "https://a1collisionshop.com/collision-repair-destin-fl"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "All Pro Paint and Body",
+          "sourceUrls": [
+            "https://allpropaintandbody.com/Accessibility?domain=allpropaintandbody"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "Coastal Excellence Mobile Dent Repair",
+          "sourceUrls": [
+            "https://www.coastalexcellencemobiledentrepair.com/location/destin-florida"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "Mullins Auto Body",
+          "sourceUrls": [
+            "https://www.mullinsautobody850.com/services"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "Transcendent Paintless Dent Removal",
+          "sourceUrls": [
+            "https://pensacoladentrepair.com/"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        }
+      ],
+      "verificationBlockers": [
+        {
+          "name": "Gross & Son Paint & Body Shop",
+          "sourceUrls": [
+            "https://grossandson.net/services/"
+          ],
+          "reason": "Indexed first-party page names this city for collision repair. Direct requests to the listed official destination returned HTTP 403, so destination verification remains pending."
+        },
+        {
+          "name": "Crestview Paint & Body",
+          "sourceUrls": [
+            "https://crestviewpaintandbody.com/"
+          ],
+          "reason": "The official site describes its Crestview operation and countywide reputation. City-specific or explicit countywide collision-service coverage is still unconfirmed."
+        }
+      ]
+    },
+    {
+      "city": "fort-walton-beach-fl",
+      "category": "auto-body-collision",
+      "sourceVerifiedAt": "2026-12-10",
+      "displayed": 10,
+      "verifiedQualifyingLowerBound": 8,
+      "verifiedBusinesses": [
+        {
+          "name": "A1 Collision Repair",
+          "sourceUrls": [
+            "https://a1collisionshop.com/",
+            "https://a1collisionshop.com/assets/index-_-vAXhgT.js"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "All Pro Paint and Body",
+          "sourceUrls": [
+            "https://allpropaintandbody.com/"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "Beal Paint and Body",
+          "sourceUrls": [
+            "https://bealpaintandbody.com/"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "Coastal Excellence Mobile Dent Repair",
+          "sourceUrls": [
+            "https://www.coastalexcellencemobiledentrepair.com/location/fort-walton-beach-fl"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "Emerald Coast Collision Repair",
+          "sourceUrls": [
+            "https://emeraldcoastcollisionrepair.com/"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "Fort Walton Beach Auto & Body Repair",
+          "sourceUrls": [
+            "https://www.fortwaltonbeachautoandbodyrepair.com/"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "Miracle Strip Body Shop",
+          "sourceUrls": [
+            "https://www.miraclestripbodyshop.com/"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "Transcendent Paintless Dent Removal",
+          "sourceUrls": [
+            "https://pensacoladentrepair.com/"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        }
+      ],
+      "verificationBlockers": [
+        {
+          "name": "Gross & Son Paint & Body Shop",
+          "sourceUrls": [
+            "https://grossandson.net/services/"
+          ],
+          "reason": "Indexed first-party page names this city for collision repair. Direct requests to the listed official destination returned HTTP 403, so destination verification remains pending."
+        },
+        {
+          "name": "Crestview Paint & Body",
+          "sourceUrls": [
+            "https://crestviewpaintandbody.com/"
+          ],
+          "reason": "The official site describes its Crestview operation and countywide reputation. City-specific or explicit countywide collision-service coverage is still unconfirmed."
+        }
+      ]
+    }
+  ],
+  "placements": [
+    {
+      "name": "Alabama Flooring Contractors LLC",
+      "city": "dothan-al",
+      "category": "flooring",
+      "baselineBusiness": false,
+      "sourceUrl": "https://alabamaflooringcontractors.net/",
+      "sourceVerifiedAt": "2026-12-10",
+      "evidenceNote": "Alabama Flooring Contractors’ Dothan location installs carpet, tile and luxury vinyl for homeowners. The official site documents completed flooring installation as a direct service.",
+      "publicPageUrl": "https://whoknowsapro.com/dothan-al/flooring",
+      "profileUrl": "https://whoknowsapro.com/business/alabama-flooring-contractors-llc?region=dothan-al&trade=flooring"
+    },
+    {
+      "name": "Gerard Construction LLC",
+      "city": "gulfport-ms",
+      "category": "flooring",
+      "baselineBusiness": false,
+      "sourceUrl": "https://larrygerardinc.com/flooring-installation-repair/",
+      "sourceVerifiedAt": "2026-12-10",
+      "evidenceNote": "Gerard Construction installs and repairs residential flooring from subfloor preparation through trim. Its official service area explicitly includes Gulfport.",
+      "publicPageUrl": "https://whoknowsapro.com/gulfport-ms/flooring",
+      "profileUrl": "https://whoknowsapro.com/business/gerard-construction-llc?region=gulfport-ms&trade=flooring"
+    },
+    {
+      "name": "Gerard Construction LLC",
+      "city": "biloxi-ms",
+      "category": "flooring",
+      "baselineBusiness": false,
+      "sourceUrl": "https://larrygerardinc.com/flooring-installation-repair/",
+      "sourceVerifiedAt": "2026-12-10",
+      "evidenceNote": "Gerard Construction installs and repairs residential flooring from subfloor preparation through trim. Its official service area explicitly includes Biloxi.",
+      "publicPageUrl": "https://whoknowsapro.com/biloxi-ms/flooring",
+      "profileUrl": "https://whoknowsapro.com/business/gerard-construction-llc?region=biloxi-ms&trade=flooring"
+    },
+    {
+      "name": "Gerard Construction LLC",
+      "city": "gulfport-ms",
+      "category": "painting",
+      "baselineBusiness": false,
+      "sourceUrl": "https://larrygerardinc.com/interior-exterior-painting/",
+      "sourceVerifiedAt": "2026-12-10",
+      "evidenceNote": "Gerard Construction’s Gulfport painting page offers residential interior and exterior painting and describes the crew’s drywall, trim and exterior-surface preparation.",
+      "publicPageUrl": "https://whoknowsapro.com/gulfport-ms/painting",
+      "profileUrl": "https://whoknowsapro.com/business/gerard-construction-llc?region=gulfport-ms&trade=painting"
+    },
+    {
+      "name": "LM Doors and Windows Repair",
+      "city": "miami-fl",
+      "category": "garage-door-repair",
+      "baselineBusiness": false,
+      "sourceUrl": "https://lmdoorswindowsrepair.com/garage-door-repair/",
+      "sourceVerifiedAt": "2026-12-10",
+      "evidenceNote": "The family-owned LM repair team replaces garage springs and cables and repairs openers for homeowners. Its official Miami page and garage service coverage both support Miami.",
+      "publicPageUrl": "https://whoknowsapro.com/miami-fl/garage-door-repair",
+      "profileUrl": "https://whoknowsapro.com/business/lm-doors-and-windows-repair?region=miami-fl&trade=garage-door-repair"
+    },
+    {
+      "name": "Panhandle Pools Inc.",
+      "city": "grayton-beach-fl",
+      "category": "pool-installation",
+      "baselineBusiness": true,
+      "sourceUrl": "https://panhandlepoolsfl.com/about-us",
+      "sourceVerifiedAt": "2026-12-10",
+      "evidenceNote": "Panhandle Pools builds private in-ground vinyl and Gunite pools. Its stated Walton County service area includes Grayton Beach, identified by the county tourism office.",
+      "publicPageUrl": "https://whoknowsapro.com/grayton-beach-fl/pool-installation",
+      "profileUrl": "https://whoknowsapro.com/business/panhandle-pools-inc?region=grayton-beach-fl&trade=pool-installation"
+    },
+    {
+      "name": "Rocky's Termite & Pest Control",
+      "city": "pace-fl",
+      "category": "pest-control",
+      "baselineBusiness": true,
+      "sourceUrl": "https://rockystermite.com/service-area-pace-florida",
+      "sourceVerifiedAt": "2026-12-10",
+      "evidenceNote": "Rocky’s provides home pest inspections and ongoing treatments for ants, roaches and other household pests. The official Pace page specifically covers local homeowners.",
+      "publicPageUrl": "https://whoknowsapro.com/pace-fl/pest-control",
+      "profileUrl": "https://whoknowsapro.com/business/rocky-s-termite-pest-control?region=pace-fl&trade=pest-control"
+    },
+    {
+      "name": "Rocky's Termite & Pest Control",
+      "city": "fairhope-al",
+      "category": "pest-control",
+      "baselineBusiness": true,
+      "sourceUrl": "https://rockystermite.com/service-area-fairhope-alabama",
+      "sourceVerifiedAt": "2026-12-10",
+      "evidenceNote": "Rocky’s provides home pest inspections and ongoing treatments for ants, roaches and other household pests. The official Fairhope page specifically covers local homeowners.",
+      "publicPageUrl": "https://whoknowsapro.com/fairhope-al/pest-control",
+      "profileUrl": "https://whoknowsapro.com/business/rocky-s-termite-pest-control?region=fairhope-al&trade=pest-control"
+    },
+    {
+      "name": "Rocky's Termite & Pest Control",
+      "city": "gulf-shores-al",
+      "category": "pest-control",
+      "baselineBusiness": true,
+      "sourceUrl": "https://rockystermite.com/service-area-gulf-shores-alabama",
+      "sourceVerifiedAt": "2026-12-10",
+      "evidenceNote": "Rocky’s provides home pest inspections and ongoing treatments for ants, roaches and other household pests. The official Gulf Shores page specifically covers local homeowners.",
+      "publicPageUrl": "https://whoknowsapro.com/gulf-shores-al/pest-control",
+      "profileUrl": "https://whoknowsapro.com/business/rocky-s-termite-pest-control?region=gulf-shores-al&trade=pest-control"
+    },
+    {
+      "name": "Rocky's Termite & Pest Control",
+      "city": "foley-al",
+      "category": "pest-control",
+      "baselineBusiness": true,
+      "sourceUrl": "https://rockystermite.com/service-area-foley-alabama",
+      "sourceVerifiedAt": "2026-12-10",
+      "evidenceNote": "Rocky’s provides home pest inspections and ongoing treatments for ants, roaches and other household pests. The official Foley page specifically covers local homeowners.",
+      "publicPageUrl": "https://whoknowsapro.com/foley-al/pest-control",
+      "profileUrl": "https://whoknowsapro.com/business/rocky-s-termite-pest-control?region=foley-al&trade=pest-control"
+    }
+  ],
+  "research": {
+    "distinctNamedBusinessesAndLeadsWithRecordedDecision": 54,
+    "sourceUrlsDirectlyChecked": 299,
+    "distinctSourceDomainsDirectlyChecked": 213,
+    "currentPendingDecisions": 29,
+    "combinedPending": 759,
+    "researchSources": "Company-owned websites, public corporate records and government sources. Search results supplied discovery leads only.",
+    "blockers": [
+      "Priority appliance and collision searches repeatedly surfaced existing businesses, national brands and providers without working first-party sites.",
+      "Unknown residential service, exact city evidence, operator identity or working official links prevented other candidates from qualifying.",
+      "Company ownership and public identity were checked against fixed repository and live directory baselines. Private claim and billing records were outside the audit."
+    ]
+  },
+  "runCandidateDecisions": [
+    {
+      "name": "Veteran Septic and Site Construction",
+      "city": "panama-city-fl",
+      "category": "septic-services",
+      "sourceUrl": "https://veteranseptic.net/",
+      "officialStatus": 200,
+      "officialDestination": "https://veteranseptic.net/",
+      "sourceVerifiedAt": "2026-12-10",
+      "status": "pending",
+      "reason": "First-party site identifies the owner and septic services. The public filing places the company in Youngstown. Need explicit first-party coverage or a residential Panama City project."
+    },
+    {
+      "name": "Veteran Septic and Site Construction",
+      "city": "panama-city-beach-fl",
+      "category": "septic-services",
+      "sourceUrl": "https://veteranseptic.net/",
+      "officialStatus": 200,
+      "officialDestination": "https://veteranseptic.net/",
+      "sourceVerifiedAt": "2026-12-10",
+      "status": "pending",
+      "reason": "First-party site confirms direct septic work. Need independent city-specific residential service evidence for Panama City Beach."
+    },
+    {
+      "name": "A1 Septic Worx LLC",
+      "city": "panama-city-fl",
+      "category": "septic-services",
+      "sourceUrl": "https://safer.fmcsa.dot.gov/query.asp?original_query_param=NAME&original_query_string=A1+SEPTIC+WORX+LLC&query_param=USDOT&query_string=3730120&query_type=queryCarrierSnapshot&searchtype=ANY",
+      "officialStatus": null,
+      "officialDestination": null,
+      "sourceVerifiedAt": "2026-12-10",
+      "status": "pending",
+      "reason": "Public carrier record corroborates identity. Could not find a working company-owned site with household septic and city evidence."
+    },
+    {
+      "name": "Beach Septic Tank Service",
+      "city": "panama-city-beach-fl",
+      "category": "septic-services",
+      "sourceUrl": null,
+      "officialStatus": null,
+      "officialDestination": null,
+      "sourceVerifiedAt": "2026-12-10",
+      "status": "pending",
+      "reason": "Discovery returned third-party profiles. A working official site and residential scope still need verification."
+    },
+    {
+      "name": "Mr. Poop Lift Pump and Septic",
+      "city": "panama-city-beach-fl",
+      "category": "septic-services",
+      "sourceUrl": null,
+      "officialStatus": null,
+      "officialDestination": null,
+      "sourceVerifiedAt": "2026-12-10",
+      "status": "pending",
+      "reason": "Florida entity record confirms a Panama City Beach address. An official service website is still needed."
+    },
+    {
+      "name": "Dr. Pumper Septic",
+      "city": "panama-city-fl",
+      "category": "septic-services",
+      "sourceUrl": null,
+      "officialStatus": null,
+      "officialDestination": null,
+      "sourceVerifiedAt": "2026-12-10",
+      "status": "pending",
+      "reason": "Search located public records and third-party listings. Need a working company-controlled website with evidence for Panama City."
+    },
+    {
+      "name": "Southern Home Appliance Services LLC",
+      "city": "crestview-fl",
+      "category": "appliance-repair",
+      "sourceUrl": "https://www.southernhomeapplianceservices.com/",
+      "officialStatus": 503,
+      "officialDestination": "https://www.southernhomeapplianceservices.com/",
+      "sourceVerifiedAt": "2026-12-10",
+      "status": "pending",
+      "reason": "Attempted candidate domains returned connection errors. A working site tied to the company remains unverified."
+    },
+    {
+      "name": "Murphy’s Home Services",
+      "city": "fort-walton-beach-fl",
+      "category": "appliance-repair",
+      "sourceUrl": "https://murphyshomeservices.com/fort-walton-beach-appliance-repair/",
+      "officialStatus": 403,
+      "officialDestination": "https://murphyshomeservices.com/fort-walton-beach-appliance-repair/",
+      "sourceVerifiedAt": "2026-12-10",
+      "status": "pending",
+      "reason": "First-party residential city page is indexed. Direct follow-through returned 403 on both hostname variants, and durable prior records flag possible operator succession."
+    },
+    {
+      "name": "Affordable Appliance Repair",
+      "city": "panama-city-fl",
+      "category": "appliance-repair",
+      "sourceUrl": null,
+      "officialStatus": null,
+      "officialDestination": null,
+      "sourceVerifiedAt": "2026-12-10",
+      "status": "pending",
+      "reason": "Search returned third-party profiles. Need an official site identifying the Panama City operator and its home appliance work."
+    },
+    {
+      "name": "Wreck-A-Mended Collision Center",
+      "city": "panama-city-fl",
+      "category": "auto-body-collision",
+      "sourceUrl": null,
+      "officialStatus": null,
+      "officialDestination": null,
+      "sourceVerifiedAt": "2026-12-10",
+      "status": "pending",
+      "reason": "Directory records identify a shop in the area. No working first-party collision site found for this business."
+    },
+    {
+      "name": "O’Brien’s Body Shop",
+      "city": "fort-walton-beach-fl",
+      "category": "auto-body-collision",
+      "sourceUrl": null,
+      "officialStatus": null,
+      "officialDestination": null,
+      "sourceVerifiedAt": "2026-12-10",
+      "status": "pending",
+      "reason": "Search identified a Fort Walton Beach shop without a confirmed first-party repair website."
+    },
+    {
+      "name": "Panhandle Paint & Body",
+      "city": "fort-walton-beach-fl",
+      "category": "auto-body-collision",
+      "sourceUrl": null,
+      "officialStatus": null,
+      "officialDestination": null,
+      "sourceVerifiedAt": "2026-12-10",
+      "status": "pending",
+      "reason": "Search identified a Fort Walton Beach operation. Need working first-party site and evidence of current consumer collision work."
+    },
+    {
+      "name": "Zaps Pest Control",
+      "city": "panama-city-fl",
+      "category": "pest-control",
+      "sourceUrl": null,
+      "officialStatus": null,
+      "officialDestination": null,
+      "sourceVerifiedAt": "2026-12-10",
+      "status": "pending",
+      "reason": "Need a company-owned official website with first-party Panama City residential treatment and local operator identity."
+    },
+    {
+      "name": "Florida Waterscapes NWF",
+      "city": "crestview-fl",
+      "category": "pool-installation",
+      "sourceUrl": null,
+      "officialStatus": null,
+      "officialDestination": null,
+      "sourceVerifiedAt": "2026-12-10",
+      "status": "pending",
+      "reason": "Florida contractor listing identifies a Crestview business. The similarly named Odessa website belongs to a different operation."
+    },
+    {
+      "name": "Ashley Marine",
+      "city": "dothan-al",
+      "category": "marine-services",
+      "sourceUrl": "https://www.ashleysboats.com/contact",
+      "officialStatus": 200,
+      "officialDestination": "https://www.ashleysboats.com/contact",
+      "sourceVerifiedAt": "2026-12-10",
+      "status": "pending",
+      "reason": "Official site identifies the Dothan branch and sells recreational boats. Need proof of a Dothan workshop performing consumer marine repair."
+    },
+    {
+      "name": "Dothan Marine",
+      "city": "dothan-al",
+      "category": "marine-services",
+      "sourceUrl": "https://www.dothanmarine.com/",
+      "officialStatus": 200,
+      "officialDestination": "https://www.v88toto50.com/m/event.php",
+      "sourceVerifiedAt": "2026-12-10",
+      "status": "pending",
+      "reason": "The proposed domain redirected to unrelated content. Need a current official company domain with local marine repair."
+    },
+    {
+      "name": "S & J Irrigation",
+      "city": "dothan-al",
+      "category": "irrigation-sprinkler-repair",
+      "sourceUrl": "https://www.sandjirrigation.com/irrigation-sprinkler-system/3767083",
+      "officialStatus": null,
+      "officialDestination": null,
+      "sourceVerifiedAt": "2026-12-10",
+      "status": "pending",
+      "reason": "The service page is indexed but direct access returned an unpublished-site error. Need a working official destination."
+    },
+    {
+      "name": "Dothan Glass Company",
+      "city": "dothan-al",
+      "category": "hurricane-shutters-impact-windows",
+      "sourceUrl": "https://www.dothanglass.com/residential",
+      "officialStatus": 200,
+      "officialDestination": "https://www.dothanglass.com/residential",
+      "sourceVerifiedAt": "2026-12-10",
+      "status": "pending",
+      "reason": "Offers residential glazing. No impact-rated window or hurricane shutter installation verified for Dothan."
+    },
+    {
+      "name": "The Roberson Companies",
+      "city": "biloxi-ms",
+      "category": "flooring",
+      "sourceUrl": "https://therobersoncompanies.com/service-areas/biloxi-ms",
+      "officialStatus": 429,
+      "officialDestination": "https://therobersoncompanies.com/service-areas/biloxi-ms",
+      "sourceVerifiedAt": "2026-12-10",
+      "status": "pending",
+      "reason": "First-party page is indexed for LVP installation. Direct requests return a security checkpoint. Need successful official follow-through and operator confirmation."
+    },
+    {
+      "name": "Magnolia Home Response",
+      "city": "gulfport-ms",
+      "category": "water-damage-mold-remediation",
+      "sourceUrl": "https://magnoliahomeresponse.com/about",
+      "officialStatus": 200,
+      "officialDestination": "https://magnoliahomeresponse.com/about",
+      "sourceVerifiedAt": "2026-12-10",
+      "status": "pending",
+      "reason": "Official-looking pages claim local crews. A named, accountable operator and evidence tying it to direct Gulfport residential work still need corroboration."
+    },
+    {
+      "name": "Jackson Restoration Co",
+      "city": "gulfport-ms",
+      "category": "water-damage-mold-remediation",
+      "sourceUrl": "https://jacksonrestorationco.com/gulfport/",
+      "officialStatus": 200,
+      "officialDestination": "https://jacksonrestorationco.com/gulfport/",
+      "sourceVerifiedAt": "2026-12-10",
+      "status": "pending",
+      "reason": "The location page claims household restoration. Service disclosures place verification responsibility on the customer hiring the contractor. Direct operator identity remains unverified."
+    },
+    {
+      "name": "Gulfport Water Damage Restoration",
+      "city": "gulfport-ms",
+      "category": "water-damage-mold-remediation",
+      "sourceUrl": "https://gulfportwaterdamage.com/about/",
+      "officialStatus": 200,
+      "officialDestination": "https://gulfportwaterdamage.com/about/",
+      "sourceVerifiedAt": "2026-12-10",
+      "status": "pending",
+      "reason": "Generic branding and a missing contact page prevented confirmation of the accountable local provider."
+    },
+    {
+      "name": "Bright Bayou Electric",
+      "city": "baton-rouge-la",
+      "category": "generator-installation",
+      "sourceUrl": "https://brightlightelec.com/",
+      "officialStatus": 200,
+      "officialDestination": "https://brightlightelec.com/",
+      "sourceVerifiedAt": "2026-12-10",
+      "status": "pending",
+      "reason": "Site states calls can go to an independent contractor who quotes and performs the work. Keep pending unless an accountable local installer can be tied to the placement."
+    },
+    {
+      "name": "Premier Concrete Solutions",
+      "city": "jacksonville-fl",
+      "category": "concrete",
+      "sourceUrl": "https://premierconcretesolutionsllc.com/",
+      "officialStatus": 200,
+      "officialDestination": "https://premierconcretesolutionsllc.com/",
+      "sourceVerifiedAt": "2026-12-10",
+      "status": "pending",
+      "reason": "Residential driveway service is claimed. The page includes a placeholder phone number and the named local operating identity was not confirmed."
+    },
+    {
+      "name": "FixIt Appliance Repair",
+      "city": "fort-lauderdale-fl",
+      "category": "appliance-repair",
+      "sourceUrl": "https://fixit-appliance.com/",
+      "officialStatus": 200,
+      "officialDestination": "https://fixit-appliance.com/",
+      "sourceVerifiedAt": "2026-12-10",
+      "status": "pending",
+      "reason": "Footer also markets an Oahu service. Confirm the independent business identity, local operations and the relationship between Florida and Hawaii before using this brand."
+    },
+    {
+      "name": "Southern Lakes Marine Services",
+      "city": "birmingham-al",
+      "category": "marine-services",
+      "sourceUrl": "https://www.southernlakesmarineservices.com/",
+      "officialStatus": 404,
+      "officialDestination": "https://www.southernlakesmarineservices.com/",
+      "sourceVerifiedAt": "2026-12-10",
+      "status": "pending",
+      "reason": "Proposed official domain displays an expired site."
+    },
+    {
+      "name": "A+ Dent Medic",
+      "city": "orange-beach-al",
+      "category": "auto-body-collision",
+      "sourceUrl": "https://aplusdentmedic.com/service-areas",
+      "officialStatus": 200,
+      "officialDestination": "https://aplusdentmedic.com/service-areas",
+      "sourceVerifiedAt": "2026-12-10",
+      "status": "pending",
+      "reason": "Provider’s first-party city pages list Gulf Shores, Foley and Daphne. Need evidence for Orange Beach rather than extrapolating from neighboring towns."
+    },
+    {
+      "name": "Crash Champions",
+      "city": "gulf-shores-al",
+      "category": "auto-body-collision",
+      "sourceUrl": "https://crashchampions.com/locations/gulf-shores",
+      "officialStatus": null,
+      "officialDestination": null,
+      "sourceVerifiedAt": "2026-12-10",
+      "status": "rejected_national",
+      "reason": "Official national-brand store locator identifies the local branch. No local listing was added."
+    },
+    {
+      "name": "Gerber Collision & Glass",
+      "city": "crestview-fl",
+      "category": "auto-body-collision",
+      "sourceUrl": "https://www.gerbercollision.com/locations/crestview-fl",
+      "officialStatus": null,
+      "officialDestination": null,
+      "sourceVerifiedAt": "2026-12-10",
+      "status": "rejected_national",
+      "reason": "Official national-brand locator identifies this as the chain’s Crestview location."
+    },
+    {
+      "name": "Carmedic",
+      "city": "fort-walton-beach-fl",
+      "category": "auto-body-collision",
+      "sourceUrl": "https://www.carmedic.biz/find-a-carmedic/florida/fort-walton-beach/",
+      "officialStatus": null,
+      "officialDestination": null,
+      "sourceVerifiedAt": "2026-12-10",
+      "status": "rejected_national",
+      "reason": "First-party store finder identifies this as an operator in Carmedic’s national network."
+    },
+    {
+      "name": "The DENT-ist Paintless Dent Repair",
+      "city": "panama-city-beach-fl",
+      "category": "auto-body-collision",
+      "sourceUrl": "https://panamacitydentrepair.com/",
+      "officialStatus": 200,
+      "officialDestination": "https://panamacitydentrepair.com/",
+      "sourceVerifiedAt": "2026-12-10",
+      "status": "pending",
+      "reason": "The provider is already listed for Panama City. Official site names Panama City, not Panama City Beach."
+    },
+    {
+      "name": "Telford Reynolds Electric",
+      "city": "panama-city-beach-fl",
+      "category": "generator-installation",
+      "sourceUrl": "https://telfordreynoldselectric.com/locations/",
+      "officialStatus": 200,
+      "officialDestination": "https://telfordreynoldselectric.com/locations",
+      "sourceVerifiedAt": "2026-12-10",
+      "status": "pending",
+      "reason": "Official pages establish the Panama City operation and standby generator work. Need service coverage for Panama City Beach."
+    },
+    {
+      "name": "Cook's Pest Control",
+      "city": "panama-city-fl",
+      "category": "pest-control",
+      "sourceUrl": "https://cookspest.com/",
+      "officialStatus": null,
+      "officialDestination": null,
+      "sourceVerifiedAt": "2026-12-10",
+      "status": "already_listed",
+      "reason": "City listing already exists. No new identity or placement counted."
+    },
+    {
+      "name": "Chorus Pest",
+      "city": "panama-city-fl",
+      "category": "pest-control",
+      "sourceUrl": "https://callchorus.com/about/",
+      "officialStatus": null,
+      "officialDestination": null,
+      "sourceVerifiedAt": "2026-12-10",
+      "status": "already_listed",
+      "reason": "Company documents a regional pest division. Former ownership of a company acquired by Anticimex does not establish that Chorus itself belongs to that group."
+    },
+    {
+      "name": "Purvis Appliance Repair LLC",
+      "city": "crestview-fl",
+      "category": "appliance-repair",
+      "sourceUrl": "https://purvisappliancerepair.com/",
+      "officialStatus": 200,
+      "officialDestination": "https://purvisappliancerepair.com/",
+      "sourceVerifiedAt": "2026-12-10",
+      "status": "already_listed",
+      "reason": "Fixed baseline includes this Crestview identity."
+    },
+    {
+      "name": "People 1st Home Services",
+      "city": "crestview-fl",
+      "category": "appliance-repair",
+      "sourceUrl": "https://people1sthomeservices.com/",
+      "officialStatus": 200,
+      "officialDestination": "https://people1sthomeservices.com/",
+      "sourceVerifiedAt": "2026-12-10",
+      "status": "already_listed",
+      "reason": "Fixed baseline includes this Crestview appliance provider."
+    },
+    {
+      "name": "Dobbs Appliance Repair LLC",
+      "city": "panama-city-fl",
+      "category": "appliance-repair",
+      "sourceUrl": "https://dobbsappliance.com/",
+      "officialStatus": 200,
+      "officialDestination": "https://dobbsappliance.com/",
+      "sourceVerifiedAt": "2026-12-10",
+      "status": "already_listed",
+      "reason": "Fixed baseline includes this Panama City business."
+    },
+    {
+      "name": "Davis Appliance",
+      "city": "grayton-beach-fl",
+      "category": "appliance-repair",
+      "sourceUrl": "https://www.davisappliances.com/areas/",
+      "officialStatus": 200,
+      "officialDestination": "https://www.davisappliances.com/areas/",
+      "sourceVerifiedAt": "2026-12-10",
+      "status": "already_listed",
+      "reason": "Official service area names Grayton Beach and the current page already includes this family business."
+    },
+    {
+      "name": "Sunshine Irrigation Co",
+      "city": "crestview-fl",
+      "category": "irrigation-sprinkler-repair",
+      "sourceUrl": "https://sunshineirrigationco.com/",
+      "officialStatus": 200,
+      "officialDestination": "https://sunshineirrigationco.com/",
+      "sourceVerifiedAt": "2026-12-10",
+      "status": "already_listed",
+      "reason": "Official pages document the Crestview operation. Its matching identity already appears on the page."
+    },
+    {
+      "name": "House 2 House Lawn Care",
+      "city": "crestview-fl",
+      "category": "irrigation-sprinkler-repair",
+      "sourceUrl": "https://house2houselawns.com/irrigation-repairs-lawn-sprinklers-florida.html",
+      "officialStatus": 200,
+      "officialDestination": "https://house2houselawns.com/irrigation-repairs-lawn-sprinklers-florida.html",
+      "sourceVerifiedAt": "2026-12-10",
+      "status": "already_listed",
+      "reason": "Crestview placement already exists and the official page confirms sprinkler repair."
+    },
+    {
+      "name": "I Can Do All Things Pest Control",
+      "city": "panama-city-fl",
+      "category": "pest-control",
+      "sourceUrl": "https://icdatpestcontrol.com/about-us/",
+      "officialStatus": 200,
+      "officialDestination": "https://icdatpestcontrol.com/about-us/",
+      "sourceVerifiedAt": "2026-12-10",
+      "status": "already_listed",
+      "reason": "Fixed baseline includes the same locally operated provider."
+    },
+    {
+      "name": "Arrow Pest Service",
+      "city": "panama-city-fl",
+      "category": "pest-control",
+      "sourceUrl": "https://arrowps.com/",
+      "officialStatus": 200,
+      "officialDestination": "https://arrowps.com/",
+      "sourceVerifiedAt": "2026-12-10",
+      "status": "already_listed",
+      "reason": "Fixed baseline includes this Panama City identity. This domain belongs to the local Glover business."
+    },
+    {
+      "name": "BCR Collision Center",
+      "city": "foley-al",
+      "category": "auto-body-collision",
+      "sourceUrl": "https://www.bcrcollisioncenter.com/",
+      "officialStatus": 200,
+      "officialDestination": "https://www.bcrcollisioncenter.com/",
+      "sourceVerifiedAt": "2026-12-10",
+      "status": "already_listed",
+      "reason": "The Foley shop is already on the public page."
+    },
+    {
+      "name": "Unique Collision Center",
+      "city": "gulfport-ms",
+      "category": "auto-body-collision",
+      "sourceUrl": "https://uniquecollisioncenter.com/about-us/",
+      "officialStatus": null,
+      "officialDestination": null,
+      "sourceVerifiedAt": "2026-12-10",
+      "status": "already_listed",
+      "reason": "Official site identifies three locally operated Mississippi shops. Gulfport is already listed."
+    },
+    {
+      "name": "HomeLyft Restoration",
+      "city": "gulfport-ms",
+      "category": "water-damage-mold-remediation",
+      "sourceUrl": "https://www.homelyft.net/about/",
+      "officialStatus": 200,
+      "officialDestination": "https://www.homelyft.net/about/",
+      "sourceVerifiedAt": "2026-12-10",
+      "status": "already_listed",
+      "reason": "The first-party Gulfport operation already appears in the fixed baseline."
+    },
+    {
+      "name": "Hittman Services",
+      "city": "baton-rouge-la",
+      "category": "appliance-repair",
+      "sourceUrl": "https://www.hittmanservices.com/",
+      "officialStatus": 200,
+      "officialDestination": "https://www.hittmanservices.com/",
+      "sourceVerifiedAt": "2026-12-10",
+      "status": "already_listed",
+      "reason": "Despite the commercial-focused page heading, the official site expressly offers appliance repairs to Baton Rouge homeowners."
+    },
+    {
+      "name": "Captain's Choice",
+      "city": "fort-walton-beach-fl",
+      "category": "marine-services",
+      "sourceUrl": "https://www.captainschoiceboats.com/",
+      "officialStatus": 403,
+      "officialDestination": "https://www.captainschoiceboats.com/",
+      "sourceVerifiedAt": "2026-12-10",
+      "status": "already_listed",
+      "reason": "The Florida profile’s domain and corporation are distinct from the OneWater dealership in South Carolina."
+    }
+  ],
+  "pendingCandidatesFile": "pending-candidates-fill1000ft-2026-12-10.json",
+  "historicalFlagsFile": "historical-flags-fill1000ft-2026-12-10.json",
+  "freshHistoricalFlagCount": 5,
+  "historicalFlagReasonCounts": {
+    "unsupported_residential_service": 92,
+    "duplicate_identity": 7,
+    "unsupported_geography": 298,
+    "intermediary_status": 4,
+    "incorrect_category": 42,
+    "national_brand": 22,
+    "unsupported_local_operator": 4,
+    "invalid_official_website": 13
+  },
+  "refreshedHistoricalEvidence": [
+    {
+      "name": "Rettig Auto Body / Rettig Collision Pros",
+      "city": "daphne-al",
+      "category": "auto-body-collision",
+      "sourceUrls": [
+        "https://www.rettigautobody.com/",
+        "https://www.rettigautobody.com/contact",
+        "https://rettigcollision.squarespace.com/contact",
+        "https://whoknowsapro.com/daphne-al/auto-body-collision",
+        "https://rettigcollision.com/"
+      ],
+      "reasonCodes": [
+        "duplicate_identity"
+      ],
+      "sourceVerifiedAt": "2026-12-05",
+      "observedVisible": true,
+      "excludeExtraFromVerifiedCounts": true,
+      "evidence": "The official pages use both business names and show the same Daphne shop and phone. Both public profiles refer to one business.",
+      "visibilityRecheckedAt": "2026-12-10"
+    }
+  ],
+  "historicalCommercialNetworkChecks": [
+    {
+      "name": "Retail Fix It",
+      "official": "https://retailfixit.com/",
+      "publicStatus": 404,
+      "evidence": "The official site advertises nationwide retail facilities maintenance. It supplies no evidence for local residential locksmith placement.",
+      "publicUrl": "https://whoknowsapro.com/business/retail-fix-it",
+      "recheckedAt": "2026-12-10",
+      "officialStatus": 200,
+      "officialDestination": "https://retailfixit.com/"
+    },
+    {
+      "name": "Command7",
+      "official": "https://command7.com/",
+      "publicStatus": 404,
+      "evidence": "Official site describes national facilities maintenance.",
+      "publicUrl": "https://whoknowsapro.com/business/command7",
+      "recheckedAt": "2026-12-10",
+      "officialStatus": 200,
+      "officialDestination": "https://www.command7.com/"
+    },
+    {
+      "name": "Total Building Solutions, Inc.",
+      "official": "https://totalbuilding.solutions/services",
+      "publicStatus": 200,
+      "evidence": "Previously flagged commercial facilities placements remain visible and excluded from qualifying counts.",
+      "publicUrl": "https://whoknowsapro.com/business/total-building-solutions-inc",
+      "recheckedAt": "2026-12-10",
+      "officialStatus": 200,
+      "officialDestination": "https://totalbuilding.solutions/services"
+    },
+    {
+      "name": "Call Allen Appliance Services",
+      "official": "https://callallenapplianceservices.com/",
+      "publicUrl": "https://whoknowsapro.com/business/call-allen-appliance-services",
+      "publicStatus": 404,
+      "recheckedAt": "2026-12-09",
+      "evidence": "The previous run suppressed this nationwide brand through the public gate. The profile still returns 404."
+    }
+  ],
+  "retailFixIt": {
+    "name": "Retail Fix It",
+    "official": "https://retailfixit.com/",
+    "publicStatus": 404,
+    "evidence": "The official site advertises nationwide retail facilities maintenance. It supplies no evidence for local residential locksmith placement.",
+    "publicUrl": "https://whoknowsapro.com/business/retail-fix-it",
+    "recheckedAt": "2026-12-10",
+    "officialStatus": 200,
+    "officialDestination": "https://retailfixit.com/"
+  },
+  "placementEvidenceFile": "placement-evidence-fill1000ft-2026-12-10.json",
+  "nationalVisibilityEvidenceFile": "national-brand-fill1000ft-2026-12-10.json",
+  "nationalVisibilityPublication": {
+    "commitSha": "27c7e1d125e6d696d93e9bc2d4597b2218bfe69e",
+    "productionDeploymentId": "dpl_EiQxcgqQiKmn2Hr4tdXpuT5v935f",
+    "deploymentState": "READY",
+    "deploymentUrl": "https://vercel.com/gitmark80s-projects/who-knows-a-pro/EiQxcgqQiKmn2Hr4tdXpuT5v935f",
+    "ciRunId": 48668691555,
+    "ciState": "completed",
+    "ciConclusion": "success",
+    "awaitingMainPublication": 0,
+    "awaitingDeployment": 0,
+    "awaitingLiveVerification": 0
+  },
+  "nationalVisibilityRemovals": [
+    {
+      "name": "Legendary Marine",
+      "businessSlug": "legendary-marine",
+      "domain": "legendarymarine.com",
+      "city": "panama-city-beach-fl",
+      "category": "marine-services",
+      "official": "https://www.legendarymarine.com/service-destin-fl",
+      "sources": [
+        "https://www.onewatermarine.com/location/legendary-marine-panama-city/",
+        "https://www.onewatermarine.com/company/",
+        "https://www.sec.gov/Archives/edgar/data/1772921/000177292126000044/onew-20260630.htm"
+      ],
+      "evidence": "OneWater directly lists Legendary Marine as its Panama City operation. Legendary’s service page identifies the Panama City Beach branch under the same brand.",
+      "pageUrl": "https://whoknowsapro.com/panama-city-beach-fl/marine-services",
+      "publicProfileUrl": "https://whoknowsapro.com/business/legendary-marine",
+      "contextProfileUrl": "https://whoknowsapro.com/business/legendary-marine?region=panama-city-beach-fl&trade=marine-services",
+      "sourceVerifiedAt": "2026-12-10",
+      "status": "deployed_and_live_verified",
+      "baselineProfileStatus": 200,
+      "baselineContextProfileStatus": 200,
+      "baselineCardCount": 1,
+      "officialWebsiteStatus": 200,
+      "finalOfficialDestination": "https://www.legendarymarine.com/service-destin-fl",
+      "afterPageStatus": 200,
+      "afterPublicProfileStatus": 404,
+      "afterContextProfileStatus": 404,
+      "afterCardCount": 0,
+      "presentInSitemap": false,
+      "visibilityRecheckedAt": "2026-12-10"
+    },
+    {
+      "name": "Rambo Marine",
+      "businessSlug": "rambo-marine",
+      "domain": "rambomarine.com",
+      "city": "birmingham-al",
+      "category": "marine-services",
+      "official": "https://www.rambomarine.com/service-center",
+      "sources": [
+        "https://www.onewatermarine.com/location/rambo-marine-birmingham/",
+        "https://www.onewatermarine.com/company/",
+        "https://www.sec.gov/Archives/edgar/data/1772921/000177292126000044/onew-20260630.htm"
+      ],
+      "evidence": "OneWater directly lists Rambo Marine as a brand and describes a nationwide dealer network. Rambo's official service center names its Birmingham location, which shares the same brand and operator.",
+      "pageUrl": "https://whoknowsapro.com/birmingham-al/marine-services",
+      "publicProfileUrl": "https://whoknowsapro.com/business/rambo-marine",
+      "contextProfileUrl": "https://whoknowsapro.com/business/rambo-marine?region=birmingham-al&trade=marine-services",
+      "sourceVerifiedAt": "2026-12-10",
+      "status": "deployed_and_live_verified",
+      "baselineProfileStatus": 200,
+      "baselineContextProfileStatus": 200,
+      "baselineCardCount": 1,
+      "officialWebsiteStatus": 200,
+      "finalOfficialDestination": "https://www.rambomarine.com/service-center",
+      "afterPageStatus": 200,
+      "afterPublicProfileStatus": 404,
+      "afterContextProfileStatus": 404,
+      "afterCardCount": 0,
+      "presentInSitemap": false,
+      "visibilityRecheckedAt": "2026-12-10"
+    },
+    {
+      "name": "Rambo Marine",
+      "businessSlug": "rambo-marine",
+      "domain": "rambomarine.com",
+      "city": "huntsville-al",
+      "category": "marine-services",
+      "official": "https://www.rambomarine.com/service-center",
+      "sources": [
+        "https://www.onewatermarine.com/location/rambo-marine-birmingham/",
+        "https://www.onewatermarine.com/company/",
+        "https://www.sec.gov/Archives/edgar/data/1772921/000177292126000044/onew-20260630.htm"
+      ],
+      "evidence": "OneWater directly lists Rambo Marine as a brand and describes a nationwide dealer network. Rambo's official service center names its Huntsville location, which shares the same brand and operator.",
+      "pageUrl": "https://whoknowsapro.com/huntsville-al/marine-services",
+      "publicProfileUrl": "https://whoknowsapro.com/business/rambo-marine",
+      "contextProfileUrl": "https://whoknowsapro.com/business/rambo-marine?region=huntsville-al&trade=marine-services",
+      "sourceVerifiedAt": "2026-12-10",
+      "status": "deployed_and_live_verified",
+      "baselineProfileStatus": 200,
+      "baselineContextProfileStatus": 200,
+      "baselineCardCount": 1,
+      "officialWebsiteStatus": 200,
+      "finalOfficialDestination": "https://www.rambomarine.com/service-center",
+      "afterPageStatus": 200,
+      "afterPublicProfileStatus": 404,
+      "afterContextProfileStatus": 404,
+      "afterCardCount": 0,
+      "presentInSitemap": false,
+      "visibilityRecheckedAt": "2026-12-10"
+    }
+  ]
+}
