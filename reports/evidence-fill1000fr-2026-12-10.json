@@ -1,0 +1,2285 @@
+{
+  "runDate": "2026-12-10",
+  "baselineCommit": "8977a6efe0ad3df50c3ca506b344b8219ffc34de",
+  "baselineTree": "75ae2226a2cb6ec9cd0914905ccefa075c87487d",
+  "previousCheckpoint": "evidence-fill1000fq-2026-12-10.json",
+  "baseline": {
+    "pages": 1120,
+    "displayedListings": 17109,
+    "atTarget": 311,
+    "belowTarget": 809,
+    "empty": 0,
+    "displayedDeficit": 5614
+  },
+  "activeCatalog": {
+    "cityCount": 40,
+    "visibleCategoryCount": 28,
+    "hiddenCategoryCount": 12,
+    "pages": 1120
+  },
+  "publication": {
+    "commitSha": "22e99b5af35faad0409484993e287fdd712fee17",
+    "productionDeploymentId": "dpl_DyJSDnGZRnuESyiFbAKHCuhrwoXw",
+    "deploymentUrl": "https://vercel.com/gitmark80s-projects/who-knows-a-pro/DyJSDnGZRnuESyiFbAKHCuhrwoXw",
+    "deploymentState": "READY",
+    "previousProductionCommit": null,
+    "ciRunId": 48600454347,
+    "ciState": "success",
+    "candidateCommit": "f31dd0722ab8cfe6755d3c2dfaf2090f6faa2178",
+    "publicationBlocker": "GitHub returned UNKNOWN twice when applying the follow-up commit to main. No production deploy exists for the follow-up at the time of this checkpoint.",
+    "awaitingMainPublication": 3,
+    "awaitingDeployment": 0,
+    "awaitingLiveVerification": 0
+  },
+  "validation": {
+    "build": "pass",
+    "eslint": "pass",
+    "approvalAndNonTestGate": "pass",
+    "nationalDomainGate": "pass",
+    "baselineExistingSeedRowsPreserved": 18693,
+    "fiveListingCollectorCutoffChangedTo": 20,
+    "collectorDryRunPaidCalls": 0,
+    "termsReferralGuard": "pass",
+    "sourceQualification": "pass",
+    "fixedBaselineIdentity": "pass",
+    "publicPageAndOfficialWebsiteChecks": "pass for production placements"
+  },
+  "verifiedNewBusinesses": 5,
+  "newBusinessPlacements": 5,
+  "existingBusinessPlacements": 2,
+  "shortfall": 995,
+  "live": {
+    "pages": 1120,
+    "displayedListings": 17116,
+    "atTarget": 312,
+    "belowTarget": 808,
+    "empty": 0,
+    "displayedDeficit": 5607
+  },
+  "displayedCountDrift": [],
+  "qualifyingCoverage": {
+    "deficitLowerBound": 5850,
+    "pagesWithPositiveDeficitLowerBound": 847,
+    "fullyAuditedPagesAtTarget": 0,
+    "fullyAuditedPagesBelowTarget": 11,
+    "fullyAuditedPagesEmpty": 1,
+    "unknownPages": 1109,
+    "exactDeficit": null
+  },
+  "fullyAuditedPages": [
+    {
+      "city": "auburn-al",
+      "category": "hurricane-shutters-impact-windows",
+      "count": 0,
+      "stage": "previous_full_audit"
+    },
+    {
+      "city": "biloxi-ms",
+      "category": "auto-body-collision",
+      "count": 4,
+      "stage": "previous_full_audit"
+    },
+    {
+      "city": "birmingham-al",
+      "category": "hurricane-shutters-impact-windows",
+      "count": 1,
+      "stage": "previous_full_audit"
+    },
+    {
+      "city": "crestview-fl",
+      "category": "auto-body-collision",
+      "count": 4,
+      "stage": "fresh_full_audit",
+      "sourceVerifiedAt": "2026-12-10",
+      "businesses": [
+        {
+          "name": "A1 Collision Repair",
+          "sources": [
+            "https://a1collisionshop.com/collision-repair-crestview-fl",
+            "https://a1collisionshop.com/assets/index-_-vAXhgT.js"
+          ],
+          "evidence": "The Fort Walton Beach shop names Crestview motorists and describes vehicle collision repair, painting, panel and dent work."
+        },
+        {
+          "name": "All Pro Paint and Body",
+          "sources": [
+            "https://allpropaintandbody.com/",
+            "https://allpropaintandbody.com/Accessibility?domain=allpropaintandbody"
+          ],
+          "evidence": "The full-service local body shop lists Crestview in its service area and offers private-car collision repair and refinishing."
+        },
+        {
+          "name": "Crestview Paint & Body",
+          "sources": [
+            "https://crestviewpaintandbody.com/"
+          ],
+          "evidence": "This family-run shop identifies its Crestview facility and repairs private vehicles after collisions, including frame and body work."
+        },
+        {
+          "name": "Transcendent Paintless Dent Removal",
+          "sources": [
+            "https://pensacoladentrepair.com/"
+          ],
+          "evidence": "The local mobile operator explicitly names Crestview for consumer-vehicle dent and hail-damage repair."
+        }
+      ],
+      "publicUrl": "https://whoknowsapro.com/crestview-fl/auto-body-collision"
+    },
+    {
+      "city": "daphne-al",
+      "category": "auto-body-collision",
+      "count": 4,
+      "stage": "previous_full_audit"
+    },
+    {
+      "city": "fairhope-al",
+      "category": "auto-body-collision",
+      "count": 3,
+      "stage": "previous_full_audit"
+    },
+    {
+      "city": "grayton-beach-fl",
+      "category": "auto-body-collision",
+      "count": 1,
+      "stage": "fresh_full_audit"
+    },
+    {
+      "city": "gulfport-ms",
+      "category": "irrigation-sprinkler-repair",
+      "count": 3,
+      "stage": "previous_full_audit"
+    },
+    {
+      "city": "panama-city-beach-fl",
+      "category": "auto-body-collision",
+      "count": 1,
+      "stage": "fresh_full_audit"
+    },
+    {
+      "city": "panama-city-fl",
+      "category": "auto-body-collision",
+      "count": 5,
+      "stage": "fresh_full_audit",
+      "sourceVerifiedAt": "2026-12-10",
+      "businesses": [
+        {
+          "name": "Legends Body Shop & Classic Car Restoration",
+          "sources": [
+            "https://legendsautobody.com/"
+          ],
+          "evidence": "The Panama City shop serves owners of classic and specialty vehicles and explicitly provides auto body, frame and fiberglass repairs."
+        },
+        {
+          "name": "LuxLine Automotive Refinishing",
+          "sources": [
+            "https://luxlinerefinishing.com/",
+            "https://luxlinerefinishing.com/assets/index-MIhdtjhC.js",
+            "https://www.baycountyfl.gov/498/Bay-County-Municipality-Contacts"
+          ],
+          "evidence": "The shop documents private-car paint, minor collision and dent repair. Its first-party site names Bay County and the county lists Panama City as a municipality."
+        },
+        {
+          "name": "Mike's Auto Collision",
+          "sources": [
+            "https://www.mikesautocollision.net/"
+          ],
+          "evidence": "The Panama City shop offers collision repair, paint refinishing and frame straightening for private motorists."
+        },
+        {
+          "name": "Outlaw Dent Repair",
+          "sources": [
+            "https://www.outlawdentrepair.com/",
+            "https://www.outlawdentrepair.com/hail-damage-repair-pensacola-fl"
+          ],
+          "evidence": "The official hail damage page names Panama City for mobile paintless repair of privately owned vehicles."
+        },
+        {
+          "name": "The Dent-ist Paintless Dent Repair",
+          "sources": [
+            "https://panamacitydentrepair.com/"
+          ],
+          "evidence": "The local Panama City provider performs mobile body dent repair on cars and trucks at the customer’s home or workplace."
+        }
+      ],
+      "publicUrl": "https://whoknowsapro.com/panama-city-fl/auto-body-collision"
+    },
+    {
+      "city": "perdido-key-fl",
+      "category": "auto-body-collision",
+      "count": 2,
+      "stage": "previous_full_audit"
+    }
+  ],
+  "freshFullPageAudits": [
+    {
+      "city": "crestview-fl",
+      "category": "auto-body-collision",
+      "count": 4,
+      "stage": "fresh_full_audit",
+      "sourceVerifiedAt": "2026-12-10",
+      "businesses": [
+        {
+          "name": "A1 Collision Repair",
+          "sources": [
+            "https://a1collisionshop.com/collision-repair-crestview-fl",
+            "https://a1collisionshop.com/assets/index-_-vAXhgT.js"
+          ],
+          "evidence": "The Fort Walton Beach shop names Crestview motorists and describes vehicle collision repair, painting, panel and dent work."
+        },
+        {
+          "name": "All Pro Paint and Body",
+          "sources": [
+            "https://allpropaintandbody.com/",
+            "https://allpropaintandbody.com/Accessibility?domain=allpropaintandbody"
+          ],
+          "evidence": "The full-service local body shop lists Crestview in its service area and offers private-car collision repair and refinishing."
+        },
+        {
+          "name": "Crestview Paint & Body",
+          "sources": [
+            "https://crestviewpaintandbody.com/"
+          ],
+          "evidence": "This family-run shop identifies its Crestview facility and repairs private vehicles after collisions, including frame and body work."
+        },
+        {
+          "name": "Transcendent Paintless Dent Removal",
+          "sources": [
+            "https://pensacoladentrepair.com/"
+          ],
+          "evidence": "The local mobile operator explicitly names Crestview for consumer-vehicle dent and hail-damage repair."
+        }
+      ],
+      "publicUrl": "https://whoknowsapro.com/crestview-fl/auto-body-collision"
+    },
+    {
+      "city": "panama-city-fl",
+      "category": "auto-body-collision",
+      "count": 5,
+      "stage": "fresh_full_audit",
+      "sourceVerifiedAt": "2026-12-10",
+      "businesses": [
+        {
+          "name": "Legends Body Shop & Classic Car Restoration",
+          "sources": [
+            "https://legendsautobody.com/"
+          ],
+          "evidence": "The Panama City shop serves owners of classic and specialty vehicles and explicitly provides auto body, frame and fiberglass repairs."
+        },
+        {
+          "name": "LuxLine Automotive Refinishing",
+          "sources": [
+            "https://luxlinerefinishing.com/",
+            "https://luxlinerefinishing.com/assets/index-MIhdtjhC.js",
+            "https://www.baycountyfl.gov/498/Bay-County-Municipality-Contacts"
+          ],
+          "evidence": "The shop documents private-car paint, minor collision and dent repair. Its first-party site names Bay County and the county lists Panama City as a municipality."
+        },
+        {
+          "name": "Mike's Auto Collision",
+          "sources": [
+            "https://www.mikesautocollision.net/"
+          ],
+          "evidence": "The Panama City shop offers collision repair, paint refinishing and frame straightening for private motorists."
+        },
+        {
+          "name": "Outlaw Dent Repair",
+          "sources": [
+            "https://www.outlawdentrepair.com/",
+            "https://www.outlawdentrepair.com/hail-damage-repair-pensacola-fl"
+          ],
+          "evidence": "The official hail damage page names Panama City for mobile paintless repair of privately owned vehicles."
+        },
+        {
+          "name": "The Dent-ist Paintless Dent Repair",
+          "sources": [
+            "https://panamacitydentrepair.com/"
+          ],
+          "evidence": "The local Panama City provider performs mobile body dent repair on cars and trucks at the customer’s home or workplace."
+        }
+      ],
+      "publicUrl": "https://whoknowsapro.com/panama-city-fl/auto-body-collision"
+    }
+  ],
+  "priorityShortages": [
+    {
+      "city": "crestview-fl",
+      "category": "auto-body-collision",
+      "qualified": 4,
+      "shortfall": 16,
+      "decision": "Leave below 20. The current audit and discovery did not identify any additional distinct providers meeting every requirement. This is the verified directory shortage."
+    },
+    {
+      "city": "panama-city-fl",
+      "category": "auto-body-collision",
+      "qualified": 5,
+      "shortfall": 15,
+      "decision": "Leave below 20. The current audit and discovery did not identify any additional distinct providers meeting every requirement. This is the verified directory shortage."
+    }
+  ],
+  "placements": [
+    {
+      "name": "Baldwin Appliance & HVAC",
+      "regions": [
+        "mobile-al"
+      ],
+      "trades": [
+        "appliance-repair"
+      ],
+      "website": "https://baldwinappliance.com/service-areas/mobile",
+      "sourceUrl": "https://baldwinappliance.com/appliance-repair",
+      "sourceVerifiedAt": "2026-12-10",
+      "evidenceNote": "Baldwin Appliance & HVAC serves Mobile households. Its Mobile page identifies the local family-operated repair company and describes service for refrigerators, washers, dryers, ranges and dishwashers.",
+      "providerRole": "direct-provider",
+      "providerEvidence": "Baldwin Appliance gives diagnostic pricing and states that its technicians return with parts to complete a quoted repair when needed.",
+      "customerScope": "residential",
+      "customerEvidence": "Its appliance page covers household refrigerators, laundry equipment, dishwashers and cooking appliances, with specific diagnostic and repair work.",
+      "customerSourceUrl": "https://baldwinappliance.com/appliance-repair",
+      "geographicEvidence": "The company publishes a service-area page specifically for Mobile, Alabama that lists household appliance work and covered city ZIP codes.",
+      "geographicSourceUrl": "https://baldwinappliance.com/service-areas/mobile",
+      "identityEvidence": "The site names Baldwin Appliance Inc. as the operating company. It describes a family-owned business serving Baldwin and Mobile counties.",
+      "officialWebsiteFinalUrl": "https://baldwinappliance.com/service-areas/mobile",
+      "brandScope": "regional",
+      "brandEvidence": "The site names Baldwin Appliance Inc. as the operating company. It describes a family-owned business serving Baldwin and Mobile counties.",
+      "aliases": [
+        "Baldwin Appliance"
+      ],
+      "sources": [
+        "https://baldwinappliance.com/service-areas/mobile",
+        "https://baldwinappliance.com/appliance-repair"
+      ],
+      "baselineBusiness": true,
+      "city": "mobile-al",
+      "trade": "appliance-repair",
+      "note": "Baldwin Appliance & HVAC serves Mobile households. Its Mobile page identifies the local family-operated repair company and describes service for refrigerators, washers, dryers, ranges and dishwashers.",
+      "publicVerification": {
+        "name": "Baldwin Appliance & HVAC",
+        "city": "mobile-al",
+        "category": "appliance-repair",
+        "cityCategoryUrl": "https://whoknowsapro.com/mobile-al/appliance-repair",
+        "httpStatus": 200,
+        "cards": 1,
+        "profileUrl": "https://whoknowsapro.com/business/baldwin-appliance-hvac?region=mobile-al&trade=appliance-repair",
+        "profileStatus": 200,
+        "profileIdentity": true,
+        "profileContext": true,
+        "displayedCardName": "Baldwin Appliance & HVAC",
+        "website": {
+          "url": "https://baldwinappliance.com/service-areas/mobile",
+          "status": 200,
+          "final": "https://baldwinappliance.com/service-areas/mobile",
+          "title": "Appliance repair and heating & air in Mobile, AL | Baldwin Appliance & HVAC",
+          "confirmedIdentityAndService": true
+        },
+        "profileWebsite": {
+          "url": "https://baldwinappliance.com/service-areas/mobile",
+          "status": 200,
+          "final": "https://baldwinappliance.com/service-areas/mobile",
+          "title": "Appliance repair and heating & air in Mobile, AL | Baldwin Appliance & HVAC",
+          "confirmedIdentityAndService": true
+        },
+        "officialSources": [
+          {
+            "url": "https://baldwinappliance.com/service-areas/mobile",
+            "status": 200,
+            "final": "https://baldwinappliance.com/service-areas/mobile",
+            "title": "Appliance repair and heating & air in Mobile, AL | Baldwin Appliance & HVAC"
+          },
+          {
+            "url": "https://baldwinappliance.com/appliance-repair",
+            "status": 200,
+            "final": "https://baldwinappliance.com/appliance-repair",
+            "title": "Appliance repair in Baldwin & Mobile counties | Baldwin Appliance & HVAC"
+          }
+        ],
+        "passed": true
+      },
+      "officialSources": [
+        {
+          "url": "https://baldwinappliance.com/service-areas/mobile",
+          "status": 200,
+          "final": "https://baldwinappliance.com/service-areas/mobile",
+          "title": "Appliance repair and heating & air in Mobile, AL | Baldwin Appliance & HVAC"
+        },
+        {
+          "url": "https://baldwinappliance.com/appliance-repair",
+          "status": 200,
+          "final": "https://baldwinappliance.com/appliance-repair",
+          "title": "Appliance repair in Baldwin & Mobile counties | Baldwin Appliance & HVAC"
+        }
+      ],
+      "baselinePublicIdentitySearch": [
+        {
+          "query": "Baldwin Appliance & HVAC",
+          "status": 200,
+          "results": [
+            {
+              "slug": "baldwin-appliance-hvac-foley-al-appliance-repair",
+              "name": "Baldwin Appliance & HVAC",
+              "claimed": false,
+              "places": [
+                "Foley, AL",
+                "Daphne, AL",
+                "Orange Beach, AL"
+              ],
+              "categories": [
+                "Appliance repair"
+              ]
+            }
+          ]
+        },
+        {
+          "query": "Baldwin Appliance",
+          "status": 200,
+          "results": [
+            {
+              "slug": "baldwin-appliance-hvac-foley-al-appliance-repair",
+              "name": "Baldwin Appliance & HVAC",
+              "claimed": false,
+              "places": [
+                "Foley, AL",
+                "Daphne, AL",
+                "Orange Beach, AL"
+              ],
+              "categories": [
+                "Appliance repair"
+              ]
+            }
+          ]
+        }
+      ],
+      "stage": "live_verified"
+    },
+    {
+      "name": "Cornerstone Construction",
+      "regions": [
+        "fairhope-al"
+      ],
+      "trades": [
+        "kitchen-bath-remodeling"
+      ],
+      "website": "https://csc-building.com/service-areas/fairhope-al/",
+      "sourceUrl": "https://csc-building.com/services/kitchen-remodeling/",
+      "sourceVerifiedAt": "2026-12-10",
+      "evidenceNote": "Cornerstone Construction explicitly serves Fairhope homeowners. Its crew manages residential kitchen renovation, including cabinet, countertop and layout changes.",
+      "providerRole": "direct-provider",
+      "providerEvidence": "The contractor describes how its crew manages residential kitchen renovations from planning and demolition through installation and finish work.",
+      "customerScope": "residential",
+      "customerEvidence": "Its kitchen remodeling page offers home kitchen renovations, cabinet replacement, counters and changes to the layout of residential kitchens.",
+      "customerSourceUrl": "https://csc-building.com/services/kitchen-remodeling/",
+      "geographicEvidence": "The official Fairhope service-area page lists kitchen and bathroom remodeling among the construction services offered to Fairhope homeowners.",
+      "geographicSourceUrl": "https://csc-building.com/service-areas/fairhope-al/",
+      "identityEvidence": "The Fairhope page and kitchen service page identify the same Cornerstone Construction regional home builder on the domain in the baseline.",
+      "officialWebsiteFinalUrl": "https://csc-building.com/service-areas/fairhope-al/",
+      "brandScope": "regional",
+      "brandEvidence": "The Fairhope page and kitchen service page identify the same Cornerstone Construction regional home builder on the domain in the baseline.",
+      "aliases": [
+        "Cornerstone Construction Mobile"
+      ],
+      "sources": [
+        "https://csc-building.com/service-areas/fairhope-al/",
+        "https://csc-building.com/services/kitchen-remodeling/"
+      ],
+      "baselineBusiness": true,
+      "city": "fairhope-al",
+      "trade": "kitchen-bath-remodeling",
+      "note": "Cornerstone Construction explicitly serves Fairhope homeowners. Its crew manages residential kitchen renovation, including cabinet, countertop and layout changes.",
+      "publicVerification": {
+        "name": "Cornerstone Construction",
+        "city": "fairhope-al",
+        "category": "kitchen-bath-remodeling",
+        "cityCategoryUrl": "https://whoknowsapro.com/fairhope-al/kitchen-bath-remodeling",
+        "httpStatus": 200,
+        "cards": 1,
+        "profileUrl": "https://whoknowsapro.com/business/cornerstone-construction?region=fairhope-al&trade=kitchen-bath-remodeling",
+        "profileStatus": 200,
+        "profileIdentity": true,
+        "profileContext": true,
+        "displayedCardName": "Cornerstone Construction",
+        "website": {
+          "url": "https://csc-building.com/service-areas/fairhope-al/",
+          "status": 200,
+          "final": "https://csc-building.com/service-areas/fairhope-al/",
+          "title": "Cornerstone Construction | Construction Services Fairhope AL",
+          "confirmedIdentityAndService": true
+        },
+        "profileWebsite": {
+          "url": "https://csc-building.com/service-areas/fairhope-al/",
+          "status": 200,
+          "final": "https://csc-building.com/service-areas/fairhope-al/",
+          "title": "Cornerstone Construction | Construction Services Fairhope AL",
+          "confirmedIdentityAndService": true
+        },
+        "officialSources": [
+          {
+            "url": "https://csc-building.com/service-areas/fairhope-al/",
+            "status": 200,
+            "final": "https://csc-building.com/service-areas/fairhope-al/",
+            "title": "Cornerstone Construction | Construction Services Fairhope AL"
+          },
+          {
+            "url": "https://csc-building.com/services/kitchen-remodeling/",
+            "status": 200,
+            "final": "https://csc-building.com/services/kitchen-remodeling/",
+            "title": "Kitchen Remodeling in Mobile, AL | Cornerstone Construction"
+          }
+        ],
+        "passed": true
+      },
+      "officialSources": [
+        {
+          "url": "https://csc-building.com/service-areas/fairhope-al/",
+          "status": 200,
+          "final": "https://csc-building.com/service-areas/fairhope-al/",
+          "title": "Cornerstone Construction | Construction Services Fairhope AL"
+        },
+        {
+          "url": "https://csc-building.com/services/kitchen-remodeling/",
+          "status": 200,
+          "final": "https://csc-building.com/services/kitchen-remodeling/",
+          "title": "Kitchen Remodeling in Mobile, AL | Cornerstone Construction"
+        }
+      ],
+      "baselinePublicIdentitySearch": [
+        {
+          "query": "Cornerstone Construction",
+          "status": 200,
+          "results": [
+            {
+              "slug": "cornerstone-construction-orange-beach-al-hurricane-shutters-impact-windows",
+              "name": "Cornerstone Construction",
+              "claimed": false,
+              "places": [
+                "Orange Beach, AL",
+                "Gulf Shores, AL",
+                "Foley, AL"
+              ],
+              "categories": [
+                "Hurricane shutters & impact windows"
+              ]
+            }
+          ]
+        },
+        {
+          "query": "Cornerstone Construction Mobile",
+          "status": 200,
+          "results": []
+        }
+      ],
+      "stage": "live_verified"
+    },
+    {
+      "name": "Robert Dueitt Construction",
+      "regions": [
+        "fairhope-al"
+      ],
+      "trades": [
+        "kitchen-bath-remodeling"
+      ],
+      "website": "https://www.builtbyrdc.com/about",
+      "sourceUrl": "https://www.builtbyrdc.com/services",
+      "sourceVerifiedAt": "2026-12-10",
+      "evidenceNote": "Robert Dueitt Construction’s own team remodels kitchens and bathrooms for homeowners. Its official site names Baldwin County for residential renovation, and the county lists Fairhope as a municipality.",
+      "providerRole": "direct-provider",
+      "providerEvidence": "Robert Dueitt Construction describes the work its crews perform on residential renovations, from planning the projects to completing finish upgrades.",
+      "customerScope": "residential",
+      "customerEvidence": "The company explicitly includes kitchens and bathrooms in its home remodel offering and lists in-home layout changes and finish work.",
+      "customerSourceUrl": "https://www.builtbyrdc.com/services",
+      "geographicEvidence": "The company explicitly serves Baldwin County with residential renovation work. Baldwin County lists Fairhope as a municipality in that county.",
+      "geographicSourceUrl": "https://www.builtbyrdc.com/about",
+      "identityEvidence": "The about page identifies the Mobile-based, family-run Robert Dueitt Construction, LLC. The service page identifies the same crew and company.",
+      "officialWebsiteFinalUrl": "https://www.builtbyrdc.com/about",
+      "brandScope": "regional",
+      "brandEvidence": "The about page identifies the Mobile-based, family-run Robert Dueitt Construction, LLC. The service page identifies the same crew and company.",
+      "aliases": [
+        "Built by RDC",
+        "Robert Dueitt Construction LLC"
+      ],
+      "sources": [
+        "https://www.builtbyrdc.com/about",
+        "https://www.builtbyrdc.com/services",
+        "https://baldwincountyal.gov/municipalities"
+      ],
+      "baselineBusiness": false,
+      "city": "fairhope-al",
+      "trade": "kitchen-bath-remodeling",
+      "note": "Robert Dueitt Construction’s own team remodels kitchens and bathrooms for homeowners. Its official site names Baldwin County for residential renovation, and the county lists Fairhope as a municipality.",
+      "publicVerification": {
+        "name": "Robert Dueitt Construction",
+        "city": "fairhope-al",
+        "category": "kitchen-bath-remodeling",
+        "cityCategoryUrl": "https://whoknowsapro.com/fairhope-al/kitchen-bath-remodeling",
+        "httpStatus": 200,
+        "cards": 1,
+        "profileUrl": "https://whoknowsapro.com/business/robert-dueitt-construction?region=fairhope-al&trade=kitchen-bath-remodeling",
+        "profileStatus": 200,
+        "profileIdentity": true,
+        "profileContext": true,
+        "displayedCardName": "Robert Dueitt Construction",
+        "website": {
+          "url": "https://www.builtbyrdc.com/about",
+          "status": 200,
+          "final": "https://www.builtbyrdc.com/about",
+          "title": "About Robert Dueitt Construction | Mobile, AL Remodeling Company | RDC",
+          "confirmedIdentityAndService": true
+        },
+        "profileWebsite": {
+          "url": "https://www.builtbyrdc.com/about",
+          "status": 200,
+          "final": "https://www.builtbyrdc.com/about",
+          "title": "About Robert Dueitt Construction | Mobile, AL Remodeling Company | RDC",
+          "confirmedIdentityAndService": true
+        },
+        "officialSources": [
+          {
+            "url": "https://www.builtbyrdc.com/about",
+            "status": 200,
+            "final": "https://www.builtbyrdc.com/about",
+            "title": "About Robert Dueitt Construction | Mobile, AL Remodeling Company | RDC"
+          },
+          {
+            "url": "https://www.builtbyrdc.com/services",
+            "status": 200,
+            "final": "https://www.builtbyrdc.com/services",
+            "title": "Home Remodeling Services in Mobile, AL | Robert Dueitt Construction"
+          },
+          {
+            "url": "https://baldwincountyal.gov/municipalities",
+            "status": 200,
+            "final": "https://baldwincountyal.gov/municipalities",
+            "title": "\n\tMunicipalities\n"
+          }
+        ],
+        "passed": true
+      },
+      "officialSources": [
+        {
+          "url": "https://www.builtbyrdc.com/about",
+          "status": 200,
+          "final": "https://www.builtbyrdc.com/about",
+          "title": "About Robert Dueitt Construction | Mobile, AL Remodeling Company | RDC"
+        },
+        {
+          "url": "https://www.builtbyrdc.com/services",
+          "status": 200,
+          "final": "https://www.builtbyrdc.com/services",
+          "title": "Home Remodeling Services in Mobile, AL | Robert Dueitt Construction"
+        },
+        {
+          "url": "https://baldwincountyal.gov/municipalities",
+          "status": 200,
+          "final": "https://baldwincountyal.gov/municipalities",
+          "title": "\n\tMunicipalities\n"
+        }
+      ],
+      "baselinePublicIdentitySearch": [
+        {
+          "query": "Robert Dueitt Construction",
+          "status": 200,
+          "results": []
+        },
+        {
+          "query": "Built by RDC",
+          "status": 200,
+          "results": []
+        },
+        {
+          "query": "Robert Dueitt Construction LLC",
+          "status": 200,
+          "results": []
+        }
+      ],
+      "stage": "live_verified"
+    },
+    {
+      "name": "Gutter Solutions & Water Proofing",
+      "regions": [
+        "tallahassee-fl"
+      ],
+      "trades": [
+        "gutters"
+      ],
+      "website": "https://www.guttersolutions.net/residential-1",
+      "sourceUrl": "https://www.guttersolutions.net/residential-1",
+      "sourceVerifiedAt": "2026-12-10",
+      "evidenceNote": "Gutter Solutions & Water Proofing advertises residential seamless gutter and downspout installation in Tallahassee, including on-site fabrication to fit the home.",
+      "providerRole": "direct-provider",
+      "providerEvidence": "The company describes its own team’s site measurements, custom gutter fabrication and installation work and provides a Tallahassee number for estimates.",
+      "customerScope": "residential",
+      "customerEvidence": "Its dedicated residential installation page details on-site fabrication and installation of seamless gutters and downspouts for homes.",
+      "customerSourceUrl": "https://www.guttersolutions.net/residential-1",
+      "geographicEvidence": "The company identifies Tallahassee as its Florida service location, with a direct Tallahassee number on the residential gutter installation page.",
+      "geographicSourceUrl": "https://www.guttersolutions.net/",
+      "identityEvidence": "The pages share the Gutter Solutions & Water Proofing brand and contact number. The official site describes operations in Tallahassee and Thomasville.",
+      "officialWebsiteFinalUrl": "https://www.guttersolutions.net/residential-1",
+      "brandScope": "regional",
+      "brandEvidence": "The pages share the Gutter Solutions & Water Proofing brand and contact number. The official site describes operations in Tallahassee and Thomasville.",
+      "aliases": [
+        "Gutter Solutions",
+        "Gutter Solutions Waterproofing",
+        "GSWP Roofing"
+      ],
+      "sources": [
+        "https://www.guttersolutions.net/residential-1",
+        "https://www.guttersolutions.net/"
+      ],
+      "baselineBusiness": false,
+      "city": "tallahassee-fl",
+      "trade": "gutters",
+      "note": "Gutter Solutions & Water Proofing advertises residential seamless gutter and downspout installation in Tallahassee, including on-site fabrication to fit the home.",
+      "publicVerification": {
+        "name": "Gutter Solutions & Water Proofing",
+        "city": "tallahassee-fl",
+        "category": "gutters",
+        "cityCategoryUrl": "https://whoknowsapro.com/tallahassee-fl/gutters",
+        "httpStatus": 200,
+        "cards": 1,
+        "profileUrl": "https://whoknowsapro.com/business/gutter-solutions-water-proofing?region=tallahassee-fl&trade=gutters",
+        "profileStatus": 200,
+        "profileIdentity": true,
+        "profileContext": true,
+        "displayedCardName": "Gutter Solutions & Water Proofing",
+        "website": {
+          "url": "https://www.guttersolutions.net/residential-1",
+          "status": 200,
+          "final": "https://www.guttersolutions.net/residential-1",
+          "title": "Gutter Install | Gutter Solutions | Tallahassee, FL Thomasville, GA",
+          "confirmedIdentityAndService": true
+        },
+        "profileWebsite": {
+          "url": "https://www.guttersolutions.net/residential-1",
+          "status": 200,
+          "final": "https://www.guttersolutions.net/residential-1",
+          "title": "Gutter Install | Gutter Solutions | Tallahassee, FL Thomasville, GA",
+          "confirmedIdentityAndService": true
+        },
+        "officialSources": [
+          {
+            "url": "https://www.guttersolutions.net/residential-1",
+            "status": 200,
+            "final": "https://www.guttersolutions.net/residential-1",
+            "title": "Gutter Install | Gutter Solutions | Tallahassee, FL Thomasville, GA"
+          },
+          {
+            "url": "https://www.guttersolutions.net/",
+            "status": 200,
+            "final": "https://www.guttersolutions.net/",
+            "title": "Gutter Installation | Gutter Solutions & Water Proofing | Tallahassee, FL"
+          }
+        ],
+        "passed": true
+      },
+      "officialSources": [
+        {
+          "url": "https://www.guttersolutions.net/residential-1",
+          "status": 200,
+          "final": "https://www.guttersolutions.net/residential-1",
+          "title": "Gutter Install | Gutter Solutions | Tallahassee, FL Thomasville, GA"
+        },
+        {
+          "url": "https://www.guttersolutions.net/",
+          "status": 200,
+          "final": "https://www.guttersolutions.net/",
+          "title": "Gutter Installation | Gutter Solutions & Water Proofing | Tallahassee, FL"
+        }
+      ],
+      "baselinePublicIdentitySearch": [
+        {
+          "query": "Gutter Solutions & Water Proofing",
+          "status": 200,
+          "results": []
+        },
+        {
+          "query": "Gutter Solutions",
+          "status": 200,
+          "results": [
+            {
+              "slug": "naples-gutter-solutions-naples-fl-gutters",
+              "name": "Naples Gutter Solutions",
+              "claimed": false,
+              "places": [
+                "Naples, FL"
+              ],
+              "categories": [
+                "Gutters"
+              ]
+            },
+            {
+              "slug": "southern-gutter-solutions-fairhope-al-gutters",
+              "name": "Southern Gutter Solutions",
+              "claimed": false,
+              "places": [
+                "Fairhope, AL"
+              ],
+              "categories": [
+                "Gutters"
+              ]
+            }
+          ]
+        },
+        {
+          "query": "Gutter Solutions Waterproofing",
+          "status": 200,
+          "results": []
+        },
+        {
+          "query": "GSWP Roofing",
+          "status": 200,
+          "results": []
+        }
+      ],
+      "stage": "live_verified"
+    },
+    {
+      "name": "Category 5 Fence Company",
+      "regions": [
+        "new-orleans-la"
+      ],
+      "trades": [
+        "fence-builders"
+      ],
+      "website": "https://localfence.com/aboutus/",
+      "sourceUrl": "https://localfence.com/aboutus/",
+      "sourceVerifiedAt": "2026-12-10",
+      "evidenceNote": "This family-owned New Orleans fence contractor installs wood, vinyl and metal fences at homes. Its official site identifies its New Orleans operation and includes Local Fence as the same business.",
+      "providerRole": "direct-provider",
+      "providerEvidence": "The business describes the wood, vinyl and metal fences that its own team builds and installs and publishes images of completed projects.",
+      "customerScope": "residential",
+      "customerEvidence": "The company directly offers residential fence design, construction and installation in wood, vinyl, aluminum and other materials.",
+      "customerSourceUrl": "https://localfence.com/aboutus/",
+      "geographicEvidence": "The homepage identifies Category 5 Fence Company as located in New Orleans, Louisiana and expressly serving that city’s metropolitan area.",
+      "geographicSourceUrl": "https://localfence.com/",
+      "identityEvidence": "The official about page identifies the Toca family business and explains that Local Fence Co. is its acquired decorative fence division.",
+      "officialWebsiteFinalUrl": "https://localfence.com/aboutus/",
+      "brandScope": "local",
+      "brandEvidence": "The official about page identifies the Toca family business and explains that Local Fence Co. is its acquired decorative fence division.",
+      "aliases": [
+        "Category 5 Fence",
+        "New Orleans Fence Company",
+        "Local Fence",
+        "Cat5 Fence",
+        "Toca Fence"
+      ],
+      "sources": [
+        "https://localfence.com/aboutus/",
+        "https://localfence.com/"
+      ],
+      "baselineBusiness": false,
+      "city": "new-orleans-la",
+      "trade": "fence-builders",
+      "note": "This family-owned New Orleans fence contractor installs wood, vinyl and metal fences at homes. Its official site identifies its New Orleans operation and includes Local Fence as the same business.",
+      "publicVerification": {
+        "name": "Category 5 Fence Company",
+        "city": "new-orleans-la",
+        "category": "fence-builders",
+        "cityCategoryUrl": "https://whoknowsapro.com/new-orleans-la/fence-builders",
+        "httpStatus": 200,
+        "cards": 1,
+        "profileUrl": "https://whoknowsapro.com/business/category-5-fence-company?region=new-orleans-la&trade=fence-builders",
+        "profileStatus": 200,
+        "profileIdentity": true,
+        "profileContext": true,
+        "displayedCardName": "Category 5 Fence Company",
+        "website": {
+          "url": "https://localfence.com/aboutus/",
+          "status": 200,
+          "final": "https://localfence.com/aboutus/",
+          "title": "About Us – New Orleans Fence Company",
+          "confirmedIdentityAndService": true
+        },
+        "profileWebsite": {
+          "url": "https://localfence.com/aboutus/",
+          "status": 200,
+          "final": "https://localfence.com/aboutus/",
+          "title": "About Us – New Orleans Fence Company",
+          "confirmedIdentityAndService": true
+        },
+        "officialSources": [
+          {
+            "url": "https://localfence.com/aboutus/",
+            "status": 200,
+            "final": "https://localfence.com/aboutus/",
+            "title": "About Us – New Orleans Fence Company"
+          },
+          {
+            "url": "https://localfence.com/",
+            "status": 200,
+            "final": "https://localfence.com/",
+            "title": "New Orleans Fence Company"
+          }
+        ],
+        "passed": true
+      },
+      "officialSources": [
+        {
+          "url": "https://localfence.com/aboutus/",
+          "status": 200,
+          "final": "https://localfence.com/aboutus/",
+          "title": "About Us – New Orleans Fence Company"
+        },
+        {
+          "url": "https://localfence.com/",
+          "status": 200,
+          "final": "https://localfence.com/",
+          "title": "New Orleans Fence Company"
+        }
+      ],
+      "baselinePublicIdentitySearch": [
+        {
+          "query": "Category 5 Fence Company",
+          "status": 200,
+          "results": []
+        },
+        {
+          "query": "Category 5 Fence",
+          "status": 200,
+          "results": []
+        },
+        {
+          "query": "New Orleans Fence Company",
+          "status": 200,
+          "results": []
+        },
+        {
+          "query": "Local Fence",
+          "status": 200,
+          "results": []
+        },
+        {
+          "query": "Cat5 Fence",
+          "status": 200,
+          "results": []
+        },
+        {
+          "query": "Toca Fence",
+          "status": 200,
+          "results": []
+        }
+      ],
+      "stage": "live_verified"
+    },
+    {
+      "name": "Pam's Plumbing, Inc.",
+      "regions": [
+        "fort-myers-fl"
+      ],
+      "trades": [
+        "septic-services"
+      ],
+      "website": "https://www.pamsplumbing.com/septic-tank",
+      "sourceUrl": "https://www.pamsplumbing.com/residential",
+      "sourceVerifiedAt": "2026-12-10",
+      "evidenceNote": "Family-owned Pam’s Plumbing provides septic tank pumping and cleaning to homeowners. Its official site names Lee County, which includes Fort Myers, and provides a dedicated Lee County service line.",
+      "providerRole": "direct-provider",
+      "providerEvidence": "The site identifies Pam’s Plumbing as the contractor performing routine septic pumping and cleaning and gives a dedicated Lee County service line.",
+      "customerScope": "residential",
+      "customerEvidence": "The official residential service menu links directly to septic pumping and cleaning, and the service page describes household septic maintenance.",
+      "customerSourceUrl": "https://www.pamsplumbing.com/residential",
+      "geographicEvidence": "The homepage explicitly names Lee County and uses a dedicated Lee County service number. Lee County lists Fort Myers as one of its municipalities.",
+      "geographicSourceUrl": "https://www.pamsplumbing.com/",
+      "identityEvidence": "The site identifies the regional company as Pam’s Plumbing, Inc. and identifies matching contact numbers across its home and septic pages.",
+      "officialWebsiteFinalUrl": "https://www.pamsplumbing.com/septic-tank",
+      "brandScope": "regional",
+      "brandEvidence": "The site identifies the regional company as Pam’s Plumbing, Inc. and identifies matching contact numbers across its home and septic pages.",
+      "aliases": [
+        "Pam Plumbing",
+        "Pam's Plumbing",
+        "Pams Plumbing"
+      ],
+      "sources": [
+        "https://www.pamsplumbing.com/septic-tank",
+        "https://www.pamsplumbing.com/residential",
+        "https://www.pamsplumbing.com/",
+        "https://www.leefl.gov/1068/Municipalities-Agencies"
+      ],
+      "baselineBusiness": false,
+      "city": "fort-myers-fl",
+      "trade": "septic-services",
+      "note": "Family-owned Pam’s Plumbing provides septic tank pumping and cleaning to homeowners. Its official site names Lee County, which includes Fort Myers, and provides a dedicated Lee County service line.",
+      "publicVerification": {
+        "name": "Pam's Plumbing, Inc.",
+        "city": "fort-myers-fl",
+        "category": "septic-services",
+        "cityCategoryUrl": "https://whoknowsapro.com/fort-myers-fl/septic-services",
+        "httpStatus": 200,
+        "cards": 1,
+        "profileUrl": "https://whoknowsapro.com/business/pam-s-plumbing-inc?region=fort-myers-fl&trade=septic-services",
+        "profileStatus": 200,
+        "profileIdentity": true,
+        "profileContext": true,
+        "displayedCardName": "Pam's Plumbing, Inc.",
+        "website": {
+          "url": "https://www.pamsplumbing.com/septic-tank",
+          "status": 200,
+          "final": "https://www.pamsplumbing.com/septic-tank",
+          "title": "Septic Tank Pumping & Cleaning Service | Pam's Plumbing, Inc.",
+          "confirmedIdentityAndService": true
+        },
+        "profileWebsite": {
+          "url": "https://www.pamsplumbing.com/septic-tank",
+          "status": 200,
+          "final": "https://www.pamsplumbing.com/septic-tank",
+          "title": "Septic Tank Pumping & Cleaning Service | Pam's Plumbing, Inc.",
+          "confirmedIdentityAndService": true
+        },
+        "officialSources": [
+          {
+            "url": "https://www.pamsplumbing.com/septic-tank",
+            "status": 200,
+            "final": "https://www.pamsplumbing.com/septic-tank",
+            "title": "Septic Tank Pumping & Cleaning Service | Pam's Plumbing, Inc."
+          },
+          {
+            "url": "https://www.pamsplumbing.com/residential",
+            "status": 200,
+            "final": "https://www.pamsplumbing.com/residential",
+            "title": "RESIDENTIAL | Pam's Plumbing, Inc."
+          },
+          {
+            "url": "https://www.pamsplumbing.com/",
+            "status": 200,
+            "final": "https://www.pamsplumbing.com/",
+            "title": "Your Local Family-Owned Company: Pam's Plumbing, Inc. Serving: Western Palm Beach County, Lee County, Glades County, Hendry County"
+          },
+          {
+            "url": "https://www.leefl.gov/1068/Municipalities-Agencies",
+            "status": 200,
+            "final": "https://www.leefl.gov/1068/Municipalities-Agencies",
+            "title": "Municipalities & Agencies | Lee County, FL"
+          }
+        ],
+        "passed": true
+      },
+      "officialSources": [
+        {
+          "url": "https://www.pamsplumbing.com/septic-tank",
+          "status": 200,
+          "final": "https://www.pamsplumbing.com/septic-tank",
+          "title": "Septic Tank Pumping & Cleaning Service | Pam's Plumbing, Inc."
+        },
+        {
+          "url": "https://www.pamsplumbing.com/residential",
+          "status": 200,
+          "final": "https://www.pamsplumbing.com/residential",
+          "title": "RESIDENTIAL | Pam's Plumbing, Inc."
+        },
+        {
+          "url": "https://www.pamsplumbing.com/",
+          "status": 200,
+          "final": "https://www.pamsplumbing.com/",
+          "title": "Your Local Family-Owned Company: Pam's Plumbing, Inc. Serving: Western Palm Beach County, Lee County, Glades County, Hendry County"
+        },
+        {
+          "url": "https://www.leefl.gov/1068/Municipalities-Agencies",
+          "status": 200,
+          "final": "https://www.leefl.gov/1068/Municipalities-Agencies",
+          "title": "Municipalities & Agencies | Lee County, FL"
+        }
+      ],
+      "baselinePublicIdentitySearch": [
+        {
+          "query": "Pam's Plumbing, Inc.",
+          "status": 200,
+          "results": []
+        },
+        {
+          "query": "Pam Plumbing",
+          "status": 200,
+          "results": []
+        },
+        {
+          "query": "Pam's Plumbing",
+          "status": 200,
+          "results": []
+        },
+        {
+          "query": "Pams Plumbing",
+          "status": 200,
+          "results": []
+        }
+      ],
+      "stage": "live_verified"
+    },
+    {
+      "name": "Melton Construction",
+      "regions": [
+        "gulfport-ms"
+      ],
+      "trades": [
+        "kitchen-bath-remodeling"
+      ],
+      "website": "https://www.meltonconstruction.org/remodeling-addition-services",
+      "sourceUrl": "https://www.meltonconstruction.org/remodeling-addition-services",
+      "sourceVerifiedAt": "2026-12-10",
+      "evidenceNote": "Melton Construction directly remodels kitchens and bathrooms for Gulfport homeowners. Its local team describes cabinet and layout changes, remodeling plans, and improvements to existing homes.",
+      "providerRole": "direct-provider",
+      "providerEvidence": "Melton Construction describes its own team designing and carrying out home remodeling work from layout planning through completion.",
+      "customerScope": "residential",
+      "customerEvidence": "The residential remodeling page describes upgrading kitchens and bathrooms, and planning cabinet and structural changes in an existing home.",
+      "customerSourceUrl": "https://www.meltonconstruction.org/remodeling-addition-services",
+      "geographicEvidence": "The service page expressly names Gulfport, Mississippi, and describes performing residential remodeling and additions for homeowners there.",
+      "geographicSourceUrl": "https://www.meltonconstruction.org/remodeling-addition-services",
+      "identityEvidence": "The remodeling and about material identify Melton Construction as the locally owned Gulfport business and use the same company contact.",
+      "officialWebsiteFinalUrl": "https://www.meltonconstruction.org/remodeling-addition-services",
+      "brandScope": "local",
+      "brandEvidence": "The official home page identifies a locally owned Gulfport contractor that serves Gulfport and surrounding areas.",
+      "aliases": [
+        "Melton Construction Gulfport"
+      ],
+      "sources": [
+        "https://www.meltonconstruction.org/remodeling-addition-services",
+        "https://www.meltonconstruction.org/"
+      ],
+      "baselineBusiness": false,
+      "city": "gulfport-ms",
+      "trade": "kitchen-bath-remodeling",
+      "note": "Melton Construction directly remodels kitchens and bathrooms for Gulfport homeowners. Its local team describes cabinet and layout changes, remodeling plans, and improvements to existing homes.",
+      "publicVerification": {
+        "name": "Melton Construction",
+        "city": "gulfport-ms",
+        "category": "kitchen-bath-remodeling",
+        "cityCategoryUrl": "https://whoknowsapro.com/gulfport-ms/kitchen-bath-remodeling",
+        "httpStatus": 200,
+        "cards": 1,
+        "profileUrl": "https://whoknowsapro.com/business/melton-construction?region=gulfport-ms&trade=kitchen-bath-remodeling",
+        "profileStatus": 200,
+        "profileIdentity": true,
+        "profileContext": true,
+        "displayedCardName": "Melton Construction",
+        "website": {
+          "url": "https://www.meltonconstruction.org/remodeling-addition-services",
+          "status": 200,
+          "final": "https://www.meltonconstruction.org/remodeling-addition-services",
+          "title": "Whole-House Renovations | Gulfport, MS | Melton Construction",
+          "confirmedIdentityAndService": true
+        },
+        "profileWebsite": {
+          "url": "https://www.meltonconstruction.org/remodeling-addition-services",
+          "status": 200,
+          "final": "https://www.meltonconstruction.org/remodeling-addition-services",
+          "title": "Whole-House Renovations | Gulfport, MS | Melton Construction",
+          "confirmedIdentityAndService": true
+        },
+        "officialSources": [
+          {
+            "url": "https://www.meltonconstruction.org/remodeling-addition-services",
+            "status": 200,
+            "final": "https://www.meltonconstruction.org/remodeling-addition-services",
+            "title": "Whole-House Renovations | Gulfport, MS | Melton Construction"
+          },
+          {
+            "url": "https://www.meltonconstruction.org/",
+            "status": 200,
+            "final": "https://www.meltonconstruction.org/",
+            "title": "Construction Services | Gulfport, MS | Melton Construction"
+          }
+        ],
+        "passed": true
+      },
+      "officialSources": [
+        {
+          "url": "https://www.meltonconstruction.org/remodeling-addition-services",
+          "status": 200,
+          "final": "https://www.meltonconstruction.org/remodeling-addition-services",
+          "title": "Whole-House Renovations | Gulfport, MS | Melton Construction"
+        },
+        {
+          "url": "https://www.meltonconstruction.org/",
+          "status": 200,
+          "final": "https://www.meltonconstruction.org/",
+          "title": "Construction Services | Gulfport, MS | Melton Construction"
+        }
+      ],
+      "baselinePublicIdentitySearch": [
+        {
+          "query": "Melton Construction",
+          "status": 200,
+          "results": []
+        },
+        {
+          "query": "Melton Construction Gulfport",
+          "status": 200,
+          "results": []
+        }
+      ],
+      "stage": "live_verified"
+    },
+    {
+      "name": "Ensley Septic Tank Service",
+      "regions": [
+        "gulf-breeze-fl"
+      ],
+      "trades": [
+        "septic-services"
+      ],
+      "website": "https://www.ensleyseptic.com/septic-tank-pumping",
+      "sourceUrl": "https://www.ensleyseptic.com/septic-tank-pumping",
+      "sourceVerifiedAt": "2026-12-10",
+      "evidenceNote": "Family-owned Ensley Septic Tank Service directly pumps and maintains residential septic tanks. Its service page names Santa Rosa County, whose public directory identifies Gulf Breeze as a local service district.",
+      "providerRole": "direct-provider",
+      "providerEvidence": "The service page describes the family operator’s own team pumping, inspecting and maintaining septic systems with its own equipment.",
+      "customerScope": "residential",
+      "customerEvidence": "The septic pumping page expressly offers residential septic tank pumping, inspection, sludge removal and filter cleaning for home systems.",
+      "customerSourceUrl": "https://www.ensleyseptic.com/septic-tank-pumping",
+      "geographicEvidence": "The provider names Santa Rosa County as a septic service territory. The county’s public listings identify the Gulf Breeze district within Santa Rosa County.",
+      "geographicSourceUrl": "https://www.ensleyseptic.com/septic-tank-pumping",
+      "identityEvidence": "The site identifies Ensley Septic Tank Service as a family-run Pensacola septic contractor since 1967 with the same name and phone on its about and service pages.",
+      "officialWebsiteFinalUrl": "https://www.ensleyseptic.com/septic-tank-pumping",
+      "brandScope": "regional",
+      "brandEvidence": "The first-party service and about pages identify a family-operated Pensacola company serving Escambia and Santa Rosa counties.",
+      "aliases": [
+        "Ensley Septic"
+      ],
+      "sources": [
+        "https://www.ensleyseptic.com/septic-tank-pumping",
+        "https://www.ensleyseptic.com/about",
+        "https://www.santarosa.fl.gov/482/Fire-Departments"
+      ],
+      "baselineBusiness": true,
+      "city": "gulf-breeze-fl",
+      "trade": "septic-services",
+      "note": "Family-owned Ensley Septic Tank Service directly pumps and maintains residential septic tanks. Its service page names Santa Rosa County, whose public directory identifies Gulf Breeze as a local service district.",
+      "publicVerification": {
+        "passed": false,
+        "officialSources": []
+      },
+      "officialSources": [],
+      "baselinePublicIdentitySearch": [
+        {
+          "query": "Ensley Septic Tank Service",
+          "status": 200,
+          "results": [
+            {
+              "slug": "ensley-septic-tank-service-perdido-key-fl-septic-services",
+              "name": "Ensley Septic Tank Service",
+              "claimed": false,
+              "places": [
+                "Perdido Key, FL",
+                "Pensacola, FL"
+              ],
+              "categories": [
+                "Septic services"
+              ]
+            }
+          ]
+        },
+        {
+          "query": "Ensley Septic",
+          "status": 200,
+          "results": [
+            {
+              "slug": "ensley-septic-tank-service-perdido-key-fl-septic-services",
+              "name": "Ensley Septic Tank Service",
+              "claimed": false,
+              "places": [
+                "Perdido Key, FL",
+                "Pensacola, FL"
+              ],
+              "categories": [
+                "Septic services"
+              ]
+            }
+          ]
+        }
+      ],
+      "stage": "awaiting_main_publication"
+    },
+    {
+      "name": "Ensley Septic Tank Service",
+      "regions": [
+        "navarre-fl"
+      ],
+      "trades": [
+        "septic-services"
+      ],
+      "website": "https://www.ensleyseptic.com/septic-tank-pumping",
+      "sourceUrl": "https://www.ensleyseptic.com/septic-tank-pumping",
+      "sourceVerifiedAt": "2026-12-10",
+      "evidenceNote": "Family-owned Ensley Septic Tank Service directly pumps and maintains residential septic tanks. Its service page names Santa Rosa County, whose public directory identifies Navarre as a local service district.",
+      "providerRole": "direct-provider",
+      "providerEvidence": "The service page describes the family operator’s own team pumping, inspecting and maintaining septic systems with its own equipment.",
+      "customerScope": "residential",
+      "customerEvidence": "The septic pumping page expressly offers residential septic tank pumping, inspection, sludge removal and filter cleaning for home systems.",
+      "customerSourceUrl": "https://www.ensleyseptic.com/septic-tank-pumping",
+      "geographicEvidence": "The provider names Santa Rosa County as a septic service territory. The county’s public listings identify the Navarre district within Santa Rosa County.",
+      "geographicSourceUrl": "https://www.ensleyseptic.com/septic-tank-pumping",
+      "identityEvidence": "The site identifies Ensley Septic Tank Service as a family-run Pensacola septic contractor since 1967 with the same name and phone on its about and service pages.",
+      "officialWebsiteFinalUrl": "https://www.ensleyseptic.com/septic-tank-pumping",
+      "brandScope": "regional",
+      "brandEvidence": "The first-party service and about pages identify a family-operated Pensacola company serving Escambia and Santa Rosa counties.",
+      "aliases": [
+        "Ensley Septic"
+      ],
+      "sources": [
+        "https://www.ensleyseptic.com/septic-tank-pumping",
+        "https://www.ensleyseptic.com/about",
+        "https://www.santarosa.fl.gov/482/Fire-Departments"
+      ],
+      "baselineBusiness": true,
+      "city": "navarre-fl",
+      "trade": "septic-services",
+      "note": "Family-owned Ensley Septic Tank Service directly pumps and maintains residential septic tanks. Its service page names Santa Rosa County, whose public directory identifies Navarre as a local service district.",
+      "publicVerification": {
+        "passed": false,
+        "officialSources": []
+      },
+      "officialSources": [],
+      "baselinePublicIdentitySearch": [
+        {
+          "query": "Ensley Septic Tank Service",
+          "status": 200,
+          "results": [
+            {
+              "slug": "ensley-septic-tank-service-perdido-key-fl-septic-services",
+              "name": "Ensley Septic Tank Service",
+              "claimed": false,
+              "places": [
+                "Perdido Key, FL",
+                "Pensacola, FL"
+              ],
+              "categories": [
+                "Septic services"
+              ]
+            }
+          ]
+        },
+        {
+          "query": "Ensley Septic",
+          "status": 200,
+          "results": [
+            {
+              "slug": "ensley-septic-tank-service-perdido-key-fl-septic-services",
+              "name": "Ensley Septic Tank Service",
+              "claimed": false,
+              "places": [
+                "Perdido Key, FL",
+                "Pensacola, FL"
+              ],
+              "categories": [
+                "Septic services"
+              ]
+            }
+          ]
+        }
+      ],
+      "stage": "awaiting_main_publication"
+    },
+    {
+      "name": "Ensley Septic Tank Service",
+      "regions": [
+        "pace-fl"
+      ],
+      "trades": [
+        "septic-services"
+      ],
+      "website": "https://www.ensleyseptic.com/septic-tank-pumping",
+      "sourceUrl": "https://www.ensleyseptic.com/septic-tank-pumping",
+      "sourceVerifiedAt": "2026-12-10",
+      "evidenceNote": "Family-owned Ensley Septic Tank Service directly pumps and maintains residential septic tanks. Its service page names Santa Rosa County, whose public directory identifies Pace as a local service district.",
+      "providerRole": "direct-provider",
+      "providerEvidence": "The service page describes the family operator’s own team pumping, inspecting and maintaining septic systems with its own equipment.",
+      "customerScope": "residential",
+      "customerEvidence": "The septic pumping page expressly offers residential septic tank pumping, inspection, sludge removal and filter cleaning for home systems.",
+      "customerSourceUrl": "https://www.ensleyseptic.com/septic-tank-pumping",
+      "geographicEvidence": "The provider names Santa Rosa County as a septic service territory. The county’s public listings identify the Pace district within Santa Rosa County.",
+      "geographicSourceUrl": "https://www.ensleyseptic.com/septic-tank-pumping",
+      "identityEvidence": "The site identifies Ensley Septic Tank Service as a family-run Pensacola septic contractor since 1967 with the same name and phone on its about and service pages.",
+      "officialWebsiteFinalUrl": "https://www.ensleyseptic.com/septic-tank-pumping",
+      "brandScope": "regional",
+      "brandEvidence": "The first-party service and about pages identify a family-operated Pensacola company serving Escambia and Santa Rosa counties.",
+      "aliases": [
+        "Ensley Septic"
+      ],
+      "sources": [
+        "https://www.ensleyseptic.com/septic-tank-pumping",
+        "https://www.ensleyseptic.com/about",
+        "https://www.santarosa.fl.gov/482/Fire-Departments"
+      ],
+      "baselineBusiness": true,
+      "city": "pace-fl",
+      "trade": "septic-services",
+      "note": "Family-owned Ensley Septic Tank Service directly pumps and maintains residential septic tanks. Its service page names Santa Rosa County, whose public directory identifies Pace as a local service district.",
+      "publicVerification": {
+        "passed": false,
+        "officialSources": []
+      },
+      "officialSources": [],
+      "baselinePublicIdentitySearch": [
+        {
+          "query": "Ensley Septic Tank Service",
+          "status": 200,
+          "results": [
+            {
+              "slug": "ensley-septic-tank-service-perdido-key-fl-septic-services",
+              "name": "Ensley Septic Tank Service",
+              "claimed": false,
+              "places": [
+                "Perdido Key, FL",
+                "Pensacola, FL"
+              ],
+              "categories": [
+                "Septic services"
+              ]
+            }
+          ]
+        },
+        {
+          "query": "Ensley Septic",
+          "status": 200,
+          "results": [
+            {
+              "slug": "ensley-septic-tank-service-perdido-key-fl-septic-services",
+              "name": "Ensley Septic Tank Service",
+              "claimed": false,
+              "places": [
+                "Perdido Key, FL",
+                "Pensacola, FL"
+              ],
+              "categories": [
+                "Septic services"
+              ]
+            }
+          ]
+        }
+      ],
+      "stage": "awaiting_main_publication"
+    }
+  ],
+  "research": {
+    "distinctNamedBusinessesAndLeadsReviewed": 72,
+    "currentPendingDecisions": 17,
+    "combinedPending": 732,
+    "researchSources": "Official business sites and public municipal references. Search only supplied discovery leads.",
+    "scopeLimitations": [
+      "Many results were baseline listings or alternate domains. Other candidates had restricted or expired sites, intermediary disclosures, or missing local residential service evidence.",
+      "The live identity search and fixed seed establish the directory baseline used for this run. Records in private claim or billing systems were outside the baseline audit.",
+      "Historical qualification for unaudited pages remains unknown. The remaining-deficit figure is a minimum, computed from display counts, established exclusions and exact audited counts."
+    ]
+  },
+  "runCandidateDecisions": [
+    {
+      "name": "Home Appliance Service of Destin",
+      "city": "destin-fl",
+      "category": "appliance-repair",
+      "sourceUrl": "https://hasdestin.com/home-appliance-repair-services/",
+      "status": "already_listed",
+      "reason": "The Destin operator offers repair of household appliances and already has this placement.",
+      "sourceVerifiedAt": "2026-12-10",
+      "officialStatus": 200,
+      "officialDestination": "https://hasdestin.com/home-appliance-repair-services/"
+    },
+    {
+      "name": "Emerald Coast Appliance Service",
+      "city": "destin-fl",
+      "category": "appliance-repair",
+      "sourceUrl": "https://emeraldcoastapplianceservice.com/",
+      "status": "already_listed",
+      "reason": "The company's existing Destin placement uses the same official domain.",
+      "sourceVerifiedAt": "2026-12-10",
+      "officialStatus": 200,
+      "officialDestination": "https://emeraldcoastapplianceservice.com/"
+    },
+    {
+      "name": "Purvis Appliance Repair LLC",
+      "city": "crestview-fl",
+      "category": "appliance-repair",
+      "sourceUrl": "https://purvisappliancerepair.com/",
+      "status": "pending",
+      "reason": "The identity already exists in Crestview. The fetch exposed no residential service content to re-verify it.",
+      "sourceVerifiedAt": "2026-12-10",
+      "officialStatus": 200,
+      "officialDestination": "https://purvisappliancerepair.com/"
+    },
+    {
+      "name": "People 1st Home Services",
+      "city": "crestview-fl",
+      "category": "appliance-repair",
+      "sourceUrl": "https://people1sthomeservices.com/services",
+      "status": "already_listed",
+      "reason": "The website details kitchen and laundry appliance repair. The same identity is already listed for this combination.",
+      "sourceVerifiedAt": "2026-12-10",
+      "officialStatus": 200,
+      "officialDestination": "https://people1sthomeservices.com/services"
+    },
+    {
+      "name": "Independent Appliance",
+      "city": "panama-city-fl",
+      "category": "appliance-repair",
+      "sourceUrl": "https://www.independentappliance.com/appliance-repair.htm",
+      "status": "already_listed",
+      "reason": "Its site identifies a locally owned Panama City repair business and the directory already has that placement.",
+      "sourceVerifiedAt": "2026-12-10",
+      "officialStatus": 200,
+      "officialDestination": "https://www.independentappliance.com/appliance-repair.htm"
+    },
+    {
+      "name": "Davis Appliance",
+      "city": "panama-city-fl",
+      "category": "appliance-repair",
+      "sourceUrl": "https://www.davisappliances.com/",
+      "status": "already_listed",
+      "reason": "The household appliance repair provider already appears in Panama City.",
+      "sourceVerifiedAt": "2026-12-10",
+      "officialStatus": 200,
+      "officialDestination": "https://www.davisappliances.com/"
+    },
+    {
+      "name": "A to Z Appliance Repair",
+      "city": "crestview-fl",
+      "category": "appliance-repair",
+      "sourceUrl": "https://www.atoznwfl.com/",
+      "status": "pending",
+      "reason": "The Northwest Florida operator repairs household appliances. Its reviewed pages lacked exact Crestview coverage.",
+      "sourceVerifiedAt": "2026-12-10",
+      "officialStatus": 200,
+      "officialDestination": "https://www.atoznwfl.com/"
+    },
+    {
+      "name": "30A Appliance Repair",
+      "city": "destin-fl",
+      "category": "appliance-repair",
+      "sourceUrl": "https://30aappliance.wordpress.com/",
+      "status": "already_listed",
+      "reason": "The in-home appliance provider explicitly names Destin. The directory already has that placement.",
+      "sourceVerifiedAt": "2026-12-10",
+      "officialStatus": 200,
+      "officialDestination": "https://30aappliance.wordpress.com/"
+    },
+    {
+      "name": "24/7 Appliance Pros",
+      "city": "crestview-fl",
+      "category": "appliance-repair",
+      "sourceUrl": "https://247appliancepros.com/florida/crestview/",
+      "status": "rejected_intermediary",
+      "reason": "The site explains its referral and directory role. It does not carry out appliance repairs.",
+      "sourceVerifiedAt": "2026-12-10",
+      "officialStatus": 200,
+      "officialDestination": "https://247appliancepros.com/florida/crestview/"
+    },
+    {
+      "name": "AppliancesRepairs.co",
+      "city": "crestview-fl",
+      "category": "appliance-repair",
+      "sourceUrl": "https://appliancesrepairs.co/",
+      "status": "rejected_national",
+      "reason": "The official site markets coverage across all 50 states and U.S. territories. No local or regional brand eligibility.",
+      "sourceVerifiedAt": "2026-12-10",
+      "officialStatus": null,
+      "officialDestination": null
+    },
+    {
+      "name": "Hometown Garage Doors LLC",
+      "city": "crestview-fl",
+      "category": "garage-door-repair",
+      "sourceUrl": "https://www.hometowngaragedoorsnf.com/",
+      "status": "already_listed",
+      "reason": "The alternate site matches the baseline company phone and street address. Crestview already has the placement.",
+      "sourceVerifiedAt": "2026-12-10",
+      "officialStatus": 200,
+      "officialDestination": "https://www.hometowngaragedoorsnf.com/"
+    },
+    {
+      "name": "Brock Lawn & Pest Control",
+      "city": "panama-city-fl",
+      "category": "pest-control",
+      "sourceUrl": "https://brockpest.com/",
+      "status": "already_listed",
+      "reason": "The existing Panama City placement matches the brand, official site and category.",
+      "sourceVerifiedAt": "2026-12-10",
+      "officialStatus": 200,
+      "officialDestination": "https://brockpest.com/"
+    },
+    {
+      "name": "Arrow Pest Service",
+      "city": "panama-city-fl",
+      "category": "pest-control",
+      "sourceUrl": "https://arrowps.com/about-us/",
+      "status": "already_listed",
+      "reason": "The family-operated Panama City company already appears and is distinct from the national Arrow Exterminators brand.",
+      "sourceVerifiedAt": "2026-12-10",
+      "officialStatus": 200,
+      "officialDestination": "https://arrowps.com/about-us/"
+    },
+    {
+      "name": "I Can Do All Things Pest Control",
+      "city": "panama-city-fl",
+      "category": "pest-control",
+      "sourceUrl": "https://icdatpestcontrol.com/about-us/",
+      "status": "already_listed",
+      "reason": "The official domain is already associated with the Panama City pest control placement.",
+      "sourceVerifiedAt": "2026-12-10",
+      "officialStatus": null,
+      "officialDestination": null
+    },
+    {
+      "name": "The Pest Killers",
+      "city": "panama-city-fl",
+      "category": "pest-control",
+      "sourceUrl": "https://thepestkillers.com/fl/bay-county/city/panama-city/",
+      "status": "pending",
+      "reason": "The destination returned a security challenge. Direct operator and local homeowner service need confirmation.",
+      "sourceVerifiedAt": "2026-12-10",
+      "officialStatus": 429,
+      "officialDestination": "https://thepestkillers.com/fl/bay-county/city/panama-city/"
+    },
+    {
+      "name": "All Pro Paint and Body",
+      "city": "fort-walton-beach-fl",
+      "category": "auto-body-collision",
+      "sourceUrl": "https://allpropaintandbody.com/",
+      "status": "already_listed",
+      "reason": "Its Fort Walton Beach shop is already listed.",
+      "sourceVerifiedAt": "2026-12-10",
+      "officialStatus": 200,
+      "officialDestination": "https://allpropaintandbody.com/"
+    },
+    {
+      "name": "Miracle Strip Body Shop",
+      "city": "fort-walton-beach-fl",
+      "category": "auto-body-collision",
+      "sourceUrl": "https://www.miraclestripbodyshop.com/",
+      "status": "already_listed",
+      "reason": "The shop offers collision repair for private motorists at its Fort Walton Beach site and already appears.",
+      "sourceVerifiedAt": "2026-12-10",
+      "officialStatus": 200,
+      "officialDestination": "https://www.miraclestripbodyshop.com/"
+    },
+    {
+      "name": "Crestview Paint & Body",
+      "city": "crestview-fl",
+      "category": "auto-body-collision",
+      "sourceUrl": "https://crestviewpaintandbody.com/",
+      "status": "already_listed",
+      "reason": "The family-operated shop documents repair for private vehicles at its Crestview location, which is already listed.",
+      "sourceVerifiedAt": "2026-12-10",
+      "officialStatus": 200,
+      "officialDestination": "https://crestviewpaintandbody.com/"
+    },
+    {
+      "name": "Gerber Collision & Glass",
+      "city": "destin-fl",
+      "category": "auto-body-collision",
+      "sourceUrl": "https://www.gerbercollision.com/locations/destin-fl",
+      "status": "rejected_national",
+      "reason": "A locally located branch of a national collision chain. Existing national exclusion applies.",
+      "sourceVerifiedAt": "2026-12-10",
+      "officialStatus": null,
+      "officialDestination": null
+    },
+    {
+      "name": "Affordable Body Shop",
+      "city": "panama-city-fl",
+      "category": "auto-body-collision",
+      "sourceUrl": "https://www.affordablebody.com/",
+      "status": "pending",
+      "reason": "The URL displays an expired website. A current working provider-owned site is needed.",
+      "sourceVerifiedAt": "2026-12-10",
+      "officialStatus": 404,
+      "officialDestination": "https://www.affordablebody.com/"
+    },
+    {
+      "name": "Mike's Auto Collision",
+      "city": "panama-city-fl",
+      "category": "auto-body-collision",
+      "sourceUrl": "https://www.mikesautocollision.net/",
+      "status": "already_listed",
+      "reason": "The working official collision repair site matches the existing Panama City placement.",
+      "sourceVerifiedAt": "2026-12-10",
+      "officialStatus": 200,
+      "officialDestination": "https://www.mikesautocollision.net/"
+    },
+    {
+      "name": "The Dent-ist Paintless Dent Repair",
+      "city": "panama-city-fl",
+      "category": "auto-body-collision",
+      "sourceUrl": "https://panamacitydentrepair.com/",
+      "status": "already_listed",
+      "reason": "The locally owned mobile vehicle dent repair company explicitly names Panama City and already appears.",
+      "sourceVerifiedAt": "2026-12-10",
+      "officialStatus": 200,
+      "officialDestination": "https://panamacitydentrepair.com/"
+    },
+    {
+      "name": "Parker Septic",
+      "city": "panama-city-fl",
+      "category": "septic-services",
+      "sourceUrl": "https://www.parkersepticpanamacity.com/septic-service-installation",
+      "status": "already_listed",
+      "reason": "The same provider serves Panama City and has an existing placement.",
+      "sourceVerifiedAt": "2026-12-10",
+      "officialStatus": 200,
+      "officialDestination": "https://www.parkersepticpanamacity.com/septic-service-installation"
+    },
+    {
+      "name": "Rogers & Grant Septic Services",
+      "city": "crestview-fl",
+      "category": "septic-services",
+      "sourceUrl": "https://www.rogersgrantseptic.com/about",
+      "status": "already_listed",
+      "reason": "The site matches a Crestview provider already in the category.",
+      "sourceVerifiedAt": "2026-12-10",
+      "officialStatus": 200,
+      "officialDestination": "https://www.rogersgrantseptic.com/about"
+    },
+    {
+      "name": "Coastal Excellence Mobile Dent Repair",
+      "city": "fort-walton-beach-fl",
+      "category": "auto-body-collision",
+      "sourceUrl": "https://www.coastalexcellencemobiledentrepair.com/",
+      "status": "already_listed",
+      "reason": "The service menu links a Fort Walton Beach page. The same mobile paintless dent repair business is already listed.",
+      "sourceVerifiedAt": "2026-12-10",
+      "officialStatus": 200,
+      "officialDestination": "https://www.coastalexcellencemobiledentrepair.com/"
+    },
+    {
+      "name": "First Choice Window and Door Distributors",
+      "city": "fort-walton-beach-fl",
+      "category": "hurricane-shutters-impact-windows",
+      "sourceUrl": "https://firstchoicewdd.com/",
+      "status": "pending",
+      "reason": "The reviewed page identifies a distributor. A direct impact-window or storm shutter installation offering for local homeowners is unverified.",
+      "sourceVerifiedAt": "2026-12-10",
+      "officialStatus": 200,
+      "officialDestination": "https://firstchoicewdd.com/"
+    },
+    {
+      "name": "Curtis Williams Services",
+      "city": "crestview-fl",
+      "category": "irrigation-sprinkler-repair",
+      "sourceUrl": "https://www.cwsbuilds.com/sprinkler-irrigation-services-fort-walton-beach-destin",
+      "status": "already_listed",
+      "reason": "The directory already has a Crestview row. The reviewed service page names Fort Walton Beach and Destin.",
+      "sourceVerifiedAt": "2026-12-10",
+      "officialStatus": 200,
+      "officialDestination": "https://www.cwsbuilds.com/sprinkler-irrigation-services-fort-walton-beach-destin"
+    },
+    {
+      "name": "A Cedar Oak Landscaping",
+      "city": "crestview-fl",
+      "category": "irrigation-sprinkler-repair",
+      "sourceUrl": "https://www.acedaroak.com/",
+      "status": "pending",
+      "reason": "The site is unpublished. A working official destination and exact irrigation services remain unverified.",
+      "sourceVerifiedAt": "2026-12-10",
+      "officialStatus": 404,
+      "officialDestination": "https://www.acedaroak.com/"
+    },
+    {
+      "name": "Price and Son's Fencing",
+      "city": "panama-city-fl",
+      "category": "fence-builders",
+      "sourceUrl": "https://priceandsonsfencing.com/about-us/",
+      "status": "alternate_domain",
+      "reason": "The local fencing contractor matches the baseline Wix identity. It already has a Panama City placement.",
+      "sourceVerifiedAt": "2026-12-10",
+      "officialStatus": 200,
+      "officialDestination": "https://priceandsonsfencing.com/about-us/"
+    },
+    {
+      "name": "Pensacola Emerald Coast Appliance Repair",
+      "city": "pensacola-fl",
+      "category": "appliance-repair",
+      "sourceUrl": "https://www.pensacolappliancerepair.com/",
+      "status": "already_listed",
+      "reason": "The company already has a placement under its official brand of Emerald Coast Appliance Repair.",
+      "sourceVerifiedAt": "2026-12-10",
+      "officialStatus": 200,
+      "officialDestination": "https://www.pensacolappliancerepair.com/"
+    },
+    {
+      "name": "Paradise Appliance Repair",
+      "city": "pensacola-fl",
+      "category": "appliance-repair",
+      "sourceUrl": "https://www.paradiserepairpensacola.com/",
+      "status": "already_listed",
+      "reason": "The same repair company is already on the Pensacola appliance page.",
+      "sourceVerifiedAt": "2026-12-10",
+      "officialStatus": 200,
+      "officialDestination": "https://www.paradiserepairpensacola.com/"
+    },
+    {
+      "name": "CMD Appliance Repair",
+      "city": "pensacola-fl",
+      "category": "appliance-repair",
+      "sourceUrl": "https://www.cmdappliancerepair.com/",
+      "status": "already_listed",
+      "reason": "The source and existing Pensacola placement match.",
+      "sourceVerifiedAt": "2026-12-10",
+      "officialStatus": 200,
+      "officialDestination": "https://www.cmdappliancerepair.com/"
+    },
+    {
+      "name": "Patriot Appliance Repair",
+      "city": "pensacola-fl",
+      "category": "appliance-repair",
+      "sourceUrl": "https://mypatriotappliance.com/services.html",
+      "status": "already_listed",
+      "reason": "The same company already has the Pensacola placement.",
+      "sourceVerifiedAt": "2026-12-10",
+      "officialStatus": 200,
+      "officialDestination": "https://mypatriotappliance.com/services.html"
+    },
+    {
+      "name": "RTS All-American Garage Doors",
+      "city": "pensacola-fl",
+      "category": "garage-door-repair",
+      "sourceUrl": "https://www.rtsallamericangaragedoors.com/",
+      "status": "already_listed",
+      "reason": "The baseline contains a Pensacola placement and normalizes punctuation variants to the same company.",
+      "sourceVerifiedAt": "2026-12-10",
+      "officialStatus": null,
+      "officialDestination": null
+    },
+    {
+      "name": "OGD Overhead Garage Door",
+      "city": "pensacola-fl",
+      "category": "garage-door-repair",
+      "sourceUrl": "https://overheadgaragedoorpensacola.com/about-overhead-garage-door-llc/",
+      "status": "rejected_national",
+      "reason": "The local site uses the national OGD branding. The national domain gate already covers the local domain.",
+      "sourceVerifiedAt": "2026-12-10",
+      "officialStatus": 200,
+      "officialDestination": "https://overheadgaragedoorpensacola.com/about-overhead-garage-door-llc/"
+    },
+    {
+      "name": "Overhead Door & Operator",
+      "city": "pensacola-fl",
+      "category": "garage-door-repair",
+      "sourceUrl": "https://odoperator.com/about-us/",
+      "status": "already_listed",
+      "reason": "The local provider links its own operator and Pensacola contacts. Its domain and phone differ from the national OGD branch.",
+      "sourceVerifiedAt": "2026-12-10",
+      "officialStatus": 200,
+      "officialDestination": "https://odoperator.com/about-us/"
+    },
+    {
+      "name": "Authentic Remodeling Company",
+      "city": "mobile-al",
+      "category": "kitchen-bath-remodeling",
+      "sourceUrl": "https://www.authenticremodels.com/about-us",
+      "status": "hold_page_capacity",
+      "reason": "A local residential remodeler whose identity was absent from the seed. Mobile displays 20 records and no available vacancy was established this run.",
+      "sourceVerifiedAt": "2026-12-10",
+      "officialStatus": 200,
+      "officialDestination": "https://www.authenticremodels.com/about-us"
+    },
+    {
+      "name": "Shawn's Appliance Repair & HVAC Services",
+      "city": "mobile-al",
+      "category": "appliance-repair",
+      "sourceUrl": "https://shawnsapplianceservices.com/areas.html",
+      "status": "alternate_domain",
+      "reason": "Mobile is explicitly served, but the baseline includes the same Mobile placement with the www host. Do not count again.",
+      "sourceVerifiedAt": "2026-12-10",
+      "officialStatus": 200,
+      "officialDestination": "https://shawnsapplianceservices.com/areas.html"
+    },
+    {
+      "name": "Scott's Appliance Service",
+      "city": "pensacola-fl",
+      "category": "appliance-repair",
+      "sourceUrl": "https://www.scottsappservice.com/about-us/",
+      "status": "already_listed",
+      "reason": "The family company explicitly names Pensacola and the directory already has this placement.",
+      "sourceVerifiedAt": "2026-12-10",
+      "officialStatus": 200,
+      "officialDestination": "https://www.scottsappservice.com/about-us/"
+    },
+    {
+      "name": "Hahn Construction",
+      "city": "fairhope-al",
+      "category": "concrete",
+      "sourceUrl": "https://www.hahn-constructionllc.com/blank-1",
+      "status": "pending",
+      "reason": "The company offers residential concrete. Its Fairhope project is a commercial site and the official contact lists a Daphne PO box. Confirm residential coverage for Fairhope.",
+      "sourceVerifiedAt": "2026-12-10",
+      "officialStatus": 200,
+      "officialDestination": "https://www.hahn-constructionllc.com/blank-1"
+    },
+    {
+      "name": "Gochez Carpentry",
+      "city": "gulfport-ms",
+      "category": "kitchen-bath-remodeling",
+      "sourceUrl": "https://www.gochezcarpentry.com/",
+      "status": "pending",
+      "reason": "The returned page did not expose service or geographic content. Obtain an accessible official project or service description.",
+      "sourceVerifiedAt": "2026-12-10",
+      "officialStatus": 200,
+      "officialDestination": "https://www.gochezcarpentry.com/"
+    },
+    {
+      "name": "Contracting 24-7",
+      "city": "gulfport-ms",
+      "category": "kitchen-bath-remodeling",
+      "sourceUrl": "https://www.contracting24-7.com/",
+      "status": "pending",
+      "reason": "The company installs residential renovations in Gulfport. Verify kitchen or bathroom remodel scope specifically.",
+      "sourceVerifiedAt": "2026-12-10",
+      "officialStatus": 200,
+      "officialDestination": "https://www.contracting24-7.com/"
+    },
+    {
+      "name": "Surface Solutions",
+      "city": "gulfport-ms",
+      "category": "kitchen-bath-remodeling",
+      "sourceUrl": "https://www.surfacesolution.org/",
+      "status": "rejected_category",
+      "reason": "The official site specializes in tub resurfacing, tile reglazing and cabinet refacing. Full kitchen or bath remodel delivery was not verified.",
+      "sourceVerifiedAt": "2026-12-10",
+      "officialStatus": 200,
+      "officialDestination": "https://www.surfacesolution.org/"
+    },
+    {
+      "name": "FC Design Center",
+      "city": "gulfport-ms",
+      "category": "kitchen-bath-remodeling",
+      "sourceUrl": "https://www.fcdesigncenter.com/",
+      "status": "already_listed",
+      "reason": "The showroom describes an accountable installation and renovation team. The same Gulfport placement already exists.",
+      "sourceVerifiedAt": "2026-12-10",
+      "officialStatus": 200,
+      "officialDestination": "https://www.fcdesigncenter.com/"
+    },
+    {
+      "name": "The Backyard Experience Pools & Spas",
+      "city": "auburn-al",
+      "category": "pool-installation",
+      "sourceUrl": "https://www.thebackyardexperiencepools.com/contact",
+      "status": "pending",
+      "reason": "The company builds home pools, but its site only established the Opelika storefront. Confirm Auburn installation territory.",
+      "sourceVerifiedAt": "2026-12-10",
+      "officialStatus": 200,
+      "officialDestination": "https://www.thebackyardexperiencepools.com/contact"
+    },
+    {
+      "name": "Mr. Pool",
+      "city": "auburn-al",
+      "category": "pool-installation",
+      "sourceUrl": "https://mrpoolal.com/auburn-opelika-pool-construction/",
+      "status": "pending",
+      "reason": "The company already has an Auburn record. The city-specific page returned a security challenge during this review.",
+      "sourceVerifiedAt": "2026-12-10",
+      "officialStatus": 403,
+      "officialDestination": "https://mrpoolal.com/auburn-opelika-pool-construction/"
+    },
+    {
+      "name": "Eagerton's Septic Tank Pumping",
+      "city": "jacksonville-fl",
+      "category": "septic-services",
+      "sourceUrl": "https://eagertonseptic.com/",
+      "status": "already_listed",
+      "reason": "The Jacksonville septic placement already uses this official domain.",
+      "sourceVerifiedAt": "2026-12-10",
+      "officialStatus": 200,
+      "officialDestination": "https://eagertonseptic.com/"
+    },
+    {
+      "name": "Jacksonville Septic Tank Pumping",
+      "city": "jacksonville-fl",
+      "category": "septic-services",
+      "sourceUrl": "https://jacksonvillesepticservice.com/",
+      "status": "pending",
+      "reason": "The homepage claims direct residential service. The pumping and privacy-policy paths show unrelated Etsy content and the city path returns 404. The responsible contractor and reliable destination are unclear.",
+      "sourceVerifiedAt": "2026-12-10",
+      "officialStatus": 200,
+      "officialDestination": "https://jacksonvillesepticservice.com/"
+    },
+    {
+      "name": "Kevin's Appliance Service",
+      "city": "sarasota-fl",
+      "category": "appliance-repair",
+      "sourceUrl": "https://www.kevinsapplianceservice.com/about-us",
+      "status": "already_listed",
+      "reason": "The household repair company lists Sarasota County and already has the Sarasota placement.",
+      "sourceVerifiedAt": "2026-12-10",
+      "officialStatus": 200,
+      "officialDestination": "https://www.kevinsapplianceservice.com/about-us"
+    },
+    {
+      "name": "Nationwide Gutter",
+      "city": "new-orleans-la",
+      "category": "gutters",
+      "sourceUrl": "https://www.nationwidegutter.com/",
+      "status": "historical_flag",
+      "reason": "The official portfolio shows large multifamily projects in several states. Its core Texas service and a past New Orleans development do not establish a local gutter business serving homeowners.",
+      "sourceVerifiedAt": "2026-12-10",
+      "officialStatus": 403,
+      "officialDestination": "https://www.nationwidegutter.com/"
+    },
+    {
+      "name": "Outlaw Dent Repair",
+      "city": "panama-city-fl",
+      "category": "auto-body-collision",
+      "sourceUrl": "https://www.outlawdentrepair.com/",
+      "status": "already_listed",
+      "reason": "The working official hail damage service page explicitly names Panama City for mobile consumer vehicle repairs.",
+      "sourceVerifiedAt": "2026-12-10",
+      "officialStatus": 200,
+      "officialDestination": "https://www.outlawdentrepair.com/"
+    },
+    {
+      "name": "Gulf Crest Appliance Repair",
+      "city": "sarasota-fl",
+      "category": "appliance-repair",
+      "sourceUrl": "https://applianceinsarasota.com/",
+      "status": "already_listed",
+      "reason": "The Sarasota city household repair provider is already listed under this website.",
+      "sourceVerifiedAt": "2026-12-10",
+      "officialStatus": 200,
+      "officialDestination": "https://applianceinsarasota.com/"
+    },
+    {
+      "name": "Westside Fence",
+      "city": "new-orleans-la",
+      "category": "fence-builders",
+      "sourceUrl": "https://www.westsidefence.com/about-us/",
+      "status": "pending",
+      "reason": "The baseline contains the existing listing. The verification environment received HTTP 406 and could not confirm the current destination content.",
+      "sourceVerifiedAt": "2026-12-10",
+      "officialStatus": 406,
+      "officialDestination": "https://www.westsidefence.com/about-us/"
+    },
+    {
+      "name": "Jimmy John's Fencing",
+      "city": "new-orleans-la",
+      "category": "fence-builders",
+      "sourceUrl": "https://www.jimmyjohnsfencing.com/",
+      "status": "pending",
+      "reason": "The official-looking domain did not provide a working response. Identity and service-area evidence remain unresolved.",
+      "sourceVerifiedAt": "2026-12-10",
+      "officialStatus": 0,
+      "officialDestination": "https://www.jimmyjohnsfencing.com/"
+    },
+    {
+      "name": "Carter Insulation LLC",
+      "city": "crestview-fl",
+      "category": "insulation",
+      "sourceUrl": "https://www.carterinsulation.com/crestview-fl",
+      "status": "already_listed",
+      "reason": "The official locality page offers insulation for Crestview homeowners. The same business and placement already exist.",
+      "sourceVerifiedAt": "2026-12-10",
+      "officialStatus": 200,
+      "officialDestination": "https://www.carterinsulation.com/crestview-fl"
+    },
+    {
+      "name": "Emerald Coast Insulation",
+      "city": "crestview-fl",
+      "category": "insulation",
+      "sourceUrl": "https://emeraldcoastinsulation.com/crestview-fl/",
+      "status": "pending",
+      "reason": "The domain markets residential spray foam by city and is already listed. The local contracting entity and the relationship between this domain and the generic service network remain unverified.",
+      "sourceVerifiedAt": "2026-12-10",
+      "officialStatus": 200,
+      "officialDestination": "https://emeraldcoastinsulation.com/crestview-fl/"
+    },
+    {
+      "name": "Zeb Watts Septic",
+      "city": "destin-fl",
+      "category": "septic-services",
+      "sourceUrl": "https://www.zebwattsseptic.com/septic-pumping-cleaning-destin-fl",
+      "status": "already_listed",
+      "reason": "The site expressly markets septic pumping for Destin. The company is already in that category there.",
+      "sourceVerifiedAt": "2026-12-10",
+      "officialStatus": 200,
+      "officialDestination": "https://www.zebwattsseptic.com/septic-pumping-cleaning-destin-fl"
+    },
+    {
+      "name": "Xtreme Plumbing & Septic",
+      "city": "pensacola-fl",
+      "category": "septic-services",
+      "sourceUrl": "https://www.xtremefl.com/",
+      "status": "already_listed",
+      "reason": "The same provider and septic category already appear in Pensacola.",
+      "sourceVerifiedAt": "2026-12-10",
+      "officialStatus": 200,
+      "officialDestination": "https://www.xtremefl.com/"
+    },
+    {
+      "name": "OC Peaden Septic Service",
+      "city": "pensacola-fl",
+      "category": "septic-services",
+      "sourceUrl": "https://www.ocpeadensepticservice.com/services",
+      "status": "already_listed",
+      "reason": "The official site verifies homeowner septic work in Pensacola and matches the existing placement.",
+      "sourceVerifiedAt": "2026-12-10",
+      "officialStatus": 200,
+      "officialDestination": "https://www.ocpeadensepticservice.com/services"
+    },
+    {
+      "name": "C. Mason Concrete",
+      "city": "biloxi-ms",
+      "category": "concrete",
+      "sourceUrl": "https://www.cmasonconcrete.com/concrete-patio",
+      "status": "already_listed",
+      "reason": "The official site details its residential concrete patios for Biloxi homeowners. The company already has this placement.",
+      "sourceVerifiedAt": "2026-12-10",
+      "officialStatus": 200,
+      "officialDestination": "https://www.cmasonconcrete.com/concrete-patio"
+    },
+    {
+      "name": "Primetime Concrete Biloxi",
+      "city": "biloxi-ms",
+      "category": "concrete",
+      "sourceUrl": "https://primetimeconcretebiloxi.com/terms/",
+      "status": "rejected_intermediary",
+      "reason": "The terms disclose fulfillment by outside partners and disclaim responsibility for service professionals who respond. The responsible direct local contractor was not established.",
+      "sourceVerifiedAt": "2026-12-10",
+      "officialStatus": null,
+      "officialDestination": null
+    },
+    {
+      "name": "Telford Reynolds Electric",
+      "city": "panama-city-fl",
+      "category": "generator-installation",
+      "sourceUrl": "https://telfordreynoldselectric.com/generator-installation",
+      "status": "already_listed",
+      "reason": "The official page identifies its Panama City location and describes installing and commissioning home generators. The placement already exists.",
+      "sourceVerifiedAt": "2026-12-10",
+      "officialStatus": 200,
+      "officialDestination": "https://telfordreynoldselectric.com/generator-installation"
+    },
+    {
+      "name": "KingAire",
+      "city": "panama-city-fl",
+      "category": "generator-installation",
+      "sourceUrl": "https://www.kingaire.us/panama-city-backup-power-specialists",
+      "status": "pending",
+      "reason": "The linked site is expired. A current first-party provider website and homeowner generator installation service need verification.",
+      "sourceVerifiedAt": "2026-12-10",
+      "officialStatus": 404,
+      "officialDestination": "https://www.kingaire.us/panama-city-backup-power-specialists"
+    },
+    {
+      "name": "GenerX Generators",
+      "city": "panama-city-fl",
+      "category": "generator-installation",
+      "sourceUrl": "https://generxgenerators.com/service-areas/florida/panama-city/",
+      "status": "pending",
+      "reason": "The regional service-area page returned HTTP 403 to the current verification environment. A readable first-party destination and Panama City residential coverage still need confirmation.",
+      "sourceVerifiedAt": "2026-12-10",
+      "officialStatus": 403,
+      "officialDestination": "https://generxgenerators.com/service-areas/florida/panama-city/"
+    }
+  ],
+  "freshHistoricalFlagCount": 1,
+  "refreshedHistoricalEvidence": [
+    {
+      "name": "Nationwide Gutter",
+      "city": "new-orleans-la",
+      "category": "gutters",
+      "businessSlug": "nationwide-gutter",
+      "sourceUrls": [
+        "https://www.nationwidegutter.com/",
+        "https://whoknowsapro.com/new-orleans-la/gutters",
+        "https://www.nationwidegutter.com/key-projects/"
+      ],
+      "reasonCodes": [
+        "unsupported_residential_service"
+      ],
+      "observedVisible": true,
+      "carryForward": "evidence-fill1000dz-2026-11-29.json",
+      "evidence": "The official portfolio identifies a large New Orleans multifamily project and the company describes its main Texas markets and large multi-unit installations. This does not establish gutter service that a New Orleans homeowner can hire. Direct access returned HTTP 403 during this review.",
+      "visibilityRecheckedAt": "2026-12-10",
+      "sourceVerifiedAt": "2026-12-10"
+    },
+    {
+      "name": "Mullins Auto Body",
+      "city": "destin-fl",
+      "category": "auto-body-collision",
+      "businessSlug": "mullins-auto-body",
+      "reasonCodes": [
+        "unsupported_geography"
+      ],
+      "observedVisible": true,
+      "sourceUrls": [
+        "https://www.mullinsautobody850.com/",
+        "https://whoknowsapro.com/destin-fl/auto-body-collision",
+        "https://www.mullinsautobody850.com/services"
+      ],
+      "sourceVerifiedAt": "2026-12-10",
+      "visibilityRecheckedAt": "2026-12-10",
+      "evidence": "The official homepage identifies the family collision shop in Niceville and refers to the Emerald Coast generally. It does not provide specific Destin collision-service geography.",
+      "status": "resolved",
+      "resolvedAt": "2026-12-10",
+      "resolution": "The official Services page explicitly names Destin and describes collision-related frame work, paint and body repair for motorists. Its physical shop remains in Niceville."
+    }
+  ],
+  "historicalFlagReasonCounts": {
+    "unsupported_residential_service": 92,
+    "duplicate_identity": 6,
+    "unsupported_geography": 297,
+    "intermediary_status": 4,
+    "incorrect_category": 42,
+    "national_brand": 17,
+    "unsupported_local_operator": 4,
+    "invalid_official_website": 10
+  },
+  "retailFixIt": {
+    "name": "Retail Fix It",
+    "official": "https://retailfixit.com/",
+    "publicStatus": 404,
+    "evidence": "The official site advertises nationwide retail facilities maintenance. It supplies no evidence for local residential locksmith placement.",
+    "publicUrl": "https://whoknowsapro.com/business/retail-fix-it",
+    "recheckedAt": "2026-12-10",
+    "officialStatus": 200,
+    "officialDestination": "https://retailfixit.com/"
+  },
+  "historicalCommercialNetworkChecks": [
+    {
+      "name": "Retail Fix It",
+      "official": "https://retailfixit.com/",
+      "publicStatus": 404,
+      "evidence": "The official site advertises nationwide retail facilities maintenance. It supplies no evidence for local residential locksmith placement.",
+      "publicUrl": "https://whoknowsapro.com/business/retail-fix-it",
+      "recheckedAt": "2026-12-10",
+      "officialStatus": 200,
+      "officialDestination": "https://retailfixit.com/"
+    },
+    {
+      "name": "Command7",
+      "official": "https://command7.com/",
+      "publicStatus": 404,
+      "evidence": "Official site describes national facilities maintenance.",
+      "publicUrl": "https://whoknowsapro.com/business/command7",
+      "recheckedAt": "2026-12-10",
+      "officialStatus": 200,
+      "officialDestination": "https://www.command7.com/"
+    },
+    {
+      "name": "Total Building Solutions, Inc.",
+      "official": "https://totalbuilding.solutions/services",
+      "publicStatus": 200,
+      "evidence": "Previously flagged commercial facilities placements remain visible and excluded from qualifying counts.",
+      "publicUrl": "https://whoknowsapro.com/business/total-building-solutions-inc",
+      "recheckedAt": "2026-12-10",
+      "officialStatus": 200,
+      "officialDestination": "https://totalbuilding.solutions/services"
+    },
+    {
+      "name": "Call Allen Appliance Services",
+      "official": "https://callallenapplianceservices.com/",
+      "publicUrl": "https://whoknowsapro.com/business/call-allen-appliance-services",
+      "publicStatus": 404,
+      "recheckedAt": "2026-12-09",
+      "evidence": "The previous run suppressed this nationwide brand through the public gate. The profile still returns 404."
+    }
+  ],
+  "publicNationalBrandNameChecks": [
+    {
+      "brand": "OGD Overhead Garage Door",
+      "publicUrl": "https://whoknowsapro.com/business/ogd-overhead-garage-door",
+      "publicStatus": 404,
+      "sourceUrl": "https://overheadgaragedoorpensacola.com/about-overhead-garage-door-llc/"
+    },
+    {
+      "brand": "Overhead Door & Operator",
+      "publicUrl": "https://whoknowsapro.com/business/overhead-door-operator",
+      "publicStatus": 200,
+      "sourceUrl": "https://odoperator.com/about-us/",
+      "evidence": "The local operator’s name, official site and phone differ from the national OGD brand."
+    }
+  ],
+  "nationalVisibilityRemovals": [],
+  "historicalFlagsFile": "historical-flags-fill1000fr-2026-12-10.json",
+  "pendingCandidatesFile": "pending-candidates-fill1000fr-2026-12-10.json"
+}
