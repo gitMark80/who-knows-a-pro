@@ -80,7 +80,15 @@ for (const website of ['https://www.911restorationmississippigulfcoast.com/', 'h
   );
 }
 
+check(
+  'independent Reliable Air remains eligible',
+  isPublicDirectoryBusiness({ approved: 1, is_test: 0, website: 'https://www.reliableairnow.com/', region: 'grayton-beach-fl', trade: 'hvac' }),
+  'the local Reliable Air domain is distinct from the Reliance operating company',
+);
+
 for (const website of [
+  'https://badgerbobs.com/electrical/generator-installation',
+  'https://reliableair.com/',
   'https://www.bobtylertoyota.com/',
   'https://www.panamacitytoyota.com/',
   'https://www.classicmazda.com/',

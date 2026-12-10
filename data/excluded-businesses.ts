@@ -7,6 +7,10 @@
  * and billing are preserved. Do not add local-branch exceptions for nationals.
  */
 export const excludedWebsiteDomains = [
+  // These U.S. operating companies are part of the multinational Reliance Home Comfort group.
+  'badgerbobs.com',
+  'reliableair.com',
+
   // Carter’s local installer publicly rebranded under the national Sunspace dealer network.
   'sunspacesouthatlanta.com',
   'sunspacesunrooms.com',
