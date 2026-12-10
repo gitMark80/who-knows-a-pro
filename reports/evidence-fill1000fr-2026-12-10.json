@@ -18,16 +18,17 @@
     "pages": 1120
   },
   "publication": {
-    "commitSha": "22e99b5af35faad0409484993e287fdd712fee17",
-    "productionDeploymentId": "dpl_DyJSDnGZRnuESyiFbAKHCuhrwoXw",
-    "deploymentUrl": "https://vercel.com/gitmark80s-projects/who-knows-a-pro/DyJSDnGZRnuESyiFbAKHCuhrwoXw",
+    "commitSha": "277baa2dc79924725389f56baa31f8dd1278dd20",
+    "productionDeploymentId": "dpl_GZEo3yS63cvSDwLViWoq9yQmv5ZW",
+    "deploymentUrl": "https://vercel.com/gitmark80s-projects/who-knows-a-pro/GZEo3yS63cvSDwLViWoq9yQmv5ZW",
     "deploymentState": "READY",
-    "previousProductionCommit": null,
-    "ciRunId": 48600454347,
-    "ciState": "success",
-    "candidateCommit": "f31dd0722ab8cfe6755d3c2dfaf2090f6faa2178",
-    "publicationBlocker": "GitHub returned UNKNOWN twice when applying the follow-up commit to main. No production deploy exists for the follow-up at the time of this checkpoint.",
-    "awaitingMainPublication": 3,
+    "previousProductionCommit": "22e99b5af35faad0409484993e287fdd712fee17",
+    "previousProductionDeployment": "https://vercel.com/gitmark80s-projects/who-knows-a-pro/DyJSDnGZRnuESyiFbAKHCuhrwoXw",
+    "ciRunId": 48601962403,
+    "ciState": "in_progress",
+    "candidateCommit": null,
+    "publicationBlocker": null,
+    "awaitingMainPublication": 0,
     "awaitingDeployment": 0,
     "awaitingLiveVerification": 0
   },
@@ -46,19 +47,19 @@
   },
   "verifiedNewBusinesses": 5,
   "newBusinessPlacements": 5,
-  "existingBusinessPlacements": 2,
+  "existingBusinessPlacements": 5,
   "shortfall": 995,
   "live": {
     "pages": 1120,
-    "displayedListings": 17116,
+    "displayedListings": 17119,
     "atTarget": 312,
     "belowTarget": 808,
     "empty": 0,
-    "displayedDeficit": 5607
+    "displayedDeficit": 5604
   },
   "displayedCountDrift": [],
   "qualifyingCoverage": {
-    "deficitLowerBound": 5850,
+    "deficitLowerBound": 5847,
     "pagesWithPositiveDeficitLowerBound": 847,
     "fullyAuditedPagesAtTarget": 0,
     "fullyAuditedPagesBelowTarget": 11,
@@ -1239,10 +1240,73 @@
       "trade": "septic-services",
       "note": "Family-owned Ensley Septic Tank Service directly pumps and maintains residential septic tanks. Its service page names Santa Rosa County, whose public directory identifies Gulf Breeze as a local service district.",
       "publicVerification": {
-        "passed": false,
-        "officialSources": []
+        "name": "Ensley Septic Tank Service",
+        "city": "gulf-breeze-fl",
+        "category": "septic-services",
+        "cityCategoryUrl": "https://whoknowsapro.com/gulf-breeze-fl/septic-services",
+        "httpStatus": 200,
+        "cards": 1,
+        "profileUrl": "https://whoknowsapro.com/business/ensley-septic-tank-service?region=gulf-breeze-fl&trade=septic-services",
+        "profileStatus": 200,
+        "profileIdentity": true,
+        "profileContext": true,
+        "displayedCardName": "Ensley Septic Tank Service",
+        "website": {
+          "url": "https://www.ensleyseptic.com/septic-tank-pumping",
+          "status": 200,
+          "final": "https://www.ensleyseptic.com/septic-tank-pumping",
+          "title": "Septic Tank Pumping | Pensacola, FL",
+          "confirmedIdentityAndService": true
+        },
+        "profileWebsite": {
+          "url": "https://www.ensleyseptic.com/septic-tank-pumping",
+          "status": 200,
+          "final": "https://www.ensleyseptic.com/septic-tank-pumping",
+          "title": "Septic Tank Pumping | Pensacola, FL",
+          "confirmedIdentityAndService": true
+        },
+        "officialSources": [
+          {
+            "url": "https://www.ensleyseptic.com/septic-tank-pumping",
+            "status": 200,
+            "final": "https://www.ensleyseptic.com/septic-tank-pumping",
+            "title": "Septic Tank Pumping | Pensacola, FL"
+          },
+          {
+            "url": "https://www.ensleyseptic.com/about",
+            "status": 200,
+            "final": "https://www.ensleyseptic.com/about",
+            "title": "About | Ensley Septic Tank Service"
+          },
+          {
+            "url": "https://www.santarosa.fl.gov/482/Fire-Departments",
+            "status": 200,
+            "final": "https://www.santarosa.fl.gov/482/Fire-Departments",
+            "title": "Fire Departments | Santa Rosa County, FL"
+          }
+        ],
+        "passed": true
       },
-      "officialSources": [],
+      "officialSources": [
+        {
+          "url": "https://www.ensleyseptic.com/septic-tank-pumping",
+          "status": 200,
+          "final": "https://www.ensleyseptic.com/septic-tank-pumping",
+          "title": "Septic Tank Pumping | Pensacola, FL"
+        },
+        {
+          "url": "https://www.ensleyseptic.com/about",
+          "status": 200,
+          "final": "https://www.ensleyseptic.com/about",
+          "title": "About | Ensley Septic Tank Service"
+        },
+        {
+          "url": "https://www.santarosa.fl.gov/482/Fire-Departments",
+          "status": 200,
+          "final": "https://www.santarosa.fl.gov/482/Fire-Departments",
+          "title": "Fire Departments | Santa Rosa County, FL"
+        }
+      ],
       "baselinePublicIdentitySearch": [
         {
           "query": "Ensley Septic Tank Service",
@@ -1281,7 +1345,7 @@
           ]
         }
       ],
-      "stage": "awaiting_main_publication"
+      "stage": "live_verified"
     },
     {
       "name": "Ensley Septic Tank Service",
@@ -1319,10 +1383,73 @@
       "trade": "septic-services",
       "note": "Family-owned Ensley Septic Tank Service directly pumps and maintains residential septic tanks. Its service page names Santa Rosa County, whose public directory identifies Navarre as a local service district.",
       "publicVerification": {
-        "passed": false,
-        "officialSources": []
+        "name": "Ensley Septic Tank Service",
+        "city": "navarre-fl",
+        "category": "septic-services",
+        "cityCategoryUrl": "https://whoknowsapro.com/navarre-fl/septic-services",
+        "httpStatus": 200,
+        "cards": 1,
+        "profileUrl": "https://whoknowsapro.com/business/ensley-septic-tank-service?region=navarre-fl&trade=septic-services",
+        "profileStatus": 200,
+        "profileIdentity": true,
+        "profileContext": true,
+        "displayedCardName": "Ensley Septic Tank Service",
+        "website": {
+          "url": "https://www.ensleyseptic.com/septic-tank-pumping",
+          "status": 200,
+          "final": "https://www.ensleyseptic.com/septic-tank-pumping",
+          "title": "Septic Tank Pumping | Pensacola, FL",
+          "confirmedIdentityAndService": true
+        },
+        "profileWebsite": {
+          "url": "https://www.ensleyseptic.com/septic-tank-pumping",
+          "status": 200,
+          "final": "https://www.ensleyseptic.com/septic-tank-pumping",
+          "title": "Septic Tank Pumping | Pensacola, FL",
+          "confirmedIdentityAndService": true
+        },
+        "officialSources": [
+          {
+            "url": "https://www.ensleyseptic.com/septic-tank-pumping",
+            "status": 200,
+            "final": "https://www.ensleyseptic.com/septic-tank-pumping",
+            "title": "Septic Tank Pumping | Pensacola, FL"
+          },
+          {
+            "url": "https://www.ensleyseptic.com/about",
+            "status": 200,
+            "final": "https://www.ensleyseptic.com/about",
+            "title": "About | Ensley Septic Tank Service"
+          },
+          {
+            "url": "https://www.santarosa.fl.gov/482/Fire-Departments",
+            "status": 200,
+            "final": "https://www.santarosa.fl.gov/482/Fire-Departments",
+            "title": "Fire Departments | Santa Rosa County, FL"
+          }
+        ],
+        "passed": true
       },
-      "officialSources": [],
+      "officialSources": [
+        {
+          "url": "https://www.ensleyseptic.com/septic-tank-pumping",
+          "status": 200,
+          "final": "https://www.ensleyseptic.com/septic-tank-pumping",
+          "title": "Septic Tank Pumping | Pensacola, FL"
+        },
+        {
+          "url": "https://www.ensleyseptic.com/about",
+          "status": 200,
+          "final": "https://www.ensleyseptic.com/about",
+          "title": "About | Ensley Septic Tank Service"
+        },
+        {
+          "url": "https://www.santarosa.fl.gov/482/Fire-Departments",
+          "status": 200,
+          "final": "https://www.santarosa.fl.gov/482/Fire-Departments",
+          "title": "Fire Departments | Santa Rosa County, FL"
+        }
+      ],
       "baselinePublicIdentitySearch": [
         {
           "query": "Ensley Septic Tank Service",
@@ -1361,7 +1488,7 @@
           ]
         }
       ],
-      "stage": "awaiting_main_publication"
+      "stage": "live_verified"
     },
     {
       "name": "Ensley Septic Tank Service",
@@ -1399,10 +1526,73 @@
       "trade": "septic-services",
       "note": "Family-owned Ensley Septic Tank Service directly pumps and maintains residential septic tanks. Its service page names Santa Rosa County, whose public directory identifies Pace as a local service district.",
       "publicVerification": {
-        "passed": false,
-        "officialSources": []
+        "name": "Ensley Septic Tank Service",
+        "city": "pace-fl",
+        "category": "septic-services",
+        "cityCategoryUrl": "https://whoknowsapro.com/pace-fl/septic-services",
+        "httpStatus": 200,
+        "cards": 1,
+        "profileUrl": "https://whoknowsapro.com/business/ensley-septic-tank-service?region=pace-fl&trade=septic-services",
+        "profileStatus": 200,
+        "profileIdentity": true,
+        "profileContext": true,
+        "displayedCardName": "Ensley Septic Tank Service",
+        "website": {
+          "url": "https://www.ensleyseptic.com/septic-tank-pumping",
+          "status": 200,
+          "final": "https://www.ensleyseptic.com/septic-tank-pumping",
+          "title": "Septic Tank Pumping | Pensacola, FL",
+          "confirmedIdentityAndService": true
+        },
+        "profileWebsite": {
+          "url": "https://www.ensleyseptic.com/septic-tank-pumping",
+          "status": 200,
+          "final": "https://www.ensleyseptic.com/septic-tank-pumping",
+          "title": "Septic Tank Pumping | Pensacola, FL",
+          "confirmedIdentityAndService": true
+        },
+        "officialSources": [
+          {
+            "url": "https://www.ensleyseptic.com/septic-tank-pumping",
+            "status": 200,
+            "final": "https://www.ensleyseptic.com/septic-tank-pumping",
+            "title": "Septic Tank Pumping | Pensacola, FL"
+          },
+          {
+            "url": "https://www.ensleyseptic.com/about",
+            "status": 200,
+            "final": "https://www.ensleyseptic.com/about",
+            "title": "About | Ensley Septic Tank Service"
+          },
+          {
+            "url": "https://www.santarosa.fl.gov/482/Fire-Departments",
+            "status": 200,
+            "final": "https://www.santarosa.fl.gov/482/Fire-Departments",
+            "title": "Fire Departments | Santa Rosa County, FL"
+          }
+        ],
+        "passed": true
       },
-      "officialSources": [],
+      "officialSources": [
+        {
+          "url": "https://www.ensleyseptic.com/septic-tank-pumping",
+          "status": 200,
+          "final": "https://www.ensleyseptic.com/septic-tank-pumping",
+          "title": "Septic Tank Pumping | Pensacola, FL"
+        },
+        {
+          "url": "https://www.ensleyseptic.com/about",
+          "status": 200,
+          "final": "https://www.ensleyseptic.com/about",
+          "title": "About | Ensley Septic Tank Service"
+        },
+        {
+          "url": "https://www.santarosa.fl.gov/482/Fire-Departments",
+          "status": 200,
+          "final": "https://www.santarosa.fl.gov/482/Fire-Departments",
+          "title": "Fire Departments | Santa Rosa County, FL"
+        }
+      ],
       "baselinePublicIdentitySearch": [
         {
           "query": "Ensley Septic Tank Service",
@@ -1441,7 +1631,7 @@
           ]
         }
       ],
-      "stage": "awaiting_main_publication"
+      "stage": "live_verified"
     }
   ],
   "research": {
