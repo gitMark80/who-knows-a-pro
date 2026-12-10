@@ -34,8 +34,9 @@
     "eslint": "pass",
     "approvalAndNonTestGate": "pass",
     "nationalDomainGate": "pass",
-    "nationalDomainRules": 469,
-    "baselineExistingSeedRowsPreserved": 18703,
+    "nationalDomainRules": 471,
+    "baselineExistingSeedSourceRowsPreserved": 18703,
+    "unrelatedBaselinePublicSeedRowsPreserved": 18701,
     "preparedQualifyingNewCandidateIdentities": 8,
     "placementEvidenceValidation": "pass",
     "eligiblePairCountsAndSlugValidation": "pass",
@@ -50,15 +51,15 @@
   "shortfall": 992,
   "live": {
     "pages": 1120,
-    "displayedListings": 17139,
+    "displayedListings": 17137,
     "atTarget": 313,
     "belowTarget": 807,
     "empty": 0,
-    "displayedDeficit": 5584
+    "displayedDeficit": 5586
   },
   "displayedCountDrift": [],
   "qualifyingCoverage": {
-    "deficitLowerBound": 5831,
+    "deficitLowerBound": 5833,
     "pagesWithPositiveDeficitLowerBound": 846,
     "fullyAuditedPagesAtTarget": 0,
     "fullyAuditedPagesBelowTarget": 11,
@@ -1739,9 +1740,9 @@
     }
   ],
   "research": {
-    "distinctNamedBusinessesAndLeadsWithRecordedDecision": 37,
-    "sourceUrlsDirectlyChecked": 298,
-    "distinctSourceDomainsDirectlyChecked": 196,
+    "distinctNamedBusinessesAndLeadsWithRecordedDecision": 39,
+    "sourceUrlsDirectlyChecked": 302,
+    "distinctSourceDomainsDirectlyChecked": 199,
     "currentPendingDecisions": 11,
     "combinedPending": 742,
     "researchSources": "Business-owned websites, business directory baseline pages and official public records. Search was used for discovery.",
@@ -1753,14 +1754,14 @@
   },
   "pendingCandidatesFile": "pending-candidates-fill1000fs-2026-12-10.json",
   "historicalFlagsFile": "historical-flags-fill1000fs-2026-12-10.json",
-  "freshHistoricalFlagCount": 3,
+  "freshHistoricalFlagCount": 5,
   "historicalFlagReasonCounts": {
     "unsupported_residential_service": 92,
     "duplicate_identity": 7,
     "unsupported_geography": 298,
     "intermediary_status": 4,
     "incorrect_category": 42,
-    "national_brand": 17,
+    "national_brand": 19,
     "unsupported_local_operator": 4,
     "invalid_official_website": 11
   },
@@ -1852,5 +1853,80 @@
     "officialStatus": 200,
     "officialDestination": "https://retailfixit.com/"
   },
-  "nationalVisibilityRemovals": []
+  "nationalVisibilityRemovals": [
+    {
+      "name": "Badger Bob’s Services",
+      "domain": "badgerbobs.com",
+      "city": "sarasota-fl",
+      "category": "generator-installation",
+      "businessSlug": "badger-bob-s-services",
+      "pageUrl": "https://whoknowsapro.com/sarasota-fl/generator-installation",
+      "profileUrl": "https://whoknowsapro.com/business/badger-bob-s-services?region=sarasota-fl&trade=generator-installation",
+      "official": "https://badgerbobs.com/electrical/generator-installation",
+      "officialStatus": 200,
+      "sourceUrls": [
+        "https://badgerbobs.com/electrical/generator-installation",
+        "https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResults?Detail=FL.DOS.Corporations.Shared.Contracts.FilingRecord&InquiryDirectionType=ForwardRecord&InquiryType=EntityName&ListNameOrder=BADGERBEAUTY+P090000855230&SearchNameOrder=BADGERBOBSAPPLIANCES+P050000163200&SearchTerm=BADFISH+INC",
+        "https://cmheating.com/cm-heating-joins-reliance-home-comfort-what-this-means-for-you/",
+        "https://reliancehomecomfort.com/about-us/"
+      ],
+      "evidence": "Florida corporate filings list Reliance US Holdings II Inc. as the authorized member of Badger Bob’s Services, LLC. An operating company announces the group affiliation and Reliance reports operations in Canada and four U.S. locations.",
+      "status": "deployed_and_live_verified",
+      "observedVisibleAtBaseline": true,
+      "baselinePageStatus": 200,
+      "baselineProfileStatus": 200,
+      "sourceVerifiedAt": "2026-12-10",
+      "afterPageStatus": 200,
+      "afterProfileStatus": 404,
+      "afterCanonicalProfileStatus": 404,
+      "afterOfficialStatus": 200,
+      "afterOfficialDestination": "https://badgerbobs.com/electrical/generator-installation",
+      "afterCardCount": 0,
+      "presentInSitemap": false,
+      "visibilityRecheckedAt": "2026-12-10"
+    },
+    {
+      "name": "Reliable Heating & Air",
+      "domain": "reliableair.com",
+      "city": "atlanta-ga",
+      "category": "hvac",
+      "businessSlug": "reliable-heating-air",
+      "pageUrl": "https://whoknowsapro.com/atlanta-ga/hvac",
+      "profileUrl": "https://whoknowsapro.com/business/reliable-heating-air?region=atlanta-ga&trade=hvac",
+      "official": "https://reliableair.com/",
+      "officialStatus": 200,
+      "sourceUrls": [
+        "https://reliableair.com/",
+        "https://cmheating.com/cm-heating-joins-reliance-home-comfort-what-this-means-for-you/",
+        "https://reliancehomecomfort.com/about-us/"
+      ],
+      "evidence": "The operating company’s first-party announcement identifies Atlanta Reliable Heating & Air as part of the same Reliance group. Reliance reports its U.S. and Canadian operations. The approved Grayton Beach Reliable Air listing uses the independent reliableairnow.com domain.",
+      "status": "deployed_and_live_verified",
+      "observedVisibleAtBaseline": true,
+      "baselinePageStatus": 200,
+      "baselineProfileStatus": 200,
+      "sourceVerifiedAt": "2026-12-10",
+      "afterPageStatus": 200,
+      "afterProfileStatus": 404,
+      "afterCanonicalProfileStatus": 404,
+      "afterOfficialStatus": 200,
+      "afterOfficialDestination": "https://reliableair.com/",
+      "afterCardCount": 0,
+      "presentInSitemap": false,
+      "visibilityRecheckedAt": "2026-12-10"
+    }
+  ],
+  "nationalVisibilityEvidenceFile": "national-brand-fill1000fs-2026-12-10.json",
+  "nationalVisibilityPublication": {
+    "commitSha": "232f2c314c527858593bbf7586dc49d6a3974acc",
+    "productionDeploymentId": "dpl_AfXsqnvVC5Jw5XumRm5H6MEFVrh8",
+    "deploymentState": "READY",
+    "deploymentUrl": "https://vercel.com/gitmark80s-projects/who-knows-a-pro/AfXsqnvVC5Jw5XumRm5H6MEFVrh8",
+    "ciRunId": 48607776513,
+    "ciState": "completed",
+    "ciConclusion": "success",
+    "awaitingMainPublication": 0,
+    "awaitingDeployment": 0,
+    "awaitingLiveVerification": 0
+  }
 }
