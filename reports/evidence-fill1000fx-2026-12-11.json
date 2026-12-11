@@ -1,0 +1,1942 @@
+{
+  "runDate": "2026-12-11",
+  "baselineCommit": "c784c4a024aa91c338e44b61f24c47711f8db668",
+  "baselineTree": "59ce357aacd17d6a7814e9aa6575148fa38defe2",
+  "previousCheckpoint": "reports/evidence-fill1000fw-2026-12-11.json",
+  "baseline": {
+    "pages": 1120,
+    "displayedListings": 17146,
+    "atTarget": 302,
+    "belowTarget": 818,
+    "empty": 0,
+    "displayedDeficit": 5573
+  },
+  "live": {
+    "pages": 1120,
+    "displayedListings": 17155,
+    "atTarget": 303,
+    "belowTarget": 817,
+    "empty": 0,
+    "displayedDeficit": 5567
+  },
+  "activeCatalog": {
+    "cityCount": 40,
+    "visibleCategoryCount": 28,
+    "hiddenCategoryCount": 12,
+    "pages": 1120
+  },
+  "qualifyingCoverage": {
+    "deficitLowerBound": 5895,
+    "pagesWithPositiveDeficitLowerBound": 874,
+    "fullyAuditedPagesAtTarget": 0,
+    "fullyAuditedPagesBelowTarget": 10,
+    "fullyAuditedPagesEmpty": 1,
+    "unknownPages": 1110,
+    "exactDeficit": null
+  },
+  "verifiedNewBusinesses": 2,
+  "newBusinessPlacements": 2,
+  "existingBusinessPlacements": 7,
+  "shortfall": 998,
+  "placements": [
+    {
+      "name": "Hardin Pool Services LLC",
+      "city": "destin-fl",
+      "category": "pool-service",
+      "regions": [
+        "destin-fl"
+      ],
+      "trades": [
+        "pool-service"
+      ],
+      "website": "https://hardinpoolservicesandleakdetection.com/",
+      "sourceUrl": "https://hardinpoolservicesandleakdetection.com/",
+      "sourceVerifiedAt": "2026-12-11",
+      "evidenceNote": "Hardin Pool Services directly provides weekly maintenance, equipment repair and leak detection for swimming pool owners in Destin, which the company identifies as its service area.",
+      "officialWebsiteFinalUrl": "https://hardinpoolservicesandleakdetection.com/",
+      "providerRole": "direct-provider",
+      "customerScope": "residential",
+      "brandScope": "local",
+      "brandEvidence": "The official website identifies Hardin Pool Services LLC as a locally owned pool business operating in Destin and nearby Panhandle communities.",
+      "identityEvidence": "The official website identifies Hardin Pool Services LLC as a locally owned pool business operating in Destin and nearby Panhandle communities.",
+      "providerEvidence": "The company sells and performs its own recurring pool maintenance, leak diagnosis and equipment repair. Customers request these services directly from the provider.",
+      "customerEvidence": "The official service menu offers regular cleaning, chemical balancing, equipment work and leak detection for owners of private swimming pools.",
+      "customerSourceUrl": "https://hardinpoolservicesandleakdetection.com/",
+      "geographicEvidence": "Hardin names Destin as the local area it serves and expressly offers weekly pool maintenance and equipment repairs there.",
+      "geographicSourceUrl": "https://hardinpoolservicesandleakdetection.com/",
+      "supportingUrls": [
+        "https://hardinpoolservicesandleakdetection.com/",
+        "https://hardinpoolservicesandleakdetection.com/terms-and-conditions"
+      ],
+      "baselineBusiness": false,
+      "status": "deployed_and_live_verified",
+      "publicPageUrl": "https://whoknowsapro.com/destin-fl/pool-service",
+      "baselineDisplayed": 20,
+      "capacityExclusions": [
+        {
+          "name": "ScreenIT",
+          "reason": "Official repair intake covers screens, pool cages and components of enclosures. It does not document standalone pool service.",
+          "sourceUrls": [
+            "https://screenitinc.com/repair/",
+            "https://screenitinc.com/pool-deck-remodeling-pavers/"
+          ]
+        }
+      ],
+      "expectedMainSlug": "hardin-pool-services-llc",
+      "profileUrl": "https://whoknowsapro.com/business/hardin-pool-services-llc?region=destin-fl&trade=pool-service",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "cardCount": 1,
+      "cardProfile": "https://whoknowsapro.com/business/hardin-pool-services-llc?region=destin-fl&trade=pool-service",
+      "cardWebsite": "https://hardinpoolservicesandleakdetection.com/",
+      "profileWebsite": "https://hardinpoolservicesandleakdetection.com/",
+      "websiteVerification": [
+        {
+          "path": "cardWebsite",
+          "url": "https://hardinpoolservicesandleakdetection.com/",
+          "http": 200,
+          "destination": "https://hardinpoolservicesandleakdetection.com/",
+          "identityMatched": true
+        },
+        {
+          "path": "profileWebsite",
+          "url": "https://hardinpoolservicesandleakdetection.com/",
+          "http": 200,
+          "destination": "https://hardinpoolservicesandleakdetection.com/",
+          "identityMatched": true
+        }
+      ]
+    },
+    {
+      "name": "Local Livin'",
+      "city": "pensacola-fl",
+      "category": "pool-service",
+      "regions": [
+        "pensacola-fl"
+      ],
+      "trades": [
+        "pool-service"
+      ],
+      "website": "https://www.locallivin850.com/",
+      "sourceUrl": "https://www.locallivin850.com/services",
+      "sourceVerifiedAt": "2026-12-11",
+      "evidenceNote": "Local Livin’ directly provides recurring pool cleaning and chemical balancing for home pools. Its own active weekly service route expressly includes Pensacola.",
+      "officialWebsiteFinalUrl": "https://www.locallivin850.com/",
+      "providerRole": "direct-provider",
+      "customerScope": "residential",
+      "brandScope": "local",
+      "brandEvidence": "The company identifies itself as locally owned and limits its current household pool-care routes to the Pensacola and Gulf Breeze area.",
+      "identityEvidence": "The company identifies itself as locally owned and limits its current household pool-care routes to the Pensacola and Gulf Breeze area.",
+      "providerEvidence": "Local Livin’ schedules recurring household pool cleaning itself and sends its own pool technician to perform chemical checks and cleaning.",
+      "customerEvidence": "The company offers recurring cleaning, vacuuming, filter checks and chemical balancing for backyard pools used by homeowners.",
+      "customerSourceUrl": "https://www.locallivin850.com/services",
+      "geographicEvidence": "The official pool-care FAQ explicitly includes Pensacola, Florida, in the company’s operating route for weekly and ongoing home pool service.",
+      "geographicSourceUrl": "https://www.locallivin850.com/services",
+      "supportingUrls": [
+        "https://www.locallivin850.com/",
+        "https://www.locallivin850.com/services",
+        "https://www.locallivin850.com/about"
+      ],
+      "baselineBusiness": true,
+      "status": "deployed_and_live_verified",
+      "publicPageUrl": "https://whoknowsapro.com/pensacola-fl/pool-service",
+      "baselineDisplayed": 21,
+      "capacityExclusions": [
+        {
+          "name": "ScreenIT",
+          "reason": "Official repair intake covers screens, pool cages and components of enclosures. It does not document standalone pool service.",
+          "sourceUrls": [
+            "https://screenitinc.com/repair/",
+            "https://screenitinc.com/pool-deck-remodeling-pavers/"
+          ]
+        },
+        {
+          "name": "Holcomb Swimming Pools",
+          "reason": "Both official website and service page returned 503 again.",
+          "sourceUrls": [
+            "https://holcombpools.com/",
+            "https://holcombpools.com/services/"
+          ]
+        }
+      ],
+      "expectedMainSlug": "local-livin",
+      "profileUrl": "https://whoknowsapro.com/business/local-livin?region=pensacola-fl&trade=pool-service",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "cardCount": 1,
+      "cardProfile": "https://whoknowsapro.com/business/local-livin?region=pensacola-fl&trade=pool-service",
+      "cardWebsite": "https://www.locallivin850.com/",
+      "profileWebsite": "https://www.locallivin850.com/",
+      "websiteVerification": [
+        {
+          "path": "cardWebsite",
+          "url": "https://www.locallivin850.com/",
+          "http": 200,
+          "destination": "https://www.locallivin850.com/",
+          "identityMatched": true
+        },
+        {
+          "path": "profileWebsite",
+          "url": "https://www.locallivin850.com/",
+          "http": 200,
+          "destination": "https://www.locallivin850.com/",
+          "identityMatched": true
+        }
+      ]
+    },
+    {
+      "name": "GuttersTech",
+      "city": "fort-walton-beach-fl",
+      "category": "gutters",
+      "regions": [
+        "fort-walton-beach-fl"
+      ],
+      "trades": [
+        "gutters"
+      ],
+      "website": "https://gutterstech.com/",
+      "sourceUrl": "https://gutterstech.com/service-areas/florida/fort-walton-beach-fl/",
+      "sourceVerifiedAt": "2026-12-11",
+      "evidenceNote": "GuttersTech installs and repairs seamless gutters and downspouts for homeowners in Fort Walton Beach from its Destin operation, as described on its official city page.",
+      "officialWebsiteFinalUrl": "https://gutterstech.com/",
+      "providerRole": "direct-provider",
+      "customerScope": "residential",
+      "brandScope": "regional",
+      "brandEvidence": "The official site identifies GuttersTech as family-owned JL Remodeling Group with its own crews based in New Orleans, Louisiana, and Destin, Florida.",
+      "identityEvidence": "The official site identifies GuttersTech as family-owned JL Remodeling Group with its own crews based in New Orleans, Louisiana, and Destin, Florida.",
+      "providerEvidence": "The company employs its own crews to measure, fabricate, install and repair residential gutters and takes quotes directly through its local office.",
+      "customerEvidence": "Its Florida service pages specify seamless rain gutters and downspout installation and repair for houses, along with job-specific material choices.",
+      "customerSourceUrl": "https://gutterstech.com/service-areas/florida/fort-walton-beach-fl/",
+      "geographicEvidence": "The company’s official Fort Walton Beach page expressly offers home gutter installation and repairs in Fort Walton Beach. Its Florida office is located in Destin.",
+      "geographicSourceUrl": "https://gutterstech.com/service-areas/florida/fort-walton-beach-fl/",
+      "supportingUrls": [
+        "https://gutterstech.com/",
+        "https://gutterstech.com/service-areas/florida/fort-walton-beach-fl/",
+        "https://gutterstech.com/about/",
+        "https://gutterstech.com/service-areas/florida/"
+      ],
+      "baselineBusiness": true,
+      "status": "deployed_and_live_verified",
+      "publicPageUrl": "https://whoknowsapro.com/fort-walton-beach-fl/gutters",
+      "baselineDisplayed": 19,
+      "capacityExclusions": [],
+      "expectedMainSlug": "gutterstech",
+      "profileUrl": "https://whoknowsapro.com/business/gutterstech?region=fort-walton-beach-fl&trade=gutters",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "cardCount": 1,
+      "cardProfile": "https://whoknowsapro.com/business/gutterstech?region=fort-walton-beach-fl&trade=gutters",
+      "cardWebsite": "https://gutterstech.com/",
+      "profileWebsite": "https://gutterstech.com/",
+      "websiteVerification": [
+        {
+          "path": "cardWebsite",
+          "url": "https://gutterstech.com/",
+          "http": 200,
+          "destination": "https://gutterstech.com/",
+          "identityMatched": true
+        },
+        {
+          "path": "profileWebsite",
+          "url": "https://gutterstech.com/",
+          "http": 200,
+          "destination": "https://gutterstech.com/",
+          "identityMatched": true
+        }
+      ]
+    },
+    {
+      "name": "GuttersTech",
+      "city": "panama-city-beach-fl",
+      "category": "gutters",
+      "regions": [
+        "panama-city-beach-fl"
+      ],
+      "trades": [
+        "gutters"
+      ],
+      "website": "https://gutterstech.com/",
+      "sourceUrl": "https://gutterstech.com/service-areas/florida/panama-city-beach-fl/",
+      "sourceVerifiedAt": "2026-12-11",
+      "evidenceNote": "GuttersTech installs and repairs seamless gutters and downspouts for homeowners in Panama City Beach from its Destin operation, as described on its official city page.",
+      "officialWebsiteFinalUrl": "https://gutterstech.com/",
+      "providerRole": "direct-provider",
+      "customerScope": "residential",
+      "brandScope": "regional",
+      "brandEvidence": "The official site identifies GuttersTech as family-owned JL Remodeling Group with its own crews based in New Orleans, Louisiana, and Destin, Florida.",
+      "identityEvidence": "The official site identifies GuttersTech as family-owned JL Remodeling Group with its own crews based in New Orleans, Louisiana, and Destin, Florida.",
+      "providerEvidence": "The company employs its own crews to measure, fabricate, install and repair residential gutters and takes quotes directly through its local office.",
+      "customerEvidence": "Its Florida service pages specify seamless rain gutters and downspout installation and repair for houses, along with job-specific material choices.",
+      "customerSourceUrl": "https://gutterstech.com/service-areas/florida/panama-city-beach-fl/",
+      "geographicEvidence": "The company’s official Panama City Beach page expressly offers home gutter installation and repairs in Panama City Beach. Its Florida office is located in Destin.",
+      "geographicSourceUrl": "https://gutterstech.com/service-areas/florida/panama-city-beach-fl/",
+      "supportingUrls": [
+        "https://gutterstech.com/",
+        "https://gutterstech.com/service-areas/florida/panama-city-beach-fl/",
+        "https://gutterstech.com/about/",
+        "https://gutterstech.com/service-areas/florida/"
+      ],
+      "baselineBusiness": true,
+      "status": "deployed_and_live_verified",
+      "publicPageUrl": "https://whoknowsapro.com/panama-city-beach-fl/gutters",
+      "baselineDisplayed": 18,
+      "capacityExclusions": [],
+      "expectedMainSlug": "gutterstech",
+      "profileUrl": "https://whoknowsapro.com/business/gutterstech?region=panama-city-beach-fl&trade=gutters",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "cardCount": 1,
+      "cardProfile": "https://whoknowsapro.com/business/gutterstech?region=panama-city-beach-fl&trade=gutters",
+      "cardWebsite": "https://gutterstech.com/",
+      "profileWebsite": "https://gutterstech.com/",
+      "websiteVerification": [
+        {
+          "path": "cardWebsite",
+          "url": "https://gutterstech.com/",
+          "http": 200,
+          "destination": "https://gutterstech.com/",
+          "identityMatched": true
+        },
+        {
+          "path": "profileWebsite",
+          "url": "https://gutterstech.com/",
+          "http": 200,
+          "destination": "https://gutterstech.com/",
+          "identityMatched": true
+        }
+      ]
+    },
+    {
+      "name": "GuttersTech",
+      "city": "grayton-beach-fl",
+      "category": "gutters",
+      "regions": [
+        "grayton-beach-fl"
+      ],
+      "trades": [
+        "gutters"
+      ],
+      "website": "https://gutterstech.com/",
+      "sourceUrl": "https://gutterstech.com/service-areas/florida/grayton-beach-fl/",
+      "sourceVerifiedAt": "2026-12-11",
+      "evidenceNote": "GuttersTech installs and repairs seamless gutters and downspouts for homeowners in Grayton Beach from its Destin operation, as described on its official city page.",
+      "officialWebsiteFinalUrl": "https://gutterstech.com/",
+      "providerRole": "direct-provider",
+      "customerScope": "residential",
+      "brandScope": "regional",
+      "brandEvidence": "The official site identifies GuttersTech as family-owned JL Remodeling Group with its own crews based in New Orleans, Louisiana, and Destin, Florida.",
+      "identityEvidence": "The official site identifies GuttersTech as family-owned JL Remodeling Group with its own crews based in New Orleans, Louisiana, and Destin, Florida.",
+      "providerEvidence": "The company employs its own crews to measure, fabricate, install and repair residential gutters and takes quotes directly through its local office.",
+      "customerEvidence": "Its Florida service pages specify seamless rain gutters and downspout installation and repair for houses, along with job-specific material choices.",
+      "customerSourceUrl": "https://gutterstech.com/service-areas/florida/grayton-beach-fl/",
+      "geographicEvidence": "The company’s official Grayton Beach page expressly offers home gutter installation and repairs in Grayton Beach. Its Florida office is located in Destin.",
+      "geographicSourceUrl": "https://gutterstech.com/service-areas/florida/grayton-beach-fl/",
+      "supportingUrls": [
+        "https://gutterstech.com/",
+        "https://gutterstech.com/service-areas/florida/grayton-beach-fl/",
+        "https://gutterstech.com/about/",
+        "https://gutterstech.com/service-areas/florida/"
+      ],
+      "baselineBusiness": true,
+      "status": "deployed_and_live_verified",
+      "publicPageUrl": "https://whoknowsapro.com/grayton-beach-fl/gutters",
+      "baselineDisplayed": 15,
+      "capacityExclusions": [],
+      "expectedMainSlug": "gutterstech",
+      "profileUrl": "https://whoknowsapro.com/business/gutterstech?region=grayton-beach-fl&trade=gutters",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "cardCount": 1,
+      "cardProfile": "https://whoknowsapro.com/business/gutterstech?region=grayton-beach-fl&trade=gutters",
+      "cardWebsite": "https://gutterstech.com/",
+      "profileWebsite": "https://gutterstech.com/",
+      "websiteVerification": [
+        {
+          "path": "cardWebsite",
+          "url": "https://gutterstech.com/",
+          "http": 200,
+          "destination": "https://gutterstech.com/",
+          "identityMatched": true
+        },
+        {
+          "path": "profileWebsite",
+          "url": "https://gutterstech.com/",
+          "http": 200,
+          "destination": "https://gutterstech.com/",
+          "identityMatched": true
+        }
+      ]
+    },
+    {
+      "name": "Gutter Techs FL",
+      "city": "crestview-fl",
+      "category": "gutters",
+      "regions": [
+        "crestview-fl"
+      ],
+      "trades": [
+        "gutters"
+      ],
+      "website": "https://www.guttertechsfl.com/",
+      "sourceUrl": "https://www.guttertechsfl.com/service-area/crestview-fl/gutter-installation/",
+      "sourceVerifiedAt": "2026-12-11",
+      "evidenceNote": "Robert Loper’s local gutter company fabricates and installs seamless home gutters in Crestview. The official Crestview page explains the service for homeowners.",
+      "officialWebsiteFinalUrl": "https://www.guttertechsfl.com/",
+      "providerRole": "direct-provider",
+      "customerScope": "residential",
+      "brandScope": "local",
+      "brandEvidence": "The official company website names Robert Loper as owner and describes a veteran-owned independent DeFuniak Springs business. The similar GuttersTech name belongs to JL Remodeling in Louisiana and Destin.",
+      "identityEvidence": "The official company website names Robert Loper as owner and describes a veteran-owned independent DeFuniak Springs business. The similar GuttersTech name belongs to JL Remodeling in Louisiana and Destin.",
+      "providerEvidence": "The company measures and fabricates custom seamless gutters on site and sends its own installation team to customers in the service area.",
+      "customerEvidence": "The direct Crestview gutter installation page explains residential drainage and seamless gutters fitted to protect home foundations and roofs.",
+      "customerSourceUrl": "https://www.guttertechsfl.com/service-area/crestview-fl/gutter-installation/",
+      "geographicEvidence": "The company’s local service page names Crestview, Florida, as a current service area and describes installation for local homeowners.",
+      "geographicSourceUrl": "https://www.guttertechsfl.com/service-area/crestview-fl/gutter-installation/",
+      "supportingUrls": [
+        "https://www.guttertechsfl.com/",
+        "https://www.guttertechsfl.com/service-area/crestview-fl/gutter-installation/",
+        "https://www.guttertechsfl.com/about/"
+      ],
+      "baselineBusiness": false,
+      "status": "deployed_and_live_verified",
+      "publicPageUrl": "https://whoknowsapro.com/crestview-fl/gutters",
+      "baselineDisplayed": 20,
+      "capacityExclusions": [
+        {
+          "name": "ScreenIT",
+          "reason": "Its official location/service navigation names Bonita Springs, Naples, Sarasota, Tampa and Palm Beach and gives only blanket coverage elsewhere. It does not document a Crestview gutter operation or explicit local service.",
+          "sourceUrls": [
+            "https://screenitinc.com/"
+          ]
+        }
+      ],
+      "expectedMainSlug": "gutter-techs-fl",
+      "profileUrl": "https://whoknowsapro.com/business/gutter-techs-fl?region=crestview-fl&trade=gutters",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "cardCount": 1,
+      "cardProfile": "https://whoknowsapro.com/business/gutter-techs-fl?region=crestview-fl&trade=gutters",
+      "cardWebsite": "https://www.guttertechsfl.com/",
+      "profileWebsite": "https://www.guttertechsfl.com/",
+      "websiteVerification": [
+        {
+          "path": "cardWebsite",
+          "url": "https://www.guttertechsfl.com/",
+          "http": 200,
+          "destination": "https://www.guttertechsfl.com/",
+          "identityMatched": true
+        },
+        {
+          "path": "profileWebsite",
+          "url": "https://www.guttertechsfl.com/",
+          "http": 200,
+          "destination": "https://www.guttertechsfl.com/",
+          "identityMatched": true
+        }
+      ]
+    },
+    {
+      "name": "Ironman Metal Systems",
+      "city": "daphne-al",
+      "category": "gutters",
+      "regions": [
+        "daphne-al"
+      ],
+      "trades": [
+        "gutters"
+      ],
+      "website": "https://ironmanmetalsystem.com/",
+      "sourceUrl": "https://ironmanmetalsystem.com/daphne-alabama",
+      "sourceVerifiedAt": "2026-12-11",
+      "evidenceNote": "Ironman Metal Systems installs and repairs gutters and downspouts on homes in Daphne, according to its local service page. The company operates from Mobile.",
+      "officialWebsiteFinalUrl": "https://ironmanmetalsystem.com/",
+      "providerRole": "direct-provider",
+      "customerScope": "residential",
+      "brandScope": "local",
+      "brandEvidence": "The company identifies itself as locally owned in South Alabama and gives the same Holcombe Avenue operating address in Mobile throughout its website.",
+      "identityEvidence": "The company identifies itself as locally owned in South Alabama and gives the same Holcombe Avenue operating address in Mobile throughout its website.",
+      "providerEvidence": "Ironman measures and fits gutter runs and installs gutter attachments through its own local team, with direct estimates and scheduling.",
+      "customerEvidence": "The company’s city page explains gutter repair and installation on existing homes and new residential rooflines, including attachment and drainage work.",
+      "customerSourceUrl": "https://ironmanmetalsystem.com/daphne-alabama",
+      "geographicEvidence": "The dedicated official service-area page offers residential gutter installation and repair in Daphne, Alabama, from the company’s Mobile operation.",
+      "geographicSourceUrl": "https://ironmanmetalsystem.com/daphne-alabama",
+      "supportingUrls": [
+        "https://ironmanmetalsystem.com/",
+        "https://ironmanmetalsystem.com/daphne-alabama"
+      ],
+      "baselineBusiness": true,
+      "status": "deployed_and_live_verified",
+      "publicPageUrl": "https://whoknowsapro.com/daphne-al/gutters",
+      "baselineDisplayed": 12,
+      "capacityExclusions": [],
+      "expectedMainSlug": "ironman-metal-systems",
+      "profileUrl": "https://whoknowsapro.com/business/ironman-metal-systems?region=daphne-al&trade=gutters",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "cardCount": 1,
+      "cardProfile": "https://whoknowsapro.com/business/ironman-metal-systems?region=daphne-al&trade=gutters",
+      "cardWebsite": "https://ironmanmetalsystem.com/",
+      "profileWebsite": "https://ironmanmetalsystem.com/",
+      "websiteVerification": [
+        {
+          "path": "cardWebsite",
+          "url": "https://ironmanmetalsystem.com/",
+          "http": 200,
+          "destination": "https://ironmanmetalsystem.com/",
+          "identityMatched": true
+        },
+        {
+          "path": "profileWebsite",
+          "url": "https://ironmanmetalsystem.com/",
+          "http": 200,
+          "destination": "https://ironmanmetalsystem.com/",
+          "identityMatched": true
+        }
+      ]
+    },
+    {
+      "name": "Ironman Metal Systems",
+      "city": "fairhope-al",
+      "category": "gutters",
+      "regions": [
+        "fairhope-al"
+      ],
+      "trades": [
+        "gutters"
+      ],
+      "website": "https://ironmanmetalsystem.com/",
+      "sourceUrl": "https://ironmanmetalsystem.com/fairhope-alabama",
+      "sourceVerifiedAt": "2026-12-11",
+      "evidenceNote": "Ironman Metal Systems installs and repairs gutters and downspouts on homes in Fairhope, according to its local service page. The company operates from Mobile.",
+      "officialWebsiteFinalUrl": "https://ironmanmetalsystem.com/",
+      "providerRole": "direct-provider",
+      "customerScope": "residential",
+      "brandScope": "local",
+      "brandEvidence": "The company identifies itself as locally owned in South Alabama and gives the same Holcombe Avenue operating address in Mobile throughout its website.",
+      "identityEvidence": "The company identifies itself as locally owned in South Alabama and gives the same Holcombe Avenue operating address in Mobile throughout its website.",
+      "providerEvidence": "Ironman measures and fits gutter runs and installs gutter attachments through its own local team, with direct estimates and scheduling.",
+      "customerEvidence": "The company’s city page explains gutter repair and installation on existing homes and new residential rooflines, including attachment and drainage work.",
+      "customerSourceUrl": "https://ironmanmetalsystem.com/fairhope-alabama",
+      "geographicEvidence": "The dedicated official service-area page offers residential gutter installation and repair in Fairhope, Alabama, from the company’s Mobile operation.",
+      "geographicSourceUrl": "https://ironmanmetalsystem.com/fairhope-alabama",
+      "supportingUrls": [
+        "https://ironmanmetalsystem.com/",
+        "https://ironmanmetalsystem.com/fairhope-alabama"
+      ],
+      "baselineBusiness": true,
+      "status": "deployed_and_live_verified",
+      "publicPageUrl": "https://whoknowsapro.com/fairhope-al/gutters",
+      "baselineDisplayed": 13,
+      "capacityExclusions": [],
+      "expectedMainSlug": "ironman-metal-systems",
+      "profileUrl": "https://whoknowsapro.com/business/ironman-metal-systems?region=fairhope-al&trade=gutters",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "cardCount": 1,
+      "cardProfile": "https://whoknowsapro.com/business/ironman-metal-systems?region=fairhope-al&trade=gutters",
+      "cardWebsite": "https://ironmanmetalsystem.com/",
+      "profileWebsite": "https://ironmanmetalsystem.com/",
+      "websiteVerification": [
+        {
+          "path": "cardWebsite",
+          "url": "https://ironmanmetalsystem.com/",
+          "http": 200,
+          "destination": "https://ironmanmetalsystem.com/",
+          "identityMatched": true
+        },
+        {
+          "path": "profileWebsite",
+          "url": "https://ironmanmetalsystem.com/",
+          "http": 200,
+          "destination": "https://ironmanmetalsystem.com/",
+          "identityMatched": true
+        }
+      ]
+    },
+    {
+      "name": "Baldwin Appliance & HVAC",
+      "city": "gulf-shores-al",
+      "category": "hvac",
+      "regions": [
+        "gulf-shores-al"
+      ],
+      "trades": [
+        "hvac"
+      ],
+      "website": "https://baldwinappliance.com/",
+      "sourceUrl": "https://baldwinappliance.com/service-areas/gulf-shores",
+      "sourceVerifiedAt": "2026-12-11",
+      "evidenceNote": "Baldwin Appliance & HVAC provides household heating and cooling maintenance and tune-ups in Gulf Shores. The first-party Gulf Shores page describes that work.",
+      "officialWebsiteFinalUrl": "https://baldwinappliance.com/",
+      "providerRole": "direct-provider",
+      "customerScope": "residential",
+      "brandScope": "local",
+      "brandEvidence": "The business identifies itself as Baldwin Appliance, Inc., a family-owned appliance and HVAC company serving Baldwin and Mobile counties since 2013.",
+      "identityEvidence": "The business identifies itself as Baldwin Appliance, Inc., a family-owned appliance and HVAC company serving Baldwin and Mobile counties since 2013.",
+      "providerEvidence": "The company handles service bookings and maintenance visits directly for residential air conditioning and heating equipment.",
+      "customerEvidence": "The Gulf Shores page expressly offers system tune-ups and maintenance so homeowners can keep their household heating and cooling systems operating.",
+      "customerSourceUrl": "https://baldwinappliance.com/service-areas/gulf-shores",
+      "geographicEvidence": "The company’s official Gulf Shores, Alabama, page explicitly offers residential heating and cooling maintenance in the city.",
+      "geographicSourceUrl": "https://baldwinappliance.com/service-areas/gulf-shores",
+      "supportingUrls": [
+        "https://baldwinappliance.com/",
+        "https://baldwinappliance.com/service-areas/gulf-shores"
+      ],
+      "baselineBusiness": true,
+      "status": "deployed_and_live_verified",
+      "publicPageUrl": "https://whoknowsapro.com/gulf-shores-al/hvac",
+      "baselineDisplayed": 14,
+      "capacityExclusions": [],
+      "expectedMainSlug": "baldwin-appliance-hvac",
+      "profileUrl": "https://whoknowsapro.com/business/baldwin-appliance-hvac?region=gulf-shores-al&trade=hvac",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "cardCount": 1,
+      "cardProfile": "https://whoknowsapro.com/business/baldwin-appliance-hvac?region=gulf-shores-al&trade=hvac",
+      "cardWebsite": "https://baldwinappliance.com/",
+      "profileWebsite": "https://baldwinappliance.com/",
+      "websiteVerification": [
+        {
+          "path": "cardWebsite",
+          "url": "https://baldwinappliance.com/",
+          "http": 200,
+          "destination": "https://baldwinappliance.com/",
+          "identityMatched": true
+        },
+        {
+          "path": "profileWebsite",
+          "url": "https://baldwinappliance.com/",
+          "http": 200,
+          "destination": "https://baldwinappliance.com/",
+          "identityMatched": true
+        }
+      ]
+    }
+  ],
+  "publication": {
+    "commitSha": "55d9128c978fbdb099278f5e9ca9d7e86bbed7ea",
+    "productionDeploymentId": "dpl_DHfdPxnjFkEk9fNhwUmTDn4BhdaQ",
+    "deploymentState": "READY",
+    "deploymentUrl": "https://vercel.com/gitmark80s-projects/who-knows-a-pro/DHfdPxnjFkEk9fNhwUmTDn4BhdaQ",
+    "ciRunId": 48895004830,
+    "ciState": "completed",
+    "ciConclusion": "success",
+    "awaitingMainPublication": 0,
+    "awaitingDeployment": 0,
+    "awaitingLiveVerification": 0
+  },
+  "nationalVisibilityRemovals": [],
+  "nationalBrandReview": [
+    {
+      "brand": "Davis Exterminators",
+      "operator": "Arrow Exterminators",
+      "sourceUrl": "https://www.arrowexterminators.com/why-arrow/news/arrow-exterminators-acquires-davis-exterminators-in-panama-city-fl",
+      "decision": "Exact acquired brand absent from the fixed directory snapshot."
+    },
+    {
+      "brand": "Brock 360 Pest Solutions",
+      "operator": "Arrow Exterminators",
+      "sourceUrl": "https://www.arrowexterminators.com/why-arrow/company/news/arrow-exterminators-announces-the-acquisition-ofbrock-360-pest-solutions-in-sarasota-fl",
+      "decision": "Exact acquired Sarasota brand absent from the baseline. The similarly named Panama City company was not linked."
+    },
+    {
+      "brand": "Insight Pest Solutions of Pensacola",
+      "operator": "Massey Services",
+      "sourceUrl": "https://www.mypmp.net/massey-services-expands-panhandle-presence-with-pensacola-acquisition/",
+      "decision": "Exact acquired brand absent from the fixed snapshot."
+    },
+    {
+      "brand": "Arrow Pest Control",
+      "operator": "PestCo Holdings",
+      "sourceUrl": "https://www.tscp.com/news/thompson-street-capital-partners-portfolio-company-pestco-holdings-acquires-arrow-pest-control/",
+      "decision": "The announcement refers to the New Jersey operator. Do not equate it to the separately named Panama City Arrow Pest Service."
+    }
+  ],
+  "placementEvidenceFile": "reports/placement-evidence-fill1000fx-2026-12-11.json",
+  "pendingCandidatesFile": "reports/pending-candidates-fill1000fx-2026-12-11.json",
+  "historicalFlagsFile": "reports/historical-flags-fill1000fx-2026-12-11.json",
+  "freshHistoricalFlagCount": 2,
+  "historicalFlagReasonCounts": {
+    "unsupported_residential_service": 93,
+    "duplicate_identity": 7,
+    "unsupported_geography": 304,
+    "intermediary_status": 5,
+    "incorrect_category": 65,
+    "national_brand": 56,
+    "unsupported_local_operator": 4,
+    "invalid_official_website": 23
+  },
+  "refreshedHistoricalEvidence": [
+    {
+      "name": "ScreenIT",
+      "city": "crestview-fl",
+      "category": "gutters",
+      "businessSlug": "screenit",
+      "observedVisible": true,
+      "sourceVerifiedAt": "2026-12-11",
+      "visibilityRecheckedAt": "2026-12-11",
+      "reasonCodes": [
+        "unsupported_geography"
+      ],
+      "sourceUrls": [
+        "https://screenitinc.com/",
+        "https://screenitinc.com/seamless-gutters/",
+        "https://whoknowsapro.com/crestview-fl/gutters"
+      ],
+      "evidence": "The official site documents a gutter service and names service centers in southern and central Florida. It advertises statewide coverage generally. Current sources do not establish a relevant Crestview operation or explicit Crestview gutter work."
+    },
+    {
+      "name": "Purvis Appliance Repair LLC",
+      "city": "crestview-fl",
+      "category": "appliance-repair",
+      "businessSlug": "purvis-appliance-repair-llc",
+      "observedVisible": true,
+      "sourceVerifiedAt": "2026-12-11",
+      "visibilityRecheckedAt": "2026-12-11",
+      "reasonCodes": [
+        "invalid_official_website"
+      ],
+      "sourceUrls": [
+        "https://purvisappliancerepair.com/",
+        "https://purvisappliancerepair.com/lander",
+        "https://whoknowsapro.com/crestview-fl/appliance-repair"
+      ],
+      "evidence": "The live listing reaches a page whose script redirects visitors to /lander. Neither page contained appliance repair or identifiable business content during two direct checks. The business itself may still operate. Recheck the official URL before counting it."
+    }
+  ],
+  "fullyAuditedPages": [
+    {
+      "city": "auburn-al",
+      "category": "hurricane-shutters-impact-windows",
+      "count": 0,
+      "stage": "carried_forward_exact"
+    },
+    {
+      "city": "biloxi-ms",
+      "category": "auto-body-collision",
+      "count": 4,
+      "stage": "carried_forward_exact"
+    },
+    {
+      "city": "birmingham-al",
+      "category": "hurricane-shutters-impact-windows",
+      "count": 1,
+      "stage": "carried_forward_exact"
+    },
+    {
+      "city": "crestview-fl",
+      "category": "auto-body-collision",
+      "count": 4,
+      "stage": "carried_forward_exact"
+    },
+    {
+      "city": "fairhope-al",
+      "category": "auto-body-collision",
+      "count": 3,
+      "stage": "carried_forward_exact"
+    },
+    {
+      "city": "grayton-beach-fl",
+      "category": "auto-body-collision",
+      "count": 1,
+      "stage": "carried_forward_exact"
+    },
+    {
+      "city": "gulfport-ms",
+      "category": "irrigation-sprinkler-repair",
+      "count": 3,
+      "stage": "carried_forward_exact"
+    },
+    {
+      "city": "panama-city-beach-fl",
+      "category": "auto-body-collision",
+      "count": 1,
+      "stage": "carried_forward_exact"
+    },
+    {
+      "city": "panama-city-fl",
+      "category": "auto-body-collision",
+      "count": 4,
+      "stage": "carried_forward_exact"
+    },
+    {
+      "city": "perdido-key-fl",
+      "category": "auto-body-collision",
+      "count": 2,
+      "stage": "carried_forward_exact"
+    }
+  ],
+  "partialPriorityAudits": [
+    {
+      "city": "destin-fl",
+      "category": "auto-body-collision",
+      "sourceVerifiedAt": "2026-12-10",
+      "displayed": 7,
+      "verifiedQualifyingLowerBound": 5,
+      "verifiedBusinesses": [
+        {
+          "name": "A1 Collision Repair",
+          "sourceUrls": [
+            "https://a1collisionshop.com/collision-repair-destin-fl"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "All Pro Paint and Body",
+          "sourceUrls": [
+            "https://allpropaintandbody.com/Accessibility?domain=allpropaintandbody"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "Coastal Excellence Mobile Dent Repair",
+          "sourceUrls": [
+            "https://www.coastalexcellencemobiledentrepair.com/location/destin-florida"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "Mullins Auto Body",
+          "sourceUrls": [
+            "https://www.mullinsautobody850.com/services"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "Transcendent Paintless Dent Removal",
+          "sourceUrls": [
+            "https://pensacoladentrepair.com/"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        }
+      ],
+      "verificationBlockers": [
+        {
+          "name": "Gross & Son Paint & Body Shop",
+          "sourceUrls": [
+            "https://grossandson.net/services/"
+          ],
+          "reason": "Indexed first-party page names this city for collision repair. Direct requests to the listed official destination returned HTTP 403, so destination verification remains pending."
+        },
+        {
+          "name": "Crestview Paint & Body",
+          "sourceUrls": [
+            "https://crestviewpaintandbody.com/"
+          ],
+          "reason": "The official site describes its Crestview operation and countywide reputation. City-specific or explicit countywide collision-service coverage is still unconfirmed."
+        }
+      ]
+    },
+    {
+      "city": "fort-walton-beach-fl",
+      "category": "auto-body-collision",
+      "sourceVerifiedAt": "2026-12-10",
+      "displayed": 10,
+      "verifiedQualifyingLowerBound": 8,
+      "verifiedBusinesses": [
+        {
+          "name": "A1 Collision Repair",
+          "sourceUrls": [
+            "https://a1collisionshop.com/",
+            "https://a1collisionshop.com/assets/index-_-vAXhgT.js"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "All Pro Paint and Body",
+          "sourceUrls": [
+            "https://allpropaintandbody.com/"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "Beal Paint and Body",
+          "sourceUrls": [
+            "https://bealpaintandbody.com/"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "Coastal Excellence Mobile Dent Repair",
+          "sourceUrls": [
+            "https://www.coastalexcellencemobiledentrepair.com/location/fort-walton-beach-fl"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "Emerald Coast Collision Repair",
+          "sourceUrls": [
+            "https://emeraldcoastcollisionrepair.com/"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "Fort Walton Beach Auto & Body Repair",
+          "sourceUrls": [
+            "https://www.fortwaltonbeachautoandbodyrepair.com/"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "Miracle Strip Body Shop",
+          "sourceUrls": [
+            "https://www.miraclestripbodyshop.com/"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "Transcendent Paintless Dent Removal",
+          "sourceUrls": [
+            "https://pensacoladentrepair.com/"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        }
+      ],
+      "verificationBlockers": [
+        {
+          "name": "Gross & Son Paint & Body Shop",
+          "sourceUrls": [
+            "https://grossandson.net/services/"
+          ],
+          "reason": "Indexed first-party page names this city for collision repair. Direct requests to the listed official destination returned HTTP 403, so destination verification remains pending."
+        },
+        {
+          "name": "Crestview Paint & Body",
+          "sourceUrls": [
+            "https://crestviewpaintandbody.com/"
+          ],
+          "reason": "The official site describes its Crestview operation and countywide reputation. City-specific or explicit countywide collision-service coverage is still unconfirmed."
+        }
+      ]
+    }
+  ],
+  "priorityShortages": [
+    {
+      "city": "crestview-fl",
+      "category": "auto-body-collision",
+      "qualified": 4,
+      "shortfall": 16,
+      "decision": "The audited directory has this many qualifying businesses. Discovery did not verify enough additional eligible identities with working sites to fill the page.",
+      "stage": "carried_forward_exact"
+    },
+    {
+      "city": "panama-city-fl",
+      "category": "auto-body-collision",
+      "qualified": 4,
+      "shortfall": 16,
+      "decision": "The audited directory has this many qualifying businesses. Discovery did not verify enough additional eligible identities with working sites to fill the page.",
+      "stage": "carried_forward_exact"
+    },
+    {
+      "city": "panama-city-beach-fl",
+      "category": "auto-body-collision",
+      "qualified": 1,
+      "shortfall": 19,
+      "decision": "The audited directory has this many qualifying businesses. Discovery did not verify enough additional eligible identities with working sites to fill the page.",
+      "stage": "carried_forward_exact"
+    },
+    {
+      "city": "grayton-beach-fl",
+      "category": "auto-body-collision",
+      "qualified": 1,
+      "shortfall": 19,
+      "decision": "The audited directory has this many qualifying businesses. Discovery did not verify enough additional eligible identities with working sites to fill the page.",
+      "stage": "carried_forward_exact"
+    }
+  ],
+  "freshFullPageAudits": 0,
+  "historicalCommercialNetworkChecks": [
+    {
+      "url": "https://whoknowsapro.com/business/retail-fix-it",
+      "status": 404
+    },
+    {
+      "url": "https://whoknowsapro.com/business/command7",
+      "status": 404
+    },
+    {
+      "url": "https://whoknowsapro.com/business/total-building-solutions-inc",
+      "status": 200
+    },
+    {
+      "url": "https://whoknowsapro.com/business/tadlock-roofing",
+      "status": 404
+    },
+    {
+      "url": "https://whoknowsapro.com/business/ridge-heating-cooling-plumbing-and-electrical",
+      "status": 404
+    },
+    {
+      "url": "https://whoknowsapro.com/business/tadlock-heating-and-air",
+      "status": 200
+    }
+  ],
+  "retailFixIt": {
+    "official": "https://retailfixit.com/",
+    "publicStatus": 404,
+    "evidence": "Official site describes a nationwide commercial facilities maintenance network and advertises third-party service provider signup."
+  },
+  "displayedCountDrift": [],
+  "research": {
+    "distinctNamedBusinessesAndLeadsWithRecordedDecision": 57,
+    "sourceUrlsDirectlyChecked": 144,
+    "distinctSourceDomainsDirectlyChecked": 74,
+    "currentPendingDecisions": 23,
+    "combinedPending": 828,
+    "blockers": [
+      "Local searches repeatedly returned baseline identities, including alternate Hometown Garage Doors and Clear Water Pool & Spa domains.",
+      "One possible pest website was for sale and some apparent official sites returned HTTP 403 or 503.",
+      "Other leads lacked operator identity, exact residential or city evidence, or a confirmed page opening.",
+      "Most historical records still lack page-level qualification evidence. The qualifying deficit is a lower bound."
+    ],
+    "researchSources": "First-party websites and permitted public-source discovery. No paid queries or restricted listing sources were used."
+  },
+  "runCandidateDecisions": [
+    {
+      "name": "Zaps Pest Control",
+      "city": "panama-city-fl",
+      "category": "pest-control",
+      "status": "pending",
+      "reason": "The working candidate website names Texas markets and lacks Panama City on its location list. The matching Florida trade name has no verified current official domain with local residential service.",
+      "sourceUrl": "https://zapspest.com/all-locations/",
+      "sourceVerifiedAt": "2026-12-11",
+      "officialStatus": 200,
+      "officialDestination": "https://zapspest.com/all-locations/",
+      "supportingUrls": [
+        "https://zapspest.com/all-locations/"
+      ],
+      "previousReview": {
+        "sourceVerifiedAt": "2026-12-10",
+        "sourceUrl": null,
+        "reason": "Need a company-owned official website with first-party Panama City residential treatment and local operator identity."
+      }
+    },
+    {
+      "name": "Coach Pest Solutions LLC",
+      "city": "panama-city-beach-fl",
+      "category": "pest-control",
+      "status": "pending",
+      "reason": "The suspected domain sends visitors through /lander to a domain-for-sale destination. An active company-operated residential pest site remains missing.",
+      "sourceUrl": "https://coachpestsolutions.com/",
+      "sourceVerifiedAt": "2026-12-11",
+      "officialStatus": 200,
+      "officialDestination": "https://coachpestsolutions.com/",
+      "supportingUrls": [
+        "https://coachpestsolutions.com/",
+        "https://coachpestsolutions.com/lander"
+      ]
+    },
+    {
+      "name": "The Yard Work Guy LLC",
+      "city": "crestview-fl",
+      "category": "irrigation-sprinkler-repair",
+      "status": "pending",
+      "reason": "Discovery found a social profile. Confirm a working company-owned site and residential irrigation repair.",
+      "sourceUrl": null,
+      "sourceVerifiedAt": "2026-12-11",
+      "officialStatus": null,
+      "officialDestination": null,
+      "supportingUrls": []
+    },
+    {
+      "name": "High Def Spray Foam",
+      "city": "fort-walton-beach-fl",
+      "category": "insulation",
+      "status": "pending",
+      "reason": "Public references name a local installer. Verify a working official company website and insulation service for homeowners.",
+      "sourceUrl": null,
+      "sourceVerifiedAt": "2026-12-11",
+      "officialStatus": null,
+      "officialDestination": null,
+      "supportingUrls": []
+    },
+    {
+      "name": "Relevant Energy Solutions",
+      "city": "crestview-fl",
+      "category": "insulation",
+      "status": "pending",
+      "reason": "The candidate’s official-domain lead returned 503. Confirm the working provider site and named coverage for Crestview.",
+      "sourceUrl": "https://www.radiant-barrier-reflective-insulation.com/",
+      "sourceVerifiedAt": "2026-12-11",
+      "officialStatus": 503,
+      "officialDestination": "https://www.radiant-barrier-reflective-insulation.com/",
+      "supportingUrls": [
+        "https://www.radiant-barrier-reflective-insulation.com/"
+      ]
+    },
+    {
+      "name": "Veteran Septic and Site Construction",
+      "city": "panama-city-fl",
+      "category": "septic-services",
+      "status": "pending",
+      "reason": "The former official domain redirected to a domain brokerage. A working company site and exact Panama City coverage remain unresolved.",
+      "sourceUrl": "https://veteranseptic.com/",
+      "sourceVerifiedAt": "2026-12-11",
+      "officialStatus": 403,
+      "officialDestination": "https://www.hugedomains.com/domain_profile.cfm?d=veteranseptic.com",
+      "supportingUrls": [
+        "https://veteranseptic.com/"
+      ],
+      "previousReview": {
+        "sourceVerifiedAt": "2026-12-11",
+        "sourceUrl": "https://veteranseptic.com/",
+        "reason": "First-party site profiles owner Shawn Campbell in Youngstown. No Panama City residential service area or relevant operation was verified."
+      }
+    },
+    {
+      "name": "Gulf Coast Appliances",
+      "city": "panama-city-fl",
+      "category": "appliance-repair",
+      "status": "pending",
+      "reason": "First-party services URL returned 403. Confirm official household appliance repair in Panama City before considering this placement.",
+      "sourceUrl": "https://gulfcoastappliances.com/services/",
+      "sourceVerifiedAt": "2026-12-11",
+      "officialStatus": 403,
+      "officialDestination": "https://gulfcoastappliances.com/services/",
+      "supportingUrls": [
+        "https://gulfcoastappliances.com/services/"
+      ],
+      "previousReview": {
+        "sourceVerifiedAt": "2026-12-08",
+        "sourceUrl": "https://gulfcoastappliances.com/services/",
+        "reason": "The services URL returned 403. Company identity and Panama City residential repair still need a reachable source."
+      }
+    },
+    {
+      "name": "Superior Septic Services",
+      "city": "fort-walton-beach-fl",
+      "category": "septic-services",
+      "status": "pending",
+      "reason": "The provider homepage returned a browser challenge and HTTP 403 again. Working direct verification remains pending.",
+      "sourceUrl": "https://superiorsepticservices.com/",
+      "sourceVerifiedAt": "2026-12-11",
+      "officialStatus": 403,
+      "officialDestination": "https://superiorsepticservices.com/",
+      "supportingUrls": [
+        "https://superiorsepticservices.com/"
+      ],
+      "previousReview": {
+        "sourceVerifiedAt": "2026-12-09",
+        "sourceUrl": "https://superiorsepticservices.com/",
+        "reason": "Official domain served an HTTP 403 browser challenge. Direct local operation remains unverified on this run."
+      }
+    },
+    {
+      "name": "Garage Door Dr.",
+      "city": "panama-city-beach-fl",
+      "category": "garage-door-repair",
+      "status": "pending",
+      "reason": "A Florida filing confirms the company name and Panama City Beach connection. A working provider-owned website offering residential repairs remains unverified.",
+      "sourceUrl": null,
+      "sourceVerifiedAt": "2026-12-11",
+      "officialStatus": null,
+      "officialDestination": null,
+      "supportingUrls": []
+    },
+    {
+      "name": "Affordable Body Shop",
+      "city": "panama-city-fl",
+      "category": "auto-body-collision",
+      "status": "pending",
+      "reason": "The official repair website is still unresolved. Current search results are third-party profiles.",
+      "sourceUrl": null,
+      "sourceVerifiedAt": "2026-12-11",
+      "officialStatus": null,
+      "officialDestination": null,
+      "supportingUrls": [],
+      "previousReview": {
+        "sourceVerifiedAt": "2026-12-10",
+        "sourceUrl": "https://www.affordablebody.com/",
+        "reason": "The URL displays an expired website. A current working provider-owned site is needed."
+      }
+    },
+    {
+      "name": "Elliott Brothers Paint & Body",
+      "city": "panama-city-fl",
+      "category": "auto-body-collision",
+      "status": "pending",
+      "reason": "Business references identify the Lynn Haven shop. A working first-party passenger vehicle collision website was not located.",
+      "sourceUrl": null,
+      "sourceVerifiedAt": "2026-12-11",
+      "officialStatus": null,
+      "officialDestination": null,
+      "supportingUrls": [],
+      "previousReview": {
+        "sourceVerifiedAt": "2026-12-08",
+        "sourceUrl": null,
+        "reason": "Directory and corporate references point to an operator in Lynn Haven. A reachable first-party website supporting Panama City service remains unverified."
+      }
+    },
+    {
+      "name": "Elliott Brothers Paint & Body",
+      "city": "panama-city-beach-fl",
+      "category": "auto-body-collision",
+      "status": "pending",
+      "reason": "Business references identify the Lynn Haven shop. A working first-party passenger vehicle collision website was not located.",
+      "sourceUrl": null,
+      "sourceVerifiedAt": "2026-12-11",
+      "officialStatus": null,
+      "officialDestination": null,
+      "supportingUrls": []
+    },
+    {
+      "name": "Hal Leary Home Inspections",
+      "city": "dothan-al",
+      "category": "home-inspections",
+      "status": "pending",
+      "reason": "Contact page returned 503 again. Working official residential service site still pending.",
+      "sourceUrl": "https://www.hallearyhomeinspections.com/contact-us/",
+      "sourceVerifiedAt": "2026-12-11",
+      "officialStatus": 503,
+      "officialDestination": "https://www.hallearyhomeinspections.com/contact-us/",
+      "supportingUrls": [
+        "https://www.hallearyhomeinspections.com/contact-us/"
+      ],
+      "previousReview": {
+        "sourceVerifiedAt": "2026-12-11",
+        "sourceUrl": "https://www.hallearyhomeinspections.com/contact-us/",
+        "reason": "Contact page returned HTTP 503. Working official site and Dothan home-inspection scope remain unconfirmed."
+      }
+    },
+    {
+      "name": "CC’s Home Service LLC",
+      "city": "daphne-al",
+      "category": "appliance-repair",
+      "status": "pending",
+      "reason": "Search surfaced reviews and listings. Confirm a working first-party site and in-home repair service.",
+      "sourceUrl": null,
+      "sourceVerifiedAt": "2026-12-11",
+      "officialStatus": null,
+      "officialDestination": null,
+      "supportingUrls": []
+    },
+    {
+      "name": "Strickland Landscaping & Irrigation",
+      "city": "dothan-al",
+      "category": "irrigation-sprinkler-repair",
+      "status": "pending",
+      "reason": "Discovery surfaced a social post. Find a working official website verifying residential Dothan service.",
+      "sourceUrl": null,
+      "sourceVerifiedAt": "2026-12-11",
+      "officialStatus": null,
+      "officialDestination": null,
+      "supportingUrls": []
+    },
+    {
+      "name": "TNT Lawn Care & Irrigation",
+      "city": "gulfport-ms",
+      "category": "irrigation-sprinkler-repair",
+      "status": "pending",
+      "reason": "A public vendor list corroborates the name. The similarly named site belongs to a New Hampshire operator and does not qualify for Gulfport.",
+      "sourceUrl": "https://www.tntlawns.com/",
+      "sourceVerifiedAt": "2026-12-11",
+      "officialStatus": 200,
+      "officialDestination": "https://tntlawns.com/",
+      "supportingUrls": [
+        "https://www.tntlawns.com/"
+      ]
+    },
+    {
+      "name": "Magnolia Home Response",
+      "city": "biloxi-ms",
+      "category": "water-damage-mold-remediation",
+      "status": "pending",
+      "reason": "Candidate pages describe residential restoration and name the coast, but the operating business is described without identified principals. Seek corroboration of the provider and its local crews before publishing.",
+      "sourceUrl": "https://magnoliahomeresponse.com/areas/biloxi",
+      "sourceVerifiedAt": "2026-12-11",
+      "officialStatus": 200,
+      "officialDestination": "https://magnoliahomeresponse.com/areas/biloxi",
+      "supportingUrls": [
+        "https://magnoliahomeresponse.com/areas/biloxi",
+        "https://magnoliahomeresponse.com/about",
+        "https://magnoliahomeresponse.com/contact.html"
+      ]
+    },
+    {
+      "name": "Magnolia Home Response",
+      "city": "gulfport-ms",
+      "category": "water-damage-mold-remediation",
+      "status": "pending",
+      "reason": "Candidate pages describe residential restoration and name the coast, but the operating business is described without identified principals. Seek corroboration of the provider and its local crews before publishing.",
+      "sourceUrl": "https://magnoliahomeresponse.com/areas/gulfport",
+      "sourceVerifiedAt": "2026-12-11",
+      "officialStatus": 200,
+      "officialDestination": "https://magnoliahomeresponse.com/areas/gulfport",
+      "supportingUrls": [
+        "https://magnoliahomeresponse.com/areas/gulfport",
+        "https://magnoliahomeresponse.com/about",
+        "https://magnoliahomeresponse.com/contact.html"
+      ],
+      "previousReview": {
+        "sourceVerifiedAt": "2026-12-10",
+        "sourceUrl": "https://magnoliahomeresponse.com/about",
+        "reason": "Official-looking pages claim local crews. A named, accountable operator and evidence tying it to direct Gulfport residential work still need corroboration."
+      }
+    },
+    {
+      "name": "Furry Overhead Door",
+      "city": "mobile-al",
+      "category": "garage-door-repair",
+      "status": "pending",
+      "reason": "The first-party Mobile page is indexed but returned 403 when followed directly. Working website still needs validation.",
+      "sourceUrl": "https://furrydoors.com/garage-door-service-mobile-al/",
+      "sourceVerifiedAt": "2026-12-11",
+      "officialStatus": 403,
+      "officialDestination": "https://furrydoors.com/garage-door-service-mobile-al/",
+      "supportingUrls": [
+        "https://furrydoors.com/garage-door-service-mobile-al/"
+      ]
+    },
+    {
+      "name": "Coastal Insulation",
+      "city": "fort-walton-beach-fl",
+      "category": "insulation",
+      "status": "pending",
+      "reason": "A local industry profile surfaced. Candidate website content and the relationship to the specific local operator are unconfirmed.",
+      "sourceUrl": "https://coastalinsulation.com/",
+      "sourceVerifiedAt": "2026-12-11",
+      "officialStatus": 200,
+      "officialDestination": "https://coastalinsulation.com/",
+      "supportingUrls": [
+        "https://coastalinsulation.com/"
+      ]
+    },
+    {
+      "name": "Whitton Works",
+      "city": "destin-fl",
+      "category": "pool-service",
+      "status": "pending",
+      "reason": "First-party material verifies equipment repair in Destin, and cleaning only in Crestview. The one proven qualifying opening was used for Hardin. Further Destin placement is pending a fresh capacity audit.",
+      "sourceUrl": "https://whittonworks.com/",
+      "sourceVerifiedAt": "2026-12-11",
+      "officialStatus": 200,
+      "officialDestination": "https://whittonworks.com/",
+      "supportingUrls": [
+        "https://whittonworks.com/"
+      ]
+    },
+    {
+      "name": "GuttersTech",
+      "city": "destin-fl",
+      "category": "gutters",
+      "status": "pending",
+      "reason": "Official site verifies direct residential work from its Destin location. The page displays at least 20 records and this run did not establish an additional qualifying opening.",
+      "sourceUrl": "https://gutterstech.com/service-areas/florida/destin-fl/",
+      "sourceVerifiedAt": "2026-12-11",
+      "officialStatus": 200,
+      "officialDestination": "https://gutterstech.com/service-areas/florida/destin-fl/",
+      "supportingUrls": [
+        "https://gutterstech.com/service-areas/florida/destin-fl/"
+      ]
+    },
+    {
+      "name": "Price and Son’s Fencing",
+      "city": "panama-city-beach-fl",
+      "category": "fence-builders",
+      "status": "pending",
+      "reason": "The current site describes residential fencing and the company is already listed in Panama City under a former site. Confirm city-specific Panama City Beach service before an additional placement.",
+      "sourceUrl": "https://priceandsonsfencing.com/about-us/",
+      "sourceVerifiedAt": "2026-12-11",
+      "officialStatus": 200,
+      "officialDestination": "https://priceandsonsfencing.com/about-us/",
+      "supportingUrls": [
+        "https://priceandsonsfencing.com/about-us/"
+      ]
+    },
+    {
+      "name": "HomeTeam Pest Defense",
+      "city": "destin-fl",
+      "category": "pest-control",
+      "status": "excluded",
+      "reason": "The official Destin page describes a national operation. Its local coverage is ineligible under the national-brand rule.",
+      "sourceUrl": "https://pestdefense.com/destin/",
+      "sourceVerifiedAt": "2026-12-11",
+      "officialStatus": null,
+      "officialDestination": null,
+      "supportingUrls": [
+        "https://pestdefense.com/destin/"
+      ]
+    },
+    {
+      "name": "PestMaster of Panama City",
+      "city": "panama-city-beach-fl",
+      "category": "pest-control",
+      "status": "excluded",
+      "reason": "The candidate operates under a national franchise brand.",
+      "sourceUrl": null,
+      "sourceVerifiedAt": "2026-12-11",
+      "officialStatus": null,
+      "officialDestination": null,
+      "supportingUrls": []
+    },
+    {
+      "name": "Marcos Irrigation Repair",
+      "city": "gulfport-ms",
+      "category": "irrigation-sprinkler-repair",
+      "status": "excluded",
+      "reason": "Templated lead page provides a shared toll-free number without a verified local operator.",
+      "sourceUrl": "https://gulfport-ms.marcosirrigationrepair.com/contact",
+      "sourceVerifiedAt": "2026-12-11",
+      "officialStatus": 200,
+      "officialDestination": "https://gulfport-ms.marcosirrigationrepair.com/contact",
+      "supportingUrls": [
+        "https://gulfport-ms.marcosirrigationrepair.com/contact"
+      ]
+    },
+    {
+      "name": "SeptiCall",
+      "city": "panama-city-fl",
+      "category": "septic-services",
+      "status": "excluded",
+      "reason": "Directory of septic businesses and service providers. Does not establish a locally operated direct provider.",
+      "sourceUrl": "https://septicall.com/florida/panama-city/drain-field-repair/",
+      "sourceVerifiedAt": "2026-12-11",
+      "officialStatus": null,
+      "officialDestination": null,
+      "supportingUrls": [
+        "https://septicall.com/florida/panama-city/drain-field-repair/"
+      ]
+    },
+    {
+      "name": "John Lee Paint Co.",
+      "city": "montgomery-al",
+      "category": "painting",
+      "status": "excluded",
+      "reason": "First-party site verifies a paint supply store. On-site residential painting by the business was not established.",
+      "sourceUrl": "https://www.johnleepaint.com/location",
+      "sourceVerifiedAt": "2026-12-11",
+      "officialStatus": 200,
+      "officialDestination": "https://www.johnleepaint.com/location",
+      "supportingUrls": [
+        "https://www.johnleepaint.com/location"
+      ]
+    },
+    {
+      "name": "People 1st Home Services",
+      "city": "crestview-fl",
+      "category": "appliance-repair",
+      "status": "already_listed",
+      "reason": "Official provider identity matches the original baseline placement.",
+      "sourceUrl": "https://people1sthomeservices.com/services",
+      "sourceVerifiedAt": "2026-12-11",
+      "officialStatus": null,
+      "officialDestination": null,
+      "supportingUrls": [
+        "https://people1sthomeservices.com/services"
+      ]
+    },
+    {
+      "name": "Hometown Garage Doors LLC",
+      "city": "crestview-fl",
+      "category": "garage-door-repair",
+      "status": "already_listed",
+      "reason": "Official provider identity matches the original baseline placement.",
+      "sourceUrl": "https://www.hometowngaragenwfl.com/garage-door-repairs",
+      "sourceVerifiedAt": "2026-12-11",
+      "officialStatus": 200,
+      "officialDestination": "https://www.hometowngaragenwfl.com/garage-door-repairs",
+      "supportingUrls": [
+        "https://www.hometowngaragenwfl.com/garage-door-repairs"
+      ]
+    },
+    {
+      "name": "Parker Septic",
+      "city": "panama-city-fl",
+      "category": "septic-services",
+      "status": "already_listed",
+      "reason": "Official provider identity matches the original baseline placement.",
+      "sourceUrl": "https://www.parkersepticpanamacity.com/",
+      "sourceVerifiedAt": "2026-12-11",
+      "officialStatus": 200,
+      "officialDestination": "https://www.parkersepticpanamacity.com/",
+      "supportingUrls": [
+        "https://www.parkersepticpanamacity.com/"
+      ]
+    },
+    {
+      "name": "Arrow Pest Service",
+      "city": "panama-city-fl",
+      "category": "pest-control",
+      "status": "already_listed",
+      "reason": "Official provider identity matches the original baseline placement.",
+      "sourceUrl": "https://arrowps.com/",
+      "sourceVerifiedAt": "2026-12-11",
+      "officialStatus": null,
+      "officialDestination": null,
+      "supportingUrls": [
+        "https://arrowps.com/"
+      ]
+    },
+    {
+      "name": "Rite Way Insulation Company",
+      "city": "fort-walton-beach-fl",
+      "category": "insulation",
+      "status": "already_listed",
+      "reason": "Official provider identity matches the original baseline placement.",
+      "sourceUrl": "https://ritewayinsulationcompany.com/insulation-company-florida/",
+      "sourceVerifiedAt": "2026-12-11",
+      "officialStatus": null,
+      "officialDestination": null,
+      "supportingUrls": [
+        "https://ritewayinsulationcompany.com/insulation-company-florida/"
+      ]
+    },
+    {
+      "name": "Crestview Paint & Body",
+      "city": "crestview-fl",
+      "category": "auto-body-collision",
+      "status": "already_listed",
+      "reason": "Official provider identity matches the original baseline placement.",
+      "sourceUrl": "https://crestviewpaintandbody.com/",
+      "sourceVerifiedAt": "2026-12-11",
+      "officialStatus": null,
+      "officialDestination": null,
+      "supportingUrls": [
+        "https://crestviewpaintandbody.com/"
+      ]
+    },
+    {
+      "name": "LGM Landscape & Irrigation",
+      "city": "fort-walton-beach-fl",
+      "category": "irrigation-sprinkler-repair",
+      "status": "already_listed",
+      "reason": "Official provider identity matches the original baseline placement.",
+      "sourceUrl": "https://lgmlandscapeandirrigation.com/irrigation-pump-repair",
+      "sourceVerifiedAt": "2026-12-11",
+      "officialStatus": null,
+      "officialDestination": null,
+      "supportingUrls": [
+        "https://lgmlandscapeandirrigation.com/irrigation-pump-repair"
+      ]
+    },
+    {
+      "name": "Cal's Appliance Repair",
+      "city": "destin-fl",
+      "category": "appliance-repair",
+      "status": "already_listed",
+      "reason": "Official provider identity matches the original baseline placement.",
+      "sourceUrl": "https://www.calsappliancerepair.com/",
+      "sourceVerifiedAt": "2026-12-11",
+      "officialStatus": 200,
+      "officialDestination": "https://www.calsappliancerepair.com/",
+      "supportingUrls": [
+        "https://www.calsappliancerepair.com/"
+      ]
+    },
+    {
+      "name": "Coastal Excellence Mobile Dent Repair",
+      "city": "fort-walton-beach-fl",
+      "category": "auto-body-collision",
+      "status": "already_listed",
+      "reason": "Official provider identity matches the original baseline placement.",
+      "sourceUrl": "https://www.coastalexcellencemobiledentrepair.com/faqs",
+      "sourceVerifiedAt": "2026-12-11",
+      "officialStatus": 200,
+      "officialDestination": "https://www.coastalexcellencemobiledentrepair.com/faqs",
+      "supportingUrls": [
+        "https://www.coastalexcellencemobiledentrepair.com/faqs"
+      ]
+    },
+    {
+      "name": "Transcendent Paintless Dent Removal",
+      "city": "crestview-fl",
+      "category": "auto-body-collision",
+      "status": "already_listed",
+      "reason": "Official provider identity matches the original baseline placement.",
+      "sourceUrl": "https://pensacoladentrepair.com/",
+      "sourceVerifiedAt": "2026-12-11",
+      "officialStatus": 200,
+      "officialDestination": "https://pensacoladentrepair.com/",
+      "supportingUrls": [
+        "https://pensacoladentrepair.com/"
+      ]
+    },
+    {
+      "name": "Architectural Gutter Systems LLC",
+      "city": "fort-walton-beach-fl",
+      "category": "gutters",
+      "status": "already_listed",
+      "reason": "Official provider identity matches the original baseline placement.",
+      "sourceUrl": "https://www.architecturalguttersystems.com/",
+      "sourceVerifiedAt": "2026-12-11",
+      "officialStatus": 200,
+      "officialDestination": "https://www.architecturalguttersystems.com/",
+      "supportingUrls": [
+        "https://www.architecturalguttersystems.com/"
+      ]
+    },
+    {
+      "name": "Bay Seamless Gutters",
+      "city": "panama-city-fl",
+      "category": "gutters",
+      "status": "already_listed",
+      "reason": "Official provider identity matches the original baseline placement.",
+      "sourceUrl": "https://www.bayseamlessgutters.com/",
+      "sourceVerifiedAt": "2026-12-11",
+      "officialStatus": 200,
+      "officialDestination": "https://www.bayseamlessgutters.com/",
+      "supportingUrls": [
+        "https://www.bayseamlessgutters.com/"
+      ]
+    },
+    {
+      "name": "King’s Bay Construction LLC",
+      "city": "panama-city-fl",
+      "category": "concrete",
+      "status": "already_listed",
+      "reason": "Official provider identity matches the original baseline placement.",
+      "sourceUrl": "https://www.kbcpc.com/",
+      "sourceVerifiedAt": "2026-12-11",
+      "officialStatus": 200,
+      "officialDestination": "https://www.kbcpc.com/",
+      "supportingUrls": [
+        "https://www.kbcpc.com/"
+      ]
+    },
+    {
+      "name": "Whitton Works",
+      "city": "crestview-fl",
+      "category": "pool-service",
+      "status": "already_listed",
+      "reason": "Official provider identity matches the original baseline placement.",
+      "sourceUrl": "https://whittonworks.com/pool-cleaning/",
+      "sourceVerifiedAt": "2026-12-11",
+      "officialStatus": 200,
+      "officialDestination": "https://whittonworks.com/pool-cleaning/",
+      "supportingUrls": [
+        "https://whittonworks.com/pool-cleaning/"
+      ]
+    },
+    {
+      "name": "Oasis Pool Management",
+      "city": "grayton-beach-fl",
+      "category": "pool-service",
+      "status": "already_listed",
+      "reason": "Official provider identity matches the original baseline placement.",
+      "sourceUrl": "https://oasispoolmgmt.com/home",
+      "sourceVerifiedAt": "2026-12-11",
+      "officialStatus": 200,
+      "officialDestination": "https://oasispoolmgmt.com/home",
+      "supportingUrls": [
+        "https://oasispoolmgmt.com/home"
+      ]
+    },
+    {
+      "name": "Revolutions Marine",
+      "city": "grayton-beach-fl",
+      "category": "marine-services",
+      "status": "already_listed",
+      "reason": "Official provider identity matches the original baseline placement.",
+      "sourceUrl": "https://revolutionsmarinegulfcoast.com/service-area/",
+      "sourceVerifiedAt": "2026-12-11",
+      "officialStatus": 200,
+      "officialDestination": "https://revolutionsmarinegulfcoast.com/service-area/",
+      "supportingUrls": [
+        "https://revolutionsmarinegulfcoast.com/service-area/"
+      ]
+    },
+    {
+      "name": "Gulf Coast Appliance Repair LLC",
+      "city": "gulfport-ms",
+      "category": "appliance-repair",
+      "status": "already_listed",
+      "reason": "Official provider identity matches the original baseline placement.",
+      "sourceUrl": "https://gcar-ms.com/",
+      "sourceVerifiedAt": "2026-12-11",
+      "officialStatus": 200,
+      "officialDestination": "https://gcar-ms.com/",
+      "supportingUrls": [
+        "https://gcar-ms.com/"
+      ]
+    },
+    {
+      "name": "J&M Painters LLC",
+      "city": "dothan-al",
+      "category": "painting",
+      "status": "already_listed",
+      "reason": "Official provider identity matches the original baseline placement.",
+      "sourceUrl": "https://jandmpaintersllc.com/",
+      "sourceVerifiedAt": "2026-12-11",
+      "officialStatus": 200,
+      "officialDestination": "https://jandmpaintersllc.com/",
+      "supportingUrls": [
+        "https://jandmpaintersllc.com/"
+      ]
+    },
+    {
+      "name": "Perennial South LLC",
+      "city": "dothan-al",
+      "category": "pool-installation",
+      "status": "already_listed",
+      "reason": "Official provider identity matches the original baseline placement.",
+      "sourceUrl": "https://perennialsouth.com/locations/",
+      "sourceVerifiedAt": "2026-12-11",
+      "officialStatus": 200,
+      "officialDestination": "https://perennialsouth.com/locations/",
+      "supportingUrls": [
+        "https://perennialsouth.com/locations/"
+      ]
+    },
+    {
+      "name": "Clear Water Pool & Spa",
+      "city": "mobile-al",
+      "category": "pool-service",
+      "status": "already_listed",
+      "reason": "Official provider identity matches the original baseline placement.",
+      "sourceUrl": "https://clearwaterpoolandspaservices.com/",
+      "sourceVerifiedAt": "2026-12-11",
+      "officialStatus": 200,
+      "officialDestination": "https://cwpoolandspa.com/",
+      "supportingUrls": [
+        "https://clearwaterpoolandspaservices.com/"
+      ]
+    },
+    {
+      "name": "Cockrell’s Body Shop",
+      "city": "fairhope-al",
+      "category": "auto-body-collision",
+      "status": "already_listed",
+      "reason": "Official provider identity matches the original baseline placement.",
+      "sourceUrl": "https://cockrellsbodyshop.com/",
+      "sourceVerifiedAt": "2026-12-11",
+      "officialStatus": 200,
+      "officialDestination": "https://cockrellsbodyshop.com/",
+      "supportingUrls": [
+        "https://cockrellsbodyshop.com/"
+      ]
+    },
+    {
+      "name": "Pierce Pest Solutions",
+      "city": "fairhope-al",
+      "category": "pest-control",
+      "status": "already_listed",
+      "reason": "Official provider identity matches the original baseline placement.",
+      "sourceUrl": "https://piercepestsolutionsllc.com/contact/",
+      "sourceVerifiedAt": "2026-12-11",
+      "officialStatus": 200,
+      "officialDestination": "https://piercepestsolutionsllc.com/contact/",
+      "supportingUrls": [
+        "https://piercepestsolutionsllc.com/contact/"
+      ]
+    },
+    {
+      "name": "Lucassen Paint & Body",
+      "city": "fairhope-al",
+      "category": "auto-body-collision",
+      "status": "already_listed",
+      "reason": "Official provider identity matches the original baseline placement.",
+      "sourceUrl": "https://lucassenpaintandbody.com/",
+      "sourceVerifiedAt": "2026-12-11",
+      "officialStatus": 200,
+      "officialDestination": "https://lucassenpaintandbody.com/",
+      "supportingUrls": [
+        "https://lucassenpaintandbody.com/"
+      ]
+    },
+    {
+      "name": "EnviroCare",
+      "city": "auburn-al",
+      "category": "pest-control",
+      "status": "already_listed",
+      "reason": "Official provider identity matches the original baseline placement.",
+      "sourceUrl": "https://www.envirocarellc.com/auburn",
+      "sourceVerifiedAt": "2026-12-11",
+      "officialStatus": 200,
+      "officialDestination": "https://www.envirocarellc.com/auburn",
+      "supportingUrls": [
+        "https://www.envirocarellc.com/auburn"
+      ]
+    },
+    {
+      "name": "Seal Tight Foam",
+      "city": "pace-fl",
+      "category": "insulation",
+      "status": "already_listed",
+      "reason": "Official provider identity matches the original baseline placement.",
+      "sourceUrl": "https://www.sealtightfoam.com/",
+      "sourceVerifiedAt": "2026-12-11",
+      "officialStatus": 200,
+      "officialDestination": "https://sealtightfoam.com/",
+      "supportingUrls": [
+        "https://www.sealtightfoam.com/"
+      ]
+    },
+    {
+      "name": "Moore Marine Mechanics",
+      "city": "orange-beach-al",
+      "category": "marine-services",
+      "status": "already_listed",
+      "reason": "Official provider identity matches the original baseline placement.",
+      "sourceUrl": "https://mooremarine-mechanics.com/",
+      "sourceVerifiedAt": "2026-12-11",
+      "officialStatus": 200,
+      "officialDestination": "https://mooremarine-mechanics.com/",
+      "supportingUrls": [
+        "https://mooremarine-mechanics.com/"
+      ]
+    },
+    {
+      "name": "Unique Collision Center",
+      "city": "biloxi-ms",
+      "category": "auto-body-collision",
+      "status": "already_listed",
+      "reason": "Official provider identity matches the original baseline placement.",
+      "sourceUrl": "https://uniquecollisioncenter.com/about-us/",
+      "sourceVerifiedAt": "2026-12-11",
+      "officialStatus": 200,
+      "officialDestination": "https://uniquecollisioncenter.com/about-us/",
+      "supportingUrls": [
+        "https://uniquecollisioncenter.com/about-us/"
+      ]
+    },
+    {
+      "name": "Hardin Pool Services LLC",
+      "city": "destin-fl",
+      "category": "pool-service",
+      "status": "deployed_and_live_verified",
+      "reason": "Hardin Pool Services directly provides weekly maintenance, equipment repair and leak detection for swimming pool owners in Destin, which the company identifies as its service area.",
+      "sourceUrl": "https://hardinpoolservicesandleakdetection.com/",
+      "sourceVerifiedAt": "2026-12-11",
+      "officialStatus": 200,
+      "officialDestination": "https://hardinpoolservicesandleakdetection.com/",
+      "supportingUrls": [
+        "https://hardinpoolservicesandleakdetection.com/",
+        "https://hardinpoolservicesandleakdetection.com/terms-and-conditions"
+      ]
+    },
+    {
+      "name": "Local Livin'",
+      "city": "pensacola-fl",
+      "category": "pool-service",
+      "status": "deployed_and_live_verified",
+      "reason": "Local Livin’ directly provides recurring pool cleaning and chemical balancing for home pools. Its own active weekly service route expressly includes Pensacola.",
+      "sourceUrl": "https://www.locallivin850.com/services",
+      "sourceVerifiedAt": "2026-12-11",
+      "officialStatus": 200,
+      "officialDestination": "https://www.locallivin850.com/services",
+      "supportingUrls": [
+        "https://www.locallivin850.com/services",
+        "https://www.locallivin850.com/",
+        "https://www.locallivin850.com/about"
+      ]
+    },
+    {
+      "name": "GuttersTech",
+      "city": "fort-walton-beach-fl",
+      "category": "gutters",
+      "status": "deployed_and_live_verified",
+      "reason": "GuttersTech installs and repairs seamless gutters and downspouts for homeowners in Fort Walton Beach from its Destin operation, as described on its official city page.",
+      "sourceUrl": "https://gutterstech.com/service-areas/florida/fort-walton-beach-fl/",
+      "sourceVerifiedAt": "2026-12-11",
+      "officialStatus": 200,
+      "officialDestination": "https://gutterstech.com/service-areas/florida/fort-walton-beach-fl/",
+      "supportingUrls": [
+        "https://gutterstech.com/service-areas/florida/fort-walton-beach-fl/",
+        "https://gutterstech.com/",
+        "https://gutterstech.com/about/",
+        "https://gutterstech.com/service-areas/florida/"
+      ]
+    },
+    {
+      "name": "GuttersTech",
+      "city": "panama-city-beach-fl",
+      "category": "gutters",
+      "status": "deployed_and_live_verified",
+      "reason": "GuttersTech installs and repairs seamless gutters and downspouts for homeowners in Panama City Beach from its Destin operation, as described on its official city page.",
+      "sourceUrl": "https://gutterstech.com/service-areas/florida/panama-city-beach-fl/",
+      "sourceVerifiedAt": "2026-12-11",
+      "officialStatus": 200,
+      "officialDestination": "https://gutterstech.com/service-areas/florida/panama-city-beach-fl/",
+      "supportingUrls": [
+        "https://gutterstech.com/service-areas/florida/panama-city-beach-fl/",
+        "https://gutterstech.com/",
+        "https://gutterstech.com/about/",
+        "https://gutterstech.com/service-areas/florida/"
+      ]
+    },
+    {
+      "name": "GuttersTech",
+      "city": "grayton-beach-fl",
+      "category": "gutters",
+      "status": "deployed_and_live_verified",
+      "reason": "GuttersTech installs and repairs seamless gutters and downspouts for homeowners in Grayton Beach from its Destin operation, as described on its official city page.",
+      "sourceUrl": "https://gutterstech.com/service-areas/florida/grayton-beach-fl/",
+      "sourceVerifiedAt": "2026-12-11",
+      "officialStatus": 200,
+      "officialDestination": "https://gutterstech.com/service-areas/florida/grayton-beach-fl/",
+      "supportingUrls": [
+        "https://gutterstech.com/service-areas/florida/grayton-beach-fl/",
+        "https://gutterstech.com/",
+        "https://gutterstech.com/about/",
+        "https://gutterstech.com/service-areas/florida/"
+      ]
+    },
+    {
+      "name": "Gutter Techs FL",
+      "city": "crestview-fl",
+      "category": "gutters",
+      "status": "deployed_and_live_verified",
+      "reason": "Robert Loper’s local gutter company fabricates and installs seamless home gutters in Crestview. The official Crestview page explains the service for homeowners.",
+      "sourceUrl": "https://www.guttertechsfl.com/service-area/crestview-fl/gutter-installation/",
+      "sourceVerifiedAt": "2026-12-11",
+      "officialStatus": 200,
+      "officialDestination": "https://www.guttertechsfl.com/service-area/crestview-fl/gutter-installation/",
+      "supportingUrls": [
+        "https://www.guttertechsfl.com/service-area/crestview-fl/gutter-installation/",
+        "https://www.guttertechsfl.com/",
+        "https://www.guttertechsfl.com/about/"
+      ]
+    },
+    {
+      "name": "Ironman Metal Systems",
+      "city": "daphne-al",
+      "category": "gutters",
+      "status": "deployed_and_live_verified",
+      "reason": "Ironman Metal Systems installs and repairs gutters and downspouts on homes in Daphne, according to its local service page. The company operates from Mobile.",
+      "sourceUrl": "https://ironmanmetalsystem.com/daphne-alabama",
+      "sourceVerifiedAt": "2026-12-11",
+      "officialStatus": 200,
+      "officialDestination": "https://ironmanmetalsystem.com/daphne-alabama",
+      "supportingUrls": [
+        "https://ironmanmetalsystem.com/daphne-alabama",
+        "https://ironmanmetalsystem.com/"
+      ]
+    },
+    {
+      "name": "Ironman Metal Systems",
+      "city": "fairhope-al",
+      "category": "gutters",
+      "status": "deployed_and_live_verified",
+      "reason": "Ironman Metal Systems installs and repairs gutters and downspouts on homes in Fairhope, according to its local service page. The company operates from Mobile.",
+      "sourceUrl": "https://ironmanmetalsystem.com/fairhope-alabama",
+      "sourceVerifiedAt": "2026-12-11",
+      "officialStatus": 200,
+      "officialDestination": "https://ironmanmetalsystem.com/fairhope-alabama",
+      "supportingUrls": [
+        "https://ironmanmetalsystem.com/fairhope-alabama",
+        "https://ironmanmetalsystem.com/"
+      ]
+    },
+    {
+      "name": "Baldwin Appliance & HVAC",
+      "city": "gulf-shores-al",
+      "category": "hvac",
+      "status": "deployed_and_live_verified",
+      "reason": "Baldwin Appliance & HVAC provides household heating and cooling maintenance and tune-ups in Gulf Shores. The first-party Gulf Shores page describes that work.",
+      "sourceUrl": "https://baldwinappliance.com/service-areas/gulf-shores",
+      "sourceVerifiedAt": "2026-12-11",
+      "officialStatus": 200,
+      "officialDestination": "https://baldwinappliance.com/service-areas/gulf-shores",
+      "supportingUrls": [
+        "https://baldwinappliance.com/service-areas/gulf-shores",
+        "https://baldwinappliance.com/"
+      ]
+    }
+  ],
+  "validation": [
+    "Existing qualification policy accepted each evidence record and active city/category pair.",
+    "Compared generated source rows against the fixed 18,729-record snapshot. All original records were identical, and expected profile slugs matched the additions.",
+    "Confirmed the existing collector target is 20. Public display gates and import behavior were untouched.",
+    "Verified production city cards and contextual profiles and followed each official link to confirm provider identity."
+  ]
+}
