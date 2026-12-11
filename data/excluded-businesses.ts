@@ -7,6 +7,11 @@
  * and billing are preserved. Do not add local-branch exceptions for nationals.
  */
 export const excludedWebsiteDomains = [
+  // Coleman operates a nationwide moving network, including the Dothan branch.
+  'colemanallied.com',
+  'colemanlocal.com',
+  'colemanwg.com',
+
   // These dealerships operate as brands of the national OneWater Marine network.
   'legendarymarine.com',
   'rambomarine.com',
