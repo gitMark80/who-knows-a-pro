@@ -7,6 +7,12 @@
  * and billing are preserved. Do not add local-branch exceptions for nationals.
  */
 export const excludedWebsiteDomains = [
+  // These pest control businesses are part of the national CERTUS portfolio.
+  'certifiedpest.com',
+  'statpestcontrol.com',
+  'jarrods.net',
+  'certuspest.com',
+
   // Coleman operates a nationwide moving network, including the Dothan branch.
   'colemanallied.com',
   'colemanlocal.com',
