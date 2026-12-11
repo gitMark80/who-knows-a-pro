@@ -1,20 +1,22 @@
 {
   "runDate": "2026-12-11",
   "publication": {
-    "commitSha": "36bab3fe1b701dfb95f483f916f79f661d09edf9",
-    "productionDeploymentId": "dpl_BJzHajFKARLm3v79G5fgvDSr9Mj6",
+    "commitSha": "da92afe9a4c3f4e90e9f463c25740a71217dee20",
+    "productionDeploymentId": "dpl_AoirCFmRnEbsMonyaTk5jFF8XYE7",
     "deploymentState": "READY",
-    "deploymentUrl": "https://vercel.com/gitmark80s-projects/who-knows-a-pro/BJzHajFKARLm3v79G5fgvDSr9Mj6",
-    "ciRunId": 48832776203,
+    "deploymentUrl": "https://vercel.com/gitmark80s-projects/who-knows-a-pro/AoirCFmRnEbsMonyaTk5jFF8XYE7",
+    "ciRunId": 48833824614,
     "ciState": "completed",
     "ciConclusion": "success",
     "awaitingMainPublication": 0,
     "awaitingDeployment": 0,
+    "priorCommitSha": "36bab3fe1b701dfb95f483f916f79f661d09edf9",
+    "priorProductionDeployment": "https://vercel.com/gitmark80s-projects/who-knows-a-pro/BJzHajFKARLm3v79G5fgvDSr9Mj6",
     "awaitingLiveVerification": 0,
     "nationalRemovalsAwaitingLiveVerification": 0
   },
   "baselineCommit": "9cb4a940b5734ee4f85d5faabd7a59c6e2941ef3",
-  "status": "partially_live_verified_extra_qualified",
+  "status": "deployed_and_live_verified",
   "placements": [
     {
       "name": "Air Solutions Heating & Cooling",
@@ -389,7 +391,26 @@
           "officialRenderedContentSource": "https://mcrautofl.com/assets/index-CJgSHKVJ.js"
         }
       ],
-      "status": "deployed_and_live_verified"
+      "status": "deployed_and_live_verified",
+      "previousWebsiteCheck": [
+        {
+          "path": "cardWebsite",
+          "website": "https://mcrautofl.com/",
+          "http": 500,
+          "destination": "https://mcrautofl.com/",
+          "identityMatched": false,
+          "officialRenderedContentSource": "https://mcrautofl.com/assets/index-CJgSHKVJ.js"
+        },
+        {
+          "path": "profileWebsite",
+          "website": "https://mcrautofl.com/",
+          "http": 500,
+          "destination": "https://mcrautofl.com/",
+          "identityMatched": false,
+          "officialRenderedContentSource": "https://mcrautofl.com/assets/index-CJgSHKVJ.js"
+        }
+      ],
+      "websiteRecheckNote": "Both links returned 500 on an initial production recheck. A repeat followed each published link, confirmed the official website returned 200, and matched the identity from the official first-party bundle."
     },
     {
       "name": "Coastal Repair Solutions",
@@ -787,8 +808,32 @@
       "category": "pool-service",
       "publicPageUrl": "https://whoknowsapro.com/gulf-breeze-fl/pool-service",
       "profileUrl": "https://whoknowsapro.com/business/local-livin?region=gulf-breeze-fl&trade=pool-service",
-      "status": "qualified_for_publication",
-      "capacityEvidence": "The page displayed 20 records, including Holcomb Swimming Pools' official URL that repeatedly returned HTTP 503. At the verification date the page had at most 19 eligible businesses."
+      "status": "deployed_and_live_verified",
+      "capacityEvidence": "The page displayed 20 records, including Holcomb Swimming Pools' official URL that repeatedly returned HTTP 503. At the verification date the page had at most 19 eligible businesses.",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "cardCount": 1,
+      "cardWebsite": "https://www.locallivin850.com/",
+      "cardProfile": "/business/local-livin?region=gulf-breeze-fl&trade=pool-service",
+      "profileWebsite": "https://www.locallivin850.com/",
+      "websiteVerification": [
+        {
+          "path": "cardWebsite",
+          "website": "https://www.locallivin850.com/",
+          "http": 200,
+          "destination": "https://www.locallivin850.com/",
+          "identityMatched": true,
+          "officialRenderedContentSource": null
+        },
+        {
+          "path": "profileWebsite",
+          "website": "https://www.locallivin850.com/",
+          "http": 200,
+          "destination": "https://www.locallivin850.com/",
+          "identityMatched": true,
+          "officialRenderedContentSource": null
+        }
+      ]
     }
   ]
 }
