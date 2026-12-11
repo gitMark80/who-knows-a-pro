@@ -9,6 +9,7 @@ const outsourcedService = /\b(?:(?:we (?:match|connect) (?:you|homeowners|proper
 const homeownerMatchingDisclaimer = /\b(?:assist(?:s|ing)? homeowners in connecting with (?:local|independent) service providers|(?:we|this site) (?:are|is) not (?:a contractor|a service provider)(?=[.!,:;]|$)|(?:an? (?:informational )?resource), not (?:a contractor|a service provider)(?=[.!,:;]|$)|all contractors(?:\/providers)? are independent and [^.!?\n]{0,100}does not warrant or guarantee any work performed)\b/i;
 const thirdPartyConnectionDisclosure = /\bfacilitat(?:e[sd]?|ing) connections? between (?:users|customers|homeowners) and third[- ]party service providers\b/i;
 const referralDirectoryDisclosure = /\b(?:this (?:site|website) is|we are|operates? (?:solely as )?)\s*(?:an? )?(?:free )?(?:referral directory|referral and lead[- ]matching service)\b/i;
+const homeownerConnectionService = /\b(?:a )?free service for homeowners to get connected with local service providers\b/i;
 const vagueGeography = /\b(nationwide|all 50 states|throughout florida|the southeast)\b/i;
 
 export function validateQualifyingCandidate(candidate, { catalog, finalUrl } = {}) {
@@ -33,6 +34,7 @@ export function validateQualifyingCandidate(candidate, { catalog, finalUrl } = {
   assert(!intermediary.test(combined) && !serviceRequestIntermediary.test(combined) && !thirdPartyMatching.test(combined) && !contractorReferral.test(combined) && !outsourcedService.test(combined) && !homeownerMatchingDisclaimer.test(combined) && !thirdPartyConnectionDisclosure.test(combined) && !referralDirectoryDisclosure.test(combined), `Intermediary/network evidence rejected for ${label}`);
   assert(!(refersQuotationsToPartners && disclaimsResponsibilityForProviders), `Third-party service quote disclosure rejected for ${label}`);
   assert(!(forwardsCallsToIndependentContractor && contractorQuotesAndPerformsOwnWork), `Independent contractor dispatch disclosure rejected for ${label}`);
+  assert(!homeownerConnectionService.test(combined), `Homeowner referral disclosure rejected for ${label}`);
   if (vagueGeography.test(candidate.geographicEvidence)) {
     assert(/\b(city|county|metro|branch|street address|location|service area)\b/i.test(candidate.geographicEvidence), `Broad geography without a specific local connection rejected for ${label}`);
   }

@@ -7,6 +7,10 @@
  * and billing are preserved. Do not add local-branch exceptions for nationals.
  */
 export const excludedWebsiteDomains = [
+  // Tadlock Roofing and Ridge operate within national home-services groups.
+  'tadlockroofing.com',
+  'ridgeac.com',
+
   // These pest control businesses are part of the national CERTUS portfolio.
   'certifiedpest.com',
   'statpestcontrol.com',
