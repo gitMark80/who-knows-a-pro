@@ -16,5 +16,36 @@
   ],
   "baselineProfileHttp": 200,
   "baselineContextHttp": 200,
-  "visibilityTreatment": "Public domain exclusion. Source row, IDs, claims, billing, and approval state are preserved."
+  "visibilityTreatment": "Public domain exclusion. Source row, IDs, claims, billing, and approval state are preserved.",
+  "afterProfileHttp": 404,
+  "afterContextHttp": 404,
+  "sitemapHttp": 200,
+  "presentInSitemap": false,
+  "status": "deployed_and_live_verified",
+  "publication": {
+    "commitSha": "87f08e1a0c1525b1fb36c209030a8e8777d4634a",
+    "productionDeploymentId": "dpl_HaSWmV9uQAPnJJ6HyC7qeXtUGNvF",
+    "deploymentState": "READY",
+    "deploymentUrl": "https://vercel.com/gitmark80s-projects/who-knows-a-pro/HaSWmV9uQAPnJJ6HyC7qeXtUGNvF",
+    "ciRunId": 48718100139,
+    "ciState": "completed",
+    "ciConclusion": "success",
+    "awaitingMainPublication": 0,
+    "awaitingDeployment": 0,
+    "awaitingLiveVerification": 0
+  },
+  "visibilityControls": [
+    {
+      "url": "https://whoknowsapro.com/business/legendary-marine",
+      "http": 404
+    },
+    {
+      "url": "https://whoknowsapro.com/business/rambo-marine",
+      "http": 404
+    },
+    {
+      "url": "https://whoknowsapro.com/business/captain-s-choice",
+      "http": 200
+    }
+  ]
 }
