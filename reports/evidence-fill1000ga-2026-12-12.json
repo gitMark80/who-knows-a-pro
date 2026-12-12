@@ -1,0 +1,2696 @@
+{
+  "runDate": "2026-12-12",
+  "baselineCommit": "14cc042ba89db95e04c601510c30d81e6c72b5eb",
+  "baselineTree": "e86558e411945e1240a54f333457435b54778d0b",
+  "previousCheckpoint": "reports/evidence-fill1000fz-2026-12-12.json",
+  "baseline": {
+    "pages": 1120,
+    "pagesAtTarget": 303,
+    "pagesBelowTarget": 817,
+    "displayedEmpty": 0,
+    "displayedDeficit": 5566
+  },
+  "live": {
+    "pages": 1120,
+    "pagesAtTarget": 304,
+    "pagesBelowTarget": 816,
+    "displayedEmpty": 0,
+    "displayedDeficit": 5552
+  },
+  "activeCatalog": {
+    "activeCities": 40,
+    "visibleCategories": 28,
+    "hiddenCategories": 12,
+    "graytonBeachActive": true,
+    "pensacolaBeachActive": false
+  },
+  "qualifyingCoverage": {
+    "deficitLowerBound": 5883,
+    "pagesWithPositiveDeficitLowerBound": 869,
+    "fullyAuditedPagesAtTarget": 0,
+    "fullyAuditedPagesBelowTarget": 10,
+    "fullyAuditedPagesEmpty": 1,
+    "unknownPages": 1110,
+    "exactDeficit": null
+  },
+  "verifiedNewBusinesses": 5,
+  "newBusinessPlacements": 7,
+  "existingBusinessPlacements": 11,
+  "shortfall": 995,
+  "placements": [
+    {
+      "name": "Kilgore's Brick Pavers",
+      "city": "panama-city-beach-fl",
+      "category": "concrete",
+      "regions": [
+        "panama-city-beach-fl"
+      ],
+      "trades": [
+        "concrete"
+      ],
+      "website": "https://www.kilgoresbrickpavers.com/",
+      "sourceUrl": "https://www.kilgoresbrickpavers.com/service-areas",
+      "sourceVerifiedAt": "2026-12-12",
+      "evidenceNote": "The locally operated contractor builds masonry and concrete-paver driveways for homeowners and shows other residential hardscape projects. The official service-area page specifically lists driveway paver construction in Panama City Beach, where the company has its local operation.",
+      "officialWebsiteFinalUrl": "https://www.kilgoresbrickpavers.com/",
+      "providerRole": "direct-provider",
+      "customerScope": "residential",
+      "brandScope": "local",
+      "brandEvidence": "The provider identifies itself as locally owned and operated in Panama City Beach with over 20 years of decorative paving and driveway work.",
+      "identityEvidence": "Kilgore’s official page identifies its own paving crews and matches the Stone Age 850 name, contact and Panama City Beach operation by exact company phone.",
+      "providerEvidence": "Kilgore’s official page identifies its own paving crews and matches the Stone Age 850 name, contact and Panama City Beach operation by exact company phone.",
+      "customerEvidence": "The locally operated contractor builds masonry and concrete-paver driveways for homeowners and shows other residential hardscape projects.",
+      "customerSourceUrl": "https://www.kilgoresbrickpavers.com/",
+      "geographicEvidence": "The official service-area page specifically lists driveway paver construction in Panama City Beach, where the company has its local operation.",
+      "geographicSourceUrl": "https://www.kilgoresbrickpavers.com/service-areas",
+      "supportingUrls": [
+        "https://www.kilgoresbrickpavers.com/",
+        "https://www.kilgoresbrickpavers.com/service-areas",
+        "https://stoneage850brickpavers.com/"
+      ],
+      "baselineBusiness": false,
+      "status": "deployed_and_live_verified",
+      "publicPageUrl": "https://whoknowsapro.com/panama-city-beach-fl/concrete",
+      "baselineDisplayed": 16,
+      "capacityExclusions": [],
+      "nationalPlacementsRemovedOnPage": 0,
+      "expectedMainSlug": "kilgore-s-brick-pavers",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "profileUrl": "https://whoknowsapro.com/business/kilgore-s-brick-pavers?region=panama-city-beach-fl&trade=concrete",
+      "cardCount": 1,
+      "cardProfile": "https://whoknowsapro.com/business/kilgore-s-brick-pavers?region=panama-city-beach-fl&trade=concrete",
+      "cardWebsite": "https://www.kilgoresbrickpavers.com/",
+      "profileWebsite": "https://www.kilgoresbrickpavers.com/",
+      "profileTitleMatches": true,
+      "websiteVerification": [
+        {
+          "path": "cardWebsite",
+          "url": "https://www.kilgoresbrickpavers.com/",
+          "http": 200,
+          "destination": "https://www.kilgoresbrickpavers.com/",
+          "identityAndServiceMatched": true
+        },
+        {
+          "path": "profileWebsite",
+          "url": "https://www.kilgoresbrickpavers.com/",
+          "http": 200,
+          "destination": "https://www.kilgoresbrickpavers.com/",
+          "identityAndServiceMatched": true
+        }
+      ]
+    },
+    {
+      "name": "Kilgore's Brick Pavers",
+      "city": "destin-fl",
+      "category": "concrete",
+      "regions": [
+        "destin-fl"
+      ],
+      "trades": [
+        "concrete"
+      ],
+      "website": "https://www.kilgoresbrickpavers.com/",
+      "sourceUrl": "https://stoneage850brickpavers.com/",
+      "sourceVerifiedAt": "2026-12-12",
+      "evidenceNote": "The contractor installs brick and concrete-paver driveways for homeowners, including driveway construction and related paving projects. The Stone Age 850 website expressly names Destin, Florida in its driveway and residential hardscape service footprint.",
+      "officialWebsiteFinalUrl": "https://www.kilgoresbrickpavers.com/",
+      "providerRole": "direct-provider",
+      "customerScope": "residential",
+      "brandScope": "local",
+      "brandEvidence": "The provider identifies itself as a locally run Panama City Beach paving business with its own regional crew, equipment and operations.",
+      "identityEvidence": "Kilgore’s official paving pages and the Stone Age 850 website advertise the same driveway work and display the same direct contractor phone.",
+      "providerEvidence": "Kilgore’s official paving pages and the Stone Age 850 website advertise the same driveway work and display the same direct contractor phone.",
+      "customerEvidence": "The contractor installs brick and concrete-paver driveways for homeowners, including driveway construction and related paving projects.",
+      "customerSourceUrl": "https://www.kilgoresbrickpavers.com/",
+      "geographicEvidence": "The Stone Age 850 website expressly names Destin, Florida in its driveway and residential hardscape service footprint.",
+      "geographicSourceUrl": "https://stoneage850brickpavers.com/",
+      "supportingUrls": [
+        "https://www.kilgoresbrickpavers.com/",
+        "https://stoneage850brickpavers.com/",
+        "https://www.kilgoresbrickpavers.com/service-areas"
+      ],
+      "baselineBusiness": false,
+      "status": "deployed_and_live_verified",
+      "publicPageUrl": "https://whoknowsapro.com/destin-fl/concrete",
+      "baselineDisplayed": 20,
+      "capacityExclusions": [
+        {
+          "name": "Industrial Concrete, LLC",
+          "sourceUrls": [
+            "https://industrialconcretefl.com/"
+          ],
+          "reason": "The contractor advertises commercial and industrial subcontracting, without homeowner driveway service for Destin."
+        }
+      ],
+      "nationalPlacementsRemovedOnPage": 0,
+      "expectedMainSlug": "kilgore-s-brick-pavers",
+      "unresolvedLimitation": "Destin is a service area. The verified operating base is Panama City Beach.",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "profileUrl": "https://whoknowsapro.com/business/kilgore-s-brick-pavers?region=destin-fl&trade=concrete",
+      "cardCount": 1,
+      "cardProfile": "https://whoknowsapro.com/business/kilgore-s-brick-pavers?region=destin-fl&trade=concrete",
+      "cardWebsite": "https://www.kilgoresbrickpavers.com/",
+      "profileWebsite": "https://www.kilgoresbrickpavers.com/",
+      "profileTitleMatches": true,
+      "websiteVerification": [
+        {
+          "path": "cardWebsite",
+          "url": "https://www.kilgoresbrickpavers.com/",
+          "http": 200,
+          "destination": "https://www.kilgoresbrickpavers.com/",
+          "identityAndServiceMatched": true
+        },
+        {
+          "path": "profileWebsite",
+          "url": "https://www.kilgoresbrickpavers.com/",
+          "http": 200,
+          "destination": "https://www.kilgoresbrickpavers.com/",
+          "identityAndServiceMatched": true
+        }
+      ]
+    },
+    {
+      "name": "Quality Seamless Gutters",
+      "city": "auburn-al",
+      "category": "gutters",
+      "regions": [
+        "auburn-al"
+      ],
+      "trades": [
+        "gutters"
+      ],
+      "website": "https://www.auburnseamlessgutters.com/",
+      "sourceUrl": "https://www.auburnseamlessgutters.com/",
+      "sourceVerifiedAt": "2026-12-12",
+      "evidenceNote": "The site explicitly says its crew fabricates and installs seamless aluminum gutters on site for homes and handles repairs and maintenance. The official website explicitly identifies Auburn, Alabama as a service city and describes residential gutter installations in Auburn and Opelika.",
+      "officialWebsiteFinalUrl": "https://www.auburnseamlessgutters.com/",
+      "providerRole": "direct-provider",
+      "customerScope": "residential",
+      "brandScope": "local",
+      "brandEvidence": "The business describes a locally owned and operated Lee County gutter installation company serving Auburn and Opelika under its own brand.",
+      "identityEvidence": "The provider website names Quality Seamless Gutters, advertises installation by its own crew and publishes one direct Opelika and Auburn contact number.",
+      "providerEvidence": "The provider website names Quality Seamless Gutters, advertises installation by its own crew and publishes one direct Opelika and Auburn contact number.",
+      "customerEvidence": "The site explicitly says its crew fabricates and installs seamless aluminum gutters on site for homes and handles repairs and maintenance.",
+      "customerSourceUrl": "https://www.auburnseamlessgutters.com/",
+      "geographicEvidence": "The official website explicitly identifies Auburn, Alabama as a service city and describes residential gutter installations in Auburn and Opelika.",
+      "geographicSourceUrl": "https://www.auburnseamlessgutters.com/",
+      "supportingUrls": [
+        "https://www.auburnseamlessgutters.com/"
+      ],
+      "baselineBusiness": false,
+      "status": "deployed_and_live_verified",
+      "publicPageUrl": "https://whoknowsapro.com/auburn-al/gutters",
+      "baselineDisplayed": 11,
+      "capacityExclusions": [],
+      "nationalPlacementsRemovedOnPage": 0,
+      "expectedMainSlug": "quality-seamless-gutters",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "profileUrl": "https://whoknowsapro.com/business/quality-seamless-gutters?region=auburn-al&trade=gutters",
+      "cardCount": 1,
+      "cardProfile": "https://whoknowsapro.com/business/quality-seamless-gutters?region=auburn-al&trade=gutters",
+      "cardWebsite": "https://www.auburnseamlessgutters.com/",
+      "profileWebsite": "https://www.auburnseamlessgutters.com/",
+      "profileTitleMatches": true,
+      "websiteVerification": [
+        {
+          "path": "cardWebsite",
+          "url": "https://www.auburnseamlessgutters.com/",
+          "http": 200,
+          "destination": "https://www.auburnseamlessgutters.com/",
+          "identityAndServiceMatched": true
+        },
+        {
+          "path": "profileWebsite",
+          "url": "https://www.auburnseamlessgutters.com/",
+          "http": 200,
+          "destination": "https://www.auburnseamlessgutters.com/",
+          "identityAndServiceMatched": true
+        }
+      ]
+    },
+    {
+      "name": "Metal Masters of Pensacola",
+      "city": "pensacola-fl",
+      "category": "gutters",
+      "regions": [
+        "pensacola-fl"
+      ],
+      "trades": [
+        "gutters"
+      ],
+      "website": "https://www.metalmasterspensacola.com/",
+      "sourceUrl": "https://www.metalmasterspensacola.com/",
+      "sourceVerifiedAt": "2026-12-12",
+      "evidenceNote": "Its gutter page shows installations on houses and discusses fabricating and installing seamless gutters, downspouts and replacement gutter systems. The company has a clearly identified Pensacola operation and offers gutter installation and repair directly to homeowners in the Pensacola area.",
+      "officialWebsiteFinalUrl": "https://www.metalmasterspensacola.com/",
+      "providerRole": "direct-provider",
+      "customerScope": "residential",
+      "brandScope": "local",
+      "brandEvidence": "The official website identifies the contractor as veteran owned, locally operated and based in Pensacola since 1991.",
+      "identityEvidence": "The official site identifies Metal Masters of Pensacola, Inc., the local team, and the contractor’s actual business address and phone.",
+      "providerEvidence": "The official site identifies Metal Masters of Pensacola, Inc., the local team, and the contractor’s actual business address and phone.",
+      "customerEvidence": "Its gutter page shows installations on houses and discusses fabricating and installing seamless gutters, downspouts and replacement gutter systems.",
+      "customerSourceUrl": "https://www.metalmasterspensacola.com/gutters",
+      "geographicEvidence": "The company has a clearly identified Pensacola operation and offers gutter installation and repair directly to homeowners in the Pensacola area.",
+      "geographicSourceUrl": "https://www.metalmasterspensacola.com/",
+      "supportingUrls": [
+        "https://www.metalmasterspensacola.com/",
+        "https://www.metalmasterspensacola.com/gutters",
+        "https://www.metalmasterspensacola.com/contact-us"
+      ],
+      "baselineBusiness": false,
+      "status": "deployed_and_live_verified",
+      "publicPageUrl": "https://whoknowsapro.com/pensacola-fl/gutters",
+      "baselineDisplayed": 19,
+      "capacityExclusions": [],
+      "nationalPlacementsRemovedOnPage": 0,
+      "expectedMainSlug": "metal-masters-of-pensacola",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "profileUrl": "https://whoknowsapro.com/business/metal-masters-of-pensacola?region=pensacola-fl&trade=gutters",
+      "cardCount": 1,
+      "cardProfile": "https://whoknowsapro.com/business/metal-masters-of-pensacola?region=pensacola-fl&trade=gutters",
+      "cardWebsite": "https://www.metalmasterspensacola.com/",
+      "profileWebsite": "https://www.metalmasterspensacola.com/",
+      "profileTitleMatches": true,
+      "websiteVerification": [
+        {
+          "path": "cardWebsite",
+          "url": "https://www.metalmasterspensacola.com/",
+          "http": 200,
+          "destination": "https://www.metalmasterspensacola.com/",
+          "identityAndServiceMatched": true
+        },
+        {
+          "path": "profileWebsite",
+          "url": "https://www.metalmasterspensacola.com/",
+          "http": 200,
+          "destination": "https://www.metalmasterspensacola.com/",
+          "identityAndServiceMatched": true
+        }
+      ]
+    },
+    {
+      "name": "Revolutions Marine",
+      "city": "destin-fl",
+      "category": "marine-services",
+      "regions": [
+        "destin-fl"
+      ],
+      "trades": [
+        "marine-services"
+      ],
+      "website": "https://revolutionsmarinegulfcoast.com/",
+      "sourceUrl": "https://revolutionsmarinegulfcoast.com/destin-fl/",
+      "sourceVerifiedAt": "2026-12-12",
+      "evidenceNote": "Its Destin page offers private boat owners outboard engine repair, mobile mechanical service, fiberglass and gelcoat repairs and marine electronics work. The dedicated Destin, Florida service page states that local boaters can schedule the company’s mobile technicians for repairs in Destin.",
+      "officialWebsiteFinalUrl": "https://revolutionsmarinegulfcoast.com/",
+      "providerRole": "direct-provider",
+      "customerScope": "consumer",
+      "brandScope": "local",
+      "brandEvidence": "The provider describes locally owned operations at two Gulf Coast locations and serves boat owners within a regional service footprint.",
+      "identityEvidence": "The official website names Revolutions Marine and its Pensacola and Orange Beach operations. It takes direct service requests for the company’s technicians.",
+      "providerEvidence": "The official website names Revolutions Marine and its Pensacola and Orange Beach operations. It takes direct service requests for the company’s technicians.",
+      "customerEvidence": "Its Destin page offers private boat owners outboard engine repair, mobile mechanical service, fiberglass and gelcoat repairs and marine electronics work.",
+      "customerSourceUrl": "https://revolutionsmarinegulfcoast.com/destin-fl/",
+      "geographicEvidence": "The dedicated Destin, Florida service page states that local boaters can schedule the company’s mobile technicians for repairs in Destin.",
+      "geographicSourceUrl": "https://revolutionsmarinegulfcoast.com/destin-fl/",
+      "supportingUrls": [
+        "https://revolutionsmarinegulfcoast.com/",
+        "https://revolutionsmarinegulfcoast.com/destin-fl/",
+        "https://revolutionsmarinegulfcoast.com/about/",
+        "https://revolutionsmarinegulfcoast.com/mobile-boat-mechanic/"
+      ],
+      "baselineBusiness": true,
+      "status": "deployed_and_live_verified",
+      "publicPageUrl": "https://whoknowsapro.com/destin-fl/marine-services",
+      "baselineDisplayed": 21,
+      "capacityExclusions": [
+        {
+          "name": "EC Ruff Marine",
+          "sourceUrls": [
+            "https://ecruffmarine.com/"
+          ],
+          "reason": "The historical official-site audit documents South Florida operations and does not establish a Destin service commitment."
+        },
+        {
+          "name": "Salty Waters Marine",
+          "sourceUrls": [
+            "https://www.393marinerepair.com/"
+          ],
+          "reason": "The website was previously documented as a service matching intermediary and both the homepage and mobile service page now return an upstream error."
+        }
+      ],
+      "nationalPlacementsRemovedOnPage": 0,
+      "expectedMainSlug": "revolutions-marine",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "profileUrl": "https://whoknowsapro.com/business/revolutions-marine?region=destin-fl&trade=marine-services",
+      "cardCount": 1,
+      "cardProfile": "https://whoknowsapro.com/business/revolutions-marine?region=destin-fl&trade=marine-services",
+      "cardWebsite": "https://revolutionsmarinegulfcoast.com/",
+      "profileWebsite": "https://revolutionsmarinegulfcoast.com/",
+      "profileTitleMatches": true,
+      "websiteVerification": [
+        {
+          "path": "cardWebsite",
+          "url": "https://revolutionsmarinegulfcoast.com/",
+          "http": 200,
+          "destination": "https://revolutionsmarinegulfcoast.com/",
+          "identityAndServiceMatched": true
+        },
+        {
+          "path": "profileWebsite",
+          "url": "https://revolutionsmarinegulfcoast.com/",
+          "http": 200,
+          "destination": "https://revolutionsmarinegulfcoast.com/",
+          "identityAndServiceMatched": true
+        }
+      ]
+    },
+    {
+      "name": "Prime Plumbing & Septic",
+      "city": "panama-city-fl",
+      "category": "plumbing",
+      "regions": [
+        "panama-city-fl"
+      ],
+      "trades": [
+        "plumbing"
+      ],
+      "website": "https://primeplumbingseptic.com/",
+      "sourceUrl": "https://primeplumbingseptic.com/plumbing-services-panama-city/",
+      "sourceVerifiedAt": "2026-12-12",
+      "evidenceNote": "The Panama City plumbing page offers homeowners leak detection, pipe repair, drain clearing, fixture replacement and water heater installation. The contractor’s dedicated Panama City page explicitly offers residential plumbing within Panama City, including its downtown and St. Andrews neighborhoods.",
+      "officialWebsiteFinalUrl": "https://primeplumbingseptic.com/",
+      "providerRole": "direct-provider",
+      "customerScope": "residential",
+      "brandScope": "local",
+      "brandEvidence": "The official contact page describes a Freeport-based regional operator taking direct plumbing requests for homes across Walton, Okaloosa and Bay counties.",
+      "identityEvidence": "The official Prime Plumbing & Septic and Prime Plumbing Services sites both publish Florida plumbing license CFC1432115 for the same provider.",
+      "providerEvidence": "The official Prime Plumbing & Septic and Prime Plumbing Services sites both publish Florida plumbing license CFC1432115 for the same provider.",
+      "customerEvidence": "The Panama City plumbing page offers homeowners leak detection, pipe repair, drain clearing, fixture replacement and water heater installation.",
+      "customerSourceUrl": "https://primeplumbingseptic.com/plumbing-services-panama-city/",
+      "geographicEvidence": "The contractor’s dedicated Panama City page explicitly offers residential plumbing within Panama City, including its downtown and St. Andrews neighborhoods.",
+      "geographicSourceUrl": "https://primeplumbingseptic.com/plumbing-services-panama-city/",
+      "supportingUrls": [
+        "https://primeplumbingseptic.com/",
+        "https://primeplumbingseptic.com/plumbing-services-panama-city/",
+        "https://primeplumbingseptic.com/contact/",
+        "https://primeplumbingservicesfl.com/"
+      ],
+      "baselineBusiness": true,
+      "status": "deployed_and_live_verified",
+      "publicPageUrl": "https://whoknowsapro.com/panama-city-fl/plumbing",
+      "baselineDisplayed": 21,
+      "capacityExclusions": [
+        {
+          "name": "Total Building Solutions, Inc.",
+          "sourceUrls": [
+            "https://totalbuilding.solutions/services"
+          ],
+          "reason": "The contractor’s facility plumbing page does not establish homeowner service in this city."
+        },
+        {
+          "name": "ATC Hilyer Services",
+          "sourceUrls": [
+            "https://www.atcservices.us/service-area"
+          ],
+          "reason": "The first-party site claims a broad Southeast operation from its Montgomery base without specific homeowner coverage here."
+        }
+      ],
+      "nationalPlacementsRemovedOnPage": 0,
+      "expectedMainSlug": "prime-plumbing-septic",
+      "unresolvedLimitation": "The existing septic placements under alternate business names were flagged for duplicate identity. Panama City is a service location.",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "profileUrl": "https://whoknowsapro.com/business/prime-plumbing-septic?region=panama-city-fl&trade=plumbing",
+      "cardCount": 1,
+      "cardProfile": "https://whoknowsapro.com/business/prime-plumbing-septic?region=panama-city-fl&trade=plumbing",
+      "cardWebsite": "https://primeplumbingseptic.com/",
+      "profileWebsite": "https://primeplumbingseptic.com/",
+      "profileTitleMatches": true,
+      "websiteVerification": [
+        {
+          "path": "cardWebsite",
+          "url": "https://primeplumbingseptic.com/",
+          "http": 200,
+          "destination": "https://primeplumbingseptic.com/",
+          "identityAndServiceMatched": true
+        },
+        {
+          "path": "profileWebsite",
+          "url": "https://primeplumbingseptic.com/",
+          "http": 200,
+          "destination": "https://primeplumbingseptic.com/",
+          "identityAndServiceMatched": true
+        }
+      ]
+    },
+    {
+      "name": "850 Plumbing",
+      "city": "grayton-beach-fl",
+      "category": "plumbing",
+      "regions": [
+        "grayton-beach-fl"
+      ],
+      "trades": [
+        "plumbing"
+      ],
+      "website": "https://www.850plumbing.com/",
+      "sourceUrl": "https://www.850plumbing.com/our-plumbing-service-areas-in-florida/",
+      "sourceVerifiedAt": "2026-12-12",
+      "evidenceNote": "The business installs and repairs electric, gas and tankless water heaters in homes, and offers residential plumbing repair and fixture installation. The service-area page explicitly covers Walton County. The Walton County Tourist Development Council identifies Grayton Beach as a South Walton community.",
+      "officialWebsiteFinalUrl": "https://www.850plumbing.com/",
+      "providerRole": "direct-provider",
+      "customerScope": "residential",
+      "brandScope": "local",
+      "brandEvidence": "The business describes veteran family ownership and Walton County roots, with local crews serving Florida’s Emerald Coast.",
+      "identityEvidence": "The website identifies 850 Plumbing, Inc. as the licensed, veteran-owned family business whose own team accepts repair requests.",
+      "providerEvidence": "The website identifies 850 Plumbing, Inc. as the licensed, veteran-owned family business whose own team accepts repair requests.",
+      "customerEvidence": "The business installs and repairs electric, gas and tankless water heaters in homes, and offers residential plumbing repair and fixture installation.",
+      "customerSourceUrl": "https://www.850plumbing.com/our-services/water-heater-installation-repair/",
+      "geographicEvidence": "The service-area page explicitly covers Walton County. The Walton County Tourist Development Council identifies Grayton Beach as a South Walton community.",
+      "geographicSourceUrl": "https://www.850plumbing.com/our-plumbing-service-areas-in-florida/",
+      "supportingUrls": [
+        "https://www.850plumbing.com/",
+        "https://www.850plumbing.com/our-services/water-heater-installation-repair/",
+        "https://www.850plumbing.com/our-plumbing-service-areas-in-florida/",
+        "https://www.visitsouthwalton.com/neighborhoods/grayton-beach/",
+        "https://www.850plumbing.com/about-us/"
+      ],
+      "baselineBusiness": true,
+      "status": "deployed_and_live_verified",
+      "publicPageUrl": "https://whoknowsapro.com/grayton-beach-fl/plumbing",
+      "baselineDisplayed": 20,
+      "capacityExclusions": [
+        {
+          "name": "Total Building Solutions, Inc.",
+          "sourceUrls": [
+            "https://totalbuilding.solutions/services"
+          ],
+          "reason": "The contractor’s facility plumbing page does not establish homeowner service in this city."
+        },
+        {
+          "name": "ATC Hilyer Services",
+          "sourceUrls": [
+            "https://www.atcservices.us/service-area"
+          ],
+          "reason": "The first-party site claims a broad Southeast operation from its Montgomery base without specific homeowner coverage here."
+        }
+      ],
+      "nationalPlacementsRemovedOnPage": 0,
+      "expectedMainSlug": "850-plumbing",
+      "unresolvedLimitation": "Grayton Beach is listed as served through Walton County coverage, with no local office asserted.",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "profileUrl": "https://whoknowsapro.com/business/850-plumbing?region=grayton-beach-fl&trade=plumbing",
+      "cardCount": 1,
+      "cardProfile": "https://whoknowsapro.com/business/850-plumbing?region=grayton-beach-fl&trade=plumbing",
+      "cardWebsite": "https://www.850plumbing.com/",
+      "profileWebsite": "https://www.850plumbing.com/",
+      "profileTitleMatches": true,
+      "websiteVerification": [
+        {
+          "path": "cardWebsite",
+          "url": "https://www.850plumbing.com/",
+          "http": 200,
+          "destination": "https://www.850plumbing.com/",
+          "identityAndServiceMatched": true
+        },
+        {
+          "path": "profileWebsite",
+          "url": "https://www.850plumbing.com/",
+          "http": 200,
+          "destination": "https://www.850plumbing.com/",
+          "identityAndServiceMatched": true
+        }
+      ]
+    },
+    {
+      "name": "Southern Gutters LLC",
+      "city": "fairhope-al",
+      "category": "gutters",
+      "regions": [
+        "fairhope-al"
+      ],
+      "trades": [
+        "gutters"
+      ],
+      "website": "https://www.southerngutterguys.com/",
+      "sourceUrl": "https://www.southerngutterguys.com/gutter-services-in-fairhope-al",
+      "sourceVerifiedAt": "2026-12-12",
+      "evidenceNote": "The provider installs seamless gutter systems and gutter guards and offers related maintenance, repairs and replacement for homeowners. The official page expressly names Fairhope, Alabama, for directly provided seamless gutter installation and repairs for homes.",
+      "officialWebsiteFinalUrl": "https://www.southerngutterguys.com/",
+      "providerRole": "direct-provider",
+      "customerScope": "residential",
+      "brandScope": "local",
+      "brandEvidence": "The provider describes an Alabama-based Gulf Coast gutter contractor that serves local communities in Baldwin and Mobile counties.",
+      "identityEvidence": "The site identifies Southern Gutters LLC as the local contractor and advertises that its own specialists install and service residential gutters.",
+      "providerEvidence": "The site identifies Southern Gutters LLC as the local contractor and advertises that its own specialists install and service residential gutters.",
+      "customerEvidence": "The provider installs seamless gutter systems and gutter guards and offers related maintenance, repairs and replacement for homeowners.",
+      "customerSourceUrl": "https://www.southerngutterguys.com/gutter-services-in-fairhope-al",
+      "geographicEvidence": "The official page expressly names Fairhope, Alabama, for directly provided seamless gutter installation and repairs for homes.",
+      "geographicSourceUrl": "https://www.southerngutterguys.com/gutter-services-in-fairhope-al",
+      "supportingUrls": [
+        "https://www.southerngutterguys.com/",
+        "https://www.southerngutterguys.com/gutter-services-in-fairhope-al"
+      ],
+      "baselineBusiness": true,
+      "status": "deployed_and_live_verified",
+      "publicPageUrl": "https://whoknowsapro.com/fairhope-al/gutters",
+      "baselineDisplayed": 14,
+      "capacityExclusions": [],
+      "nationalPlacementsRemovedOnPage": 0,
+      "expectedMainSlug": "southern-gutters-llc",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "profileUrl": "https://whoknowsapro.com/business/southern-gutters-llc?region=fairhope-al&trade=gutters",
+      "cardCount": 1,
+      "cardProfile": "https://whoknowsapro.com/business/southern-gutters-llc?region=fairhope-al&trade=gutters",
+      "cardWebsite": "https://www.southerngutterguys.com/",
+      "profileWebsite": "https://www.southerngutterguys.com/",
+      "profileTitleMatches": true,
+      "websiteVerification": [
+        {
+          "path": "cardWebsite",
+          "url": "https://www.southerngutterguys.com/",
+          "http": 200,
+          "destination": "https://www.southerngutterguys.com/",
+          "identityAndServiceMatched": true
+        },
+        {
+          "path": "profileWebsite",
+          "url": "https://www.southerngutterguys.com/",
+          "http": 200,
+          "destination": "https://www.southerngutterguys.com/",
+          "identityAndServiceMatched": true
+        }
+      ]
+    },
+    {
+      "name": "Southern Gutters LLC",
+      "city": "daphne-al",
+      "category": "gutters",
+      "regions": [
+        "daphne-al"
+      ],
+      "trades": [
+        "gutters"
+      ],
+      "website": "https://www.southerngutterguys.com/",
+      "sourceUrl": "https://www.southerngutterguys.com/about-us",
+      "sourceVerifiedAt": "2026-12-12",
+      "evidenceNote": "The provider installs seamless gutter systems and gutter guards and offers related maintenance, repairs and replacement for homeowners. The official page expressly names Daphne, Alabama, for directly provided seamless gutter installation and repairs for homes.",
+      "officialWebsiteFinalUrl": "https://www.southerngutterguys.com/",
+      "providerRole": "direct-provider",
+      "customerScope": "residential",
+      "brandScope": "local",
+      "brandEvidence": "The provider describes an Alabama-based Gulf Coast gutter contractor that serves local communities in Baldwin and Mobile counties.",
+      "identityEvidence": "The site identifies Southern Gutters LLC as the local contractor and advertises that its own specialists install and service residential gutters.",
+      "providerEvidence": "The site identifies Southern Gutters LLC as the local contractor and advertises that its own specialists install and service residential gutters.",
+      "customerEvidence": "The provider installs seamless gutter systems and gutter guards and offers related maintenance, repairs and replacement for homeowners.",
+      "customerSourceUrl": "https://www.southerngutterguys.com/about-us",
+      "geographicEvidence": "The official page expressly names Daphne, Alabama, for directly provided seamless gutter installation and repairs for homes.",
+      "geographicSourceUrl": "https://www.southerngutterguys.com/about-us",
+      "supportingUrls": [
+        "https://www.southerngutterguys.com/",
+        "https://www.southerngutterguys.com/about-us"
+      ],
+      "baselineBusiness": true,
+      "status": "deployed_and_live_verified",
+      "publicPageUrl": "https://whoknowsapro.com/daphne-al/gutters",
+      "baselineDisplayed": 13,
+      "capacityExclusions": [],
+      "nationalPlacementsRemovedOnPage": 0,
+      "expectedMainSlug": "southern-gutters-llc",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "profileUrl": "https://whoknowsapro.com/business/southern-gutters-llc?region=daphne-al&trade=gutters",
+      "cardCount": 1,
+      "cardProfile": "https://whoknowsapro.com/business/southern-gutters-llc?region=daphne-al&trade=gutters",
+      "cardWebsite": "https://www.southerngutterguys.com/",
+      "profileWebsite": "https://www.southerngutterguys.com/",
+      "profileTitleMatches": true,
+      "websiteVerification": [
+        {
+          "path": "cardWebsite",
+          "url": "https://www.southerngutterguys.com/",
+          "http": 200,
+          "destination": "https://www.southerngutterguys.com/",
+          "identityAndServiceMatched": true
+        },
+        {
+          "path": "profileWebsite",
+          "url": "https://www.southerngutterguys.com/",
+          "http": 200,
+          "destination": "https://www.southerngutterguys.com/",
+          "identityAndServiceMatched": true
+        }
+      ]
+    },
+    {
+      "name": "National Restore",
+      "city": "daphne-al",
+      "category": "water-damage-mold-remediation",
+      "regions": [
+        "daphne-al"
+      ],
+      "trades": [
+        "water-damage-mold-remediation"
+      ],
+      "website": "https://www.nationalrestore.net/",
+      "sourceUrl": "https://www.nationalrestore.net/water-damage-and-mold-remediation-and-removal-services-in-daphne-al",
+      "sourceVerifiedAt": "2026-12-12",
+      "evidenceNote": "Its service pages offer home water extraction, structural drying and mold remediation performed by its own restoration technicians. The dedicated Daphne, Alabama page identifies specific local neighborhoods and offers home water damage and mold cleanup in the city.",
+      "officialWebsiteFinalUrl": "https://www.nationalrestore.net/",
+      "providerRole": "direct-provider",
+      "customerScope": "residential",
+      "brandScope": "local",
+      "brandEvidence": "The company’s published footprint is restricted to coastal Alabama and the western Florida Panhandle, with one area contact despite its business name.",
+      "identityEvidence": "The official site presents the National Restore contractor doing structural drying, mold removal and cleanup under the same regional contact and crew.",
+      "providerEvidence": "The official site presents the National Restore contractor doing structural drying, mold removal and cleanup under the same regional contact and crew.",
+      "customerEvidence": "Its service pages offer home water extraction, structural drying and mold remediation performed by its own restoration technicians.",
+      "customerSourceUrl": "https://www.nationalrestore.net/water-damage-and-mold-remediation-and-removal-services-in-daphne-al",
+      "geographicEvidence": "The dedicated Daphne, Alabama page identifies specific local neighborhoods and offers home water damage and mold cleanup in the city.",
+      "geographicSourceUrl": "https://www.nationalrestore.net/water-damage-and-mold-remediation-and-removal-services-in-daphne-al",
+      "supportingUrls": [
+        "https://www.nationalrestore.net/",
+        "https://www.nationalrestore.net/water-damage-and-mold-remediation-and-removal-services-in-daphne-al",
+        "https://www.nationalrestore.net/about-us",
+        "https://www.nationalrestore.net/areas-we-serve"
+      ],
+      "baselineBusiness": true,
+      "status": "deployed_and_live_verified",
+      "publicPageUrl": "https://whoknowsapro.com/daphne-al/water-damage-mold-remediation",
+      "baselineDisplayed": 8,
+      "capacityExclusions": [],
+      "nationalPlacementsRemovedOnPage": 0,
+      "expectedMainSlug": "national-restore",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "profileUrl": "https://whoknowsapro.com/business/national-restore?region=daphne-al&trade=water-damage-mold-remediation",
+      "cardCount": 1,
+      "cardProfile": "https://whoknowsapro.com/business/national-restore?region=daphne-al&trade=water-damage-mold-remediation",
+      "cardWebsite": "https://www.nationalrestore.net/",
+      "profileWebsite": "https://www.nationalrestore.net/",
+      "profileTitleMatches": true,
+      "websiteVerification": [
+        {
+          "path": "cardWebsite",
+          "url": "https://www.nationalrestore.net/",
+          "http": 200,
+          "destination": "https://www.nationalrestore.net/",
+          "identityAndServiceMatched": true
+        },
+        {
+          "path": "profileWebsite",
+          "url": "https://www.nationalrestore.net/",
+          "http": 200,
+          "destination": "https://www.nationalrestore.net/",
+          "identityAndServiceMatched": true
+        }
+      ]
+    },
+    {
+      "name": "Clifford Heating & Air",
+      "city": "biloxi-ms",
+      "category": "hvac",
+      "regions": [
+        "biloxi-ms"
+      ],
+      "trades": [
+        "hvac"
+      ],
+      "website": "https://www.cliffordheatingandair.com/",
+      "sourceUrl": "https://www.cliffordheatingandair.com/",
+      "sourceVerifiedAt": "2026-12-12",
+      "evidenceNote": "The company offers home air conditioning and heating installation, repair, replacement, preventive maintenance and residential ductwork. The official site specifically names Biloxi, Mississippi among the cities served by its Mississippi Gulf Coast heating and air technicians.",
+      "officialWebsiteFinalUrl": "https://www.cliffordheatingandair.com/",
+      "providerRole": "direct-provider",
+      "customerScope": "residential",
+      "brandScope": "local",
+      "brandEvidence": "The official site describes an independently operated Mississippi Gulf Coast contractor, with coverage limited to named communities in the region.",
+      "identityEvidence": "The first-party website identifies Clifford Heating & Air as the contractor and publishes the direct local contact for its own HVAC installation and repairs.",
+      "providerEvidence": "The first-party website identifies Clifford Heating & Air as the contractor and publishes the direct local contact for its own HVAC installation and repairs.",
+      "customerEvidence": "The company offers home air conditioning and heating installation, repair, replacement, preventive maintenance and residential ductwork.",
+      "customerSourceUrl": "https://www.cliffordheatingandair.com/",
+      "geographicEvidence": "The official site specifically names Biloxi, Mississippi among the cities served by its Mississippi Gulf Coast heating and air technicians.",
+      "geographicSourceUrl": "https://www.cliffordheatingandair.com/",
+      "supportingUrls": [
+        "https://www.cliffordheatingandair.com/"
+      ],
+      "baselineBusiness": false,
+      "status": "deployed_and_live_verified",
+      "publicPageUrl": "https://whoknowsapro.com/biloxi-ms/hvac",
+      "baselineDisplayed": 11,
+      "capacityExclusions": [],
+      "nationalPlacementsRemovedOnPage": 0,
+      "expectedMainSlug": "clifford-heating-air",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "profileUrl": "https://whoknowsapro.com/business/clifford-heating-air?region=biloxi-ms&trade=hvac",
+      "cardCount": 1,
+      "cardProfile": "https://whoknowsapro.com/business/clifford-heating-air?region=biloxi-ms&trade=hvac",
+      "cardWebsite": "https://www.cliffordheatingandair.com/",
+      "profileWebsite": "https://www.cliffordheatingandair.com/",
+      "profileTitleMatches": true,
+      "websiteVerification": [
+        {
+          "path": "cardWebsite",
+          "url": "https://www.cliffordheatingandair.com/",
+          "http": 200,
+          "destination": "https://www.cliffordheatingandair.com/",
+          "identityAndServiceMatched": true
+        },
+        {
+          "path": "profileWebsite",
+          "url": "https://www.cliffordheatingandair.com/",
+          "http": 200,
+          "destination": "https://www.cliffordheatingandair.com/",
+          "identityAndServiceMatched": true
+        }
+      ]
+    },
+    {
+      "name": "Clifford Heating & Air",
+      "city": "gulfport-ms",
+      "category": "hvac",
+      "regions": [
+        "gulfport-ms"
+      ],
+      "trades": [
+        "hvac"
+      ],
+      "website": "https://www.cliffordheatingandair.com/",
+      "sourceUrl": "https://www.cliffordheatingandair.com/",
+      "sourceVerifiedAt": "2026-12-12",
+      "evidenceNote": "The company offers home air conditioning and heating installation, repair, replacement, preventive maintenance and residential ductwork. The official site specifically names Gulfport, Mississippi among the cities served by its Mississippi Gulf Coast heating and air technicians.",
+      "officialWebsiteFinalUrl": "https://www.cliffordheatingandair.com/",
+      "providerRole": "direct-provider",
+      "customerScope": "residential",
+      "brandScope": "local",
+      "brandEvidence": "The official site describes an independently operated Mississippi Gulf Coast contractor, with coverage limited to named communities in the region.",
+      "identityEvidence": "The first-party website identifies Clifford Heating & Air as the contractor and publishes the direct local contact for its own HVAC installation and repairs.",
+      "providerEvidence": "The first-party website identifies Clifford Heating & Air as the contractor and publishes the direct local contact for its own HVAC installation and repairs.",
+      "customerEvidence": "The company offers home air conditioning and heating installation, repair, replacement, preventive maintenance and residential ductwork.",
+      "customerSourceUrl": "https://www.cliffordheatingandair.com/",
+      "geographicEvidence": "The official site specifically names Gulfport, Mississippi among the cities served by its Mississippi Gulf Coast heating and air technicians.",
+      "geographicSourceUrl": "https://www.cliffordheatingandair.com/",
+      "supportingUrls": [
+        "https://www.cliffordheatingandair.com/"
+      ],
+      "baselineBusiness": false,
+      "status": "deployed_and_live_verified",
+      "publicPageUrl": "https://whoknowsapro.com/gulfport-ms/hvac",
+      "baselineDisplayed": 12,
+      "capacityExclusions": [],
+      "nationalPlacementsRemovedOnPage": 0,
+      "expectedMainSlug": "clifford-heating-air",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "profileUrl": "https://whoknowsapro.com/business/clifford-heating-air?region=gulfport-ms&trade=hvac",
+      "cardCount": 1,
+      "cardProfile": "https://whoknowsapro.com/business/clifford-heating-air?region=gulfport-ms&trade=hvac",
+      "cardWebsite": "https://www.cliffordheatingandair.com/",
+      "profileWebsite": "https://www.cliffordheatingandair.com/",
+      "profileTitleMatches": true,
+      "websiteVerification": [
+        {
+          "path": "cardWebsite",
+          "url": "https://www.cliffordheatingandair.com/",
+          "http": 200,
+          "destination": "https://www.cliffordheatingandair.com/",
+          "identityAndServiceMatched": true
+        },
+        {
+          "path": "profileWebsite",
+          "url": "https://www.cliffordheatingandair.com/",
+          "http": 200,
+          "destination": "https://www.cliffordheatingandair.com/",
+          "identityAndServiceMatched": true
+        }
+      ]
+    },
+    {
+      "name": "Dothan Awning & Exteriors",
+      "city": "dothan-al",
+      "category": "gutters",
+      "regions": [
+        "dothan-al"
+      ],
+      "trades": [
+        "gutters"
+      ],
+      "website": "https://dothanawning.com/",
+      "sourceUrl": "https://dothanawning.com/seamless-gutters/",
+      "sourceVerifiedAt": "2026-12-12",
+      "evidenceNote": "The official gutter page describes installing seamless rain gutters in multiple colors for homeowners to protect house foundations, siding and roofs. The official service page lists Dothan, Alabama among the cities served for the contractor’s home exterior services and gutter installations.",
+      "officialWebsiteFinalUrl": "https://dothanawning.com/",
+      "providerRole": "direct-provider",
+      "customerScope": "residential",
+      "brandScope": "local",
+      "brandEvidence": "The company identifies a regional Dothan operation established in 1946 with service in nearby communities of Alabama, Florida and Georgia.",
+      "identityEvidence": "The company identifies Dothan Awning & Exteriors as the licensed contractor and takes installation requests through its own Dothan office.",
+      "providerEvidence": "The company identifies Dothan Awning & Exteriors as the licensed contractor and takes installation requests through its own Dothan office.",
+      "customerEvidence": "The official gutter page describes installing seamless rain gutters in multiple colors for homeowners to protect house foundations, siding and roofs.",
+      "customerSourceUrl": "https://dothanawning.com/seamless-gutters/",
+      "geographicEvidence": "The official service page lists Dothan, Alabama among the cities served for the contractor’s home exterior services and gutter installations.",
+      "geographicSourceUrl": "https://dothanawning.com/seamless-gutters/",
+      "supportingUrls": [
+        "https://dothanawning.com/",
+        "https://dothanawning.com/seamless-gutters/",
+        "https://dothanawning.com/about-us/"
+      ],
+      "baselineBusiness": true,
+      "status": "deployed_and_live_verified",
+      "publicPageUrl": "https://whoknowsapro.com/dothan-al/gutters",
+      "baselineDisplayed": 8,
+      "capacityExclusions": [],
+      "nationalPlacementsRemovedOnPage": 0,
+      "expectedMainSlug": "dothan-awning-exteriors",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "profileUrl": "https://whoknowsapro.com/business/dothan-awning-exteriors?region=dothan-al&trade=gutters",
+      "cardCount": 1,
+      "cardProfile": "https://whoknowsapro.com/business/dothan-awning-exteriors?region=dothan-al&trade=gutters",
+      "cardWebsite": "https://dothanawning.com/",
+      "profileWebsite": "https://dothanawning.com/",
+      "profileTitleMatches": true,
+      "websiteVerification": [
+        {
+          "path": "cardWebsite",
+          "url": "https://dothanawning.com/",
+          "http": 200,
+          "destination": "https://dothanawning.com/",
+          "identityAndServiceMatched": true
+        },
+        {
+          "path": "profileWebsite",
+          "url": "https://dothanawning.com/",
+          "http": 200,
+          "destination": "https://dothanawning.com/",
+          "identityAndServiceMatched": true
+        }
+      ]
+    },
+    {
+      "name": "Dothan Awning & Exteriors",
+      "city": "auburn-al",
+      "category": "gutters",
+      "regions": [
+        "auburn-al"
+      ],
+      "trades": [
+        "gutters"
+      ],
+      "website": "https://dothanawning.com/",
+      "sourceUrl": "https://dothanawning.com/seamless-gutters/",
+      "sourceVerifiedAt": "2026-12-12",
+      "evidenceNote": "The official gutter page describes installing seamless rain gutters in multiple colors for homeowners to protect house foundations, siding and roofs. The official service page lists Auburn, Alabama among the cities served for the contractor’s home exterior services and gutter installations.",
+      "officialWebsiteFinalUrl": "https://dothanawning.com/",
+      "providerRole": "direct-provider",
+      "customerScope": "residential",
+      "brandScope": "local",
+      "brandEvidence": "The company identifies a regional Dothan operation established in 1946 with service in nearby communities of Alabama, Florida and Georgia.",
+      "identityEvidence": "The company identifies Dothan Awning & Exteriors as the licensed contractor and takes installation requests through its own Dothan office.",
+      "providerEvidence": "The company identifies Dothan Awning & Exteriors as the licensed contractor and takes installation requests through its own Dothan office.",
+      "customerEvidence": "The official gutter page describes installing seamless rain gutters in multiple colors for homeowners to protect house foundations, siding and roofs.",
+      "customerSourceUrl": "https://dothanawning.com/seamless-gutters/",
+      "geographicEvidence": "The official service page lists Auburn, Alabama among the cities served for the contractor’s home exterior services and gutter installations.",
+      "geographicSourceUrl": "https://dothanawning.com/seamless-gutters/",
+      "supportingUrls": [
+        "https://dothanawning.com/",
+        "https://dothanawning.com/seamless-gutters/",
+        "https://dothanawning.com/about-us/"
+      ],
+      "baselineBusiness": true,
+      "status": "deployed_and_live_verified",
+      "publicPageUrl": "https://whoknowsapro.com/auburn-al/gutters",
+      "baselineDisplayed": 11,
+      "capacityExclusions": [],
+      "nationalPlacementsRemovedOnPage": 0,
+      "expectedMainSlug": "dothan-awning-exteriors",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "profileUrl": "https://whoknowsapro.com/business/dothan-awning-exteriors?region=auburn-al&trade=gutters",
+      "cardCount": 1,
+      "cardProfile": "https://whoknowsapro.com/business/dothan-awning-exteriors?region=auburn-al&trade=gutters",
+      "cardWebsite": "https://dothanawning.com/",
+      "profileWebsite": "https://dothanawning.com/",
+      "profileTitleMatches": true,
+      "websiteVerification": [
+        {
+          "path": "cardWebsite",
+          "url": "https://dothanawning.com/",
+          "http": 200,
+          "destination": "https://dothanawning.com/",
+          "identityAndServiceMatched": true
+        },
+        {
+          "path": "profileWebsite",
+          "url": "https://dothanawning.com/",
+          "http": 200,
+          "destination": "https://dothanawning.com/",
+          "identityAndServiceMatched": true
+        }
+      ]
+    },
+    {
+      "name": "MDP Elite Services LLC",
+      "city": "gulf-shores-al",
+      "category": "kitchen-bath-remodeling",
+      "regions": [
+        "gulf-shores-al"
+      ],
+      "trades": [
+        "kitchen-bath-remodeling"
+      ],
+      "website": "https://mdpeliteservicesllc.com/",
+      "sourceUrl": "https://mdpeliteservicesllc.com/",
+      "sourceVerifiedAt": "2026-12-12",
+      "evidenceNote": "The official service and project pages describe renovating residential kitchens and bathrooms, including installation of cabinetry and fixtures. The company website specifically identifies Gulf Shores, Alabama as part of its local residential renovation service area within Baldwin County.",
+      "officialWebsiteFinalUrl": "https://mdpeliteservicesllc.com/",
+      "providerRole": "direct-provider",
+      "customerScope": "residential",
+      "brandScope": "local",
+      "brandEvidence": "The business describes an owner-operated Baldwin County renovation contractor focused on Gulf Shores and Orange Beach.",
+      "identityEvidence": "The company’s official site names Miguel D. Perez as its owner and on-site contractor, and describes his direct role in design and construction.",
+      "providerEvidence": "The company’s official site names Miguel D. Perez as its owner and on-site contractor, and describes his direct role in design and construction.",
+      "customerEvidence": "The official service and project pages describe renovating residential kitchens and bathrooms, including installation of cabinetry and fixtures.",
+      "customerSourceUrl": "https://mdpeliteservicesllc.com/service-kitchen-and-bathroom-remodels",
+      "geographicEvidence": "The company website specifically identifies Gulf Shores, Alabama as part of its local residential renovation service area within Baldwin County.",
+      "geographicSourceUrl": "https://mdpeliteservicesllc.com/",
+      "supportingUrls": [
+        "https://mdpeliteservicesllc.com/",
+        "https://mdpeliteservicesllc.com/service-kitchen-and-bathroom-remodels"
+      ],
+      "baselineBusiness": true,
+      "status": "deployed_and_live_verified",
+      "publicPageUrl": "https://whoknowsapro.com/gulf-shores-al/kitchen-bath-remodeling",
+      "baselineDisplayed": 17,
+      "capacityExclusions": [],
+      "nationalPlacementsRemovedOnPage": 0,
+      "expectedMainSlug": "mdp-elite-services-llc",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "profileUrl": "https://whoknowsapro.com/business/mdp-elite-services-llc?region=gulf-shores-al&trade=kitchen-bath-remodeling",
+      "cardCount": 1,
+      "cardProfile": "https://whoknowsapro.com/business/mdp-elite-services-llc?region=gulf-shores-al&trade=kitchen-bath-remodeling",
+      "cardWebsite": "https://mdpeliteservicesllc.com/",
+      "profileWebsite": "https://mdpeliteservicesllc.com/",
+      "profileTitleMatches": true,
+      "websiteVerification": [
+        {
+          "path": "cardWebsite",
+          "url": "https://mdpeliteservicesllc.com/",
+          "http": 200,
+          "destination": "https://mdpeliteservicesllc.com/",
+          "identityAndServiceMatched": true
+        },
+        {
+          "path": "profileWebsite",
+          "url": "https://mdpeliteservicesllc.com/",
+          "http": 200,
+          "destination": "https://mdpeliteservicesllc.com/",
+          "identityAndServiceMatched": true
+        }
+      ]
+    },
+    {
+      "name": "Sandman Pest Control",
+      "city": "fairhope-al",
+      "category": "pest-control",
+      "regions": [
+        "fairhope-al"
+      ],
+      "trades": [
+        "pest-control"
+      ],
+      "website": "https://sandmanpest.com/",
+      "sourceUrl": "https://sandmanpest.com/",
+      "sourceVerifiedAt": "2026-12-12",
+      "evidenceNote": "Sandman markets directly delivered in-home pest control, rodent exclusion and extermination, and termite treatments for homeowners. The official page names Fairhope, Alabama in its Gulf Coast service area for the company’s local residential pest technicians.",
+      "officialWebsiteFinalUrl": "https://sandmanpest.com/",
+      "providerRole": "direct-provider",
+      "customerScope": "residential",
+      "brandScope": "local",
+      "brandEvidence": "The company explains that it is family operated and advertises direct service in coastal Alabama communities around Baldwin County.",
+      "identityEvidence": "The first-party Sandman Pest Control website identifies the family-operated provider and publishes its own service contact and technicians’ work.",
+      "providerEvidence": "The first-party Sandman Pest Control website identifies the family-operated provider and publishes its own service contact and technicians’ work.",
+      "customerEvidence": "Sandman markets directly delivered in-home pest control, rodent exclusion and extermination, and termite treatments for homeowners.",
+      "customerSourceUrl": "https://sandmanpest.com/",
+      "geographicEvidence": "The official page names Fairhope, Alabama in its Gulf Coast service area for the company’s local residential pest technicians.",
+      "geographicSourceUrl": "https://sandmanpest.com/",
+      "supportingUrls": [
+        "https://sandmanpest.com/"
+      ],
+      "baselineBusiness": true,
+      "status": "deployed_and_live_verified",
+      "publicPageUrl": "https://whoknowsapro.com/fairhope-al/pest-control",
+      "baselineDisplayed": 10,
+      "capacityExclusions": [],
+      "nationalPlacementsRemovedOnPage": 0,
+      "expectedMainSlug": "sandman-pest-control",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "profileUrl": "https://whoknowsapro.com/business/sandman-pest-control?region=fairhope-al&trade=pest-control",
+      "cardCount": 1,
+      "cardProfile": "https://whoknowsapro.com/business/sandman-pest-control?region=fairhope-al&trade=pest-control",
+      "cardWebsite": "https://sandmanpest.com/",
+      "profileWebsite": "https://sandmanpest.com/",
+      "profileTitleMatches": true,
+      "websiteVerification": [
+        {
+          "path": "cardWebsite",
+          "url": "https://sandmanpest.com/",
+          "http": 200,
+          "destination": "https://sandmanpest.com/",
+          "identityAndServiceMatched": true
+        },
+        {
+          "path": "profileWebsite",
+          "url": "https://sandmanpest.com/",
+          "http": 200,
+          "destination": "https://sandmanpest.com/",
+          "identityAndServiceMatched": true
+        }
+      ]
+    },
+    {
+      "name": "Sandman Pest Control",
+      "city": "daphne-al",
+      "category": "pest-control",
+      "regions": [
+        "daphne-al"
+      ],
+      "trades": [
+        "pest-control"
+      ],
+      "website": "https://sandmanpest.com/",
+      "sourceUrl": "https://sandmanpest.com/",
+      "sourceVerifiedAt": "2026-12-12",
+      "evidenceNote": "Sandman markets directly delivered in-home pest control, rodent exclusion and extermination, and termite treatments for homeowners. The official page names Daphne, Alabama in its Gulf Coast service area for the company’s local residential pest technicians.",
+      "officialWebsiteFinalUrl": "https://sandmanpest.com/",
+      "providerRole": "direct-provider",
+      "customerScope": "residential",
+      "brandScope": "local",
+      "brandEvidence": "The company explains that it is family operated and advertises direct service in coastal Alabama communities around Baldwin County.",
+      "identityEvidence": "The first-party Sandman Pest Control website identifies the family-operated provider and publishes its own service contact and technicians’ work.",
+      "providerEvidence": "The first-party Sandman Pest Control website identifies the family-operated provider and publishes its own service contact and technicians’ work.",
+      "customerEvidence": "Sandman markets directly delivered in-home pest control, rodent exclusion and extermination, and termite treatments for homeowners.",
+      "customerSourceUrl": "https://sandmanpest.com/",
+      "geographicEvidence": "The official page names Daphne, Alabama in its Gulf Coast service area for the company’s local residential pest technicians.",
+      "geographicSourceUrl": "https://sandmanpest.com/",
+      "supportingUrls": [
+        "https://sandmanpest.com/"
+      ],
+      "baselineBusiness": true,
+      "status": "deployed_and_live_verified",
+      "publicPageUrl": "https://whoknowsapro.com/daphne-al/pest-control",
+      "baselineDisplayed": 11,
+      "capacityExclusions": [],
+      "nationalPlacementsRemovedOnPage": 0,
+      "expectedMainSlug": "sandman-pest-control",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "profileUrl": "https://whoknowsapro.com/business/sandman-pest-control?region=daphne-al&trade=pest-control",
+      "cardCount": 1,
+      "cardProfile": "https://whoknowsapro.com/business/sandman-pest-control?region=daphne-al&trade=pest-control",
+      "cardWebsite": "https://sandmanpest.com/",
+      "profileWebsite": "https://sandmanpest.com/",
+      "profileTitleMatches": true,
+      "websiteVerification": [
+        {
+          "path": "cardWebsite",
+          "url": "https://sandmanpest.com/",
+          "http": 200,
+          "destination": "https://sandmanpest.com/",
+          "identityAndServiceMatched": true
+        },
+        {
+          "path": "profileWebsite",
+          "url": "https://sandmanpest.com/",
+          "http": 200,
+          "destination": "https://sandmanpest.com/",
+          "identityAndServiceMatched": true
+        }
+      ]
+    },
+    {
+      "name": "Doug's Treeworks",
+      "city": "dothan-al",
+      "category": "tree-service",
+      "regions": [
+        "dothan-al"
+      ],
+      "trades": [
+        "tree-service"
+      ],
+      "website": "https://www.dougstreeworks.com/",
+      "sourceUrl": "https://www.dougstreeworks.com/",
+      "sourceVerifiedAt": "2026-12-12",
+      "evidenceNote": "The official portfolio shows the company removing and clearing trees beside single-family homes and its own service page offers pruning and stump work. The official site’s contact section specifically identifies Dothan, Alabama as the local service area for its tree work.",
+      "officialWebsiteFinalUrl": "https://www.dougstreeworks.com/",
+      "providerRole": "direct-provider",
+      "customerScope": "residential",
+      "brandScope": "local",
+      "brandEvidence": "The company presents a local, directly operated Wiregrass contractor under Doug’s own brand and publishes one Dothan-area service contact.",
+      "identityEvidence": "The owner’s official site identifies Doug’s Treeworks and takes direct estimates for the tree removal, pruning and stump grinding its crew performs.",
+      "providerEvidence": "The owner’s official site identifies Doug’s Treeworks and takes direct estimates for the tree removal, pruning and stump grinding its crew performs.",
+      "customerEvidence": "The official portfolio shows the company removing and clearing trees beside single-family homes and its own service page offers pruning and stump work.",
+      "customerSourceUrl": "https://www.dougstreeworks.com/projects",
+      "geographicEvidence": "The official site’s contact section specifically identifies Dothan, Alabama as the local service area for its tree work.",
+      "geographicSourceUrl": "https://www.dougstreeworks.com/",
+      "supportingUrls": [
+        "https://www.dougstreeworks.com/",
+        "https://www.dougstreeworks.com/projects"
+      ],
+      "baselineBusiness": false,
+      "status": "deployed_and_live_verified",
+      "publicPageUrl": "https://whoknowsapro.com/dothan-al/tree-service",
+      "baselineDisplayed": 7,
+      "capacityExclusions": [],
+      "nationalPlacementsRemovedOnPage": 0,
+      "expectedMainSlug": "doug-s-treeworks",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "profileUrl": "https://whoknowsapro.com/business/doug-s-treeworks?region=dothan-al&trade=tree-service",
+      "cardCount": 1,
+      "cardProfile": "https://whoknowsapro.com/business/doug-s-treeworks?region=dothan-al&trade=tree-service",
+      "cardWebsite": "https://www.dougstreeworks.com/",
+      "profileWebsite": "https://www.dougstreeworks.com/",
+      "profileTitleMatches": true,
+      "websiteVerification": [
+        {
+          "path": "cardWebsite",
+          "url": "https://www.dougstreeworks.com/",
+          "http": 200,
+          "destination": "https://www.dougstreeworks.com/",
+          "identityAndServiceMatched": true
+        },
+        {
+          "path": "profileWebsite",
+          "url": "https://www.dougstreeworks.com/",
+          "http": 200,
+          "destination": "https://www.dougstreeworks.com/",
+          "identityAndServiceMatched": true
+        }
+      ]
+    }
+  ],
+  "publication": {
+    "commitSha": "6854ccbee29be5ba87d69285dce5d84f7ec156b6",
+    "productionDeploymentId": "dpl_DDsgfQ3neiwha7MBrQk9nPfn44tn",
+    "deploymentState": "READY",
+    "deploymentUrl": "https://vercel.com/gitmark80s-projects/who-knows-a-pro/DDsgfQ3neiwha7MBrQk9nPfn44tn",
+    "ciRunId": 48969578814,
+    "ciState": "completed",
+    "ciConclusion": "success",
+    "awaitingMainPublication": 0,
+    "awaitingDeployment": 0,
+    "awaitingLiveVerification": 0,
+    "nationalRemovalsAwaitingLiveVerification": 0
+  },
+  "nationalVisibilityRemovals": 0,
+  "nationalBrandReview": [
+    {
+      "name": "Precision Garage Door Service Gulfport",
+      "sourceUrls": [
+        "https://precisiondoorgulfport.com/",
+        "https://precisiondoorgulfport.com/about"
+      ],
+      "decision": "National franchise alias present in the existing denylist. No public seed matched the current hostname."
+    },
+    {
+      "name": "Coastal Insulation (TruTeam)",
+      "sourceUrls": [
+        "https://www.truteam.com/",
+        "https://members.biaow.org/list/Details/coastal-insulation-3828762"
+      ],
+      "decision": "The trade-association branch link resolves to the national TruTeam brand. Its root domain is already excluded. Coastline Insulation is a separately named local contractor with a different domain."
+    },
+    {
+      "name": "JJC Electric",
+      "sourceUrls": [
+        "https://dothan-al.jjcelectric.com/services/generator-installation/"
+      ],
+      "decision": "Official page describes nationwide operation and gives a national contact without identifying a distinct local service provider. No baseline seed record matched."
+    },
+    {
+      "name": "National Restore",
+      "sourceUrls": [
+        "https://www.nationalrestore.net/about-us",
+        "https://www.nationalrestore.net/areas-we-serve"
+      ],
+      "decision": "The name includes National, but the operating company’s published service area is coastal Alabama and the western Florida Panhandle. The homepage and local materials show the same regional provider."
+    },
+    {
+      "name": "National Pool Service",
+      "sourceUrls": [
+        "https://www.natpool.com/"
+      ],
+      "decision": "Official website identifies a pool business operating in the Palm Beaches since 1982. It does not show a national provider network."
+    },
+    {
+      "name": "Arrow Pest Service",
+      "sourceUrls": [
+        "https://arrowps.com/about-us/"
+      ],
+      "decision": "Official business history describes an independent Panama City operator. Reviewed evidence did not tie its exact domain to the existing national Arrow Exterminators identity."
+    }
+  ],
+  "nationalVisibilityEvidenceFile": "reports/national-brand-fill1000ga-2026-12-12.json",
+  "placementEvidenceFile": "reports/placement-evidence-fill1000ga-2026-12-12.json",
+  "pendingCandidatesFile": "reports/pending-candidates-fill1000ga-2026-12-12.json",
+  "historicalFlagsFile": "reports/historical-flags-fill1000ga-2026-12-12.json",
+  "historicalFlagCount": 455,
+  "freshHistoricalFlagCount": 5,
+  "historicalFlagReasonCounts": {
+    "unsupported_residential_service": 94,
+    "duplicate_identity": 13,
+    "unsupported_geography": 308,
+    "intermediary_status": 5,
+    "incorrect_category": 65,
+    "national_brand": 70,
+    "unsupported_local_operator": 5,
+    "invalid_official_website": 25
+  },
+  "refreshedHistoricalEvidence": [
+    {
+      "name": "Salty Waters Marine",
+      "city": "destin-fl",
+      "category": "marine-services",
+      "businessSlug": "salty-waters-marine",
+      "sourceUrls": [
+        "https://www.393marinerepair.com/disclaimer",
+        "https://whoknowsapro.com/destin-fl/marine-services"
+      ],
+      "reasonCodes": [
+        "intermediary_status"
+      ],
+      "sourceVerifiedAt": "2026-12-02",
+      "evidence": "The first-party disclaimer identifies the operation as a lead generation company that connects customers to other providers. Direct provision is unsupported.",
+      "observedVisible": true,
+      "visibilityRecheckedAt": "2026-12-12"
+    },
+    {
+      "name": "Total Building Solutions, Inc.",
+      "city": "grayton-beach-fl",
+      "category": "plumbing",
+      "businessSlug": "total-building-solutions-inc",
+      "reasonCodes": [
+        "unsupported_residential_service",
+        "unsupported_geography"
+      ],
+      "observedVisible": true,
+      "sourceVerifiedAt": "2026-12-12",
+      "visibilityRecheckedAt": "2026-12-12",
+      "sourceUrls": [
+        "https://totalbuilding.solutions/about",
+        "https://totalbuilding.solutions/services",
+        "https://whoknowsapro.com/grayton-beach-fl/plumbing"
+      ],
+      "evidence": "The company describes facility work, including commercial HVAC, healthcare, schools and institutional projects. The general plumbing offering concerns facilities. Its current official material does not document household work or city-specific household service. Historical visibility is preserved."
+    },
+    {
+      "name": "Total Building Solutions, Inc.",
+      "city": "panama-city-fl",
+      "category": "plumbing",
+      "businessSlug": "total-building-solutions-inc",
+      "reasonCodes": [
+        "unsupported_residential_service",
+        "unsupported_geography"
+      ],
+      "observedVisible": true,
+      "sourceVerifiedAt": "2026-12-12",
+      "visibilityRecheckedAt": "2026-12-12",
+      "sourceUrls": [
+        "https://totalbuilding.solutions/about",
+        "https://totalbuilding.solutions/services",
+        "https://whoknowsapro.com/panama-city-fl/plumbing"
+      ],
+      "evidence": "The company describes facility work, including commercial HVAC, healthcare, schools and institutional projects. The general plumbing offering concerns facilities. Its current official material does not document household work or city-specific household service. Historical visibility is preserved."
+    },
+    {
+      "name": "ATC Hilyer Services",
+      "city": "panama-city-fl",
+      "category": "plumbing",
+      "businessSlug": "atc-hilyer-services",
+      "sourceUrls": [
+        "https://www.atcservices.us/service-area",
+        "https://www.atcservices.us/services",
+        "https://whoknowsapro.com/panama-city-fl/plumbing"
+      ],
+      "reasonCodes": [
+        "unsupported_geography"
+      ],
+      "observedVisible": true,
+      "evidence": "The service page describes home plumbing and septic work, but the site identifies a Montgomery headquarters and names states without committing to residential service in this city.",
+      "visibilityRecheckedAt": "2026-12-12",
+      "sourceVerifiedAt": "2026-12-12",
+      "status": 200,
+      "websiteDomain": "atcservices.us"
+    },
+    {
+      "name": "ATC Hilyer Services",
+      "city": "grayton-beach-fl",
+      "category": "plumbing",
+      "businessSlug": "atc-hilyer-services",
+      "sourceUrls": [
+        "https://www.atcservices.us/service-area",
+        "https://www.atcservices.us/services",
+        "https://whoknowsapro.com/grayton-beach-fl/plumbing"
+      ],
+      "reasonCodes": [
+        "unsupported_geography"
+      ],
+      "observedVisible": true,
+      "evidence": "The service page describes home plumbing and septic work, but the site identifies a Montgomery headquarters and names states without committing to residential service in this city.",
+      "visibilityRecheckedAt": "2026-12-12",
+      "sourceVerifiedAt": "2026-12-12",
+      "status": 200,
+      "websiteDomain": "atcservices.us"
+    },
+    {
+      "name": "All Pro Paint and Body",
+      "city": "crestview-fl",
+      "category": "auto-body-collision",
+      "businessSlug": "all-pro-paint-and-body",
+      "sourceUrls": [
+        "https://allpropaintandbody.com/",
+        "https://whoknowsapro.com/crestview-fl/auto-body-collision"
+      ],
+      "reasonCodes": [
+        "unsupported_geography"
+      ],
+      "observedVisible": true,
+      "evidence": "Current first-party material confirms a shop servicing motorists in Fort Walton Beach, with no Crestview-specific office or coverage identified during this run.",
+      "sourceVerifiedAt": "2026-12-12",
+      "visibilityRecheckedAt": "2026-12-12",
+      "resolvedAt": "2026-12-09",
+      "resolution": "Official service areas explicitly include Crestview, and the company directly offers consumer vehicle collision repair. The prior unsupported geography flag is resolved.",
+      "resolutionSources": [
+        "https://allpropaintandbody.com/Accessibility?domain=allpropaintandbody"
+      ]
+    }
+  ],
+  "fullyAuditedPages": [
+    {
+      "city": "auburn-al",
+      "category": "hurricane-shutters-impact-windows",
+      "count": 0,
+      "stage": "carried_forward_exact"
+    },
+    {
+      "city": "biloxi-ms",
+      "category": "auto-body-collision",
+      "count": 4,
+      "stage": "carried_forward_exact"
+    },
+    {
+      "city": "birmingham-al",
+      "category": "hurricane-shutters-impact-windows",
+      "count": 1,
+      "stage": "carried_forward_exact"
+    },
+    {
+      "city": "crestview-fl",
+      "category": "auto-body-collision",
+      "count": 3,
+      "stage": "fresh_full_audit"
+    },
+    {
+      "city": "fairhope-al",
+      "category": "auto-body-collision",
+      "count": 3,
+      "stage": "carried_forward_exact"
+    },
+    {
+      "city": "grayton-beach-fl",
+      "category": "auto-body-collision",
+      "count": 1,
+      "stage": "carried_forward_exact"
+    },
+    {
+      "city": "gulfport-ms",
+      "category": "irrigation-sprinkler-repair",
+      "count": 3,
+      "stage": "carried_forward_exact"
+    },
+    {
+      "city": "panama-city-beach-fl",
+      "category": "auto-body-collision",
+      "count": 1,
+      "stage": "carried_forward_exact"
+    },
+    {
+      "city": "panama-city-fl",
+      "category": "auto-body-collision",
+      "count": 4,
+      "stage": "carried_forward_exact"
+    },
+    {
+      "city": "perdido-key-fl",
+      "category": "auto-body-collision",
+      "count": 2,
+      "stage": "carried_forward_exact"
+    }
+  ],
+  "partialPriorityAudits": [
+    {
+      "city": "destin-fl",
+      "category": "auto-body-collision",
+      "sourceVerifiedAt": "2026-12-10",
+      "displayed": 7,
+      "verifiedQualifyingLowerBound": 5,
+      "verifiedBusinesses": [
+        {
+          "name": "A1 Collision Repair",
+          "sourceUrls": [
+            "https://a1collisionshop.com/collision-repair-destin-fl"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "All Pro Paint and Body",
+          "sourceUrls": [
+            "https://allpropaintandbody.com/Accessibility?domain=allpropaintandbody"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "Coastal Excellence Mobile Dent Repair",
+          "sourceUrls": [
+            "https://www.coastalexcellencemobiledentrepair.com/location/destin-florida"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "Mullins Auto Body",
+          "sourceUrls": [
+            "https://www.mullinsautobody850.com/services"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "Transcendent Paintless Dent Removal",
+          "sourceUrls": [
+            "https://pensacoladentrepair.com/"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        }
+      ],
+      "verificationBlockers": [
+        {
+          "name": "Gross & Son Paint & Body Shop",
+          "sourceUrls": [
+            "https://grossandson.net/services/"
+          ],
+          "reason": "Indexed first-party page names this city for collision repair. Direct requests to the listed official destination returned HTTP 403, so destination verification remains pending."
+        },
+        {
+          "name": "Crestview Paint & Body",
+          "sourceUrls": [
+            "https://crestviewpaintandbody.com/"
+          ],
+          "reason": "The official site describes its Crestview operation and countywide reputation. City-specific or explicit countywide collision-service coverage is still unconfirmed."
+        }
+      ]
+    },
+    {
+      "city": "fort-walton-beach-fl",
+      "category": "auto-body-collision",
+      "sourceVerifiedAt": "2026-12-10",
+      "displayed": 10,
+      "verifiedQualifyingLowerBound": 8,
+      "verifiedBusinesses": [
+        {
+          "name": "A1 Collision Repair",
+          "sourceUrls": [
+            "https://a1collisionshop.com/",
+            "https://a1collisionshop.com/assets/index-_-vAXhgT.js"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "All Pro Paint and Body",
+          "sourceUrls": [
+            "https://allpropaintandbody.com/"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "Beal Paint and Body",
+          "sourceUrls": [
+            "https://bealpaintandbody.com/"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "Coastal Excellence Mobile Dent Repair",
+          "sourceUrls": [
+            "https://www.coastalexcellencemobiledentrepair.com/location/fort-walton-beach-fl"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "Emerald Coast Collision Repair",
+          "sourceUrls": [
+            "https://emeraldcoastcollisionrepair.com/"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "Fort Walton Beach Auto & Body Repair",
+          "sourceUrls": [
+            "https://www.fortwaltonbeachautoandbodyrepair.com/"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "Miracle Strip Body Shop",
+          "sourceUrls": [
+            "https://www.miraclestripbodyshop.com/"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "Transcendent Paintless Dent Removal",
+          "sourceUrls": [
+            "https://pensacoladentrepair.com/"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        }
+      ],
+      "verificationBlockers": [
+        {
+          "name": "Gross & Son Paint & Body Shop",
+          "sourceUrls": [
+            "https://grossandson.net/services/"
+          ],
+          "reason": "Indexed first-party page names this city for collision repair. Direct requests to the listed official destination returned HTTP 403, so destination verification remains pending."
+        },
+        {
+          "name": "Crestview Paint & Body",
+          "sourceUrls": [
+            "https://crestviewpaintandbody.com/"
+          ],
+          "reason": "The official site describes its Crestview operation and countywide reputation. City-specific or explicit countywide collision-service coverage is still unconfirmed."
+        }
+      ]
+    },
+    {
+      "city": "crestview-fl",
+      "category": "tree-service",
+      "sourceVerifiedAt": "2026-12-12",
+      "displayed": 21,
+      "verifiedQualifyingLowerBound": 9,
+      "verifiedBusinesses": [
+        {
+          "name": "Backridge Tree Service",
+          "sourceUrls": [
+            "https://backridgetreeservice.com/"
+          ],
+          "evidence": "Official service-area text includes Crestview, and its arborists offer residential removal and pruning."
+        },
+        {
+          "name": "Cornerstone",
+          "sourceUrls": [
+            "https://cornerstone.enterprises/service-areas/"
+          ],
+          "evidence": "The provider names Crestview and offers homeowner tree removal, trimming and palm care."
+        },
+        {
+          "name": "Dempsey’s Tree & Land Development",
+          "sourceUrls": [
+            "https://www.dempseystreeandland.com/service-areas"
+          ],
+          "evidence": "The company’s tree removal, trimming and stump grinding service expressly covers residential property and names Crestview."
+        },
+        {
+          "name": "Diven Tree Services",
+          "sourceUrls": [
+            "https://www.diventreeservices.com/"
+          ],
+          "evidence": "Local Crestview headquarters and dedicated residential tree care, trimming and removal services."
+        },
+        {
+          "name": "Happy Saplings LLC",
+          "sourceUrls": [
+            "https://happysaplingstreecare.com/"
+          ],
+          "evidence": "The company offers tree care to homeowners and explicitly names Crestview as a service area."
+        },
+        {
+          "name": "Landscaping Plus of Crestview",
+          "sourceUrls": [
+            "https://landscapingpluscrestview.com/"
+          ],
+          "evidence": "Official Crestview location and service description for residential landscaping with tree removal and trimming."
+        },
+        {
+          "name": "Octopus Solutions",
+          "sourceUrls": [
+            "https://www.octopussolutionsllc.com/services/tree-removal"
+          ],
+          "evidence": "The dedicated tree removal page describes homeowner removal and identifies Crestview as served."
+        },
+        {
+          "name": "Tri-State Tree Service",
+          "sourceUrls": [
+            "https://tristatetree.com/"
+          ],
+          "evidence": "The official site lists Crestview and offers homeowner removal and tree care from its regional operation."
+        },
+        {
+          "name": "Buck's Lawn and Tree Service",
+          "sourceUrls": [
+            "https://buckslawnandtreeservicellc.com/",
+            "https://buckslawnandtreeservicellc.com/residential-services/",
+            "https://buckslawnandtreeservicellc.com/about/"
+          ],
+          "evidence": "Buck’s residential service page describes tree removal, trimming and pruning and emergency response for homeowners and residential properties. The official homepage identifies a Crestview, Florida operation and explicitly offers tree care to homeowners in Crestview."
+        }
+      ],
+      "verificationBlockers": [
+        {
+          "name": "RCP Landscape & Maintenance",
+          "sourceUrls": [
+            "https://rcplandscapefl.com/"
+          ],
+          "reason": "The listed website was blocked by its WAF. Direct site content was unavailable."
+        },
+        {
+          "name": "Lawnmasters PC",
+          "sourceUrls": [
+            "https://lawnmasterspc.com/lawn-landscape-services-in-panama-city-fl-surrounding-areas/"
+          ],
+          "reason": "The exact official link returned no readable content in the check. Crestview residential tree care remains unverified."
+        },
+        {
+          "name": "LGM Landscape & Irrigation",
+          "sourceUrls": [
+            "https://lgmlandscapeandirrigation.com/landscaping"
+          ],
+          "reason": "Residential Crestview landscaping is supported, but a qualifying tree-service offering was not established on the listed page."
+        },
+        {
+          "name": "Stump Depot",
+          "sourceUrls": [
+            "https://stumpdepot.com/"
+          ],
+          "reason": "Residential tree care is supported. The indexed homepage gives only broad Florida Panhandle coverage. Specific coverage needs a source."
+        }
+      ],
+      "unsupportedHistoricalNames": [
+        "K & K Solutions Inc.",
+        "Logan The Tree Man",
+        "Nunez Lawn Care & Landscaping Inc.",
+        "EMP Construction & Land Development",
+        "Florida Tree Medics"
+      ],
+      "status": "partially_audited"
+    }
+  ],
+  "priorityShortages": [
+    {
+      "city_slug": "crestview-fl",
+      "category_slug": "septic-services",
+      "baseline_displayed": 19,
+      "current_displayed": 19,
+      "display_deficit": 1,
+      "new_business_placements_live_verified": 0,
+      "baseline_business_placements_live_verified": 0,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 1,
+      "qualifying_deficit_minimum": 2,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": "",
+      "qualifying_deficit_exact": "",
+      "qualifying_audit_status": "unknown",
+      "qualifying_count_lower_bound": 0
+    },
+    {
+      "city_slug": "crestview-fl",
+      "category_slug": "tree-service",
+      "baseline_displayed": 21,
+      "current_displayed": 21,
+      "display_deficit": 0,
+      "new_business_placements_live_verified": 0,
+      "baseline_business_placements_live_verified": 0,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 5,
+      "qualifying_deficit_minimum": 4,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": "",
+      "qualifying_deficit_exact": "",
+      "qualifying_audit_status": "partially_audited",
+      "qualifying_count_lower_bound": 9
+    },
+    {
+      "city_slug": "destin-fl",
+      "category_slug": "auto-body-collision",
+      "baseline_displayed": 7,
+      "current_displayed": 7,
+      "display_deficit": 13,
+      "new_business_placements_live_verified": 0,
+      "baseline_business_placements_live_verified": 0,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 2,
+      "qualifying_deficit_minimum": 15,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": "",
+      "qualifying_deficit_exact": "",
+      "qualifying_audit_status": "partially_audited",
+      "qualifying_count_lower_bound": 5
+    },
+    {
+      "city_slug": "destin-fl",
+      "category_slug": "concrete",
+      "baseline_displayed": 20,
+      "current_displayed": 21,
+      "display_deficit": 0,
+      "new_business_placements_live_verified": 1,
+      "baseline_business_placements_live_verified": 0,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 1,
+      "qualifying_deficit_minimum": 0,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": "",
+      "qualifying_deficit_exact": "",
+      "qualifying_audit_status": "partially_audited",
+      "qualifying_count_lower_bound": 1
+    },
+    {
+      "city_slug": "destin-fl",
+      "category_slug": "marine-services",
+      "baseline_displayed": 21,
+      "current_displayed": 22,
+      "display_deficit": 0,
+      "new_business_placements_live_verified": 0,
+      "baseline_business_placements_live_verified": 1,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 2,
+      "qualifying_deficit_minimum": 0,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": "",
+      "qualifying_deficit_exact": "",
+      "qualifying_audit_status": "partially_audited",
+      "qualifying_count_lower_bound": 1
+    },
+    {
+      "city_slug": "destin-fl",
+      "category_slug": "septic-services",
+      "baseline_displayed": 18,
+      "current_displayed": 18,
+      "display_deficit": 2,
+      "new_business_placements_live_verified": 0,
+      "baseline_business_placements_live_verified": 0,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 1,
+      "qualifying_deficit_minimum": 3,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": "",
+      "qualifying_deficit_exact": "",
+      "qualifying_audit_status": "unknown",
+      "qualifying_count_lower_bound": 0
+    },
+    {
+      "city_slug": "fort-walton-beach-fl",
+      "category_slug": "appliance-repair",
+      "baseline_displayed": 12,
+      "current_displayed": 12,
+      "display_deficit": 8,
+      "new_business_placements_live_verified": 0,
+      "baseline_business_placements_live_verified": 0,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 0,
+      "qualifying_deficit_minimum": 8,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": "",
+      "qualifying_deficit_exact": "",
+      "qualifying_audit_status": "unknown",
+      "qualifying_count_lower_bound": 0
+    },
+    {
+      "city_slug": "fort-walton-beach-fl",
+      "category_slug": "auto-body-collision",
+      "baseline_displayed": 10,
+      "current_displayed": 10,
+      "display_deficit": 10,
+      "new_business_placements_live_verified": 0,
+      "baseline_business_placements_live_verified": 0,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 1,
+      "qualifying_deficit_minimum": 11,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": "",
+      "qualifying_deficit_exact": "",
+      "qualifying_audit_status": "partially_audited",
+      "qualifying_count_lower_bound": 8
+    },
+    {
+      "city_slug": "fort-walton-beach-fl",
+      "category_slug": "septic-services",
+      "baseline_displayed": 18,
+      "current_displayed": 18,
+      "display_deficit": 2,
+      "new_business_placements_live_verified": 0,
+      "baseline_business_placements_live_verified": 0,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 1,
+      "qualifying_deficit_minimum": 3,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": "",
+      "qualifying_deficit_exact": "",
+      "qualifying_audit_status": "unknown",
+      "qualifying_count_lower_bound": 0
+    },
+    {
+      "city_slug": "panama-city-fl",
+      "category_slug": "auto-body-collision",
+      "baseline_displayed": 5,
+      "current_displayed": 5,
+      "display_deficit": 15,
+      "new_business_placements_live_verified": 0,
+      "baseline_business_placements_live_verified": 0,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 1,
+      "qualifying_deficit_minimum": 16,
+      "qualifying_deficit_minimum_recent_audit": 16,
+      "qualifying_count_exact": 4,
+      "qualifying_deficit_exact": 16,
+      "qualifying_audit_status": "carried_forward_full_audit",
+      "qualifying_count_lower_bound": 4
+    },
+    {
+      "city_slug": "panama-city-fl",
+      "category_slug": "plumbing",
+      "baseline_displayed": 21,
+      "current_displayed": 22,
+      "display_deficit": 0,
+      "new_business_placements_live_verified": 0,
+      "baseline_business_placements_live_verified": 1,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 2,
+      "qualifying_deficit_minimum": 0,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": "",
+      "qualifying_deficit_exact": "",
+      "qualifying_audit_status": "partially_audited",
+      "qualifying_count_lower_bound": 3
+    },
+    {
+      "city_slug": "panama-city-fl",
+      "category_slug": "septic-services",
+      "baseline_displayed": 14,
+      "current_displayed": 14,
+      "display_deficit": 6,
+      "new_business_placements_live_verified": 0,
+      "baseline_business_placements_live_verified": 0,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 1,
+      "qualifying_deficit_minimum": 7,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": "",
+      "qualifying_deficit_exact": "",
+      "qualifying_audit_status": "unknown",
+      "qualifying_count_lower_bound": 0
+    },
+    {
+      "city_slug": "auburn-al",
+      "category_slug": "gutters",
+      "baseline_displayed": 11,
+      "current_displayed": 13,
+      "display_deficit": 7,
+      "new_business_placements_live_verified": 1,
+      "baseline_business_placements_live_verified": 1,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 0,
+      "qualifying_deficit_minimum": 7,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": "",
+      "qualifying_deficit_exact": "",
+      "qualifying_audit_status": "partially_audited",
+      "qualifying_count_lower_bound": 2
+    },
+    {
+      "city_slug": "biloxi-ms",
+      "category_slug": "hvac",
+      "baseline_displayed": 11,
+      "current_displayed": 12,
+      "display_deficit": 8,
+      "new_business_placements_live_verified": 1,
+      "baseline_business_placements_live_verified": 0,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 0,
+      "qualifying_deficit_minimum": 8,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": "",
+      "qualifying_deficit_exact": "",
+      "qualifying_audit_status": "partially_audited",
+      "qualifying_count_lower_bound": 1
+    },
+    {
+      "city_slug": "daphne-al",
+      "category_slug": "gutters",
+      "baseline_displayed": 13,
+      "current_displayed": 14,
+      "display_deficit": 6,
+      "new_business_placements_live_verified": 0,
+      "baseline_business_placements_live_verified": 1,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 0,
+      "qualifying_deficit_minimum": 6,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": "",
+      "qualifying_deficit_exact": "",
+      "qualifying_audit_status": "partially_audited",
+      "qualifying_count_lower_bound": 2
+    },
+    {
+      "city_slug": "daphne-al",
+      "category_slug": "pest-control",
+      "baseline_displayed": 11,
+      "current_displayed": 12,
+      "display_deficit": 8,
+      "new_business_placements_live_verified": 0,
+      "baseline_business_placements_live_verified": 1,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 0,
+      "qualifying_deficit_minimum": 8,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": "",
+      "qualifying_deficit_exact": "",
+      "qualifying_audit_status": "partially_audited",
+      "qualifying_count_lower_bound": 1
+    },
+    {
+      "city_slug": "daphne-al",
+      "category_slug": "water-damage-mold-remediation",
+      "baseline_displayed": 8,
+      "current_displayed": 9,
+      "display_deficit": 11,
+      "new_business_placements_live_verified": 0,
+      "baseline_business_placements_live_verified": 1,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 0,
+      "qualifying_deficit_minimum": 11,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": "",
+      "qualifying_deficit_exact": "",
+      "qualifying_audit_status": "partially_audited",
+      "qualifying_count_lower_bound": 1
+    },
+    {
+      "city_slug": "dothan-al",
+      "category_slug": "gutters",
+      "baseline_displayed": 8,
+      "current_displayed": 9,
+      "display_deficit": 11,
+      "new_business_placements_live_verified": 0,
+      "baseline_business_placements_live_verified": 1,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 0,
+      "qualifying_deficit_minimum": 11,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": "",
+      "qualifying_deficit_exact": "",
+      "qualifying_audit_status": "partially_audited",
+      "qualifying_count_lower_bound": 1
+    },
+    {
+      "city_slug": "dothan-al",
+      "category_slug": "tree-service",
+      "baseline_displayed": 7,
+      "current_displayed": 8,
+      "display_deficit": 12,
+      "new_business_placements_live_verified": 1,
+      "baseline_business_placements_live_verified": 0,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 0,
+      "qualifying_deficit_minimum": 12,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": "",
+      "qualifying_deficit_exact": "",
+      "qualifying_audit_status": "partially_audited",
+      "qualifying_count_lower_bound": 1
+    },
+    {
+      "city_slug": "fairhope-al",
+      "category_slug": "gutters",
+      "baseline_displayed": 14,
+      "current_displayed": 15,
+      "display_deficit": 5,
+      "new_business_placements_live_verified": 0,
+      "baseline_business_placements_live_verified": 1,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 0,
+      "qualifying_deficit_minimum": 5,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": "",
+      "qualifying_deficit_exact": "",
+      "qualifying_audit_status": "partially_audited",
+      "qualifying_count_lower_bound": 3
+    },
+    {
+      "city_slug": "fairhope-al",
+      "category_slug": "pest-control",
+      "baseline_displayed": 10,
+      "current_displayed": 11,
+      "display_deficit": 9,
+      "new_business_placements_live_verified": 0,
+      "baseline_business_placements_live_verified": 1,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 0,
+      "qualifying_deficit_minimum": 9,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": "",
+      "qualifying_deficit_exact": "",
+      "qualifying_audit_status": "partially_audited",
+      "qualifying_count_lower_bound": 2
+    },
+    {
+      "city_slug": "grayton-beach-fl",
+      "category_slug": "plumbing",
+      "baseline_displayed": 20,
+      "current_displayed": 21,
+      "display_deficit": 0,
+      "new_business_placements_live_verified": 0,
+      "baseline_business_placements_live_verified": 1,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 2,
+      "qualifying_deficit_minimum": 1,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": "",
+      "qualifying_deficit_exact": "",
+      "qualifying_audit_status": "partially_audited",
+      "qualifying_count_lower_bound": 1
+    },
+    {
+      "city_slug": "gulf-shores-al",
+      "category_slug": "kitchen-bath-remodeling",
+      "baseline_displayed": 17,
+      "current_displayed": 18,
+      "display_deficit": 2,
+      "new_business_placements_live_verified": 0,
+      "baseline_business_placements_live_verified": 1,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 0,
+      "qualifying_deficit_minimum": 2,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": "",
+      "qualifying_deficit_exact": "",
+      "qualifying_audit_status": "partially_audited",
+      "qualifying_count_lower_bound": 1
+    },
+    {
+      "city_slug": "gulfport-ms",
+      "category_slug": "hvac",
+      "baseline_displayed": 12,
+      "current_displayed": 13,
+      "display_deficit": 7,
+      "new_business_placements_live_verified": 1,
+      "baseline_business_placements_live_verified": 0,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 0,
+      "qualifying_deficit_minimum": 7,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": "",
+      "qualifying_deficit_exact": "",
+      "qualifying_audit_status": "partially_audited",
+      "qualifying_count_lower_bound": 1
+    },
+    {
+      "city_slug": "panama-city-beach-fl",
+      "category_slug": "concrete",
+      "baseline_displayed": 16,
+      "current_displayed": 17,
+      "display_deficit": 3,
+      "new_business_placements_live_verified": 1,
+      "baseline_business_placements_live_verified": 0,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 1,
+      "qualifying_deficit_minimum": 4,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": "",
+      "qualifying_deficit_exact": "",
+      "qualifying_audit_status": "partially_audited",
+      "qualifying_count_lower_bound": 1
+    },
+    {
+      "city_slug": "panama-city-beach-fl",
+      "category_slug": "septic-services",
+      "baseline_displayed": 9,
+      "current_displayed": 9,
+      "display_deficit": 11,
+      "new_business_placements_live_verified": 0,
+      "baseline_business_placements_live_verified": 0,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 1,
+      "qualifying_deficit_minimum": 12,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": "",
+      "qualifying_deficit_exact": "",
+      "qualifying_audit_status": "unknown",
+      "qualifying_count_lower_bound": 0
+    },
+    {
+      "city_slug": "pensacola-fl",
+      "category_slug": "gutters",
+      "baseline_displayed": 19,
+      "current_displayed": 20,
+      "display_deficit": 0,
+      "new_business_placements_live_verified": 1,
+      "baseline_business_placements_live_verified": 0,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 0,
+      "qualifying_deficit_minimum": 0,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": "",
+      "qualifying_deficit_exact": "",
+      "qualifying_audit_status": "partially_audited",
+      "qualifying_count_lower_bound": 1
+    }
+  ],
+  "freshFullPageAudits": [
+    {
+      "city": "crestview-fl",
+      "category": "auto-body-collision",
+      "sourceVerifiedAt": "2026-12-12",
+      "displayed": 4,
+      "verifiedQualifyingCount": 3,
+      "verifiedBusinesses": [
+        {
+          "name": "A1 Collision Repair",
+          "sourceUrls": [
+            "https://a1collisionshop.com/collision-repair-crestview-fl"
+          ],
+          "evidence": "The official city page expressly covers collision work and paint and body service for Crestview drivers from the Fort Walton Beach shop."
+        },
+        {
+          "name": "Crestview Paint & Body",
+          "sourceUrls": [
+            "https://crestviewpaintandbody.com/"
+          ],
+          "evidence": "The family-owned Crestview collision shop offers local consumers collision and body repair from its Crestview operation."
+        },
+        {
+          "name": "Transcendent Paintless Dent Removal",
+          "sourceUrls": [
+            "https://pensacoladentrepair.com/",
+            "https://pensacoladentrepair.com/pensacoladentcontact"
+          ],
+          "evidence": "The regional paintless dent repair provider names Crestview among the cities served and offers direct body repair for consumer vehicles."
+        }
+      ],
+      "excludedFromQualifyingCount": [
+        {
+          "name": "All Pro Paint and Body",
+          "sourceUrls": [
+            "https://allpropaintandbody.com/",
+            "https://whoknowsapro.com/crestview-fl/auto-body-collision"
+          ],
+          "evidence": "The site supports collision work at the Fort Walton Beach shop. No Crestview branch or explicit coverage was found. It remains displayed with the prior unsupported-geography flag."
+        }
+      ]
+    }
+  ],
+  "historicalCommercialNetworkChecks": [
+    {
+      "name": "Retail Fix It",
+      "sourceUrls": [
+        "https://retailfixit.com/",
+        "https://whoknowsapro.com/business/retail-fix-it"
+      ],
+      "profileHttp": 404,
+      "status": "already_excluded",
+      "evidence": "The official company website documents nationwide retail facilities maintenance and multi-location work. No qualifying residential locksmith placement."
+    },
+    {
+      "name": "Command7",
+      "sourceUrls": [
+        "https://www.command7.com/",
+        "https://whoknowsapro.com/business/command7"
+      ],
+      "profileHttp": 404,
+      "status": "already_excluded",
+      "evidence": "The company documents national building maintenance and institutional facilities work."
+    },
+    {
+      "name": "Total Building Solutions, Inc.",
+      "sourceUrls": [
+        "https://totalbuilding.solutions/services",
+        "https://whoknowsapro.com/business/total-building-solutions-inc"
+      ],
+      "profileHttp": 200,
+      "status": "historical_flag_public",
+      "evidence": "The provider’s commercial facilities plumbing page does not establish residential service in the targeted cities. Its public historical profile was retained."
+    }
+  ],
+  "retailFixIt": {
+    "name": "Retail Fix It",
+    "sourceUrls": [
+      "https://retailfixit.com/",
+      "https://whoknowsapro.com/business/retail-fix-it"
+    ],
+    "profileHttp": 404,
+    "status": "already_excluded",
+    "evidence": "The official company website documents nationwide retail facilities maintenance and multi-location work. No qualifying residential locksmith placement."
+  },
+  "displayedCountDrift": [],
+  "research": {
+    "distinctNamedBusinessesAndLeadsWithRecordedDecision": 55,
+    "sourceUrlsDirectlyChecked": 232,
+    "distinctSourceDomainsDirectlyChecked": 168,
+    "currentPendingDecisions": 30,
+    "combinedPending": 882,
+    "blockers": [
+      "Many independently verified businesses already have the proposed public placement.",
+      "Several candidates have only a public registration or third-party directory entry, a nonworking provider website, or incomplete city and residential service evidence.",
+      "The exact site-wide qualifying deficit requires additional historical audits."
+    ],
+    "researchSources": "First-party provider pages and public city, county and state sources; paid/restricted listing sources excluded."
+  },
+  "runCandidateDecisions": [
+    {
+      "name": "Prime Plumbing & Septic",
+      "city": "grayton-beach-fl",
+      "category": "septic-services",
+      "sourceUrl": "https://primeplumbingseptic.com/septic-tank-pumping-walton-county/",
+      "officialDestination": "https://primeplumbingseptic.com/septic-tank-pumping-walton-county/",
+      "officialStatus": 200,
+      "status": "baseline_alias",
+      "reason": "Official provider serves all of Walton County. The Grayton Beach septic page already displays Prime Plumbing Services, with the same Florida license CFC1432115.",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Gregory’s Carpets",
+      "city": "auburn-al",
+      "category": "flooring",
+      "sourceUrl": "https://www.gregoryscarpets.com/about-us",
+      "officialDestination": "https://www.gregoryscarpets.com/about-us",
+      "officialStatus": 200,
+      "status": "pending",
+      "reason": "The official site confirms residential installation and an Opelika location. Reviewed pages do not expressly state service to Auburn or an area whose entire boundaries cover Auburn.",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Crestview Paint & Body",
+      "city": "destin-fl",
+      "category": "auto-body-collision",
+      "sourceUrl": "https://crestviewpaintandbody.com/",
+      "officialDestination": "https://crestviewpaintandbody.com/",
+      "officialStatus": 200,
+      "status": "pending",
+      "reason": "First-party review corroborates Crestview collision work. Exact Destin collision-service geography remains unresolved. Present on the live Destin page.",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Miracle Strip Body Shop",
+      "city": "destin-fl",
+      "category": "auto-body-collision",
+      "sourceUrl": "https://www.miraclestripbodyshop.com/",
+      "officialDestination": "https://www.miraclestripbodyshop.com/",
+      "officialStatus": 200,
+      "status": "pending",
+      "reason": "Official site confirms Fort Walton Beach collision work. No exact Destin residential or consumer service coverage confirmed.",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Pete’s Paint & Restoration",
+      "city": "fort-walton-beach-fl",
+      "category": "auto-body-collision",
+      "sourceUrl": null,
+      "officialDestination": null,
+      "officialStatus": null,
+      "status": "pending",
+      "reason": "A Fort Walton Beach collision business lead surfaced, but a working provider-owned website was not verified.",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Destin Collision",
+      "city": "destin-fl",
+      "category": "auto-body-collision",
+      "sourceUrl": null,
+      "officialDestination": null,
+      "officialStatus": null,
+      "status": "pending",
+      "reason": "Old references point to a third-party listing and the local national Gerber operation. No current independently owned official website could be confirmed.",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Southern Home Appliance Services",
+      "city": "crestview-fl",
+      "category": "appliance-repair",
+      "sourceUrl": null,
+      "officialDestination": null,
+      "officialStatus": null,
+      "status": "pending",
+      "reason": "Current public discovery yielded contact listings for the local lead. First-party provider website and household repair evidence remain open.",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Ron’s Appliance Service & Parts",
+      "city": "crestview-fl",
+      "category": "appliance-repair",
+      "sourceUrl": null,
+      "officialDestination": null,
+      "officialStatus": null,
+      "status": "pending",
+      "reason": "Indexed third-party business pages do not establish a working provider-owned site, residential repair and coverage.",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "All’s Attic Insulation & Roofing Services",
+      "city": "fort-walton-beach-fl",
+      "category": "insulation",
+      "sourceUrl": null,
+      "officialDestination": null,
+      "officialStatus": null,
+      "status": "pending",
+      "reason": "Search identified variant names for what may be one installer. No official current site and joint evidence confirmed.",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Anderson’s Ox Insulation",
+      "city": "fort-walton-beach-fl",
+      "category": "insulation",
+      "sourceUrl": null,
+      "officialDestination": null,
+      "officialStatus": null,
+      "status": "pending",
+      "reason": "Search yielded directory and review profiles for an installer. No working provider-owned site with Fort Walton Beach homeowner services was established.",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Coastal Insulation",
+      "city": "fort-walton-beach-fl",
+      "category": "insulation",
+      "sourceUrl": "https://www.truteam.com/",
+      "officialDestination": "https://www.truteam.com/",
+      "officialStatus": null,
+      "status": "national_brand",
+      "reason": "The distributor’s Gulf Coast branch is under the already-excluded national TruTeam identity. The similarly named Santa Rosa Beach Coastline Insulation has its own domain and no demonstrated connection.",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Coastline Insulation",
+      "city": "grayton-beach-fl",
+      "category": "insulation",
+      "sourceUrl": "https://coastlineinsulation.com/",
+      "officialDestination": "https://coastlineinsulation.com/",
+      "officialStatus": 200,
+      "status": "baseline_placement",
+      "reason": "Local residential installer already present in the baseline.",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Blue Line Insulation",
+      "city": "fort-walton-beach-fl",
+      "category": "insulation",
+      "sourceUrl": "https://flneedsprayfoam.com/locations",
+      "officialDestination": "https://flneedsprayfoam.com/locations",
+      "officialStatus": 200,
+      "status": "pending",
+      "reason": "Provider’s site documents home insulation. Fort Walton Beach is absent from the named city service list. Keep pending for exact city evidence.",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Polar Insulation",
+      "city": "grayton-beach-fl",
+      "category": "insulation",
+      "sourceUrl": "https://polarinsulation.us/service-areas/",
+      "officialDestination": "https://polarinsulation.us/service-areas/",
+      "officialStatus": 200,
+      "status": "pending",
+      "reason": "The potential city URL returned 404, and no official service source specifying Grayton Beach was found. Broad Panhandle language is insufficient.",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Emerald Coast Mobile Marine Service",
+      "city": "destin-fl",
+      "category": "marine-services",
+      "sourceUrl": "https://emeraldcoastmobilemarineservice.com/",
+      "officialDestination": "https://emeraldcoastmobilemarineservice.com/",
+      "officialStatus": 503,
+      "status": "pending",
+      "reason": "Indexed source indicates Destin outboard work, but the official site fetch returned HTTP 503. Verify identity and private boating work after the site recovers.",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Kap Home Solutions",
+      "city": "panama-city-beach-fl",
+      "category": "electrical",
+      "sourceUrl": "https://kaphomesolutions.com/services/",
+      "officialDestination": "https://kaphomesolutions.com/services/",
+      "officialStatus": 200,
+      "status": "pending",
+      "reason": "Residential electrical work is explicit. The Panama City Beach footer address is a private mailbox and the homepage explicitly names only Panama City plus surrounding areas.",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Kap Home Solutions",
+      "city": "panama-city-fl",
+      "category": "generator-installation",
+      "sourceUrl": "https://kaphomesolutions.com/services/",
+      "officialDestination": "https://kaphomesolutions.com/services/",
+      "officialStatus": 200,
+      "status": "pending",
+      "reason": "Generic generators menu entry does not establish installation of home standby systems.",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Parker Septic",
+      "city": "panama-city-beach-fl",
+      "category": "septic-services",
+      "sourceUrl": "https://www.parkersepticpanamacity.com/septic-service-installation",
+      "officialDestination": "https://www.parkersepticpanamacity.com/septic-service-installation",
+      "officialStatus": 200,
+      "status": "baseline_placement",
+      "reason": "Official source confirms the provider and it already has the relevant baseline placement.",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "People 1st Home Services",
+      "city": "fort-walton-beach-fl",
+      "category": "appliance-repair",
+      "sourceUrl": "https://people1sthomeservices.com/areas",
+      "officialDestination": "https://people1sthomeservices.com/areas",
+      "officialStatus": 200,
+      "status": "pending",
+      "reason": "First-party site offers home repairs from Walton County. Checked city and service pages do not establish Fort Walton Beach.",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "The Appliance Center",
+      "city": "panama-city-fl",
+      "category": "appliance-repair",
+      "sourceUrl": "https://www.theappliancecenterpc.com/",
+      "officialDestination": "https://www.theappliancecenterpc.com/",
+      "officialStatus": 200,
+      "status": "pending",
+      "reason": "Official site confirms the local showroom. Reviewed pages do not establish in-home repair service for appliances the customer owns.",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "The Appliance Spot",
+      "city": "grayton-beach-fl",
+      "category": "appliance-repair",
+      "sourceUrl": "https://www.appliancespot.com/services",
+      "officialDestination": "https://www.appliancespot.com/services",
+      "officialStatus": 200,
+      "status": "pending",
+      "reason": "Official site documents household repairs in Santa Rosa Beach. Grayton Beach or a whole-county customer coverage commitment remains unverified.",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Benson’s Appliance Center",
+      "city": "foley-al",
+      "category": "appliance-repair",
+      "sourceUrl": "https://www.bensonappliance.com/",
+      "officialDestination": "https://www.bensonappliance.com/",
+      "officialStatus": 200,
+      "status": "pending",
+      "reason": "Official source verifies local family-owned retail stores. Genuine repair service the homeowner can independently book remains unconfirmed.",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Procter Services",
+      "city": "grayton-beach-fl",
+      "category": "appliance-repair",
+      "sourceUrl": "https://www.procterservices.com/",
+      "officialDestination": "https://www.procterservices.com/",
+      "officialStatus": 200,
+      "status": "rejected_category",
+      "reason": "Official site describes commercial frozen beverage, coffee and tea machines. The announced local service area does not establish household appliance repair.",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Todd’s Pool & Construction",
+      "city": "auburn-al",
+      "category": "pool-installation",
+      "sourceUrl": "https://www.toddspool.com/",
+      "officialDestination": "https://www.toddspool.com/",
+      "officialStatus": 200,
+      "status": "pending",
+      "reason": "The official company site offers residential pool work but bases coverage on Clanton and surrounding areas. No Auburn area evidence was found.",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Carson Cutters & Irrigation",
+      "city": "gulfport-ms",
+      "category": "irrigation-sprinkler-repair",
+      "sourceUrl": "https://carsoncutters.com/",
+      "officialDestination": "https://carsoncutters.com/",
+      "officialStatus": 200,
+      "status": "pending",
+      "reason": "Official site identifies residential irrigation in Biloxi and gives only broad Mississippi Gulf Coast coverage elsewhere.",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Kennedy Gutter & Vinyl Siding",
+      "city": "gulfport-ms",
+      "category": "gutters",
+      "sourceUrl": null,
+      "officialDestination": null,
+      "officialStatus": null,
+      "status": "pending",
+      "reason": "Local discovery yielded a home-gutter installer lead. The provider-owned website remains unresolved.",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Coast Appliance Repair",
+      "city": "gulfport-ms",
+      "category": "appliance-repair",
+      "sourceUrl": "https://coastappliancerepairllc.com/",
+      "officialDestination": "https://coastappliancerepairllc.com/",
+      "officialStatus": 500,
+      "status": "pending",
+      "reason": "Official website previously returned a WordPress critical error. Keep the existing Coast Appliance Repair lead pending until a provider-owned site works.",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Gulf Coast Pool & Spa (Ocean Springs)",
+      "city": "gulfport-ms",
+      "category": "pool-service",
+      "sourceUrl": "https://www.mygulfcoastpool.com/pool-maintenance",
+      "officialDestination": "https://www.mygulfcoastpool.com/pool-maintenance",
+      "officialStatus": 200,
+      "status": "pending",
+      "reason": "The weekly home pool maintenance page names Ocean Springs, Biloxi, Gautier and Vancleave. It does not include Gulfport.",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Beyond Blue Pool Maintenance and Service",
+      "city": "crestview-fl",
+      "category": "pool-service",
+      "sourceUrl": null,
+      "officialDestination": null,
+      "officialStatus": null,
+      "status": "pending",
+      "reason": "Florida business registry and local discovery identify the lead. The former hosted link provides no current provider-owned residential service content.",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Kirk’s Work Pool Service",
+      "city": "crestview-fl",
+      "category": "pool-service",
+      "sourceUrl": null,
+      "officialDestination": null,
+      "officialStatus": null,
+      "status": "pending",
+      "reason": "The Florida filing establishes a business lead. A working official site showing homeowner pool service and city coverage remains open.",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Amerson Tree Care",
+      "city": "crestview-fl",
+      "category": "tree-service",
+      "sourceUrl": null,
+      "officialDestination": null,
+      "officialStatus": null,
+      "status": "pending",
+      "reason": "Florida filings and discovery identify the business. No current provider-owned site verified for Crestview household tree work.",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Prestigious Flooring",
+      "city": "gulf-shores-al",
+      "category": "flooring",
+      "sourceUrl": "https://www.prestigiousflooringanddesign.com/services",
+      "officialDestination": "https://www.prestigiousflooringanddesign.com/services",
+      "officialStatus": 404,
+      "status": "pending",
+      "reason": "The domain shows a Wix connection error and has no accessible provider content.",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Precision Garage Door Service Gulfport",
+      "city": "gulfport-ms",
+      "category": "garage-door-repair",
+      "sourceUrl": "https://precisiondoorgulfport.com/",
+      "officialDestination": "https://precisiondoorgulfport.com/",
+      "officialStatus": 200,
+      "status": "national_brand",
+      "reason": "National franchise, existing public exclusion confirmed. No eligible baseline placement.",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "JJC Electric",
+      "city": "dothan-al",
+      "category": "generator-installation",
+      "sourceUrl": "https://dothan-al.jjcelectric.com/services/generator-installation/",
+      "officialDestination": "https://dothan-al.jjcelectric.com/services/generator-installation/",
+      "officialStatus": 200,
+      "status": "national_brand",
+      "reason": "Uniform national city-page network advertises nationwide operation in the footer, with no distinct local provider shown. Exact domain absent from baseline.",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "S & J Irrigation",
+      "city": "dothan-al",
+      "category": "irrigation-sprinkler-repair",
+      "sourceUrl": "https://www.sandjirrigation.com/",
+      "officialDestination": "https://www.sandjirrigation.com/",
+      "officialStatus": 404,
+      "status": "pending",
+      "reason": "Direct provider candidate site returned 404. Current identity and residential coverage remain open.",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Salty Waters Marine",
+      "city": "destin-fl",
+      "category": "marine-services",
+      "sourceUrl": "https://www.393marinerepair.com/",
+      "officialDestination": "https://www.393marinerepair.com/",
+      "officialStatus": 502,
+      "status": "pending",
+      "reason": "The matching baseline site returned HTTP 502 again on both home and mobile-service pages. Prior intermediary flag remains.",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "P&C Septic Solutions",
+      "city": "foley-al",
+      "category": "septic-services",
+      "sourceUrl": null,
+      "officialDestination": null,
+      "officialStatus": null,
+      "status": "pending",
+      "reason": "Local association lead specifies septic installation. Current provider-owned website and qualifying services remain unresolved.",
+      "sourceVerifiedAt": "2026-12-12"
+    }
+  ],
+  "validation": [
+    "Current catalog and live city/category coverage",
+    "Existing qualification policy",
+    "Name, domain, alternate brand and contractor-license identity comparisons",
+    "All prior seed rows retained with existing fields",
+    "Public approval/test gates and national-exclusion claim and billing regressions",
+    "One visible production card, matching profile and official website per qualifying placement"
+  ]
+}
