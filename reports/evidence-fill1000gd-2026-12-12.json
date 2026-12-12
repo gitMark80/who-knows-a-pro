@@ -1,0 +1,1434 @@
+{
+  "runDate": "2026-12-12",
+  "baselineCommit": "c5eae0716ea2b6028d391c80b52812fbda0e11d3",
+  "baselineTree": "7bc9345b4da3530980ffb9a21c65bba9b3e7bed4",
+  "previousCheckpoint": "reports/evidence-fill1000gc-2026-12-12.json",
+  "baseline": {
+    "pages": 1120,
+    "pagesAtTarget": 305,
+    "pagesBelowTarget": 815,
+    "displayedEmpty": 0,
+    "displayedDeficit": 5542
+  },
+  "live": {
+    "pages": 1120,
+    "pagesAtTarget": 301,
+    "pagesBelowTarget": 819,
+    "displayedEmpty": 0,
+    "displayedDeficit": 5563
+  },
+  "activeCatalog": {
+    "activeCities": 40,
+    "visibleCategories": 28,
+    "hiddenCategories": 12,
+    "graytonBeachActive": true,
+    "pensacolaBeachActive": false
+  },
+  "qualifyingCoverage": {
+    "deficitLowerBound": 6001,
+    "pagesWithPositiveDeficitLowerBound": 891,
+    "pagesVerifiedAtLeastTwenty": 0,
+    "fullyAuditedPagesAtTarget": 0,
+    "fullyAuditedPagesBelowTarget": 10,
+    "fullyAuditedPagesEmpty": 1,
+    "unknownPages": 1110,
+    "exactDeficit": null
+  },
+  "verifiedNewBusinesses": 1,
+  "newBusinessPlacements": 1,
+  "existingBusinessPlacements": 3,
+  "shortfall": 999,
+  "placements": [
+    {
+      "name": "Cook's Pest Control",
+      "city": "panama-city-beach-fl",
+      "category": "pest-control",
+      "regions": [
+        "panama-city-beach-fl"
+      ],
+      "trades": [
+        "pest-control"
+      ],
+      "website": "https://cookspest.com/branch/panama-city/",
+      "sourceUrl": "https://cookspest.com/branch/panama-city/",
+      "sourceVerifiedAt": "2026-12-12",
+      "evidenceNote": "Cook’s Panama City branch offers direct residential pest control and termite protection tailored to homes, including ants, roaches, rodents and mosquitoes. The Panama City branch page lists Panama City Beach, Florida among the cities served. It identifies the Panama City operation and the residential pest-control team.",
+      "officialWebsiteFinalUrl": "https://cookspest.com/branch/panama-city/",
+      "providerRole": "direct-provider",
+      "customerScope": "residential",
+      "brandScope": "local_or_regional",
+      "brandEvidence": "The company’s about page identifies the Cook family’s regional company with branches in Alabama, Florida, Mississippi and Tennessee. The same official branch page directly offers home treatments.",
+      "identityEvidence": "The company’s about page identifies the Cook family’s regional company with branches in Alabama, Florida, Mississippi and Tennessee. The same official branch page directly offers home treatments.",
+      "providerEvidence": "The company’s about page identifies the Cook family’s regional company with branches in Alabama, Florida, Mississippi and Tennessee. The same official branch page directly offers home treatments.",
+      "customerEvidence": "Cook’s Panama City branch offers direct residential pest control and termite protection tailored to homes, including ants, roaches, rodents and mosquitoes.",
+      "customerSourceUrl": "https://cookspest.com/branch/panama-city/",
+      "geographicEvidence": "The Panama City branch page lists Panama City Beach, Florida among the cities served. It identifies the Panama City operation and the residential pest-control team.",
+      "geographicSourceUrl": "https://cookspest.com/branch/panama-city/",
+      "supportingUrls": [
+        "https://cookspest.com/branch/panama-city/",
+        "https://cookspest.com/why-cooks/about-us/"
+      ],
+      "baselineBusiness": true,
+      "status": "deployed_and_live_verified",
+      "publicPageUrl": "https://whoknowsapro.com/panama-city-beach-fl/pest-control",
+      "baselineDisplayed": 8,
+      "capacityExclusions": [],
+      "expectedMainSlug": "cook-s-pest-control",
+      "profileUrl": "https://whoknowsapro.com/business/cook-s-pest-control?region=panama-city-beach-fl&trade=pest-control",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "cardCount": 1,
+      "cardWebsite": "https://cookspest.com/branch/panama-city/",
+      "profileWebsite": "https://cookspest.com/branch/panama-city/",
+      "websiteVerification": [
+        {
+          "url": "https://cookspest.com/branch/panama-city/",
+          "http": 200,
+          "destination": "https://cookspest.com/branch/panama-city/",
+          "identityAndServiceMatched": true
+        },
+        {
+          "url": "https://cookspest.com/branch/panama-city/",
+          "http": 200,
+          "destination": "https://cookspest.com/branch/panama-city/",
+          "identityAndServiceMatched": true
+        }
+      ],
+      "dataCommit": "acc46ff9c5c94bbe75326092cde27cf253d8e026",
+      "liveVerifiedOnProductionCommit": "acc46ff9c5c94bbe75326092cde27cf253d8e026"
+    },
+    {
+      "name": "Gulf Breeze Windows & Blinds",
+      "city": "panama-city-fl",
+      "category": "hurricane-shutters-impact-windows",
+      "regions": [
+        "panama-city-fl"
+      ],
+      "trades": [
+        "hurricane-shutters-impact-windows"
+      ],
+      "website": "https://gulfbreezewindows.com/",
+      "sourceUrl": "https://gulfbreezewindows.com/",
+      "sourceVerifiedAt": "2026-12-12",
+      "evidenceNote": "The company markets hurricane shutters and storm screens for homes and documents a completed homeowner storm shutter installation by Andrew. The official homepage lists Panama City in its Panhandle service area and the contact page explicitly names Panama City, Bay County.",
+      "officialWebsiteFinalUrl": "https://gulfbreezewindows.com/",
+      "providerRole": "direct-provider",
+      "customerScope": "residential",
+      "brandScope": "local_or_regional",
+      "brandEvidence": "The official site identifies this veteran-owned regional installation company and offers direct appointments with its own team through Andrew.",
+      "identityEvidence": "The official site identifies this veteran-owned regional installation company and offers direct appointments with its own team through Andrew.",
+      "providerEvidence": "The official site identifies this veteran-owned regional installation company and offers direct appointments with its own team through Andrew.",
+      "customerEvidence": "The company markets hurricane shutters and storm screens for homes and documents a completed homeowner storm shutter installation by Andrew.",
+      "customerSourceUrl": "https://gulfbreezewindows.com/hurricaneshutters/",
+      "geographicEvidence": "The official homepage lists Panama City in its Panhandle service area and the contact page explicitly names Panama City, Bay County.",
+      "geographicSourceUrl": "https://gulfbreezewindows.com/",
+      "supportingUrls": [
+        "https://gulfbreezewindows.com/",
+        "https://gulfbreezewindows.com/hurricaneshutters/",
+        "https://gulfbreezewindows.com/contact-us/",
+        "https://gulfbreezewindows.com/my-safe-florida-home-program/"
+      ],
+      "baselineBusiness": true,
+      "status": "deployed_and_live_verified",
+      "publicPageUrl": "https://whoknowsapro.com/panama-city-fl/hurricane-shutters-impact-windows",
+      "baselineDisplayed": 20,
+      "capacityExclusions": [
+        {
+          "name": "360 Home Improvements",
+          "sourceUrls": [
+            "https://360hi.pro/areas"
+          ],
+          "evidence": "Existing historical audit documents South Florida offices and no specific Panama City outdoor protection installation coverage."
+        }
+      ],
+      "expectedMainSlug": "gulf-breeze-windows-blinds",
+      "profileUrl": "https://whoknowsapro.com/business/gulf-breeze-windows-blinds?region=panama-city-fl&trade=hurricane-shutters-impact-windows",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "cardCount": 1,
+      "cardWebsite": "https://gulfbreezewindows.com/",
+      "profileWebsite": "https://gulfbreezewindows.com/",
+      "websiteVerification": [
+        {
+          "url": "https://gulfbreezewindows.com/",
+          "http": 200,
+          "destination": "https://gulfbreezewindows.com/",
+          "identityAndServiceMatched": true
+        },
+        {
+          "url": "https://gulfbreezewindows.com/",
+          "http": 200,
+          "destination": "https://gulfbreezewindows.com/",
+          "identityAndServiceMatched": true
+        }
+      ],
+      "dataCommit": "acc46ff9c5c94bbe75326092cde27cf253d8e026",
+      "liveVerifiedOnProductionCommit": "acc46ff9c5c94bbe75326092cde27cf253d8e026"
+    },
+    {
+      "name": "Paint House",
+      "city": "perdido-key-fl",
+      "category": "painting",
+      "regions": [
+        "perdido-key-fl"
+      ],
+      "trades": [
+        "painting"
+      ],
+      "website": "https://painthouse.us/",
+      "sourceUrl": "https://painthouse.us/",
+      "sourceVerifiedAt": "2026-12-12",
+      "evidenceNote": "Paint House performs interior and exterior residential painting and describes work on Pensacola-area homes, including older East Hill houses and beach houses. Perdido Key is named explicitly in the service area on the company homepage and in the footer of its residential painting pages.",
+      "officialWebsiteFinalUrl": "https://painthouse.us/",
+      "providerRole": "direct-provider",
+      "customerScope": "residential",
+      "brandScope": "local_or_regional",
+      "brandEvidence": "The website identifies the Paint House painting crew as the direct local contractor and provides quotes and examples of its own painting work.",
+      "identityEvidence": "The website identifies the Paint House painting crew as the direct local contractor and provides quotes and examples of its own painting work.",
+      "providerEvidence": "The website identifies the Paint House painting crew as the direct local contractor and provides quotes and examples of its own painting work.",
+      "customerEvidence": "Paint House performs interior and exterior residential painting and describes work on Pensacola-area homes, including older East Hill houses and beach houses.",
+      "customerSourceUrl": "https://painthouse.us/exterior-painting",
+      "geographicEvidence": "Perdido Key is named explicitly in the service area on the company homepage and in the footer of its residential painting pages.",
+      "geographicSourceUrl": "https://painthouse.us/",
+      "supportingUrls": [
+        "https://painthouse.us/",
+        "https://painthouse.us/exterior-painting",
+        "https://painthouse.us/about",
+        "https://painthouse.us/services"
+      ],
+      "baselineBusiness": false,
+      "status": "deployed_and_live_verified",
+      "publicPageUrl": "https://whoknowsapro.com/perdido-key-fl/painting",
+      "baselineDisplayed": 20,
+      "capacityExclusions": [
+        {
+          "name": "TMaso Restoration",
+          "sourceUrls": [
+            "https://tmasorestoration.com/construction.html",
+            "https://tmasorestoration.com/lander"
+          ],
+          "evidence": "The listed construction website leads to a parked domain without company service content."
+        }
+      ],
+      "expectedMainSlug": "paint-house",
+      "profileUrl": "https://whoknowsapro.com/business/paint-house?region=perdido-key-fl&trade=painting",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "cardCount": 1,
+      "cardWebsite": "https://painthouse.us/",
+      "profileWebsite": "https://painthouse.us/",
+      "websiteVerification": [
+        {
+          "url": "https://painthouse.us/",
+          "http": 200,
+          "destination": "https://painthouse.us/",
+          "identityAndServiceMatched": true
+        },
+        {
+          "url": "https://painthouse.us/",
+          "http": 200,
+          "destination": "https://painthouse.us/",
+          "identityAndServiceMatched": true
+        }
+      ],
+      "dataCommit": "acc46ff9c5c94bbe75326092cde27cf253d8e026",
+      "liveVerifiedOnProductionCommit": "acc46ff9c5c94bbe75326092cde27cf253d8e026"
+    },
+    {
+      "name": "Salty Dog Marine",
+      "city": "orange-beach-al",
+      "category": "marine-services",
+      "regions": [
+        "orange-beach-al"
+      ],
+      "trades": [
+        "marine-services"
+      ],
+      "website": "https://saltydogob.com/",
+      "sourceUrl": "https://saltydogob.com/",
+      "sourceVerifiedAt": "2026-12-12",
+      "evidenceNote": "The boat shop directly repairs engines and boat electrical systems for boat owners and provides marine maintenance and installation work. The first-party homepage identifies its actual Orange Beach, Alabama operation and explicitly lists Orange Beach for direct shop or mobile service.",
+      "officialWebsiteFinalUrl": "https://saltydogob.com/",
+      "providerRole": "direct-provider",
+      "customerScope": "consumer",
+      "brandScope": "local_or_regional",
+      "brandEvidence": "Its official homepage describes the locally owned Orange Beach boat shop and directs customers to its own marine repair and maintenance team.",
+      "identityEvidence": "Its official homepage describes the locally owned Orange Beach boat shop and directs customers to its own marine repair and maintenance team.",
+      "providerEvidence": "Its official homepage describes the locally owned Orange Beach boat shop and directs customers to its own marine repair and maintenance team.",
+      "customerEvidence": "The boat shop directly repairs engines and boat electrical systems for boat owners and provides marine maintenance and installation work.",
+      "customerSourceUrl": "https://saltydogob.com/",
+      "geographicEvidence": "The first-party homepage identifies its actual Orange Beach, Alabama operation and explicitly lists Orange Beach for direct shop or mobile service.",
+      "geographicSourceUrl": "https://saltydogob.com/",
+      "supportingUrls": [
+        "https://saltydogob.com/"
+      ],
+      "baselineBusiness": true,
+      "status": "deployed_and_live_verified",
+      "publicPageUrl": "https://whoknowsapro.com/orange-beach-al/marine-services",
+      "baselineDisplayed": 20,
+      "capacityExclusions": [
+        {
+          "name": "Alphatec Marine Electronics",
+          "sourceUrls": [
+            "https://www.alphatecmarine.com/"
+          ],
+          "evidence": "Historical audit found the Destin operation but no specific Orange Beach or county recreational service-area evidence."
+        }
+      ],
+      "expectedMainSlug": "salty-dog-marine",
+      "profileUrl": "https://whoknowsapro.com/business/salty-dog-marine?region=orange-beach-al&trade=marine-services",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "cardCount": 1,
+      "cardWebsite": "https://saltydogob.com/",
+      "profileWebsite": "https://saltydogob.com/",
+      "websiteVerification": [
+        {
+          "url": "https://saltydogob.com/",
+          "http": 200,
+          "destination": "https://saltydogob.com/",
+          "identityAndServiceMatched": true
+        },
+        {
+          "url": "https://saltydogob.com/",
+          "http": 200,
+          "destination": "https://saltydogob.com/",
+          "identityAndServiceMatched": true
+        }
+      ],
+      "dataCommit": "acc46ff9c5c94bbe75326092cde27cf253d8e026",
+      "liveVerifiedOnProductionCommit": "acc46ff9c5c94bbe75326092cde27cf253d8e026"
+    }
+  ],
+  "publication": {
+    "commitSha": "acc46ff9c5c94bbe75326092cde27cf253d8e026",
+    "deploymentId": "dpl_BVLkbeNJMnZEnc248oLDvWPdMR22",
+    "deploymentUrl": "https://vercel.com/gitmark80s-projects/who-knows-a-pro/BVLkbeNJMnZEnc248oLDvWPdMR22",
+    "productionUrl": "https://whoknowsapro.com",
+    "state": "READY",
+    "githubCiRunId": 49037376541,
+    "githubCiConclusion": "success",
+    "committedPlacements": 4,
+    "deployedPlacements": 4,
+    "liveVerifiedPlacements": 4,
+    "awaitingMainPublication": 0,
+    "awaitingDeployment": 0,
+    "awaitingLiveVerification": 0,
+    "nationalRemovalsAwaitingLiveVerification": 0
+  },
+  "nationalVisibilityRemovals": 28,
+  "nationalBrandReview": [
+    {
+      "name": "Poseidon Marine National LLC",
+      "domains": [
+        "poseidonmarine.com",
+        "poseidonmobilemarinemechanic.com"
+      ],
+      "sourceUrls": [
+        "https://poseidonmarine.com/contact-us/",
+        "https://poseidonmarine.com/terms-conditions/",
+        "https://www.poseidonmobilemarinemechanic.com/contact"
+      ],
+      "evidence": "The official terms name the national operating company. Its official contact page includes California, Connecticut, Texas and multiple Southeastern states. The second domain shows the same Ruskin office and an email address at poseidonmarine.com.",
+      "liveBaselineCards": 28,
+      "livePlacementsRemoved": 28,
+      "publicPagesChecked": 27
+    }
+  ],
+  "nationalVisibilityEvidenceFile": "reports/national-brand-fill1000gd-2026-12-12.json",
+  "placementEvidenceFile": "reports/placement-evidence-fill1000gd-2026-12-12.json",
+  "pendingCandidatesFile": "reports/pending-candidates-fill1000gd-2026-12-12.json",
+  "historicalFlagsFile": "reports/historical-flags-fill1000gd-2026-12-12.json",
+  "historicalFlagCount": 612,
+  "freshHistoricalFlagCount": 26,
+  "historicalFlagReasonCounts": {
+    "unsupported_residential_service": 142,
+    "duplicate_identity": 13,
+    "unsupported_geography": 367,
+    "intermediary_status": 5,
+    "incorrect_category": 65,
+    "national_brand": 98,
+    "unsupported_local_operator": 5,
+    "invalid_official_website": 95
+  },
+  "fullyAuditedPages": [
+    {
+      "city": "auburn-al",
+      "category": "hurricane-shutters-impact-windows",
+      "count": 0,
+      "stage": "carried_forward_full_audit"
+    },
+    {
+      "city": "biloxi-ms",
+      "category": "auto-body-collision",
+      "count": 4,
+      "stage": "carried_forward_full_audit"
+    },
+    {
+      "city": "birmingham-al",
+      "category": "hurricane-shutters-impact-windows",
+      "count": 1,
+      "stage": "carried_forward_full_audit"
+    },
+    {
+      "city": "crestview-fl",
+      "category": "auto-body-collision",
+      "count": 3,
+      "stage": "fresh_full_page_audit"
+    },
+    {
+      "city": "fairhope-al",
+      "category": "auto-body-collision",
+      "count": 3,
+      "stage": "carried_forward_full_audit"
+    },
+    {
+      "city": "grayton-beach-fl",
+      "category": "auto-body-collision",
+      "count": 1,
+      "stage": "fresh_full_page_audit"
+    },
+    {
+      "city": "gulfport-ms",
+      "category": "irrigation-sprinkler-repair",
+      "count": 3,
+      "stage": "carried_forward_full_audit"
+    },
+    {
+      "city": "panama-city-beach-fl",
+      "category": "auto-body-collision",
+      "count": 1,
+      "stage": "carried_forward_full_audit"
+    },
+    {
+      "city": "panama-city-fl",
+      "category": "auto-body-collision",
+      "count": 4,
+      "stage": "carried_forward_full_audit"
+    },
+    {
+      "city": "perdido-key-fl",
+      "category": "auto-body-collision",
+      "count": 2,
+      "stage": "carried_forward_full_audit"
+    }
+  ],
+  "partialPriorityAudits": [
+    {
+      "city": "destin-fl",
+      "category": "auto-body-collision",
+      "sourceVerifiedAt": "2026-12-10",
+      "displayed": 7,
+      "verifiedQualifyingLowerBound": 5,
+      "verifiedBusinesses": [
+        {
+          "name": "A1 Collision Repair",
+          "sourceUrls": [
+            "https://a1collisionshop.com/collision-repair-destin-fl"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "All Pro Paint and Body",
+          "sourceUrls": [
+            "https://allpropaintandbody.com/Accessibility?domain=allpropaintandbody"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "Coastal Excellence Mobile Dent Repair",
+          "sourceUrls": [
+            "https://www.coastalexcellencemobiledentrepair.com/location/destin-florida"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "Mullins Auto Body",
+          "sourceUrls": [
+            "https://www.mullinsautobody850.com/services"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "Transcendent Paintless Dent Removal",
+          "sourceUrls": [
+            "https://pensacoladentrepair.com/"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        }
+      ],
+      "verificationBlockers": [
+        {
+          "name": "Gross & Son Paint & Body Shop",
+          "sourceUrls": [
+            "https://grossandson.net/services/"
+          ],
+          "reason": "Indexed first-party page names this city for collision repair. Direct requests to the listed official destination returned HTTP 403, so destination verification remains pending."
+        },
+        {
+          "name": "Crestview Paint & Body",
+          "sourceUrls": [
+            "https://crestviewpaintandbody.com/"
+          ],
+          "reason": "The official site describes its Crestview operation and countywide reputation. City-specific or explicit countywide collision-service coverage is still unconfirmed."
+        }
+      ]
+    },
+    {
+      "city": "fort-walton-beach-fl",
+      "category": "auto-body-collision",
+      "sourceVerifiedAt": "2026-12-10",
+      "displayed": 10,
+      "verifiedQualifyingLowerBound": 8,
+      "verifiedBusinesses": [
+        {
+          "name": "A1 Collision Repair",
+          "sourceUrls": [
+            "https://a1collisionshop.com/",
+            "https://a1collisionshop.com/assets/index-_-vAXhgT.js"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "All Pro Paint and Body",
+          "sourceUrls": [
+            "https://allpropaintandbody.com/"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "Beal Paint and Body",
+          "sourceUrls": [
+            "https://bealpaintandbody.com/"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "Coastal Excellence Mobile Dent Repair",
+          "sourceUrls": [
+            "https://www.coastalexcellencemobiledentrepair.com/location/fort-walton-beach-fl"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "Emerald Coast Collision Repair",
+          "sourceUrls": [
+            "https://emeraldcoastcollisionrepair.com/"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "Fort Walton Beach Auto & Body Repair",
+          "sourceUrls": [
+            "https://www.fortwaltonbeachautoandbodyrepair.com/"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "Miracle Strip Body Shop",
+          "sourceUrls": [
+            "https://www.miraclestripbodyshop.com/"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "Transcendent Paintless Dent Removal",
+          "sourceUrls": [
+            "https://pensacoladentrepair.com/"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        }
+      ],
+      "verificationBlockers": [
+        {
+          "name": "Gross & Son Paint & Body Shop",
+          "sourceUrls": [
+            "https://grossandson.net/services/"
+          ],
+          "reason": "Indexed first-party page names this city for collision repair. Direct requests to the listed official destination returned HTTP 403, so destination verification remains pending."
+        },
+        {
+          "name": "Crestview Paint & Body",
+          "sourceUrls": [
+            "https://crestviewpaintandbody.com/"
+          ],
+          "reason": "The official site describes its Crestview operation and countywide reputation. City-specific or explicit countywide collision-service coverage is still unconfirmed."
+        }
+      ]
+    },
+    {
+      "city": "crestview-fl",
+      "category": "tree-service",
+      "sourceVerifiedAt": "2026-12-12",
+      "displayed": 21,
+      "verifiedQualifyingLowerBound": 9,
+      "verifiedBusinesses": [
+        {
+          "name": "Backridge Tree Service",
+          "sourceUrls": [
+            "https://backridgetreeservice.com/"
+          ],
+          "evidence": "Official service-area text includes Crestview, and its arborists offer residential removal and pruning."
+        },
+        {
+          "name": "Cornerstone",
+          "sourceUrls": [
+            "https://cornerstone.enterprises/service-areas/"
+          ],
+          "evidence": "The provider names Crestview and offers homeowner tree removal, trimming and palm care."
+        },
+        {
+          "name": "Dempsey’s Tree & Land Development",
+          "sourceUrls": [
+            "https://www.dempseystreeandland.com/service-areas"
+          ],
+          "evidence": "The company’s tree removal, trimming and stump grinding service expressly covers residential property and names Crestview."
+        },
+        {
+          "name": "Diven Tree Services",
+          "sourceUrls": [
+            "https://www.diventreeservices.com/"
+          ],
+          "evidence": "Local Crestview headquarters and dedicated residential tree care, trimming and removal services."
+        },
+        {
+          "name": "Happy Saplings LLC",
+          "sourceUrls": [
+            "https://happysaplingstreecare.com/"
+          ],
+          "evidence": "The company offers tree care to homeowners and explicitly names Crestview as a service area."
+        },
+        {
+          "name": "Landscaping Plus of Crestview",
+          "sourceUrls": [
+            "https://landscapingpluscrestview.com/"
+          ],
+          "evidence": "Official Crestview location and service description for residential landscaping with tree removal and trimming."
+        },
+        {
+          "name": "Octopus Solutions",
+          "sourceUrls": [
+            "https://www.octopussolutionsllc.com/services/tree-removal"
+          ],
+          "evidence": "The dedicated tree removal page describes homeowner removal and identifies Crestview as served."
+        },
+        {
+          "name": "Tri-State Tree Service",
+          "sourceUrls": [
+            "https://tristatetree.com/"
+          ],
+          "evidence": "The official site lists Crestview and offers homeowner removal and tree care from its regional operation."
+        },
+        {
+          "name": "Buck's Lawn and Tree Service",
+          "sourceUrls": [
+            "https://buckslawnandtreeservicellc.com/",
+            "https://buckslawnandtreeservicellc.com/residential-services/",
+            "https://buckslawnandtreeservicellc.com/about/"
+          ],
+          "evidence": "Buck’s residential service page describes tree removal, trimming and pruning and emergency response for homeowners and residential properties. The official homepage identifies a Crestview, Florida operation and explicitly offers tree care to homeowners in Crestview."
+        }
+      ],
+      "verificationBlockers": [
+        {
+          "name": "RCP Landscape & Maintenance",
+          "sourceUrls": [
+            "https://rcplandscapefl.com/"
+          ],
+          "reason": "The listed website was blocked by its WAF. Direct site content was unavailable."
+        },
+        {
+          "name": "Lawnmasters PC",
+          "sourceUrls": [
+            "https://lawnmasterspc.com/lawn-landscape-services-in-panama-city-fl-surrounding-areas/"
+          ],
+          "reason": "The exact official link returned no readable content in the check. Crestview residential tree care remains unverified."
+        },
+        {
+          "name": "LGM Landscape & Irrigation",
+          "sourceUrls": [
+            "https://lgmlandscapeandirrigation.com/landscaping"
+          ],
+          "reason": "Residential Crestview landscaping is supported, but a qualifying tree-service offering was not established on the listed page."
+        },
+        {
+          "name": "Stump Depot",
+          "sourceUrls": [
+            "https://stumpdepot.com/"
+          ],
+          "reason": "Residential tree care is supported. The indexed homepage gives only broad Florida Panhandle coverage. Specific coverage needs a source."
+        }
+      ],
+      "unsupportedHistoricalNames": [
+        "K & K Solutions Inc.",
+        "Logan The Tree Man",
+        "Nunez Lawn Care & Landscaping Inc.",
+        "EMP Construction & Land Development",
+        "Florida Tree Medics"
+      ],
+      "status": "partially_audited"
+    }
+  ],
+  "priorityShortages": [
+    {
+      "city_slug": "crestview-fl",
+      "category_slug": "appliance-repair",
+      "baseline_displayed": 9,
+      "current_displayed": 9,
+      "display_deficit": 11,
+      "new_business_placements_live_verified": 0,
+      "baseline_business_placements_live_verified": 0,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 2,
+      "qualifying_deficit_minimum": 13,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": "",
+      "qualifying_deficit_exact": "",
+      "qualifying_audit_status": "unknown",
+      "qualifying_count_lower_bound": 0
+    },
+    {
+      "city_slug": "crestview-fl",
+      "category_slug": "auto-body-collision",
+      "baseline_displayed": 4,
+      "current_displayed": 4,
+      "display_deficit": 16,
+      "new_business_placements_live_verified": 0,
+      "baseline_business_placements_live_verified": 0,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 1,
+      "qualifying_deficit_minimum": 17,
+      "qualifying_deficit_minimum_recent_audit": 17,
+      "qualifying_count_exact": 3,
+      "qualifying_deficit_exact": 17,
+      "qualifying_audit_status": "fresh_full_page_audit",
+      "qualifying_count_lower_bound": 3
+    },
+    {
+      "city_slug": "destin-fl",
+      "category_slug": "auto-body-collision",
+      "baseline_displayed": 7,
+      "current_displayed": 7,
+      "display_deficit": 13,
+      "new_business_placements_live_verified": 0,
+      "baseline_business_placements_live_verified": 0,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 2,
+      "qualifying_deficit_minimum": 15,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": "",
+      "qualifying_deficit_exact": "",
+      "qualifying_audit_status": "partially_audited",
+      "qualifying_count_lower_bound": 5
+    },
+    {
+      "city_slug": "fort-walton-beach-fl",
+      "category_slug": "appliance-repair",
+      "baseline_displayed": 12,
+      "current_displayed": 12,
+      "display_deficit": 8,
+      "new_business_placements_live_verified": 0,
+      "baseline_business_placements_live_verified": 0,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 0,
+      "qualifying_deficit_minimum": 8,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": "",
+      "qualifying_deficit_exact": "",
+      "qualifying_audit_status": "unknown",
+      "qualifying_count_lower_bound": 0
+    },
+    {
+      "city_slug": "grayton-beach-fl",
+      "category_slug": "auto-body-collision",
+      "baseline_displayed": 1,
+      "current_displayed": 1,
+      "display_deficit": 19,
+      "new_business_placements_live_verified": 0,
+      "baseline_business_placements_live_verified": 0,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 0,
+      "qualifying_deficit_minimum": 19,
+      "qualifying_deficit_minimum_recent_audit": 19,
+      "qualifying_count_exact": 1,
+      "qualifying_deficit_exact": 19,
+      "qualifying_audit_status": "fresh_full_page_audit",
+      "qualifying_count_lower_bound": 1
+    },
+    {
+      "city_slug": "orange-beach-al",
+      "category_slug": "marine-services",
+      "baseline_displayed": 20,
+      "current_displayed": 21,
+      "display_deficit": 0,
+      "new_business_placements_live_verified": 0,
+      "baseline_business_placements_live_verified": 1,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 2,
+      "qualifying_deficit_minimum": 1,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": "",
+      "qualifying_deficit_exact": "",
+      "qualifying_audit_status": "partially_audited",
+      "qualifying_count_lower_bound": 1
+    },
+    {
+      "city_slug": "panama-city-beach-fl",
+      "category_slug": "pest-control",
+      "baseline_displayed": 8,
+      "current_displayed": 9,
+      "display_deficit": 11,
+      "new_business_placements_live_verified": 0,
+      "baseline_business_placements_live_verified": 1,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 0,
+      "qualifying_deficit_minimum": 11,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": "",
+      "qualifying_deficit_exact": "",
+      "qualifying_audit_status": "partially_audited",
+      "qualifying_count_lower_bound": 1
+    },
+    {
+      "city_slug": "panama-city-fl",
+      "category_slug": "auto-body-collision",
+      "baseline_displayed": 5,
+      "current_displayed": 5,
+      "display_deficit": 15,
+      "new_business_placements_live_verified": 0,
+      "baseline_business_placements_live_verified": 0,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 1,
+      "qualifying_deficit_minimum": 16,
+      "qualifying_deficit_minimum_recent_audit": 16,
+      "qualifying_count_exact": 4,
+      "qualifying_deficit_exact": 16,
+      "qualifying_audit_status": "carried_forward_full_audit",
+      "qualifying_count_lower_bound": 4
+    },
+    {
+      "city_slug": "panama-city-fl",
+      "category_slug": "hurricane-shutters-impact-windows",
+      "baseline_displayed": 20,
+      "current_displayed": 21,
+      "display_deficit": 0,
+      "new_business_placements_live_verified": 0,
+      "baseline_business_placements_live_verified": 1,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 1,
+      "qualifying_deficit_minimum": 0,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": "",
+      "qualifying_deficit_exact": "",
+      "qualifying_audit_status": "partially_audited",
+      "qualifying_count_lower_bound": 1
+    },
+    {
+      "city_slug": "perdido-key-fl",
+      "category_slug": "painting",
+      "baseline_displayed": 20,
+      "current_displayed": 21,
+      "display_deficit": 0,
+      "new_business_placements_live_verified": 1,
+      "baseline_business_placements_live_verified": 0,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 1,
+      "qualifying_deficit_minimum": 0,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": "",
+      "qualifying_deficit_exact": "",
+      "qualifying_audit_status": "partially_audited",
+      "qualifying_count_lower_bound": 1
+    }
+  ],
+  "freshFullPageAudits": [
+    {
+      "city": "grayton-beach-fl",
+      "category": "auto-body-collision",
+      "count": 1,
+      "verified": [
+        {
+          "name": "Coastal Excellence Mobile Dent Repair",
+          "website": "https://www.coastalexcellencemobiledentrepair.com/location/grayton-beach-fl",
+          "evidence": "A local family-run shop directly provides mobile, paintless repair of consumer vehicle dents in Grayton Beach. The official city-specific site works."
+        }
+      ],
+      "unsupported": [],
+      "stage": "fresh_full_page_audit",
+      "sourceVerifiedAt": "2026-12-12",
+      "publicPageUrl": "https://whoknowsapro.com/grayton-beach-fl/auto-body-collision"
+    },
+    {
+      "city": "crestview-fl",
+      "category": "auto-body-collision",
+      "count": 3,
+      "verified": [
+        {
+          "name": "A1 Collision Repair",
+          "website": "https://a1collisionshop.com/collision-repair-crestview-fl",
+          "evidence": "The first-party page explicitly serves Crestview drivers with body repairs and paint from its Fort Walton Beach shop."
+        },
+        {
+          "name": "Crestview Paint & Body",
+          "website": "https://crestviewpaintandbody.com/",
+          "evidence": "The first-party site shows its actual Crestview location, household-vehicle collision repair, paint, and frame work."
+        },
+        {
+          "name": "Transcendent Paintless Dent Removal",
+          "website": "https://pensacoladentrepair.com/",
+          "evidence": "The local company directly offers paintless repair of customer vehicle dents and hail damage. Its service area explicitly names Crestview."
+        }
+      ],
+      "unsupported": [
+        {
+          "name": "All Pro Paint and Body",
+          "reason": "First-party coverage established for Fort Walton Beach. Current official material does not establish the target city.",
+          "website": "https://allpropaintandbody.com/"
+        }
+      ],
+      "stage": "fresh_full_page_audit",
+      "sourceVerifiedAt": "2026-12-12",
+      "publicPageUrl": "https://whoknowsapro.com/crestview-fl/auto-body-collision"
+    }
+  ],
+  "historicalCommercialNetworkChecks": [
+    {
+      "name": "Retail Fix It",
+      "sourceUrls": [
+        "https://retailfixit.com/",
+        "https://whoknowsapro.com/business/retail-fix-it"
+      ],
+      "profileHttp": 404,
+      "status": "already_excluded",
+      "evidence": "The official site serves nationwide retail facilities and describes vendor work. No local residential locksmith offering."
+    },
+    {
+      "name": "Command7",
+      "sourceUrls": [
+        "https://www.command7.com/",
+        "https://whoknowsapro.com/business/command7"
+      ],
+      "profileHttp": 404,
+      "status": "already_excluded",
+      "evidence": "The official website describes national building and facility maintenance."
+    },
+    {
+      "name": "Total Building Solutions, Inc.",
+      "sourceUrls": [
+        "https://totalbuilding.solutions/services",
+        "https://whoknowsapro.com/business/total-building-solutions-inc"
+      ],
+      "profileHttp": 200,
+      "status": "historical_flag_public",
+      "evidence": "Existing residential and geographic flags remain. The current source describes facility plumbing work."
+    }
+  ],
+  "retailFixIt": {
+    "name": "Retail Fix It",
+    "sourceUrls": [
+      "https://retailfixit.com/",
+      "https://whoknowsapro.com/business/retail-fix-it"
+    ],
+    "profileHttp": 404,
+    "status": "already_excluded",
+    "evidence": "The official site serves nationwide retail facilities and describes vendor work. No local residential locksmith offering."
+  },
+  "displayedCountDrift": [],
+  "research": {
+    "distinctNamedBusinessesAndLeadsWithRecordedDecision": 53,
+    "sourceUrlsDirectlyChecked": 179,
+    "distinctSourceDomainsDirectlyChecked": 122,
+    "currentPendingDecisions": 27,
+    "combinedPending": 924,
+    "blockers": [
+      "Many locally owned providers with suitable websites were already listed.",
+      "Unresolved leads lacked a working first-party site, a specific service area, verified capacity, or evidence that the business directly performs the service."
+    ]
+  },
+  "runCandidateDecisions": [
+    {
+      "name": "Cook's Pest Control",
+      "city": "panama-city-fl",
+      "category": "pest-control",
+      "sourceVerifiedAt": "2026-12-12",
+      "sourceUrls": [
+        "https://cookspest.com/branch/panama-city/"
+      ],
+      "reason": "The company verifies a local residential branch. The baseline already has this exact domain, city and category. Existing visibility may be managed separately.",
+      "status": "already_present"
+    },
+    {
+      "name": "Zaps Pest Control LLC",
+      "city": "panama-city-fl",
+      "category": "pest-control",
+      "sourceVerifiedAt": "2026-12-12",
+      "sourceUrls": [
+        "https://zapspest.com/all-locations/"
+      ],
+      "reason": "The similarly named domain advertises Texas service. Verify an official domain belonging to the Florida business and evidence of local homeowner service.",
+      "status": "pending"
+    },
+    {
+      "name": "People 1st Home Services",
+      "city": "fort-walton-beach-fl",
+      "category": "appliance-repair",
+      "sourceVerifiedAt": "2026-12-12",
+      "sourceUrls": [
+        "https://people1sthomeservices.com/"
+      ],
+      "reason": "The website lists Niceville and Crestview and describes a Walton County core service area. It does not establish Fort Walton Beach coverage.",
+      "status": "pending"
+    },
+    {
+      "name": "Purvis Appliance Repair LLC",
+      "city": "crestview-fl",
+      "category": "appliance-repair",
+      "sourceVerifiedAt": "2026-12-12",
+      "sourceUrls": [
+        "https://purvisappliancerepair.com/"
+      ],
+      "reason": "The HTTP response did not return readable company or service content in the direct check. Existing listing requires a working endpoint.",
+      "status": "pending"
+    },
+    {
+      "name": "Allover Appliance Repair",
+      "city": "fort-walton-beach-fl",
+      "category": "appliance-repair",
+      "sourceVerifiedAt": "2026-12-12",
+      "sourceUrls": [
+        "https://floridapros.org/pro/fort-walton-beach/allover-appliance-repair/"
+      ],
+      "reason": "Directory lead only. A working first-party website and specific household appliance work remain unverified.",
+      "status": "pending"
+    },
+    {
+      "name": "Second Chance Used Appliances & Repair",
+      "city": "fort-walton-beach-fl",
+      "category": "appliance-repair",
+      "sourceVerifiedAt": "2026-12-12",
+      "sourceUrls": [
+        "https://www.bbb.org/us/fl/fort-walton-beach/profile/small-appliance-services/second-chance-used-appliances-repair-0683-90022120"
+      ],
+      "reason": "Business identity is discoverable, but no official website was verified.",
+      "status": "pending"
+    },
+    {
+      "name": "Cal's Appliance Repair",
+      "city": "fort-walton-beach-fl",
+      "category": "appliance-repair",
+      "sourceVerifiedAt": "2026-12-12",
+      "sourceUrls": [
+        "https://www.calsappliancerepair.com/appliance-repair-service"
+      ],
+      "reason": "First-party household repair checked. Existing placement in baseline.",
+      "status": "already_present"
+    },
+    {
+      "name": "Crestview appliance repair landing page",
+      "city": "crestview-fl",
+      "category": "appliance-repair",
+      "sourceVerifiedAt": "2026-12-12",
+      "sourceUrls": [
+        "https://crestview-fl.appliancesrepairs.co/contact-us.php"
+      ],
+      "reason": "Local-branded landing page lacks a verifiable local business identity and geographic operation.",
+      "status": "pending"
+    },
+    {
+      "name": "Marcos Irrigation Repair",
+      "city": "crestview-fl",
+      "category": "irrigation-sprinkler-repair",
+      "sourceVerifiedAt": "2026-12-12",
+      "sourceUrls": [
+        "https://crestview-fl.marcosirrigationrepair.com/contact"
+      ],
+      "reason": "Its own disclosure says it connects homeowners to independent providers and takes no responsibility for their work.",
+      "status": "ineligible"
+    },
+    {
+      "name": "Sunshine Irrigation Co",
+      "city": "crestview-fl",
+      "category": "irrigation-sprinkler-repair",
+      "sourceVerifiedAt": "2026-12-12",
+      "sourceUrls": [
+        "https://sunshineirrigationco.com/contact"
+      ],
+      "reason": "Already listed for this city and category.",
+      "status": "already_present"
+    },
+    {
+      "name": "Terry's Landscape",
+      "city": "crestview-fl",
+      "category": "irrigation-sprinkler-repair",
+      "sourceVerifiedAt": "2026-12-12",
+      "sourceUrls": [
+        "https://www.terryslandscapinginc.com/irrigation-systems"
+      ],
+      "reason": "Explicit local residential irrigation proof and existing placement.",
+      "status": "already_present"
+    },
+    {
+      "name": "House 2 House Lawn Care",
+      "city": "crestview-fl",
+      "category": "irrigation-sprinkler-repair",
+      "sourceVerifiedAt": "2026-12-12",
+      "sourceUrls": [
+        "https://house2houselawns.com/"
+      ],
+      "reason": "Official service and city corroborated. Same placement in baseline.",
+      "status": "already_present"
+    },
+    {
+      "name": "Wreck-A-Mended Collision Center",
+      "city": "panama-city-fl",
+      "category": "auto-body-collision",
+      "sourceVerifiedAt": "2026-12-12",
+      "sourceUrls": [
+        "https://www.bbb.org/us/fl/panama-city/profile/auto-body-repair-and-painting/wreck-a-mended-collision-center-0683-8000446"
+      ],
+      "reason": "No working first-party website was identified.",
+      "status": "pending"
+    },
+    {
+      "name": "S & L Auto Body",
+      "city": "crestview-fl",
+      "category": "auto-body-collision",
+      "sourceVerifiedAt": "2026-12-12",
+      "sourceUrls": [
+        "https://www.mechanicadvisor.com/fl/crestview/s-and-l-auto-body-inc"
+      ],
+      "reason": "A working official site remains unverified.",
+      "status": "pending"
+    },
+    {
+      "name": "D'luxe Automotive",
+      "city": "destin-fl",
+      "category": "auto-body-collision",
+      "sourceVerifiedAt": "2026-12-12",
+      "sourceUrls": [
+        "https://www.autotechiq.com/auto-repair-shop/113739/dluxe-automotive"
+      ],
+      "reason": "Only a third-party candidate lead. Direct collision repair and the official site are unresolved.",
+      "status": "pending"
+    },
+    {
+      "name": "Destin Collision",
+      "city": "destin-fl",
+      "category": "auto-body-collision",
+      "sourceVerifiedAt": "2026-12-12",
+      "sourceUrls": [
+        "https://www.yellowpages.com/destin-fl/mip/destin-collision-inc-12585983"
+      ],
+      "reason": "Unresolved current operating identity and official site.",
+      "status": "pending"
+    },
+    {
+      "name": "Mike's Auto Collision",
+      "city": "panama-city-fl",
+      "category": "auto-body-collision",
+      "sourceVerifiedAt": "2026-12-12",
+      "sourceUrls": [
+        "https://www.mikesautocollision.net/collision-repair"
+      ],
+      "reason": "The website confirms local collision repair and the existing card was seen.",
+      "status": "already_present"
+    },
+    {
+      "name": "The Dent-ist Paintless Dent Repair",
+      "city": "panama-city-beach-fl",
+      "category": "auto-body-collision",
+      "sourceVerifiedAt": "2026-12-12",
+      "sourceUrls": [
+        "https://panamacitydentrepair.com/"
+      ],
+      "reason": "The official site names Panama City only. Panama City Beach was seen on a third-party lead.",
+      "status": "pending"
+    },
+    {
+      "name": "FNF Pools",
+      "city": "panama-city-fl",
+      "category": "pool-installation",
+      "sourceVerifiedAt": "2026-12-12",
+      "sourceUrls": [
+        "https://fnfpools.com/"
+      ],
+      "reason": "The existing site returned 503. Recheck the official service destination before completion.",
+      "status": "pending"
+    },
+    {
+      "name": "J&K Better Pools",
+      "city": "crestview-fl",
+      "category": "pool-service",
+      "sourceVerifiedAt": "2026-12-12",
+      "sourceUrls": [
+        "https://jandkbetterpools.com/about-us"
+      ],
+      "reason": "Same brand and placement in baseline.",
+      "status": "already_present"
+    },
+    {
+      "name": "Beyond Blue Pool Maintenance and Service",
+      "city": "crestview-fl",
+      "category": "pool-service",
+      "sourceVerifiedAt": "2026-12-12",
+      "sourceUrls": [
+        "https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResultDetail?aggregateId=flal-l18000154866-f4103fb4-82da-4972-a7cc-13a345690bb0"
+      ],
+      "reason": "State business record is identity evidence. Official website and current residential coverage remain unresolved.",
+      "status": "pending"
+    },
+    {
+      "name": "Fort Walton Beach Insulation",
+      "city": "fort-walton-beach-fl",
+      "category": "insulation",
+      "sourceVerifiedAt": "2026-12-12",
+      "sourceUrls": [
+        "https://www.fortwaltonbeachinsulation.com/about"
+      ],
+      "reason": "Investigate whether this generic name is an operating company and who fulfills the jobs.",
+      "status": "pending"
+    },
+    {
+      "name": "Wisco Pen Electric LLC",
+      "city": "fort-walton-beach-fl",
+      "category": "generator-installation",
+      "sourceVerifiedAt": "2026-12-12",
+      "sourceUrls": [
+        "https://wisco.kohlergeneratordealer.com/service/installation"
+      ],
+      "reason": "The former provider-specific URL now redirects to a national dealer locator. A working company-specific website is required.",
+      "status": "pending"
+    },
+    {
+      "name": "Whittaker Electric",
+      "city": "panama-city-fl",
+      "category": "generator-installation",
+      "sourceVerifiedAt": "2026-12-12",
+      "sourceUrls": [
+        "https://whittakerelectric.com/residential-electrical.htm"
+      ],
+      "reason": "The company explicitly offers household generator electrical hookups and transfer switches. Confirm turnkey installation of the standby generator itself.",
+      "status": "pending"
+    },
+    {
+      "name": "Emerald Coast Insulation",
+      "city": "fort-walton-beach-fl",
+      "category": "insulation",
+      "sourceVerifiedAt": "2026-12-12",
+      "sourceUrls": [
+        "https://emeraldcoastinsulation.com/privacy-policy/"
+      ],
+      "reason": "The source mentions lead delivery. Confirm local operating identity and whether the company directly performs work before adding or counting.",
+      "status": "pending"
+    },
+    {
+      "name": "Emerald Coast Insulation",
+      "city": "panama-city-fl",
+      "category": "insulation",
+      "sourceVerifiedAt": "2026-12-12",
+      "sourceUrls": [
+        "https://emeraldcoastinsulation.com/"
+      ],
+      "reason": "Confirm the identity and direct operating role before using the first-party area claim.",
+      "status": "pending"
+    },
+    {
+      "name": "Peninsula Spray Foam Insulation",
+      "city": "panama-city-fl",
+      "category": "insulation",
+      "sourceVerifiedAt": "2026-12-12",
+      "sourceUrls": [
+        "https://www.peninsulasprayfoaminsulation.com/"
+      ],
+      "reason": "Residential spray foam and owner identified. The first-party region and approximate radius do not establish the requested city.",
+      "status": "pending"
+    },
+    {
+      "name": "Seaside Auto Care",
+      "city": "fort-walton-beach-fl",
+      "category": "auto-mechanics",
+      "sourceVerifiedAt": "2026-12-12",
+      "sourceUrls": [
+        "https://www.seasideautocare.com/our-services"
+      ],
+      "reason": "Explicit consumer mobile mechanical work and target city. Page has 23 displayed listings and current evidence does not establish an opening.",
+      "status": "pending"
+    },
+    {
+      "name": "Preferred Environmental Solutions",
+      "city": "destin-fl",
+      "category": "water-damage-mold-remediation",
+      "sourceVerifiedAt": "2026-12-12",
+      "sourceUrls": [
+        "https://preferredenviro.com/mold-remediation/"
+      ],
+      "reason": "Specific homeowner restoration and Destin coverage confirmed. An evidence-backed opening remains unresolved on the 20-record page.",
+      "status": "pending"
+    },
+    {
+      "name": "Grander Marine",
+      "city": "orange-beach-al",
+      "category": "marine-services",
+      "sourceVerifiedAt": "2026-12-12",
+      "sourceUrls": [
+        "https://www.grandermarine.com/service-department"
+      ],
+      "reason": "The direct fetch returned a challenge. Verify residence-oriented marine work and current branch identity from a working page.",
+      "status": "pending"
+    },
+    {
+      "name": "SeptiCall",
+      "city": "destin-fl",
+      "category": "septic-services",
+      "sourceVerifiedAt": "2026-12-12",
+      "sourceUrls": [
+        "https://septicall.com/florida/destin/"
+      ],
+      "reason": "Find-a-company directory with no evidence that it directly pumps tanks.",
+      "status": "ineligible"
+    },
+    {
+      "name": "Florida Septic & Sewer Service, Inc.",
+      "city": "destin-fl",
+      "category": "septic-services",
+      "sourceVerifiedAt": "2026-12-12",
+      "sourceUrls": [
+        "https://elbrusconsulting.wordpress.com/"
+      ],
+      "reason": "Already seeded for this page under the same first-party destination.",
+      "status": "already_present"
+    },
+    {
+      "name": "Bay Seamless Gutters",
+      "city": "panama-city-fl",
+      "category": "gutters",
+      "sourceVerifiedAt": "2026-12-12",
+      "sourceUrls": [
+        "https://www.bayseamlessgutters.com/"
+      ],
+      "reason": "Existing placement in the baseline.",
+      "status": "already_present"
+    },
+    {
+      "name": "Gutters By Design",
+      "city": "panama-city-fl",
+      "category": "gutters",
+      "sourceVerifiedAt": "2026-12-12",
+      "sourceUrls": [
+        "https://www.guttersbydesign.com/"
+      ],
+      "reason": "The site names Panama City Beach but does not establish Panama City specifically.",
+      "status": "pending"
+    },
+    {
+      "name": "Biloxi Gutter Installation Pros",
+      "city": "biloxi-ms",
+      "category": "gutters",
+      "sourceVerifiedAt": "2026-12-12",
+      "sourceUrls": [
+        "https://gutterinstallationbiloxims.com/service-areas/"
+      ],
+      "reason": "Verify the generic brand’s local ownership, who performs work and the operating identity.",
+      "status": "pending"
+    },
+    {
+      "name": "Tierce Plumbing and Septic Tank Services",
+      "city": "montgomery-al",
+      "category": "septic-services",
+      "sourceVerifiedAt": "2026-12-12",
+      "sourceUrls": [
+        "https://tierceplumbingandseptic.com/"
+      ],
+      "reason": "First-party fetch returned 503. Active customer and geography proof remain unresolved.",
+      "status": "pending"
+    },
+    {
+      "name": "S & J Irrigation",
+      "city": "dothan-al",
+      "category": "irrigation-sprinkler-repair",
+      "sourceVerifiedAt": "2026-12-12",
+      "sourceUrls": [
+        "https://www.sandjirrigation.com/"
+      ],
+      "reason": "Direct site inspection returned an unpublished website page.",
+      "status": "pending"
+    },
+    {
+      "name": "Auburn Spray Foam Insulation Pros",
+      "city": "auburn-al",
+      "category": "insulation",
+      "sourceVerifiedAt": "2026-12-12",
+      "sourceUrls": [
+        "https://auburnsprayfoaminsulation.com/disclaimer.html"
+      ],
+      "reason": "Verify the local operating identity and whether this business performs the home installations.",
+      "status": "pending"
+    },
+    {
+      "name": "Appliance Service Auburn",
+      "city": "auburn-al",
+      "category": "appliance-repair",
+      "sourceVerifiedAt": "2026-12-12",
+      "sourceUrls": [
+        "https://applianceserviceauburn.com/areas"
+      ],
+      "reason": "Home-repair service and identity confirmed. Already listed.",
+      "status": "already_present"
+    },
+    {
+      "name": "JRG Landscaping & Irrigation",
+      "city": "gulfport-ms",
+      "category": "irrigation-sprinkler-repair",
+      "sourceVerifiedAt": "2026-12-12",
+      "sourceUrls": [
+        "https://jrglandscapingandirrigation.com/"
+      ],
+      "reason": "Already listed for Gulfport.",
+      "status": "already_present"
+    },
+    {
+      "name": "William Smith Paint and Body",
+      "city": "gulfport-ms",
+      "category": "auto-body-collision",
+      "sourceVerifiedAt": "2026-12-12",
+      "sourceUrls": [
+        "https://www.williamsmithpaintandbody.com/"
+      ],
+      "reason": "Same business and placement already listed.",
+      "status": "already_present"
+    },
+    {
+      "name": "Lucassen Paint & Body",
+      "city": "fairhope-al",
+      "category": "auto-body-collision",
+      "sourceVerifiedAt": "2026-12-12",
+      "sourceUrls": [
+        "https://lucassenpaintandbody.com/"
+      ],
+      "reason": "Same business and placement already listed.",
+      "status": "already_present"
+    },
+    {
+      "name": "Anderson Power Services",
+      "city": "dothan-al",
+      "category": "generator-installation",
+      "sourceVerifiedAt": "2026-12-12",
+      "sourceUrls": [
+        "https://andersonpowerservices.com/about/dothan-local-office/"
+      ],
+      "reason": "Direct Dothan homeowner generator work verified. Already counted in the baseline display.",
+      "status": "already_present"
+    },
+    {
+      "name": "Tennessee Valley Marine",
+      "city": "huntsville-al",
+      "category": "marine-services",
+      "sourceVerifiedAt": "2026-12-12",
+      "sourceUrls": [
+        "https://tvmarine.com/boat-parts-huntsville-al-html/"
+      ],
+      "reason": "First-party consumer service and Huntsville coverage confirmed. Already listed.",
+      "status": "already_present"
+    }
+  ]
+}
