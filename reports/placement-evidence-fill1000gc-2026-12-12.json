@@ -3,9 +3,9 @@
   "baselineCommit": "fd22a0d8469c5c718b08fab0a165a84cd8d68772",
   "status": "prepared_for_main",
   "publication": {
-    "awaitingMainPublication": 2,
-    "awaitingDeployment": 2,
-    "awaitingLiveVerification": 2
+    "awaitingMainPublication": 1,
+    "awaitingDeployment": 1,
+    "awaitingLiveVerification": 1
   },
   "placements": [
     {
@@ -94,6 +94,55 @@
       "baselineDisplayed": 11,
       "capacityExclusions": [],
       "expectedMainSlug": "quincy-s-heating-air-conditioning"
+    },
+    {
+      "name": "Preferred Environmental Solutions",
+      "city": "panama-city-fl",
+      "category": "water-damage-mold-remediation",
+      "regions": [
+        "panama-city-fl"
+      ],
+      "trades": [
+        "water-damage-mold-remediation"
+      ],
+      "website": "https://preferredenviro.com/",
+      "sourceUrl": "https://preferredenviro.com/about-us/",
+      "sourceVerifiedAt": "2026-12-12",
+      "evidenceNote": "The local owner and his team provide emergency water extraction, restoration and mold remediation directly for homeowners and other property owners. Preferred Environmental Solutions explicitly lists Panama City and Bay County in its service area and describes direct restoration work for local homeowners.",
+      "officialWebsiteFinalUrl": "https://preferredenviro.com/",
+      "providerRole": "direct-provider",
+      "customerScope": "residential",
+      "brandScope": "local",
+      "brandEvidence": "Preferred Environmental Solutions names owner James D. Giles, provides direct project estimates and identifies the local operation on its own website.",
+      "identityEvidence": "Preferred Environmental Solutions names owner James D. Giles, provides direct project estimates and identifies the local operation on its own website.",
+      "providerEvidence": "Preferred Environmental Solutions names owner James D. Giles, provides direct project estimates and identifies the local operation on its own website.",
+      "customerEvidence": "The local owner and his team provide emergency water extraction, restoration and mold remediation directly for homeowners and other property owners.",
+      "customerSourceUrl": "https://preferredenviro.com/mold-remediation/",
+      "geographicEvidence": "Preferred Environmental Solutions explicitly lists Panama City and Bay County in its service area and describes direct restoration work for local homeowners.",
+      "geographicSourceUrl": "https://preferredenviro.com/about-us/",
+      "supportingUrls": [
+        "https://preferredenviro.com/",
+        "https://preferredenviro.com/contact/",
+        "https://preferredenviro.com/mold-remediation/",
+        "https://preferredenviro.com/about-us/",
+        "https://preferredenviro.com/water-damage-repair/",
+        "https://preferredenviro.com/services/"
+      ],
+      "baselineBusiness": false,
+      "status": "prepared_for_main",
+      "publicPageUrl": "https://whoknowsapro.com/panama-city-fl/water-damage-mold-remediation",
+      "baselineDisplayed": 20,
+      "capacityExclusions": [
+        {
+          "name": "TMaso Restoration",
+          "sourceUrls": [
+            "https://tmasorestoration.com/construction.html",
+            "https://tmasorestoration.com/lander"
+          ],
+          "reason": "The linked construction URL redirects visitors in JavaScript to a parked domain landing page rather than working official service content."
+        }
+      ],
+      "expectedMainSlug": "preferred-environmental-solutions"
     }
   ]
 }
