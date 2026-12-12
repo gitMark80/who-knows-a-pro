@@ -1,8 +1,21 @@
 {
   "runDate": "2026-12-11",
   "baselineCommit": "0777c1486de65ff6448172889ce24329b86b3b98",
-  "status": "qualified_for_publication",
-  "records": [
+  "publication": {
+    "commitSha": "aa0ef290ed0c521ede699801051718312f335259",
+    "productionDeploymentId": "dpl_AwiiQo3A5YAHokWf3ujNvPbaqWVg",
+    "deploymentState": "READY",
+    "deploymentUrl": "https://vercel.com/gitmark80s-projects/who-knows-a-pro/AwiiQo3A5YAHokWf3ujNvPbaqWVg",
+    "ciRunId": 48935240943,
+    "ciState": "completed",
+    "ciConclusion": "success",
+    "awaitingMainPublication": 0,
+    "awaitingDeployment": 0,
+    "awaitingLiveVerification": 0,
+    "nationalRemovalsAwaitingLiveVerification": 0
+  },
+  "status": "deployed_and_live_verified",
+  "placements": [
     {
       "name": "Gulfside Pool Service LLC",
       "city": "panama-city-beach-fl",
@@ -34,7 +47,7 @@
         "https://gulfsidepoolservice.com/about-us/"
       ],
       "baselineBusiness": true,
-      "status": "qualified_for_publication",
+      "status": "deployed_and_live_verified",
       "publicPageUrl": "https://whoknowsapro.com/panama-city-beach-fl/pool-service",
       "baselineDisplayed": 20,
       "capacityExclusions": [
@@ -48,7 +61,30 @@
         }
       ],
       "nationalPlacementsRemovedOnPage": 0,
-      "expectedMainSlug": "gulfside-pool-service-llc"
+      "expectedMainSlug": "gulfside-pool-service-llc",
+      "profileUrl": "https://whoknowsapro.com/business/gulfside-pool-service-llc?region=panama-city-beach-fl&trade=pool-service",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "cardCount": 1,
+      "cardProfile": "https://whoknowsapro.com/business/gulfside-pool-service-llc?region=panama-city-beach-fl&trade=pool-service",
+      "cardWebsite": "https://gulfsidepoolservice.com/",
+      "profileWebsite": "https://gulfsidepoolservice.com/",
+      "websiteVerification": [
+        {
+          "path": "cardWebsite",
+          "url": "https://gulfsidepoolservice.com/",
+          "http": 200,
+          "destination": "https://gulfsidepoolservice.com/",
+          "identityMatched": true
+        },
+        {
+          "path": "profileWebsite",
+          "url": "https://gulfsidepoolservice.com/",
+          "http": 200,
+          "destination": "https://gulfsidepoolservice.com/",
+          "identityMatched": true
+        }
+      ]
     },
     {
       "name": "The Pool Store",
@@ -81,12 +117,35 @@
         "https://gulfshorespoolstore.com/about"
       ],
       "baselineBusiness": true,
-      "status": "qualified_for_publication",
+      "status": "deployed_and_live_verified",
       "publicPageUrl": "https://whoknowsapro.com/orange-beach-al/pool-service",
       "baselineDisplayed": 15,
       "capacityExclusions": [],
       "nationalPlacementsRemovedOnPage": 0,
-      "expectedMainSlug": "the-pool-store"
+      "expectedMainSlug": "the-pool-store",
+      "profileUrl": "https://whoknowsapro.com/business/the-pool-store?region=orange-beach-al&trade=pool-service",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "cardCount": 1,
+      "cardProfile": "https://whoknowsapro.com/business/the-pool-store?region=orange-beach-al&trade=pool-service",
+      "cardWebsite": "https://gulfshorespoolstore.com/",
+      "profileWebsite": "https://gulfshorespoolstore.com/",
+      "websiteVerification": [
+        {
+          "path": "cardWebsite",
+          "url": "https://gulfshorespoolstore.com/",
+          "http": 200,
+          "destination": "https://gulfshorespoolstore.com/",
+          "identityMatched": true
+        },
+        {
+          "path": "profileWebsite",
+          "url": "https://gulfshorespoolstore.com/",
+          "http": 200,
+          "destination": "https://gulfshorespoolstore.com/",
+          "identityMatched": true
+        }
+      ]
     },
     {
       "name": "Schmidt Family Roofing",
@@ -119,12 +178,35 @@
         "https://schmidtfamilyroofing.com/about-us"
       ],
       "baselineBusiness": false,
-      "status": "qualified_for_publication",
+      "status": "deployed_and_live_verified",
       "publicPageUrl": "https://whoknowsapro.com/fort-myers-fl/roofing",
       "baselineDisplayed": 20,
       "capacityExclusions": [],
       "nationalPlacementsRemovedOnPage": 1,
-      "expectedMainSlug": "schmidt-family-roofing"
+      "expectedMainSlug": "schmidt-family-roofing",
+      "profileUrl": "https://whoknowsapro.com/business/schmidt-family-roofing?region=fort-myers-fl&trade=roofing",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "cardCount": 1,
+      "cardProfile": "https://whoknowsapro.com/business/schmidt-family-roofing?region=fort-myers-fl&trade=roofing",
+      "cardWebsite": "https://schmidtfamilyroofing.com/",
+      "profileWebsite": "https://schmidtfamilyroofing.com/",
+      "websiteVerification": [
+        {
+          "path": "cardWebsite",
+          "url": "https://schmidtfamilyroofing.com/",
+          "http": 200,
+          "destination": "https://schmidtfamilyroofing.com/",
+          "identityMatched": true
+        },
+        {
+          "path": "profileWebsite",
+          "url": "https://schmidtfamilyroofing.com/",
+          "http": 200,
+          "destination": "https://schmidtfamilyroofing.com/",
+          "identityMatched": true
+        }
+      ]
     },
     {
       "name": "Davis Air Conditioning Service",
@@ -158,12 +240,35 @@
         "https://davisacservice.com/services/repair"
       ],
       "baselineBusiness": false,
-      "status": "qualified_for_publication",
+      "status": "deployed_and_live_verified",
       "publicPageUrl": "https://whoknowsapro.com/west-palm-beach-fl/hvac",
       "baselineDisplayed": 15,
       "capacityExclusions": [],
       "nationalPlacementsRemovedOnPage": 1,
-      "expectedMainSlug": "davis-air-conditioning-service"
+      "expectedMainSlug": "davis-air-conditioning-service",
+      "profileUrl": "https://whoknowsapro.com/business/davis-air-conditioning-service?region=west-palm-beach-fl&trade=hvac",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "cardCount": 1,
+      "cardProfile": "https://whoknowsapro.com/business/davis-air-conditioning-service?region=west-palm-beach-fl&trade=hvac",
+      "cardWebsite": "https://davisacservice.com/",
+      "profileWebsite": "https://davisacservice.com/",
+      "websiteVerification": [
+        {
+          "path": "cardWebsite",
+          "url": "https://davisacservice.com/",
+          "http": 200,
+          "destination": "https://davisacservice.com/",
+          "identityMatched": true
+        },
+        {
+          "path": "profileWebsite",
+          "url": "https://davisacservice.com/",
+          "http": 200,
+          "destination": "https://davisacservice.com/",
+          "identityMatched": true
+        }
+      ]
     },
     {
       "name": "Fernandez Plumbing LLC",
@@ -195,12 +300,35 @@
         "https://www.fernandezplumbingfl.com/about"
       ],
       "baselineBusiness": false,
-      "status": "qualified_for_publication",
+      "status": "deployed_and_live_verified",
       "publicPageUrl": "https://whoknowsapro.com/west-palm-beach-fl/plumbing",
       "baselineDisplayed": 18,
       "capacityExclusions": [],
       "nationalPlacementsRemovedOnPage": 1,
-      "expectedMainSlug": "fernandez-plumbing-llc"
+      "expectedMainSlug": "fernandez-plumbing-llc",
+      "profileUrl": "https://whoknowsapro.com/business/fernandez-plumbing-llc?region=west-palm-beach-fl&trade=plumbing",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "cardCount": 1,
+      "cardProfile": "https://whoknowsapro.com/business/fernandez-plumbing-llc?region=west-palm-beach-fl&trade=plumbing",
+      "cardWebsite": "https://www.fernandezplumbingfl.com/",
+      "profileWebsite": "https://www.fernandezplumbingfl.com/",
+      "websiteVerification": [
+        {
+          "path": "cardWebsite",
+          "url": "https://www.fernandezplumbingfl.com/",
+          "http": 200,
+          "destination": "https://www.fernandezplumbingfl.com/",
+          "identityMatched": true
+        },
+        {
+          "path": "profileWebsite",
+          "url": "https://www.fernandezplumbingfl.com/",
+          "http": 200,
+          "destination": "https://www.fernandezplumbingfl.com/",
+          "identityMatched": true
+        }
+      ]
     },
     {
       "name": "Mabry Brothers",
@@ -232,12 +360,35 @@
         "https://mabrybrothers.com/electrical-repair/"
       ],
       "baselineBusiness": true,
-      "status": "qualified_for_publication",
+      "status": "deployed_and_live_verified",
       "publicPageUrl": "https://whoknowsapro.com/naples-fl/electrical",
       "baselineDisplayed": 17,
       "capacityExclusions": [],
       "nationalPlacementsRemovedOnPage": 0,
-      "expectedMainSlug": "mabry-brothers"
+      "expectedMainSlug": "mabry-brothers",
+      "profileUrl": "https://whoknowsapro.com/business/mabry-brothers?region=naples-fl&trade=electrical",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "cardCount": 1,
+      "cardProfile": "https://whoknowsapro.com/business/mabry-brothers?region=naples-fl&trade=electrical",
+      "cardWebsite": "https://mabrybrothers.com/",
+      "profileWebsite": "https://mabrybrothers.com/",
+      "websiteVerification": [
+        {
+          "path": "cardWebsite",
+          "url": "https://mabrybrothers.com/",
+          "http": 200,
+          "destination": "https://mabrybrothers.com/",
+          "identityMatched": true
+        },
+        {
+          "path": "profileWebsite",
+          "url": "https://mabrybrothers.com/",
+          "http": 200,
+          "destination": "https://mabrybrothers.com/",
+          "identityMatched": true
+        }
+      ]
     }
   ]
 }
