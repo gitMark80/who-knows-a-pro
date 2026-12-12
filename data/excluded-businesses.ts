@@ -10,6 +10,12 @@ export const excludedWebsiteDomains = [
   // Tadlock Roofing and Ridge operate within national home-services groups.
   'tadlockroofing.com',
   'ridgeac.com',
+  'gensuperstore.com',
+  'hopkinsair.com',
+  'lumelect.com',
+  'classicroofreplacement.com',
+  'johnhoganroofing.com',
+  'sansone-ac.com',
 
   // These pest control businesses are part of the national CERTUS portfolio.
   'certifiedpest.com',
