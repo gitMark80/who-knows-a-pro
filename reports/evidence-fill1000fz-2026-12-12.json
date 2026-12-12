@@ -1,0 +1,2078 @@
+{
+  "runDate": "2026-12-12",
+  "baselineCommit": "6ca468d8edb1679e92ed983f113620adf86f6ab1",
+  "baselineTree": "5d617d0319aa0d63593e8bc68e2cece4b9717180",
+  "previousCheckpoint": "reports/evidence-fill1000fy-2026-12-11.json",
+  "baseline": {
+    "pages": 1120,
+    "pagesAtTarget": 302,
+    "pagesBelowTarget": 818,
+    "displayedEmpty": 0,
+    "displayedDeficit": 5575
+  },
+  "live": {
+    "pages": 1120,
+    "pagesAtTarget": 303,
+    "pagesBelowTarget": 817,
+    "displayedEmpty": 0,
+    "displayedDeficit": 5566
+  },
+  "activeCatalog": {
+    "activeCities": 40,
+    "visibleCategories": 28,
+    "hiddenCategories": 12,
+    "graytonBeachActive": true,
+    "pensacolaBeachActive": false
+  },
+  "qualifyingCoverage": {
+    "deficitLowerBound": 5896,
+    "pagesWithPositiveDeficitLowerBound": 873,
+    "fullyAuditedPagesAtTarget": 0,
+    "fullyAuditedPagesBelowTarget": 10,
+    "fullyAuditedPagesEmpty": 1,
+    "unknownPages": 1110,
+    "exactDeficit": null
+  },
+  "verifiedNewBusinesses": 5,
+  "newBusinessPlacements": 8,
+  "existingBusinessPlacements": 5,
+  "shortfall": 995,
+  "placements": [
+    {
+      "name": "Coastal Plumbing of Bay County",
+      "city": "panama-city-fl",
+      "category": "plumbing",
+      "regions": [
+        "panama-city-fl"
+      ],
+      "trades": [
+        "plumbing"
+      ],
+      "website": "https://coastalplumbing.net/index.html",
+      "sourceUrl": "https://coastalplumbing.net/index.html",
+      "sourceVerifiedAt": "2026-12-12",
+      "evidenceNote": "The company advertises residential new construction, remodeling, plumbing repairs and the design and installation of fixtures for homes. The company explicitly serves Bay County, which includes Panama City, and the City of Panama City separately lists this business for backflow testing.",
+      "officialWebsiteFinalUrl": "https://coastalplumbing.net/index.html",
+      "providerRole": "direct-provider",
+      "customerScope": "residential",
+      "brandScope": "local",
+      "brandEvidence": "The business says it is family-owned and has served Bay County from its local operation since 1988.",
+      "identityEvidence": "The Coastal Plumbing of Bay County About page identifies family operators David Williams and Lindsay Haid and the company’s team of working plumbers.",
+      "providerEvidence": "The Coastal Plumbing of Bay County About page identifies family operators David Williams and Lindsay Haid and the company’s team of working plumbers. The identified contractor directly takes bookings or estimates for its own service offering.",
+      "customerEvidence": "The company advertises residential new construction, remodeling, plumbing repairs and the design and installation of fixtures for homes.",
+      "customerSourceUrl": "https://coastalplumbing.net/residential.html",
+      "geographicEvidence": "The company explicitly serves Bay County, which includes Panama City, and the City of Panama City separately lists this business for backflow testing.",
+      "geographicSourceUrl": "https://coastalplumbing.net/index.html",
+      "supportingUrls": [
+        "https://coastalplumbing.net/index.html",
+        "https://coastalplumbing.net/residential.html",
+        "https://coastalplumbing.net/about-us.html",
+        "https://www.panamacity.gov/DocumentCenter/View/10229/Updated-List-of-Local-Testers-and-Installers-07-2025-ADA20250715"
+      ],
+      "baselineBusiness": false,
+      "status": "deployed_and_live_verified",
+      "publicPageUrl": "https://whoknowsapro.com/panama-city-fl/plumbing",
+      "baselineDisplayed": 19,
+      "capacityExclusions": [
+        {
+          "name": "ATC Hilyer Services",
+          "sourceUrls": [
+            "https://www.atcservices.us/service-area"
+          ],
+          "reason": "The official service page covers the Southeast broadly and gives a Montgomery office. It does not establish household coverage in this city."
+        },
+        {
+          "name": "Total Building Solutions, Inc.",
+          "sourceUrls": [
+            "https://totalbuilding.solutions/services"
+          ],
+          "reason": "The official plumbing description concerns commercial and institutional facilities, without a qualifying household offering in this city."
+        }
+      ],
+      "nationalPlacementsRemovedOnPage": 0,
+      "expectedMainSlug": "coastal-plumbing-of-bay-county",
+      "unresolvedLimitation": "Panama City is a service area. The official site provides a Lynn Haven mailing box.",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "profileUrl": "https://whoknowsapro.com/business/coastal-plumbing-of-bay-county?region=panama-city-fl&trade=plumbing",
+      "cardCount": 1,
+      "cardProfile": "https://whoknowsapro.com/business/coastal-plumbing-of-bay-county?region=panama-city-fl&trade=plumbing",
+      "cardWebsite": "https://coastalplumbing.net/index.html",
+      "profileWebsite": "https://coastalplumbing.net/index.html",
+      "profileTitleMatches": true,
+      "websiteVerification": [
+        {
+          "path": "cardWebsite",
+          "url": "https://coastalplumbing.net/index.html",
+          "http": 200,
+          "destination": "https://coastalplumbing.net/index.html",
+          "identityAndServiceMatched": true
+        },
+        {
+          "path": "profileWebsite",
+          "url": "https://coastalplumbing.net/index.html",
+          "http": 200,
+          "destination": "https://coastalplumbing.net/index.html",
+          "identityAndServiceMatched": true
+        }
+      ]
+    },
+    {
+      "name": "Pipe Dreams Plumbing Service of Northwest Florida",
+      "city": "panama-city-fl",
+      "category": "plumbing",
+      "regions": [
+        "panama-city-fl"
+      ],
+      "trades": [
+        "plumbing"
+      ],
+      "website": "https://www.pipedreamsofnwfl.com/",
+      "sourceUrl": "https://www.pipedreamsofnwfl.com/",
+      "sourceVerifiedAt": "2026-12-12",
+      "evidenceNote": "The company offers home water heater installation and repairs, drain clearing, leak and faucet repairs and plumbing for residential remodels. The official site explicitly includes Panama City, Florida, among the Northwest Florida communities served by this local plumbing team.",
+      "officialWebsiteFinalUrl": "https://www.pipedreamsofnwfl.com/",
+      "providerRole": "direct-provider",
+      "customerScope": "residential",
+      "brandScope": "local",
+      "brandEvidence": "The provider operates under its own Northwest Florida identity and advertises a bounded set of Panhandle cities.",
+      "identityEvidence": "The official site identifies Pipe Dreams Plumbing Service of Northwest Florida LLC, publishes contractor license number CFC1432407 and takes direct service bookings.",
+      "providerEvidence": "The official site identifies Pipe Dreams Plumbing Service of Northwest Florida LLC, publishes contractor license number CFC1432407 and takes direct service bookings. The identified contractor directly takes bookings or estimates for its own service offering.",
+      "customerEvidence": "The company offers home water heater installation and repairs, drain clearing, leak and faucet repairs and plumbing for residential remodels.",
+      "customerSourceUrl": "https://www.pipedreamsofnwfl.com/our-services",
+      "geographicEvidence": "The official site explicitly includes Panama City, Florida, among the Northwest Florida communities served by this local plumbing team.",
+      "geographicSourceUrl": "https://www.pipedreamsofnwfl.com/",
+      "supportingUrls": [
+        "https://www.pipedreamsofnwfl.com/",
+        "https://www.pipedreamsofnwfl.com/our-services",
+        "https://www.pipedreamsofnwfl.com/service-area"
+      ],
+      "baselineBusiness": false,
+      "status": "deployed_and_live_verified",
+      "publicPageUrl": "https://whoknowsapro.com/panama-city-fl/plumbing",
+      "baselineDisplayed": 19,
+      "capacityExclusions": [
+        {
+          "name": "ATC Hilyer Services",
+          "sourceUrls": [
+            "https://www.atcservices.us/service-area"
+          ],
+          "reason": "The official service page covers the Southeast broadly and gives a Montgomery office. It does not establish household coverage in this city."
+        },
+        {
+          "name": "Total Building Solutions, Inc.",
+          "sourceUrls": [
+            "https://totalbuilding.solutions/services"
+          ],
+          "reason": "The official plumbing description concerns commercial and institutional facilities, without a qualifying household offering in this city."
+        }
+      ],
+      "nationalPlacementsRemovedOnPage": 0,
+      "expectedMainSlug": "pipe-dreams-plumbing-service-of-northwest-florida",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "profileUrl": "https://whoknowsapro.com/business/pipe-dreams-plumbing-service-of-northwest-florida?region=panama-city-fl&trade=plumbing",
+      "cardCount": 1,
+      "cardProfile": "https://whoknowsapro.com/business/pipe-dreams-plumbing-service-of-northwest-florida?region=panama-city-fl&trade=plumbing",
+      "cardWebsite": "https://www.pipedreamsofnwfl.com/",
+      "profileWebsite": "https://www.pipedreamsofnwfl.com/",
+      "profileTitleMatches": true,
+      "websiteVerification": [
+        {
+          "path": "cardWebsite",
+          "url": "https://www.pipedreamsofnwfl.com/",
+          "http": 200,
+          "destination": "https://www.pipedreamsofnwfl.com/",
+          "identityAndServiceMatched": true
+        },
+        {
+          "path": "profileWebsite",
+          "url": "https://www.pipedreamsofnwfl.com/",
+          "http": 200,
+          "destination": "https://www.pipedreamsofnwfl.com/",
+          "identityAndServiceMatched": true
+        }
+      ]
+    },
+    {
+      "name": "Pipe Dreams Plumbing Service of Northwest Florida",
+      "city": "panama-city-beach-fl",
+      "category": "plumbing",
+      "regions": [
+        "panama-city-beach-fl"
+      ],
+      "trades": [
+        "plumbing"
+      ],
+      "website": "https://www.pipedreamsofnwfl.com/",
+      "sourceUrl": "https://www.pipedreamsofnwfl.com/",
+      "sourceVerifiedAt": "2026-12-12",
+      "evidenceNote": "The company offers home water heater installation and repairs, drain clearing, leak and faucet repairs and plumbing for residential remodels. The official site explicitly includes Panama City Beach, Florida, among the Northwest Florida communities served by this local plumbing team.",
+      "officialWebsiteFinalUrl": "https://www.pipedreamsofnwfl.com/",
+      "providerRole": "direct-provider",
+      "customerScope": "residential",
+      "brandScope": "local",
+      "brandEvidence": "The provider operates under its own Northwest Florida identity and advertises a bounded set of Panhandle cities.",
+      "identityEvidence": "The official site identifies Pipe Dreams Plumbing Service of Northwest Florida LLC, publishes contractor license number CFC1432407 and takes direct service bookings.",
+      "providerEvidence": "The official site identifies Pipe Dreams Plumbing Service of Northwest Florida LLC, publishes contractor license number CFC1432407 and takes direct service bookings. The identified contractor directly takes bookings or estimates for its own service offering.",
+      "customerEvidence": "The company offers home water heater installation and repairs, drain clearing, leak and faucet repairs and plumbing for residential remodels.",
+      "customerSourceUrl": "https://www.pipedreamsofnwfl.com/our-services",
+      "geographicEvidence": "The official site explicitly includes Panama City Beach, Florida, among the Northwest Florida communities served by this local plumbing team.",
+      "geographicSourceUrl": "https://www.pipedreamsofnwfl.com/",
+      "supportingUrls": [
+        "https://www.pipedreamsofnwfl.com/",
+        "https://www.pipedreamsofnwfl.com/our-services",
+        "https://www.pipedreamsofnwfl.com/service-area"
+      ],
+      "baselineBusiness": false,
+      "status": "deployed_and_live_verified",
+      "publicPageUrl": "https://whoknowsapro.com/panama-city-beach-fl/plumbing",
+      "baselineDisplayed": 21,
+      "capacityExclusions": [
+        {
+          "name": "ATC Hilyer Services",
+          "sourceUrls": [
+            "https://www.atcservices.us/service-area"
+          ],
+          "reason": "The official service page covers the Southeast broadly and gives a Montgomery office. It does not establish household coverage in this city."
+        },
+        {
+          "name": "Total Building Solutions, Inc.",
+          "sourceUrls": [
+            "https://totalbuilding.solutions/services"
+          ],
+          "reason": "The official plumbing description concerns commercial and institutional facilities, without a qualifying household offering in this city."
+        }
+      ],
+      "nationalPlacementsRemovedOnPage": 0,
+      "expectedMainSlug": "pipe-dreams-plumbing-service-of-northwest-florida",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "profileUrl": "https://whoknowsapro.com/business/pipe-dreams-plumbing-service-of-northwest-florida?region=panama-city-beach-fl&trade=plumbing",
+      "cardCount": 1,
+      "cardProfile": "https://whoknowsapro.com/business/pipe-dreams-plumbing-service-of-northwest-florida?region=panama-city-beach-fl&trade=plumbing",
+      "cardWebsite": "https://www.pipedreamsofnwfl.com/",
+      "profileWebsite": "https://www.pipedreamsofnwfl.com/",
+      "profileTitleMatches": true,
+      "websiteVerification": [
+        {
+          "path": "cardWebsite",
+          "url": "https://www.pipedreamsofnwfl.com/",
+          "http": 200,
+          "destination": "https://www.pipedreamsofnwfl.com/",
+          "identityAndServiceMatched": true
+        },
+        {
+          "path": "profileWebsite",
+          "url": "https://www.pipedreamsofnwfl.com/",
+          "http": 200,
+          "destination": "https://www.pipedreamsofnwfl.com/",
+          "identityAndServiceMatched": true
+        }
+      ]
+    },
+    {
+      "name": "850 Plumbing",
+      "city": "crestview-fl",
+      "category": "plumbing",
+      "regions": [
+        "crestview-fl"
+      ],
+      "trades": [
+        "plumbing"
+      ],
+      "website": "https://www.850plumbing.com/",
+      "sourceUrl": "https://www.850plumbing.com/our-plumbing-service-areas-in-florida/",
+      "sourceVerifiedAt": "2026-12-12",
+      "evidenceNote": "850 Plumbing installs and repairs electric, gas and tankless water heaters for homes and provides fixture repairs and residential remodeling plumbing. The first-party Florida service-area page explicitly lists Crestview in its Emerald Coast plumbing coverage. Crestview is represented as served.",
+      "officialWebsiteFinalUrl": "https://www.850plumbing.com/",
+      "providerRole": "direct-provider",
+      "customerScope": "residential",
+      "brandScope": "local",
+      "brandEvidence": "The company describes its family, veteran ownership and Walton County roots, with service concentrated on the Florida Emerald Coast.",
+      "identityEvidence": "The official About page identifies 850 Plumbing, Inc. as the family-operated plumbing company, and its own team accepts repair requests.",
+      "providerEvidence": "The official About page identifies 850 Plumbing, Inc. as the family-operated plumbing company, and its own team accepts repair requests. The identified contractor directly takes bookings or estimates for its own service offering.",
+      "customerEvidence": "850 Plumbing installs and repairs electric, gas and tankless water heaters for homes and provides fixture repairs and residential remodeling plumbing.",
+      "customerSourceUrl": "https://www.850plumbing.com/our-services/water-heater-installation-repair/",
+      "geographicEvidence": "The first-party Florida service-area page explicitly lists Crestview in its Emerald Coast plumbing coverage. Crestview is represented as served.",
+      "geographicSourceUrl": "https://www.850plumbing.com/our-plumbing-service-areas-in-florida/",
+      "supportingUrls": [
+        "https://www.850plumbing.com/",
+        "https://www.850plumbing.com/our-services/water-heater-installation-repair/",
+        "https://www.850plumbing.com/our-plumbing-service-areas-in-florida/",
+        "https://www.850plumbing.com/about-us/"
+      ],
+      "baselineBusiness": false,
+      "status": "deployed_and_live_verified",
+      "publicPageUrl": "https://whoknowsapro.com/crestview-fl/plumbing",
+      "baselineDisplayed": 21,
+      "capacityExclusions": [
+        {
+          "name": "ATC Hilyer Services",
+          "sourceUrls": [
+            "https://www.atcservices.us/service-area"
+          ],
+          "reason": "The official service page covers the Southeast broadly and gives a Montgomery office. It does not establish household coverage in this city."
+        },
+        {
+          "name": "Total Building Solutions, Inc.",
+          "sourceUrls": [
+            "https://totalbuilding.solutions/services"
+          ],
+          "reason": "The official plumbing description concerns commercial and institutional facilities, without a qualifying household offering in this city."
+        }
+      ],
+      "nationalPlacementsRemovedOnPage": 0,
+      "expectedMainSlug": "850-plumbing",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "profileUrl": "https://whoknowsapro.com/business/850-plumbing?region=crestview-fl&trade=plumbing",
+      "cardCount": 1,
+      "cardProfile": "https://whoknowsapro.com/business/850-plumbing?region=crestview-fl&trade=plumbing",
+      "cardWebsite": "https://www.850plumbing.com/",
+      "profileWebsite": "https://www.850plumbing.com/",
+      "profileTitleMatches": true,
+      "websiteVerification": [
+        {
+          "path": "cardWebsite",
+          "url": "https://www.850plumbing.com/",
+          "http": 200,
+          "destination": "https://www.850plumbing.com/",
+          "identityAndServiceMatched": true
+        },
+        {
+          "path": "profileWebsite",
+          "url": "https://www.850plumbing.com/",
+          "http": 200,
+          "destination": "https://www.850plumbing.com/",
+          "identityAndServiceMatched": true
+        }
+      ]
+    },
+    {
+      "name": "Buck's Lawn and Tree Service",
+      "city": "crestview-fl",
+      "category": "tree-service",
+      "regions": [
+        "crestview-fl"
+      ],
+      "trades": [
+        "tree-service"
+      ],
+      "website": "https://buckslawnandtreeservicellc.com/",
+      "sourceUrl": "https://buckslawnandtreeservicellc.com/",
+      "sourceVerifiedAt": "2026-12-12",
+      "evidenceNote": "Buck’s residential service page describes tree removal, trimming and pruning and emergency response for homeowners and residential properties. The official homepage identifies a Crestview, Florida operation and explicitly offers tree care to homeowners in Crestview.",
+      "officialWebsiteFinalUrl": "https://buckslawnandtreeservicellc.com/",
+      "providerRole": "direct-provider",
+      "customerScope": "residential",
+      "brandScope": "local",
+      "brandEvidence": "The company directly presents its independent Crestview-area operation, contact address, service team and own residential estimates.",
+      "identityEvidence": "The official website identifies Buck’s Lawn and Tree Service with its own Crestview contact details and advertises on-site work by its tree care team.",
+      "providerEvidence": "The official website identifies Buck’s Lawn and Tree Service with its own Crestview contact details and advertises on-site work by its tree care team. The identified contractor directly takes bookings or estimates for its own service offering.",
+      "customerEvidence": "Buck’s residential service page describes tree removal, trimming and pruning and emergency response for homeowners and residential properties.",
+      "customerSourceUrl": "https://buckslawnandtreeservicellc.com/residential-services/",
+      "geographicEvidence": "The official homepage identifies a Crestview, Florida operation and explicitly offers tree care to homeowners in Crestview.",
+      "geographicSourceUrl": "https://buckslawnandtreeservicellc.com/",
+      "supportingUrls": [
+        "https://buckslawnandtreeservicellc.com/",
+        "https://buckslawnandtreeservicellc.com/residential-services/",
+        "https://buckslawnandtreeservicellc.com/about/"
+      ],
+      "baselineBusiness": false,
+      "status": "deployed_and_live_verified",
+      "publicPageUrl": "https://whoknowsapro.com/crestview-fl/tree-service",
+      "baselineDisplayed": 20,
+      "capacityExclusions": [
+        {
+          "name": "K & K Solutions Inc.",
+          "sourceUrls": [
+            "https://www.kksolutionsinc.com/"
+          ],
+          "reason": "The displayed external link returns HTTP 404 and the host confirms the site is unpublished."
+        },
+        {
+          "name": "Logan The Tree Man",
+          "sourceUrls": [
+            "https://www.loganthetreeman.com/"
+          ],
+          "reason": "The displayed external link returns HTTP 404 and the host confirms the site is unpublished."
+        }
+      ],
+      "nationalPlacementsRemovedOnPage": 0,
+      "expectedMainSlug": "buck-s-lawn-and-tree-service",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "profileUrl": "https://whoknowsapro.com/business/buck-s-lawn-and-tree-service?region=crestview-fl&trade=tree-service",
+      "cardCount": 1,
+      "cardProfile": "https://whoknowsapro.com/business/buck-s-lawn-and-tree-service?region=crestview-fl&trade=tree-service",
+      "cardWebsite": "https://buckslawnandtreeservicellc.com/",
+      "profileWebsite": "https://buckslawnandtreeservicellc.com/",
+      "profileTitleMatches": true,
+      "websiteVerification": [
+        {
+          "path": "cardWebsite",
+          "url": "https://buckslawnandtreeservicellc.com/",
+          "http": 200,
+          "destination": "https://buckslawnandtreeservicellc.com/",
+          "identityAndServiceMatched": true
+        },
+        {
+          "path": "profileWebsite",
+          "url": "https://buckslawnandtreeservicellc.com/",
+          "http": 200,
+          "destination": "https://buckslawnandtreeservicellc.com/",
+          "identityAndServiceMatched": true
+        }
+      ]
+    },
+    {
+      "name": "4U Roofing",
+      "city": "daphne-al",
+      "category": "roofing",
+      "regions": [
+        "daphne-al"
+      ],
+      "trades": [
+        "roofing"
+      ],
+      "website": "https://4uroofing.com/",
+      "sourceUrl": "https://4uroofing.com/",
+      "sourceVerifiedAt": "2026-12-12",
+      "evidenceNote": "4U Roofing offers homeowners shingle and fortified roof replacements, estimates and roof repairs performed by its own roofing crews. The official website identifies Daphne, Alabama, in its Areas We Serve menu, and shows a named Alabama service page for the city.",
+      "officialWebsiteFinalUrl": "https://4uroofing.com/",
+      "providerRole": "direct-provider",
+      "customerScope": "residential",
+      "brandScope": "local",
+      "brandEvidence": "The business presents an owner-operated roofing company locally based in Fairhope with documented service throughout Baldwin County.",
+      "identityEvidence": "The official 4U Roofing website describes its Fairhope-area local ownership and names its own working installation crews and on-site project managers.",
+      "providerEvidence": "The official 4U Roofing website describes its Fairhope-area local ownership and names its own working installation crews and on-site project managers. The identified contractor directly takes bookings or estimates for its own service offering.",
+      "customerEvidence": "4U Roofing offers homeowners shingle and fortified roof replacements, estimates and roof repairs performed by its own roofing crews.",
+      "customerSourceUrl": "https://4uroofing.com/",
+      "geographicEvidence": "The official website identifies Daphne, Alabama, in its Areas We Serve menu, and shows a named Alabama service page for the city.",
+      "geographicSourceUrl": "https://4uroofing.com/",
+      "supportingUrls": [
+        "https://4uroofing.com/",
+        "https://4uroofing.com/daphne-al/",
+        "https://4uroofing.com/about/"
+      ],
+      "baselineBusiness": false,
+      "status": "deployed_and_live_verified",
+      "publicPageUrl": "https://whoknowsapro.com/daphne-al/roofing",
+      "baselineDisplayed": 11,
+      "capacityExclusions": [],
+      "nationalPlacementsRemovedOnPage": 0,
+      "expectedMainSlug": "4u-roofing",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "profileUrl": "https://whoknowsapro.com/business/4u-roofing?region=daphne-al&trade=roofing",
+      "cardCount": 1,
+      "cardProfile": "https://whoknowsapro.com/business/4u-roofing?region=daphne-al&trade=roofing",
+      "cardWebsite": "https://4uroofing.com/",
+      "profileWebsite": "https://4uroofing.com/",
+      "profileTitleMatches": true,
+      "websiteVerification": [
+        {
+          "path": "cardWebsite",
+          "url": "https://4uroofing.com/",
+          "http": 200,
+          "destination": "https://4uroofing.com/",
+          "identityAndServiceMatched": true
+        },
+        {
+          "path": "profileWebsite",
+          "url": "https://4uroofing.com/",
+          "http": 200,
+          "destination": "https://4uroofing.com/",
+          "identityAndServiceMatched": true
+        }
+      ]
+    },
+    {
+      "name": "4U Roofing",
+      "city": "foley-al",
+      "category": "roofing",
+      "regions": [
+        "foley-al"
+      ],
+      "trades": [
+        "roofing"
+      ],
+      "website": "https://4uroofing.com/",
+      "sourceUrl": "https://4uroofing.com/",
+      "sourceVerifiedAt": "2026-12-12",
+      "evidenceNote": "4U Roofing offers homeowners shingle and fortified roof replacements, estimates and roof repairs performed by its own roofing crews. The official website identifies Foley, Alabama, in its Areas We Serve menu, and shows a named Alabama service page for the city.",
+      "officialWebsiteFinalUrl": "https://4uroofing.com/",
+      "providerRole": "direct-provider",
+      "customerScope": "residential",
+      "brandScope": "local",
+      "brandEvidence": "The business presents an owner-operated roofing company locally based in Fairhope with documented service throughout Baldwin County.",
+      "identityEvidence": "The official 4U Roofing website describes its Fairhope-area local ownership and names its own working installation crews and on-site project managers.",
+      "providerEvidence": "The official 4U Roofing website describes its Fairhope-area local ownership and names its own working installation crews and on-site project managers. The identified contractor directly takes bookings or estimates for its own service offering.",
+      "customerEvidence": "4U Roofing offers homeowners shingle and fortified roof replacements, estimates and roof repairs performed by its own roofing crews.",
+      "customerSourceUrl": "https://4uroofing.com/",
+      "geographicEvidence": "The official website identifies Foley, Alabama, in its Areas We Serve menu, and shows a named Alabama service page for the city.",
+      "geographicSourceUrl": "https://4uroofing.com/",
+      "supportingUrls": [
+        "https://4uroofing.com/",
+        "https://4uroofing.com/foley-al/",
+        "https://4uroofing.com/about/"
+      ],
+      "baselineBusiness": false,
+      "status": "deployed_and_live_verified",
+      "publicPageUrl": "https://whoknowsapro.com/foley-al/roofing",
+      "baselineDisplayed": 10,
+      "capacityExclusions": [],
+      "nationalPlacementsRemovedOnPage": 0,
+      "expectedMainSlug": "4u-roofing",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "profileUrl": "https://whoknowsapro.com/business/4u-roofing?region=foley-al&trade=roofing",
+      "cardCount": 1,
+      "cardProfile": "https://whoknowsapro.com/business/4u-roofing?region=foley-al&trade=roofing",
+      "cardWebsite": "https://4uroofing.com/",
+      "profileWebsite": "https://4uroofing.com/",
+      "profileTitleMatches": true,
+      "websiteVerification": [
+        {
+          "path": "cardWebsite",
+          "url": "https://4uroofing.com/",
+          "http": 200,
+          "destination": "https://4uroofing.com/",
+          "identityAndServiceMatched": true
+        },
+        {
+          "path": "profileWebsite",
+          "url": "https://4uroofing.com/",
+          "http": 200,
+          "destination": "https://4uroofing.com/",
+          "identityAndServiceMatched": true
+        }
+      ]
+    },
+    {
+      "name": "4U Roofing",
+      "city": "fairhope-al",
+      "category": "roofing",
+      "regions": [
+        "fairhope-al"
+      ],
+      "trades": [
+        "roofing"
+      ],
+      "website": "https://4uroofing.com/",
+      "sourceUrl": "https://4uroofing.com/",
+      "sourceVerifiedAt": "2026-12-12",
+      "evidenceNote": "4U Roofing offers homeowners shingle and fortified roof replacements, estimates and roof repairs performed by its own roofing crews. The official website identifies Fairhope, Alabama, in its Areas We Serve menu, and shows a named Alabama service page for the city.",
+      "officialWebsiteFinalUrl": "https://4uroofing.com/",
+      "providerRole": "direct-provider",
+      "customerScope": "residential",
+      "brandScope": "local",
+      "brandEvidence": "The business presents an owner-operated roofing company locally based in Fairhope with documented service throughout Baldwin County.",
+      "identityEvidence": "The official 4U Roofing website describes its Fairhope-area local ownership and names its own working installation crews and on-site project managers.",
+      "providerEvidence": "The official 4U Roofing website describes its Fairhope-area local ownership and names its own working installation crews and on-site project managers. The identified contractor directly takes bookings or estimates for its own service offering.",
+      "customerEvidence": "4U Roofing offers homeowners shingle and fortified roof replacements, estimates and roof repairs performed by its own roofing crews.",
+      "customerSourceUrl": "https://4uroofing.com/",
+      "geographicEvidence": "The official website identifies Fairhope, Alabama, in its Areas We Serve menu, and shows a named Alabama service page for the city.",
+      "geographicSourceUrl": "https://4uroofing.com/",
+      "supportingUrls": [
+        "https://4uroofing.com/",
+        "https://4uroofing.com/services/shingle-roof-replacement/",
+        "https://4uroofing.com/about/"
+      ],
+      "baselineBusiness": false,
+      "status": "deployed_and_live_verified",
+      "publicPageUrl": "https://whoknowsapro.com/fairhope-al/roofing",
+      "baselineDisplayed": 9,
+      "capacityExclusions": [],
+      "nationalPlacementsRemovedOnPage": 0,
+      "expectedMainSlug": "4u-roofing",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "profileUrl": "https://whoknowsapro.com/business/4u-roofing?region=fairhope-al&trade=roofing",
+      "cardCount": 1,
+      "cardProfile": "https://whoknowsapro.com/business/4u-roofing?region=fairhope-al&trade=roofing",
+      "cardWebsite": "https://4uroofing.com/",
+      "profileWebsite": "https://4uroofing.com/",
+      "profileTitleMatches": true,
+      "websiteVerification": [
+        {
+          "path": "cardWebsite",
+          "url": "https://4uroofing.com/",
+          "http": 200,
+          "destination": "https://4uroofing.com/",
+          "identityAndServiceMatched": true
+        },
+        {
+          "path": "profileWebsite",
+          "url": "https://4uroofing.com/",
+          "http": 200,
+          "destination": "https://4uroofing.com/",
+          "identityAndServiceMatched": true
+        }
+      ]
+    },
+    {
+      "name": "F & H Roofing",
+      "city": "daphne-al",
+      "category": "roofing",
+      "regions": [
+        "daphne-al"
+      ],
+      "trades": [
+        "roofing"
+      ],
+      "website": "https://fandhroofing.com/",
+      "sourceUrl": "https://fandhroofing.com/",
+      "sourceVerifiedAt": "2026-12-12",
+      "evidenceNote": "The official site explicitly offers residential roof installation, replacement and repairs, including asphalt shingle and metal roof projects. The regional contractor specifically names Daphne, Alabama, in its official service coverage for roof replacement or repairs.",
+      "officialWebsiteFinalUrl": "https://fandhroofing.com/",
+      "providerRole": "direct-provider",
+      "customerScope": "residential",
+      "brandScope": "local",
+      "brandEvidence": "The owners live in Baldwin and Mobile counties, and the company identifies a single Fairhope office for its local roofing operation.",
+      "identityEvidence": "The official F & H Roofing page identifies local owners Sheldon Harper and Michael Friedlander and explains that both owners install roofs themselves.",
+      "providerEvidence": "The official F & H Roofing page identifies local owners Sheldon Harper and Michael Friedlander and explains that both owners install roofs themselves. The identified contractor directly takes bookings or estimates for its own service offering.",
+      "customerEvidence": "The official site explicitly offers residential roof installation, replacement and repairs, including asphalt shingle and metal roof projects.",
+      "customerSourceUrl": "https://fandhroofing.com/",
+      "geographicEvidence": "The regional contractor specifically names Daphne, Alabama, in its official service coverage for roof replacement or repairs.",
+      "geographicSourceUrl": "https://fandhroofing.com/",
+      "supportingUrls": [
+        "https://fandhroofing.com/"
+      ],
+      "baselineBusiness": true,
+      "status": "deployed_and_live_verified",
+      "publicPageUrl": "https://whoknowsapro.com/daphne-al/roofing",
+      "baselineDisplayed": 11,
+      "capacityExclusions": [],
+      "nationalPlacementsRemovedOnPage": 0,
+      "expectedMainSlug": "f-h-roofing",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "profileUrl": "https://whoknowsapro.com/business/f-h-roofing?region=daphne-al&trade=roofing",
+      "cardCount": 1,
+      "cardProfile": "https://whoknowsapro.com/business/f-h-roofing?region=daphne-al&trade=roofing",
+      "cardWebsite": "https://fandhroofing.com/",
+      "profileWebsite": "https://fandhroofing.com/",
+      "profileTitleMatches": true,
+      "websiteVerification": [
+        {
+          "path": "cardWebsite",
+          "url": "https://fandhroofing.com/",
+          "http": 200,
+          "destination": "https://fandhroofing.com/",
+          "identityAndServiceMatched": true
+        },
+        {
+          "path": "profileWebsite",
+          "url": "https://fandhroofing.com/",
+          "http": 200,
+          "destination": "https://fandhroofing.com/",
+          "identityAndServiceMatched": true
+        }
+      ]
+    },
+    {
+      "name": "F & H Roofing",
+      "city": "foley-al",
+      "category": "roofing",
+      "regions": [
+        "foley-al"
+      ],
+      "trades": [
+        "roofing"
+      ],
+      "website": "https://fandhroofing.com/",
+      "sourceUrl": "https://fandhroofing.com/",
+      "sourceVerifiedAt": "2026-12-12",
+      "evidenceNote": "The official site explicitly offers residential roof installation, replacement and repairs, including asphalt shingle and metal roof projects. The regional contractor specifically names Foley, Alabama, in its official service coverage for roof replacement or repairs.",
+      "officialWebsiteFinalUrl": "https://fandhroofing.com/",
+      "providerRole": "direct-provider",
+      "customerScope": "residential",
+      "brandScope": "local",
+      "brandEvidence": "The owners live in Baldwin and Mobile counties, and the company identifies a single Fairhope office for its local roofing operation.",
+      "identityEvidence": "The official F & H Roofing page identifies local owners Sheldon Harper and Michael Friedlander and explains that both owners install roofs themselves.",
+      "providerEvidence": "The official F & H Roofing page identifies local owners Sheldon Harper and Michael Friedlander and explains that both owners install roofs themselves. The identified contractor directly takes bookings or estimates for its own service offering.",
+      "customerEvidence": "The official site explicitly offers residential roof installation, replacement and repairs, including asphalt shingle and metal roof projects.",
+      "customerSourceUrl": "https://fandhroofing.com/",
+      "geographicEvidence": "The regional contractor specifically names Foley, Alabama, in its official service coverage for roof replacement or repairs.",
+      "geographicSourceUrl": "https://fandhroofing.com/",
+      "supportingUrls": [
+        "https://fandhroofing.com/"
+      ],
+      "baselineBusiness": true,
+      "status": "deployed_and_live_verified",
+      "publicPageUrl": "https://whoknowsapro.com/foley-al/roofing",
+      "baselineDisplayed": 10,
+      "capacityExclusions": [],
+      "nationalPlacementsRemovedOnPage": 0,
+      "expectedMainSlug": "f-h-roofing",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "profileUrl": "https://whoknowsapro.com/business/f-h-roofing?region=foley-al&trade=roofing",
+      "cardCount": 1,
+      "cardProfile": "https://whoknowsapro.com/business/f-h-roofing?region=foley-al&trade=roofing",
+      "cardWebsite": "https://fandhroofing.com/",
+      "profileWebsite": "https://fandhroofing.com/",
+      "profileTitleMatches": true,
+      "websiteVerification": [
+        {
+          "path": "cardWebsite",
+          "url": "https://fandhroofing.com/",
+          "http": 200,
+          "destination": "https://fandhroofing.com/",
+          "identityAndServiceMatched": true
+        },
+        {
+          "path": "profileWebsite",
+          "url": "https://fandhroofing.com/",
+          "http": 200,
+          "destination": "https://fandhroofing.com/",
+          "identityAndServiceMatched": true
+        }
+      ]
+    },
+    {
+      "name": "F & H Roofing",
+      "city": "gulf-shores-al",
+      "category": "roofing",
+      "regions": [
+        "gulf-shores-al"
+      ],
+      "trades": [
+        "roofing"
+      ],
+      "website": "https://fandhroofing.com/",
+      "sourceUrl": "https://fandhroofing.com/",
+      "sourceVerifiedAt": "2026-12-12",
+      "evidenceNote": "The official site explicitly offers residential roof installation, replacement and repairs, including asphalt shingle and metal roof projects. The regional contractor specifically names Gulf Shores, Alabama, in its official service coverage for roof replacement or repairs.",
+      "officialWebsiteFinalUrl": "https://fandhroofing.com/",
+      "providerRole": "direct-provider",
+      "customerScope": "residential",
+      "brandScope": "local",
+      "brandEvidence": "The owners live in Baldwin and Mobile counties, and the company identifies a single Fairhope office for its local roofing operation.",
+      "identityEvidence": "The official F & H Roofing page identifies local owners Sheldon Harper and Michael Friedlander and explains that both owners install roofs themselves.",
+      "providerEvidence": "The official F & H Roofing page identifies local owners Sheldon Harper and Michael Friedlander and explains that both owners install roofs themselves. The identified contractor directly takes bookings or estimates for its own service offering.",
+      "customerEvidence": "The official site explicitly offers residential roof installation, replacement and repairs, including asphalt shingle and metal roof projects.",
+      "customerSourceUrl": "https://fandhroofing.com/",
+      "geographicEvidence": "The regional contractor specifically names Gulf Shores, Alabama, in its official service coverage for roof replacement or repairs.",
+      "geographicSourceUrl": "https://fandhroofing.com/",
+      "supportingUrls": [
+        "https://fandhroofing.com/"
+      ],
+      "baselineBusiness": true,
+      "status": "deployed_and_live_verified",
+      "publicPageUrl": "https://whoknowsapro.com/gulf-shores-al/roofing",
+      "baselineDisplayed": 10,
+      "capacityExclusions": [],
+      "nationalPlacementsRemovedOnPage": 0,
+      "expectedMainSlug": "f-h-roofing",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "profileUrl": "https://whoknowsapro.com/business/f-h-roofing?region=gulf-shores-al&trade=roofing",
+      "cardCount": 1,
+      "cardProfile": "https://whoknowsapro.com/business/f-h-roofing?region=gulf-shores-al&trade=roofing",
+      "cardWebsite": "https://fandhroofing.com/",
+      "profileWebsite": "https://fandhroofing.com/",
+      "profileTitleMatches": true,
+      "websiteVerification": [
+        {
+          "path": "cardWebsite",
+          "url": "https://fandhroofing.com/",
+          "http": 200,
+          "destination": "https://fandhroofing.com/",
+          "identityAndServiceMatched": true
+        },
+        {
+          "path": "profileWebsite",
+          "url": "https://fandhroofing.com/",
+          "http": 200,
+          "destination": "https://fandhroofing.com/",
+          "identityAndServiceMatched": true
+        }
+      ]
+    },
+    {
+      "name": "Staycation Creation",
+      "city": "foley-al",
+      "category": "pool-installation",
+      "regions": [
+        "foley-al"
+      ],
+      "trades": [
+        "pool-installation"
+      ],
+      "website": "https://staycationcreation.com/",
+      "sourceUrl": "https://staycationcreation.com/",
+      "sourceVerifiedAt": "2026-12-12",
+      "evidenceNote": "Staycation Creation designs and installs residential gunite swimming pools and spas, including excavation, plumbing and concrete shell construction. The builder explicitly serves Baldwin County from Fairhope. Baldwin County lists Foley as one of its municipalities.",
+      "officialWebsiteFinalUrl": "https://staycationcreation.com/",
+      "providerRole": "direct-provider",
+      "customerScope": "residential",
+      "brandScope": "local",
+      "brandEvidence": "The builder identifies a family-owned company serving Fairhope and Baldwin County from its local operation.",
+      "identityEvidence": "The official Staycation Creation website names husband-and-wife owners Mike and Reagan Milton and describes its own design and construction process.",
+      "providerEvidence": "The official Staycation Creation website names husband-and-wife owners Mike and Reagan Milton and describes its own design and construction process. The identified contractor directly takes bookings or estimates for its own service offering.",
+      "customerEvidence": "Staycation Creation designs and installs residential gunite swimming pools and spas, including excavation, plumbing and concrete shell construction.",
+      "customerSourceUrl": "https://staycationcreation.com/services/",
+      "geographicEvidence": "The builder explicitly serves Baldwin County from Fairhope. Baldwin County lists Foley as one of its municipalities.",
+      "geographicSourceUrl": "https://staycationcreation.com/",
+      "supportingUrls": [
+        "https://staycationcreation.com/",
+        "https://staycationcreation.com/services/",
+        "https://baldwincountyal.gov/municipalities"
+      ],
+      "baselineBusiness": true,
+      "status": "deployed_and_live_verified",
+      "publicPageUrl": "https://whoknowsapro.com/foley-al/pool-installation",
+      "baselineDisplayed": 11,
+      "capacityExclusions": [],
+      "nationalPlacementsRemovedOnPage": 0,
+      "expectedMainSlug": "staycation-creation",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "profileUrl": "https://whoknowsapro.com/business/staycation-creation?region=foley-al&trade=pool-installation",
+      "cardCount": 1,
+      "cardProfile": "https://whoknowsapro.com/business/staycation-creation?region=foley-al&trade=pool-installation",
+      "cardWebsite": "https://staycationcreation.com/",
+      "profileWebsite": "https://staycationcreation.com/",
+      "profileTitleMatches": true,
+      "websiteVerification": [
+        {
+          "path": "cardWebsite",
+          "url": "https://staycationcreation.com/",
+          "http": 200,
+          "destination": "https://staycationcreation.com/",
+          "identityAndServiceMatched": true
+        },
+        {
+          "path": "profileWebsite",
+          "url": "https://staycationcreation.com/",
+          "http": 200,
+          "destination": "https://staycationcreation.com/",
+          "identityAndServiceMatched": true
+        }
+      ]
+    },
+    {
+      "name": "Staycation Creation",
+      "city": "daphne-al",
+      "category": "pool-installation",
+      "regions": [
+        "daphne-al"
+      ],
+      "trades": [
+        "pool-installation"
+      ],
+      "website": "https://staycationcreation.com/",
+      "sourceUrl": "https://staycationcreation.com/",
+      "sourceVerifiedAt": "2026-12-12",
+      "evidenceNote": "Staycation Creation designs and installs residential gunite swimming pools and spas, including excavation, plumbing and concrete shell construction. The builder explicitly serves Baldwin County from Fairhope. Baldwin County lists Daphne as one of its municipalities.",
+      "officialWebsiteFinalUrl": "https://staycationcreation.com/",
+      "providerRole": "direct-provider",
+      "customerScope": "residential",
+      "brandScope": "local",
+      "brandEvidence": "The builder identifies a family-owned company serving Fairhope and Baldwin County from its local operation.",
+      "identityEvidence": "The official Staycation Creation website names husband-and-wife owners Mike and Reagan Milton and describes its own design and construction process.",
+      "providerEvidence": "The official Staycation Creation website names husband-and-wife owners Mike and Reagan Milton and describes its own design and construction process. The identified contractor directly takes bookings or estimates for its own service offering.",
+      "customerEvidence": "Staycation Creation designs and installs residential gunite swimming pools and spas, including excavation, plumbing and concrete shell construction.",
+      "customerSourceUrl": "https://staycationcreation.com/services/",
+      "geographicEvidence": "The builder explicitly serves Baldwin County from Fairhope. Baldwin County lists Daphne as one of its municipalities.",
+      "geographicSourceUrl": "https://staycationcreation.com/",
+      "supportingUrls": [
+        "https://staycationcreation.com/",
+        "https://staycationcreation.com/services/",
+        "https://baldwincountyal.gov/municipalities"
+      ],
+      "baselineBusiness": true,
+      "status": "deployed_and_live_verified",
+      "publicPageUrl": "https://whoknowsapro.com/daphne-al/pool-installation",
+      "baselineDisplayed": 12,
+      "capacityExclusions": [],
+      "nationalPlacementsRemovedOnPage": 0,
+      "expectedMainSlug": "staycation-creation",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "profileUrl": "https://whoknowsapro.com/business/staycation-creation?region=daphne-al&trade=pool-installation",
+      "cardCount": 1,
+      "cardProfile": "https://whoknowsapro.com/business/staycation-creation?region=daphne-al&trade=pool-installation",
+      "cardWebsite": "https://staycationcreation.com/",
+      "profileWebsite": "https://staycationcreation.com/",
+      "profileTitleMatches": true,
+      "websiteVerification": [
+        {
+          "path": "cardWebsite",
+          "url": "https://staycationcreation.com/",
+          "http": 200,
+          "destination": "https://staycationcreation.com/",
+          "identityAndServiceMatched": true
+        },
+        {
+          "path": "profileWebsite",
+          "url": "https://staycationcreation.com/",
+          "http": 200,
+          "destination": "https://staycationcreation.com/",
+          "identityAndServiceMatched": true
+        }
+      ]
+    }
+  ],
+  "publication": {
+    "commitSha": "77447ad96222699646c6407867d8d8e65c211fa3",
+    "productionDeploymentId": "dpl_i1ah3XKVSDcioMBmBwguSHaFX9Q3",
+    "deploymentState": "READY",
+    "deploymentUrl": "https://vercel.com/gitmark80s-projects/who-knows-a-pro/i1ah3XKVSDcioMBmBwguSHaFX9Q3",
+    "ciRunId": 48967493107,
+    "ciState": "completed",
+    "ciConclusion": "success",
+    "awaitingMainPublication": 0,
+    "awaitingDeployment": 0,
+    "awaitingLiveVerification": 0,
+    "nationalRemovalsAwaitingLiveVerification": 0
+  },
+  "nationalVisibilityRemovals": 0,
+  "nationalBrandReview": [
+    {
+      "name": "On Track Doors and Duke’s Garage Doors",
+      "sourceUrls": [
+        "https://ontrackpartnersusa.com/who-we-are",
+        "https://northcurrentpartners.com/portfolio",
+        "https://www.dgdoors.com/products/garage-doors"
+      ],
+      "decision": "Shared Florida and Midwest ownership confirmed. The platform lists differentiated brands and regional operations. The sources did not establish a big national chain or the national footprint required for a new public exclusion."
+    },
+    {
+      "name": "Liberty Service Partners",
+      "sourceUrls": [
+        "https://libertyservicepartners.com/partners",
+        "https://northcurrentpartners.com/portfolio"
+      ],
+      "decision": "Sponsor reports operations across 18 states. Current published brand domains did not match an eligible run-start seeded placement. Current Electrical uses gensuperstore.com, already excluded."
+    },
+    {
+      "name": "Hiller Plumbing and McNorton Mechanical",
+      "sourceUrls": [
+        "https://happyhiller.com/press/hiller-expands-in-florida-with-mcnorton-mechanical/"
+      ],
+      "decision": "Hiller confirms acquisition of McNorton and 19 operating locations in the Southeast. These are regional operations in current primary-source material."
+    },
+    {
+      "name": "Brakes Plus Huntsville",
+      "sourceUrls": [
+        "https://brakesplushuntsville.com/about-us/",
+        "https://www.brakesplus.com/locations/"
+      ],
+      "decision": "The Huntsville namesake identifies its own family ownership and is distinct from the national Brakes Plus brand."
+    },
+    {
+      "name": "The Shutter House",
+      "sourceUrls": [
+        "https://theshutterhouse.com/"
+      ],
+      "decision": "The existing exclusion remains in effect and no eligible seeded domain match was found."
+    },
+    {
+      "name": "S&S Appliance",
+      "sourceUrls": [
+        "https://sandsappliance.com/about/",
+        "https://sandsappliance.com/contact/"
+      ],
+      "decision": "Company is an independent regional operator spanning parts of five southeastern states. Participation in a national warranty service program does not establish ownership by that program."
+    }
+  ],
+  "nationalVisibilityEvidenceFile": "reports/national-brand-fill1000fz-2026-12-12.json",
+  "placementEvidenceFile": "reports/placement-evidence-fill1000fz-2026-12-12.json",
+  "pendingCandidatesFile": "reports/pending-candidates-fill1000fz-2026-12-12.json",
+  "historicalFlagsFile": "reports/historical-flags-fill1000fz-2026-12-12.json",
+  "historicalFlagCount": 450,
+  "freshHistoricalFlagCount": 5,
+  "historicalFlagReasonCounts": {
+    "unsupported_residential_service": 94,
+    "duplicate_identity": 8,
+    "unsupported_geography": 308,
+    "intermediary_status": 5,
+    "incorrect_category": 65,
+    "national_brand": 70,
+    "unsupported_local_operator": 5,
+    "invalid_official_website": 25
+  },
+  "refreshedHistoricalEvidence": [
+    {
+      "name": "ATC Hilyer Services",
+      "city": "panama-city-fl",
+      "category": "plumbing",
+      "businessSlug": "atc-hilyer-services",
+      "sourceUrls": [
+        "https://www.atcservices.us/service-area",
+        "https://www.atcservices.us/services",
+        "https://whoknowsapro.com/panama-city-fl/plumbing"
+      ],
+      "reasonCodes": [
+        "unsupported_geography"
+      ],
+      "observedVisible": true,
+      "evidence": "The service page describes home plumbing and septic work, but the site identifies a Montgomery headquarters and names states without committing to residential service in this city.",
+      "visibilityRecheckedAt": "2026-12-12",
+      "sourceVerifiedAt": "2026-12-12",
+      "status": 200,
+      "websiteDomain": "atcservices.us"
+    },
+    {
+      "name": "Total Building Solutions, Inc.",
+      "city": "panama-city-fl",
+      "category": "plumbing",
+      "businessSlug": "total-building-solutions-inc",
+      "reasonCodes": [
+        "unsupported_residential_service",
+        "unsupported_geography"
+      ],
+      "observedVisible": true,
+      "sourceVerifiedAt": "2026-12-12",
+      "visibilityRecheckedAt": "2026-12-12",
+      "sourceUrls": [
+        "https://totalbuilding.solutions/about",
+        "https://totalbuilding.solutions/services",
+        "https://whoknowsapro.com/panama-city-fl/plumbing"
+      ],
+      "evidence": "The company describes facility work, including commercial HVAC, healthcare, schools and institutional projects. The general plumbing offering concerns facilities. Its current official material does not document household work or city-specific household service. Historical visibility is preserved."
+    },
+    {
+      "name": "ATC Hilyer Services",
+      "city": "panama-city-beach-fl",
+      "category": "plumbing",
+      "businessSlug": "atc-hilyer-services",
+      "sourceUrls": [
+        "https://www.atcservices.us/service-area",
+        "https://www.atcservices.us/services",
+        "https://whoknowsapro.com/panama-city-beach-fl/plumbing"
+      ],
+      "reasonCodes": [
+        "unsupported_geography"
+      ],
+      "observedVisible": true,
+      "evidence": "The service page describes home plumbing and septic work, but the site identifies a Montgomery headquarters and names states without committing to residential service in this city.",
+      "visibilityRecheckedAt": "2026-12-12",
+      "sourceVerifiedAt": "2026-12-12",
+      "status": 200,
+      "websiteDomain": "atcservices.us"
+    },
+    {
+      "name": "Total Building Solutions, Inc.",
+      "city": "panama-city-beach-fl",
+      "category": "plumbing",
+      "businessSlug": "total-building-solutions-inc",
+      "reasonCodes": [
+        "unsupported_residential_service",
+        "unsupported_geography"
+      ],
+      "observedVisible": true,
+      "sourceVerifiedAt": "2026-12-12",
+      "visibilityRecheckedAt": "2026-12-12",
+      "sourceUrls": [
+        "https://totalbuilding.solutions/about",
+        "https://totalbuilding.solutions/services",
+        "https://whoknowsapro.com/panama-city-beach-fl/plumbing"
+      ],
+      "evidence": "The company describes facility work, including commercial HVAC, healthcare, schools and institutional projects. The general plumbing offering concerns facilities. Its current official material does not document household work or city-specific household service. Historical visibility is preserved."
+    },
+    {
+      "name": "ATC Hilyer Services",
+      "city": "crestview-fl",
+      "category": "plumbing",
+      "businessSlug": "atc-hilyer-services",
+      "sourceUrls": [
+        "https://www.atcservices.us/service-area",
+        "https://www.atcservices.us/services",
+        "https://whoknowsapro.com/crestview-fl/plumbing"
+      ],
+      "reasonCodes": [
+        "unsupported_geography"
+      ],
+      "observedVisible": true,
+      "evidence": "The service page describes home plumbing and septic work, but the site identifies a Montgomery headquarters and names states without committing to residential service in this city.",
+      "visibilityRecheckedAt": "2026-12-12",
+      "sourceVerifiedAt": "2026-12-12",
+      "status": 200,
+      "websiteDomain": "atcservices.us"
+    },
+    {
+      "name": "Total Building Solutions, Inc.",
+      "city": "crestview-fl",
+      "category": "plumbing",
+      "businessSlug": "total-building-solutions-inc",
+      "reasonCodes": [
+        "unsupported_residential_service",
+        "unsupported_geography"
+      ],
+      "observedVisible": true,
+      "sourceVerifiedAt": "2026-12-12",
+      "visibilityRecheckedAt": "2026-12-12",
+      "sourceUrls": [
+        "https://totalbuilding.solutions/about",
+        "https://totalbuilding.solutions/services",
+        "https://whoknowsapro.com/crestview-fl/plumbing"
+      ],
+      "evidence": "The company describes facility work, including commercial HVAC, healthcare, schools and institutional projects. The general plumbing offering concerns facilities. Its current official material does not document household work or city-specific household service. Historical visibility is preserved."
+    }
+  ],
+  "fullyAuditedPages": [
+    {
+      "city": "auburn-al",
+      "category": "hurricane-shutters-impact-windows",
+      "count": 0,
+      "stage": "carried_forward_exact"
+    },
+    {
+      "city": "biloxi-ms",
+      "category": "auto-body-collision",
+      "count": 4,
+      "stage": "carried_forward_exact"
+    },
+    {
+      "city": "birmingham-al",
+      "category": "hurricane-shutters-impact-windows",
+      "count": 1,
+      "stage": "carried_forward_exact"
+    },
+    {
+      "city": "crestview-fl",
+      "category": "auto-body-collision",
+      "count": 4,
+      "stage": "carried_forward_exact"
+    },
+    {
+      "city": "fairhope-al",
+      "category": "auto-body-collision",
+      "count": 3,
+      "stage": "carried_forward_exact"
+    },
+    {
+      "city": "grayton-beach-fl",
+      "category": "auto-body-collision",
+      "count": 1,
+      "stage": "carried_forward_exact"
+    },
+    {
+      "city": "gulfport-ms",
+      "category": "irrigation-sprinkler-repair",
+      "count": 3,
+      "stage": "carried_forward_exact"
+    },
+    {
+      "city": "panama-city-beach-fl",
+      "category": "auto-body-collision",
+      "count": 1,
+      "stage": "carried_forward_exact"
+    },
+    {
+      "city": "panama-city-fl",
+      "category": "auto-body-collision",
+      "count": 4,
+      "stage": "carried_forward_exact"
+    },
+    {
+      "city": "perdido-key-fl",
+      "category": "auto-body-collision",
+      "count": 2,
+      "stage": "carried_forward_exact"
+    }
+  ],
+  "partialPriorityAudits": [
+    {
+      "city": "destin-fl",
+      "category": "auto-body-collision",
+      "sourceVerifiedAt": "2026-12-10",
+      "displayed": 7,
+      "verifiedQualifyingLowerBound": 5,
+      "verifiedBusinesses": [
+        {
+          "name": "A1 Collision Repair",
+          "sourceUrls": [
+            "https://a1collisionshop.com/collision-repair-destin-fl"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "All Pro Paint and Body",
+          "sourceUrls": [
+            "https://allpropaintandbody.com/Accessibility?domain=allpropaintandbody"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "Coastal Excellence Mobile Dent Repair",
+          "sourceUrls": [
+            "https://www.coastalexcellencemobiledentrepair.com/location/destin-florida"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "Mullins Auto Body",
+          "sourceUrls": [
+            "https://www.mullinsautobody850.com/services"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "Transcendent Paintless Dent Removal",
+          "sourceUrls": [
+            "https://pensacoladentrepair.com/"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        }
+      ],
+      "verificationBlockers": [
+        {
+          "name": "Gross & Son Paint & Body Shop",
+          "sourceUrls": [
+            "https://grossandson.net/services/"
+          ],
+          "reason": "Indexed first-party page names this city for collision repair. Direct requests to the listed official destination returned HTTP 403, so destination verification remains pending."
+        },
+        {
+          "name": "Crestview Paint & Body",
+          "sourceUrls": [
+            "https://crestviewpaintandbody.com/"
+          ],
+          "reason": "The official site describes its Crestview operation and countywide reputation. City-specific or explicit countywide collision-service coverage is still unconfirmed."
+        }
+      ]
+    },
+    {
+      "city": "fort-walton-beach-fl",
+      "category": "auto-body-collision",
+      "sourceVerifiedAt": "2026-12-10",
+      "displayed": 10,
+      "verifiedQualifyingLowerBound": 8,
+      "verifiedBusinesses": [
+        {
+          "name": "A1 Collision Repair",
+          "sourceUrls": [
+            "https://a1collisionshop.com/",
+            "https://a1collisionshop.com/assets/index-_-vAXhgT.js"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "All Pro Paint and Body",
+          "sourceUrls": [
+            "https://allpropaintandbody.com/"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "Beal Paint and Body",
+          "sourceUrls": [
+            "https://bealpaintandbody.com/"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "Coastal Excellence Mobile Dent Repair",
+          "sourceUrls": [
+            "https://www.coastalexcellencemobiledentrepair.com/location/fort-walton-beach-fl"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "Emerald Coast Collision Repair",
+          "sourceUrls": [
+            "https://emeraldcoastcollisionrepair.com/"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "Fort Walton Beach Auto & Body Repair",
+          "sourceUrls": [
+            "https://www.fortwaltonbeachautoandbodyrepair.com/"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "Miracle Strip Body Shop",
+          "sourceUrls": [
+            "https://www.miraclestripbodyshop.com/"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "Transcendent Paintless Dent Removal",
+          "sourceUrls": [
+            "https://pensacoladentrepair.com/"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        }
+      ],
+      "verificationBlockers": [
+        {
+          "name": "Gross & Son Paint & Body Shop",
+          "sourceUrls": [
+            "https://grossandson.net/services/"
+          ],
+          "reason": "Indexed first-party page names this city for collision repair. Direct requests to the listed official destination returned HTTP 403, so destination verification remains pending."
+        },
+        {
+          "name": "Crestview Paint & Body",
+          "sourceUrls": [
+            "https://crestviewpaintandbody.com/"
+          ],
+          "reason": "The official site describes its Crestview operation and countywide reputation. City-specific or explicit countywide collision-service coverage is still unconfirmed."
+        }
+      ]
+    },
+    {
+      "city": "crestview-fl",
+      "category": "tree-service",
+      "sourceVerifiedAt": "2026-12-12",
+      "displayed": 21,
+      "verifiedQualifyingLowerBound": 9,
+      "verifiedBusinesses": [
+        {
+          "name": "Backridge Tree Service",
+          "sourceUrls": [
+            "https://backridgetreeservice.com/"
+          ],
+          "evidence": "Official service-area text includes Crestview, and its arborists offer residential removal and pruning."
+        },
+        {
+          "name": "Cornerstone",
+          "sourceUrls": [
+            "https://cornerstone.enterprises/service-areas/"
+          ],
+          "evidence": "The provider names Crestview and offers homeowner tree removal, trimming and palm care."
+        },
+        {
+          "name": "Dempsey’s Tree & Land Development",
+          "sourceUrls": [
+            "https://www.dempseystreeandland.com/service-areas"
+          ],
+          "evidence": "The company’s tree removal, trimming and stump grinding service expressly covers residential property and names Crestview."
+        },
+        {
+          "name": "Diven Tree Services",
+          "sourceUrls": [
+            "https://www.diventreeservices.com/"
+          ],
+          "evidence": "Local Crestview headquarters and dedicated residential tree care, trimming and removal services."
+        },
+        {
+          "name": "Happy Saplings LLC",
+          "sourceUrls": [
+            "https://happysaplingstreecare.com/"
+          ],
+          "evidence": "The company offers tree care to homeowners and explicitly names Crestview as a service area."
+        },
+        {
+          "name": "Landscaping Plus of Crestview",
+          "sourceUrls": [
+            "https://landscapingpluscrestview.com/"
+          ],
+          "evidence": "Official Crestview location and service description for residential landscaping with tree removal and trimming."
+        },
+        {
+          "name": "Octopus Solutions",
+          "sourceUrls": [
+            "https://www.octopussolutionsllc.com/services/tree-removal"
+          ],
+          "evidence": "The dedicated tree removal page describes homeowner removal and identifies Crestview as served."
+        },
+        {
+          "name": "Tri-State Tree Service",
+          "sourceUrls": [
+            "https://tristatetree.com/"
+          ],
+          "evidence": "The official site lists Crestview and offers homeowner removal and tree care from its regional operation."
+        },
+        {
+          "name": "Buck's Lawn and Tree Service",
+          "sourceUrls": [
+            "https://buckslawnandtreeservicellc.com/",
+            "https://buckslawnandtreeservicellc.com/residential-services/",
+            "https://buckslawnandtreeservicellc.com/about/"
+          ],
+          "evidence": "Buck’s residential service page describes tree removal, trimming and pruning and emergency response for homeowners and residential properties. The official homepage identifies a Crestview, Florida operation and explicitly offers tree care to homeowners in Crestview."
+        }
+      ],
+      "verificationBlockers": [
+        {
+          "name": "RCP Landscape & Maintenance",
+          "sourceUrls": [
+            "https://rcplandscapefl.com/"
+          ],
+          "reason": "The listed website was blocked by its WAF. Direct site content was unavailable."
+        },
+        {
+          "name": "Lawnmasters PC",
+          "sourceUrls": [
+            "https://lawnmasterspc.com/lawn-landscape-services-in-panama-city-fl-surrounding-areas/"
+          ],
+          "reason": "The exact official link returned no readable content in the check. Crestview residential tree care remains unverified."
+        },
+        {
+          "name": "LGM Landscape & Irrigation",
+          "sourceUrls": [
+            "https://lgmlandscapeandirrigation.com/landscaping"
+          ],
+          "reason": "Residential Crestview landscaping is supported, but a qualifying tree-service offering was not established on the listed page."
+        },
+        {
+          "name": "Stump Depot",
+          "sourceUrls": [
+            "https://stumpdepot.com/"
+          ],
+          "reason": "Residential tree care is supported. The indexed homepage gives only broad Florida Panhandle coverage. Specific coverage needs a source."
+        }
+      ],
+      "unsupportedHistoricalNames": [
+        "K & K Solutions Inc.",
+        "Logan The Tree Man",
+        "Nunez Lawn Care & Landscaping Inc.",
+        "EMP Construction & Land Development",
+        "Florida Tree Medics"
+      ],
+      "status": "partially_audited"
+    }
+  ],
+  "priorityShortages": [
+    {
+      "city_slug": "crestview-fl",
+      "category_slug": "plumbing",
+      "baseline_displayed": 21,
+      "current_displayed": 22,
+      "display_deficit": 0,
+      "new_business_placements_live_verified": 1,
+      "baseline_business_placements_live_verified": 0,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 2,
+      "qualifying_deficit_minimum": 0,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": "",
+      "qualifying_deficit_exact": "",
+      "qualifying_audit_status": "partially_audited",
+      "qualifying_count_lower_bound": 1
+    },
+    {
+      "city_slug": "crestview-fl",
+      "category_slug": "tree-service",
+      "baseline_displayed": 20,
+      "current_displayed": 21,
+      "display_deficit": 0,
+      "new_business_placements_live_verified": 1,
+      "baseline_business_placements_live_verified": 0,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 5,
+      "qualifying_deficit_minimum": 4,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": "",
+      "qualifying_deficit_exact": "",
+      "qualifying_audit_status": "partially_audited",
+      "qualifying_count_lower_bound": 9
+    },
+    {
+      "city_slug": "daphne-al",
+      "category_slug": "pool-installation",
+      "baseline_displayed": 12,
+      "current_displayed": 13,
+      "display_deficit": 7,
+      "new_business_placements_live_verified": 0,
+      "baseline_business_placements_live_verified": 1,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 0,
+      "qualifying_deficit_minimum": 7,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": "",
+      "qualifying_deficit_exact": "",
+      "qualifying_audit_status": "partially_audited",
+      "qualifying_count_lower_bound": 1
+    },
+    {
+      "city_slug": "daphne-al",
+      "category_slug": "roofing",
+      "baseline_displayed": 11,
+      "current_displayed": 13,
+      "display_deficit": 7,
+      "new_business_placements_live_verified": 1,
+      "baseline_business_placements_live_verified": 1,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 0,
+      "qualifying_deficit_minimum": 7,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": "",
+      "qualifying_deficit_exact": "",
+      "qualifying_audit_status": "partially_audited",
+      "qualifying_count_lower_bound": 2
+    },
+    {
+      "city_slug": "destin-fl",
+      "category_slug": "plumbing",
+      "baseline_displayed": 22,
+      "current_displayed": 22,
+      "display_deficit": 0,
+      "new_business_placements_live_verified": 0,
+      "baseline_business_placements_live_verified": 0,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 2,
+      "qualifying_deficit_minimum": 0,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": "",
+      "qualifying_deficit_exact": "",
+      "qualifying_audit_status": "unknown",
+      "qualifying_count_lower_bound": 0
+    },
+    {
+      "city_slug": "fairhope-al",
+      "category_slug": "roofing",
+      "baseline_displayed": 9,
+      "current_displayed": 10,
+      "display_deficit": 10,
+      "new_business_placements_live_verified": 1,
+      "baseline_business_placements_live_verified": 0,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 0,
+      "qualifying_deficit_minimum": 10,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": "",
+      "qualifying_deficit_exact": "",
+      "qualifying_audit_status": "partially_audited",
+      "qualifying_count_lower_bound": 1
+    },
+    {
+      "city_slug": "foley-al",
+      "category_slug": "pool-installation",
+      "baseline_displayed": 11,
+      "current_displayed": 12,
+      "display_deficit": 8,
+      "new_business_placements_live_verified": 0,
+      "baseline_business_placements_live_verified": 1,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 0,
+      "qualifying_deficit_minimum": 8,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": "",
+      "qualifying_deficit_exact": "",
+      "qualifying_audit_status": "partially_audited",
+      "qualifying_count_lower_bound": 1
+    },
+    {
+      "city_slug": "foley-al",
+      "category_slug": "roofing",
+      "baseline_displayed": 10,
+      "current_displayed": 12,
+      "display_deficit": 8,
+      "new_business_placements_live_verified": 1,
+      "baseline_business_placements_live_verified": 1,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 0,
+      "qualifying_deficit_minimum": 8,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": "",
+      "qualifying_deficit_exact": "",
+      "qualifying_audit_status": "partially_audited",
+      "qualifying_count_lower_bound": 2
+    },
+    {
+      "city_slug": "fort-walton-beach-fl",
+      "category_slug": "plumbing",
+      "baseline_displayed": 21,
+      "current_displayed": 21,
+      "display_deficit": 0,
+      "new_business_placements_live_verified": 0,
+      "baseline_business_placements_live_verified": 0,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 2,
+      "qualifying_deficit_minimum": 1,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": "",
+      "qualifying_deficit_exact": "",
+      "qualifying_audit_status": "unknown",
+      "qualifying_count_lower_bound": 0
+    },
+    {
+      "city_slug": "grayton-beach-fl",
+      "category_slug": "plumbing",
+      "baseline_displayed": 20,
+      "current_displayed": 20,
+      "display_deficit": 0,
+      "new_business_placements_live_verified": 0,
+      "baseline_business_placements_live_verified": 0,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 2,
+      "qualifying_deficit_minimum": 2,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": "",
+      "qualifying_deficit_exact": "",
+      "qualifying_audit_status": "unknown",
+      "qualifying_count_lower_bound": 0
+    },
+    {
+      "city_slug": "gulf-shores-al",
+      "category_slug": "roofing",
+      "baseline_displayed": 10,
+      "current_displayed": 11,
+      "display_deficit": 9,
+      "new_business_placements_live_verified": 0,
+      "baseline_business_placements_live_verified": 1,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 0,
+      "qualifying_deficit_minimum": 9,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": "",
+      "qualifying_deficit_exact": "",
+      "qualifying_audit_status": "partially_audited",
+      "qualifying_count_lower_bound": 1
+    },
+    {
+      "city_slug": "panama-city-beach-fl",
+      "category_slug": "plumbing",
+      "baseline_displayed": 21,
+      "current_displayed": 22,
+      "display_deficit": 0,
+      "new_business_placements_live_verified": 1,
+      "baseline_business_placements_live_verified": 0,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 2,
+      "qualifying_deficit_minimum": 0,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": "",
+      "qualifying_deficit_exact": "",
+      "qualifying_audit_status": "partially_audited",
+      "qualifying_count_lower_bound": 1
+    },
+    {
+      "city_slug": "panama-city-fl",
+      "category_slug": "plumbing",
+      "baseline_displayed": 19,
+      "current_displayed": 21,
+      "display_deficit": 0,
+      "new_business_placements_live_verified": 2,
+      "baseline_business_placements_live_verified": 0,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 2,
+      "qualifying_deficit_minimum": 1,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": "",
+      "qualifying_deficit_exact": "",
+      "qualifying_audit_status": "partially_audited",
+      "qualifying_count_lower_bound": 2
+    }
+  ],
+  "freshFullPageAudits": [],
+  "historicalCommercialNetworkChecks": [
+    {
+      "name": "Retail Fix It",
+      "sourceUrls": [
+        "https://retailfixit.com/",
+        "https://whoknowsapro.com/business/retail-fix-it"
+      ],
+      "profileHttp": 404,
+      "status": "already_excluded",
+      "evidence": "Company advertises nationwide retail facilities work for multi-location organizations. No qualifying local residential locksmith service."
+    },
+    {
+      "name": "Command7",
+      "sourceUrls": [
+        "https://www.command7.com/",
+        "https://whoknowsapro.com/business/command7"
+      ],
+      "profileHttp": 404,
+      "status": "already_excluded",
+      "evidence": "Commercial building maintenance network. No qualifying local household placement."
+    },
+    {
+      "name": "Total Building Solutions, Inc.",
+      "sourceUrls": [
+        "https://totalbuilding.solutions/services",
+        "https://whoknowsapro.com/business/total-building-solutions-inc"
+      ],
+      "profileHttp": 200,
+      "status": "historical_flag_public",
+      "evidence": "First-party plumbing and HVAC service focuses on commercial and institutional facilities. Prior placement flags retained and three priority plumbing pages revisited."
+    },
+    {
+      "name": "LocalPro of Florida",
+      "sourceUrls": [
+        "https://local.pro/terms/",
+        "https://local.pro/opportunities/"
+      ],
+      "status": "provider_model_supported_coverage_open",
+      "evidence": "First-party terms identify Tampa Bay Plumbing LLC as the direct contracting provider. The business model does not establish city-by-city residential eligibility."
+    }
+  ],
+  "retailFixIt": {
+    "name": "Retail Fix It",
+    "sourceUrls": [
+      "https://retailfixit.com/",
+      "https://whoknowsapro.com/business/retail-fix-it"
+    ],
+    "profileHttp": 404,
+    "status": "already_excluded",
+    "evidence": "Company advertises nationwide retail facilities work for multi-location organizations. No qualifying local residential locksmith service."
+  },
+  "displayedCountDrift": [],
+  "research": {
+    "distinctNamedBusinessesAndLeadsWithRecordedDecision": 51,
+    "sourceUrlsDirectlyChecked": 133,
+    "distinctSourceDomainsDirectlyChecked": 101,
+    "currentPendingDecisions": 24,
+    "combinedPending": 864,
+    "blockers": [
+      "Local leads lacked an authoritative working website, a qualifying residential service, or explicit local coverage.",
+      "Some qualifying providers had no established opening after reviewing the baseline and known exclusions.",
+      "Historical coverage qualification is incomplete and the deficit is a lower bound."
+    ],
+    "researchSources": "Official provider and investor websites and city or county corroboration. No paid or restricted listing sources."
+  },
+  "runCandidateDecisions": [
+    {
+      "name": "Coast Appliance Repair",
+      "city": "gulfport-ms",
+      "category": "appliance-repair",
+      "sourceUrl": "https://coastappliancerepairllc.com/",
+      "officialDestination": "https://coastappliancerepairllc.com/",
+      "officialStatus": 500,
+      "status": "pending",
+      "reason": "The exact website linked to the Gulfport operation returned a WordPress critical error. Official residential appliance content could not be confirmed.",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Fairhope HVAC Repair",
+      "city": "fairhope-al",
+      "category": "hvac",
+      "sourceUrl": "https://fairhope-hvac-repair.com/about-us/",
+      "officialDestination": "https://fairhope-hvac-repair.com/about-us/",
+      "officialStatus": 200,
+      "status": "rejected_intermediary",
+      "reason": "The official About page describes connecting homeowners to local HVAC companies. Direct delivery of HVAC work remains unconfirmed.",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Sterling Home Group",
+      "city": "fort-walton-beach-fl",
+      "category": "appliance-repair",
+      "sourceUrl": "https://sterling-homegroup.com/about",
+      "officialDestination": "https://sterling-homegroup.com/about",
+      "officialStatus": 200,
+      "status": "pending",
+      "reason": "The indexed appliance business URL displays an account-suspension page. No verified active local service website.",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Advanced Insulation of Northwest Florida",
+      "city": "fort-walton-beach-fl",
+      "category": "insulation",
+      "sourceUrl": null,
+      "officialDestination": null,
+      "officialStatus": null,
+      "status": "pending",
+      "reason": "Directory and registration leads did not yield a working provider-owned website with residential insulation installation and local coverage.",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Bryant’s Insulation LLC",
+      "city": "crestview-fl",
+      "category": "insulation",
+      "sourceUrl": null,
+      "officialDestination": null,
+      "officialStatus": null,
+      "status": "pending",
+      "reason": "Registration establishes a candidate name. Working provider-owned website and residential scope remain unconfirmed.",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Florida Soffit and Gutters",
+      "city": "panama-city-beach-fl",
+      "category": "gutters",
+      "sourceUrl": null,
+      "officialDestination": null,
+      "officialStatus": null,
+      "status": "pending",
+      "reason": "Provider-owned site and joint homeowner installation and Panama City Beach evidence remain unresolved.",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "SureCycle Appliance Rentals",
+      "city": "dothan-al",
+      "category": "appliance-repair",
+      "sourceUrl": null,
+      "officialDestination": null,
+      "officialStatus": null,
+      "status": "pending",
+      "reason": "No qualifying provider-owned site showing household appliance repairs customers can hire. The identified lead primarily concerns rental.",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Royal Flush Plumbing Services of Northwest Florida",
+      "city": "panama-city-fl",
+      "category": "plumbing",
+      "sourceUrl": "https://panamacity.gov/DocumentCenter/View/10929/Updated-List-of-Local-Testers-and-Installers-11-2025-ADA20251112",
+      "officialDestination": "https://panamacity.gov/DocumentCenter/View/10929/Updated-List-of-Local-Testers-and-Installers-11-2025-ADA20251112",
+      "officialStatus": null,
+      "status": "pending",
+      "reason": "Municipal records corroborate a contractor lead. A matching working official provider site documenting homeowner service was not identified.",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Barefoot Plumbing",
+      "city": "panama-city-fl",
+      "category": "plumbing",
+      "sourceUrl": "https://www.panamacity.gov/DocumentCenter/View/10229/Updated-List-of-Local-Testers-and-Installers-07-2025-ADA20250715",
+      "officialDestination": "https://www.panamacity.gov/DocumentCenter/View/10229/Updated-List-of-Local-Testers-and-Installers-07-2025-ADA20250715",
+      "officialStatus": null,
+      "status": "pending",
+      "reason": "Municipal roster corroborates the name and contact. A provider-owned residential service site was not established.",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Drain Doctor 850",
+      "city": "panama-city-fl",
+      "category": "plumbing",
+      "sourceUrl": "https://www.panamacity.gov/DocumentCenter/View/10229/Updated-List-of-Local-Testers-and-Installers-07-2025-ADA20250715",
+      "officialDestination": "https://www.panamacity.gov/DocumentCenter/View/10229/Updated-List-of-Local-Testers-and-Installers-07-2025-ADA20250715",
+      "officialStatus": null,
+      "status": "pending",
+      "reason": "Municipal roster contains the associated tester. Official business website, current identity and homeowner service remain open.",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Beach Plumbing Service",
+      "city": "panama-city-beach-fl",
+      "category": "plumbing",
+      "sourceUrl": "https://www.panamacity.gov/DocumentCenter/View/10229/Updated-List-of-Local-Testers-and-Installers-07-2025-ADA20250715",
+      "officialDestination": "https://www.panamacity.gov/DocumentCenter/View/10229/Updated-List-of-Local-Testers-and-Installers-07-2025-ADA20250715",
+      "officialStatus": null,
+      "status": "pending",
+      "reason": "Municipal roster establishes a plumbing lead only. The provider-owned website and residential coverage remain unverified.",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Allon Plumbing",
+      "city": "panama-city-fl",
+      "category": "plumbing",
+      "sourceUrl": "https://www.panamacity.gov/DocumentCenter/View/10229/Updated-List-of-Local-Testers-and-Installers-07-2025-ADA20250715",
+      "officialDestination": "https://www.panamacity.gov/DocumentCenter/View/10229/Updated-List-of-Local-Testers-and-Installers-07-2025-ADA20250715",
+      "officialStatus": null,
+      "status": "pending",
+      "reason": "Municipal tester roster supports identity research. A working first-party site with residential plumbing and coverage was not found.",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "LDR’s Attic Insulation & Roofing Services",
+      "city": "fort-walton-beach-fl",
+      "category": "insulation",
+      "sourceUrl": null,
+      "officialDestination": null,
+      "officialStatus": null,
+      "status": "pending",
+      "reason": "Directory records supply variant names. The business identity, official website and residential services remain unresolved.",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Second Chance Used Appliances & Repair",
+      "city": "fort-walton-beach-fl",
+      "category": "appliance-repair",
+      "sourceUrl": null,
+      "officialDestination": null,
+      "officialStatus": null,
+      "status": "pending",
+      "reason": "Discovery surfaced a used-appliance shop. A working provider site with in-home repair was not confirmed.",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "G.M.B. Appliances",
+      "city": "fort-walton-beach-fl",
+      "category": "appliance-repair",
+      "sourceUrl": null,
+      "officialDestination": null,
+      "officialStatus": null,
+      "status": "pending",
+      "reason": "Discovery surfaced a local lead without working provider-owned evidence confirming residential repair.",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Aardvark Lawn & Pool Services",
+      "city": "panama-city-beach-fl",
+      "category": "pool-service",
+      "sourceUrl": "https://www.aardvarklawnandpool.com/",
+      "officialDestination": "https://www.aardvarklawnandpool.com/",
+      "officialStatus": 200,
+      "status": "pending",
+      "reason": "Officially offers homeowner pool cleaning in Panama City Beach. An opening was not established after the latest live placement raised the display count.",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Aardvark Lawn & Pool Services",
+      "city": "destin-fl",
+      "category": "pool-service",
+      "sourceUrl": "https://www.aardvarklawnandpool.com/",
+      "officialDestination": "https://www.aardvarklawnandpool.com/",
+      "officialStatus": 200,
+      "status": "pending",
+      "reason": "The first-party service area names Destin for residential pool cleaning, but there is no proven remaining opening after the latest verified Destin placement.",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Pace Pool & Spa",
+      "city": "pensacola-fl",
+      "category": "pool-service",
+      "sourceUrl": "https://www.pacepoolandspa.com/pensacola-fl",
+      "officialDestination": "https://www.pacepoolandspa.com/pensacola-fl",
+      "officialStatus": 200,
+      "status": "pending",
+      "reason": "Company explicitly offers residential pool care in Pensacola. The displayed count with known exclusions does not establish an opening.",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Patriot Pool & Spa",
+      "city": "fort-walton-beach-fl",
+      "category": "pool-service",
+      "sourceUrl": "https://patriotpoolandspa.us/",
+      "officialDestination": "https://patriotpoolandspa.us/",
+      "officialStatus": null,
+      "status": "pending",
+      "reason": "Local contact uses a distinct domain and Fort Walton Beach address. Ownership and page opening remain under review before placement.",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Patriot Pool Solutions",
+      "city": "crestview-fl",
+      "category": "pool-service",
+      "sourceUrl": "https://patriotpoolsolutions.com/",
+      "officialDestination": "https://patriotpoolsolutions.com/",
+      "officialStatus": null,
+      "status": "pending",
+      "reason": "Separate local contact from the similarly named brands. The relationship between operators and an eligible opening remain unresolved.",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Appliance Doctor",
+      "city": "destin-fl",
+      "category": "appliance-repair",
+      "sourceUrl": "https://appliancedoctorfl.com/appliance-repair",
+      "officialDestination": "https://appliancedoctorfl.com/appliance-repair",
+      "officialStatus": 200,
+      "status": "pending",
+      "reason": "Primary-source material verifies Northwest Florida residential repairs, but the checked named-area pages do not support Destin.",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Emerald Coast Appliance Service",
+      "city": "fort-walton-beach-fl",
+      "category": "appliance-repair",
+      "sourceUrl": "https://emeraldcoastapplianceservice.com/about-us/",
+      "officialDestination": "https://emeraldcoastapplianceservice.com/about-us/",
+      "officialStatus": 200,
+      "status": "pending",
+      "reason": "Official site specifies multiple Emerald Coast city service areas. Fort Walton Beach is not included in the current named coverage on the reviewed page.",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Hometown Garage Doors LLC",
+      "city": "crestview-fl",
+      "category": "garage-door-repair",
+      "sourceUrl": "https://www.hometowngaragedoorsnf.com/",
+      "officialDestination": "https://www.hometowngaragedoorsnf.com/",
+      "officialStatus": 200,
+      "status": "baseline_alias",
+      "reason": "Exact address 5877 Dogwood Dr E and phone 850-685-2352 match the existing hometowngaragenwfl.com profile. Alternate domain represents the same business.",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Purvis Appliance Repair LLC",
+      "city": "crestview-fl",
+      "category": "appliance-repair",
+      "sourceUrl": "https://purvisappliancerepair.com/",
+      "officialDestination": "https://purvisappliancerepair.com/",
+      "officialStatus": 200,
+      "status": "pending",
+      "reason": "The listed site returned HTTP 200 with no readable provider content on recheck. The current repair listing remains historically unverified.",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Pinckard & Son Garage Doors",
+      "city": "panama-city-fl",
+      "category": "garage-door-repair",
+      "sourceUrl": "https://www.pinckardandsongaragedoors.com/",
+      "officialDestination": "https://www.pinckardandsongaragedoors.com/",
+      "officialStatus": 200,
+      "status": "baseline_placement",
+      "reason": "First-party Panama City operation confirms homeowner garage door repair. The business already displays in Panama City and Panama City Beach.",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Independent Appliance",
+      "city": "panama-city-fl",
+      "category": "appliance-repair",
+      "sourceUrl": "https://www.independentappliance.com/",
+      "officialDestination": "https://www.independentappliance.com/",
+      "officialStatus": 200,
+      "status": "baseline_placement",
+      "reason": "Direct local family appliance repair provider, already listed in Panama City and Panama City Beach.",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Home Appliance Service of Destin",
+      "city": "destin-fl",
+      "category": "appliance-repair",
+      "sourceUrl": "https://hasdestin.com/",
+      "officialDestination": "https://hasdestin.com/",
+      "officialStatus": 200,
+      "status": "baseline_placement",
+      "reason": "Direct homeowner appliance repair in Destin, already listed on the reviewed page.",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "KGM Home Inspections",
+      "city": "auburn-al",
+      "category": "home-inspections",
+      "sourceUrl": "https://www.kgmhomeinspections.com/",
+      "officialDestination": "https://www.kgmhomeinspections.com/",
+      "officialStatus": 200,
+      "status": "baseline_placement",
+      "reason": "Auburn address and baseline profile match. Already present for the relevant city and category.",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Dobbs Appliance Repair LLC",
+      "city": "panama-city-fl",
+      "category": "appliance-repair",
+      "sourceUrl": "https://dobbsappliance.com/",
+      "officialDestination": "https://dobbsappliance.com/",
+      "officialStatus": 200,
+      "status": "baseline_placement",
+      "reason": "Direct official site matches the Panama City baseline repair provider. No supported additional active city scope was established.",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Ensley Septic Tank Service",
+      "city": "milton-fl",
+      "category": "septic-services",
+      "sourceUrl": "https://www.ensleyseptic.com/septic-tank-pumping",
+      "officialDestination": "https://www.ensleyseptic.com/septic-tank-pumping",
+      "officialStatus": 200,
+      "status": "pending",
+      "reason": "Provider names Santa Rosa County for direct pumping, but the Milton page displayed 20 and an eligible opening was not established.",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "850 Plumbing",
+      "city": "grayton-beach-fl",
+      "category": "plumbing",
+      "sourceUrl": "https://www.850plumbing.com/our-plumbing-service-areas-in-florida/",
+      "officialDestination": "https://www.850plumbing.com/our-plumbing-service-areas-in-florida/",
+      "officialStatus": 200,
+      "status": "pending",
+      "reason": "The provider names Walton County. The county boundary connection should be cited in the placement record before using county-based coverage for Grayton Beach.",
+      "sourceVerifiedAt": "2026-12-12"
+    }
+  ],
+  "validation": [
+    "Existing qualification-policy assertions",
+    "Exact active and visible slugs",
+    "Identity and normalized domain deduplication against the fixed seed and public search",
+    "Full seed comparison preserves all prior records",
+    "Public approval and non-test regression",
+    "National exclusion, claim and billing preservation regression",
+    "All active city hub counts",
+    "Exact production card, profile and outgoing destination checks"
+  ]
+}
