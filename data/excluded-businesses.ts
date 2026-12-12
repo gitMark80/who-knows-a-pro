@@ -33,6 +33,10 @@ export const excludedWebsiteDomains = [
   'rambomarine.com',
   'onewatermarine.com',
 
+  // Poseidon Marine National LLC markets the same boat repair brand across the US.
+  'poseidonmarine.com',
+  'poseidonmobilemarinemechanic.com',
+
   // These U.S. operating companies are part of the multinational Reliance Home Comfort group.
   'badgerbobs.com',
   'reliableair.com',
