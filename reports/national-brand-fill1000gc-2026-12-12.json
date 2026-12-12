@@ -1,0 +1,50 @@
+{
+  "runDate": "2026-12-12",
+  "baselineCommit": "fd22a0d8469c5c718b08fab0a165a84cd8d68772",
+  "publication": {
+    "commitSha": "a4402b4cd6b0daafaafcde8cb4bea7db4a05fa7e",
+    "baseCommit": "2fc2dfea5849f3a485a9685ae7ce26e10471dddc",
+    "deploymentId": "dpl_E6dNoUhuwMrTC6iBbM8winGv6zeN",
+    "deploymentUrl": "https://vercel.com/gitmark80s-projects/who-knows-a-pro/E6dNoUhuwMrTC6iBbM8winGv6zeN",
+    "productionUrl": "https://whoknowsapro.com",
+    "state": "READY",
+    "initialDataCommit": {
+      "commitSha": "2fc2dfea5849f3a485a9685ae7ce26e10471dddc",
+      "deploymentId": "dpl_AkRfBCCgk274fmMy5KMZtrip6Jeh",
+      "deploymentUrl": "https://vercel.com/gitmark80s-projects/who-knows-a-pro/AkRfBCCgk274fmMy5KMZtrip6Jeh",
+      "ciRunId": 49009951924
+    },
+    "githubCiRunId": 49011456985,
+    "githubCiConclusion": "success",
+    "committedPlacements": 3,
+    "deployedPlacements": 3,
+    "liveVerifiedPlacements": 3,
+    "awaitingMainPublication": 0,
+    "awaitingDeployment": 0,
+    "awaitingLiveVerification": 0,
+    "nationalRemovalsAwaitingLiveVerification": 0
+  },
+  "status": "prevention_rule_live",
+  "records": [],
+  "review": [
+    {
+      "name": "Stand Strong Fencing",
+      "domain": "standstrongfencing.com",
+      "sourceUrls": [
+        "https://www.standstrongfencing.com/own-a-franchise/",
+        "https://www.standstrongfencing.com/locations/",
+        "https://franchise.horsepowerbrands.com/stand-strong-fencing-registration"
+      ],
+      "decision": "The franchisor documents the same operating brand across many states. Added the exact root domain to the existing exclusion gate. The seed and baseline public name search had no match.",
+      "baselineSeedPlacements": 0,
+      "livePlacementsRemoved": 0,
+      "liveChecks": {
+        "searchUrl": "https://whoknowsapro.com/api/business-search?q=Stand%20Strong%20Fencing",
+        "searchHttp": 200,
+        "searchMatches": 0,
+        "sampledProfile": "https://whoknowsapro.com/business/stand-strong-fencing",
+        "profileHttp": 404
+      }
+    }
+  ]
+}

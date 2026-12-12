@@ -1,0 +1,1099 @@
+{
+  "runDate": "2026-12-12",
+  "baselineCommit": "fd22a0d8469c5c718b08fab0a165a84cd8d68772",
+  "baselineTree": "683811c713fab4c2c6f09928f538d4302ec8fbe1",
+  "previousCheckpoint": "reports/evidence-fill1000gb-2026-12-12.json",
+  "baseline": {
+    "pages": 1120,
+    "pagesAtTarget": 305,
+    "pagesBelowTarget": 815,
+    "displayedEmpty": 0,
+    "displayedDeficit": 5543
+  },
+  "live": {
+    "pages": 1120,
+    "pagesAtTarget": 305,
+    "pagesBelowTarget": 815,
+    "displayedEmpty": 0,
+    "displayedDeficit": 5542
+  },
+  "activeCatalog": {
+    "activeCities": 40,
+    "visibleCategories": 28,
+    "hiddenCategories": 12,
+    "graytonBeachActive": true,
+    "pensacolaBeachActive": false
+  },
+  "qualifyingCoverage": {
+    "deficitLowerBound": 5979,
+    "pagesWithPositiveDeficitLowerBound": 891,
+    "fullyAuditedPagesAtTarget": 0,
+    "fullyAuditedPagesBelowTarget": 10,
+    "fullyAuditedPagesEmpty": 1,
+    "unknownPages": 1110,
+    "exactDeficit": null
+  },
+  "verifiedNewBusinesses": 1,
+  "newBusinessPlacements": 2,
+  "existingBusinessPlacements": 1,
+  "shortfall": 999,
+  "placements": [
+    {
+      "name": "Preferred Environmental Solutions",
+      "city": "panama-city-beach-fl",
+      "category": "water-damage-mold-remediation",
+      "regions": [
+        "panama-city-beach-fl"
+      ],
+      "trades": [
+        "water-damage-mold-remediation"
+      ],
+      "website": "https://preferredenviro.com/",
+      "sourceUrl": "https://preferredenviro.com/contact/",
+      "sourceVerifiedAt": "2026-12-12",
+      "evidenceNote": "The local owner and his team provide emergency water extraction, restoration and mold remediation directly for homeowners and other property owners. The official contact page identifies the actual operation on Panama City Beach Parkway in Panama City Beach and advertises emergency water damage service.",
+      "officialWebsiteFinalUrl": "https://preferredenviro.com/",
+      "providerRole": "direct-provider",
+      "customerScope": "residential",
+      "brandScope": "local",
+      "brandEvidence": "Preferred Environmental Solutions names owner James D. Giles, provides direct project estimates and identifies the local operation on its own website.",
+      "identityEvidence": "Preferred Environmental Solutions names owner James D. Giles, provides direct project estimates and identifies the local operation on its own website.",
+      "providerEvidence": "Preferred Environmental Solutions names owner James D. Giles, provides direct project estimates and identifies the local operation on its own website.",
+      "customerEvidence": "The local owner and his team provide emergency water extraction, restoration and mold remediation directly for homeowners and other property owners.",
+      "customerSourceUrl": "https://preferredenviro.com/mold-remediation/",
+      "geographicEvidence": "The official contact page identifies the actual operation on Panama City Beach Parkway in Panama City Beach and advertises emergency water damage service.",
+      "geographicSourceUrl": "https://preferredenviro.com/contact/",
+      "supportingUrls": [
+        "https://preferredenviro.com/",
+        "https://preferredenviro.com/contact/",
+        "https://preferredenviro.com/mold-remediation/",
+        "https://preferredenviro.com/about-us/",
+        "https://preferredenviro.com/water-damage-repair/",
+        "https://preferredenviro.com/services/"
+      ],
+      "baselineBusiness": false,
+      "status": "deployed_and_live_verified",
+      "publicPageUrl": "https://whoknowsapro.com/panama-city-beach-fl/water-damage-mold-remediation",
+      "baselineDisplayed": 20,
+      "capacityExclusions": [
+        {
+          "name": "BioResponse Restoration",
+          "sourceUrls": [
+            "https://bioresponsecorp.com/contact-us/"
+          ],
+          "reason": "Official sources identify Miami and broad Florida coverage. No Panama City Beach branch or explicit local homeowner service is documented."
+        }
+      ],
+      "expectedMainSlug": "preferred-environmental-solutions",
+      "profileUrl": "https://whoknowsapro.com/business/preferred-environmental-solutions?region=panama-city-beach-fl&trade=water-damage-mold-remediation",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "cardCount": 1,
+      "cardWebsite": "https://preferredenviro.com/",
+      "profileWebsite": "https://preferredenviro.com/",
+      "websiteVerification": [
+        {
+          "url": "https://preferredenviro.com/",
+          "http": 200,
+          "destination": "https://preferredenviro.com/",
+          "identityAndServiceMatched": true
+        },
+        {
+          "url": "https://preferredenviro.com/",
+          "http": 200,
+          "destination": "https://preferredenviro.com/",
+          "identityAndServiceMatched": true
+        }
+      ],
+      "dataCommit": "2fc2dfea5849f3a485a9685ae7ce26e10471dddc",
+      "liveVerifiedOnProductionCommit": "a4402b4cd6b0daafaafcde8cb4bea7db4a05fa7e"
+    },
+    {
+      "name": "Quincy's Heating & Air Conditioning",
+      "city": "grayton-beach-fl",
+      "category": "insulation",
+      "regions": [
+        "grayton-beach-fl"
+      ],
+      "trades": [
+        "insulation"
+      ],
+      "website": "https://quincysair.com/",
+      "sourceUrl": "https://quincysair.com/areas/",
+      "sourceVerifiedAt": "2026-12-12",
+      "evidenceNote": "Quincy’s own crew evaluates and installs attic insulation for homeowners and the legacy service page specifies blown-in cellulose installation. The current service-area page explicitly names Grayton Beach in the South Walton County coverage section, and the legacy company page also names Grayton Beach.",
+      "officialWebsiteFinalUrl": "https://quincysair.com/",
+      "providerRole": "direct-provider",
+      "customerScope": "residential",
+      "brandScope": "local",
+      "brandEvidence": "The first-party website identifies Quincy’s Heating & Air Conditioning as the local contractor, with the same direct phone and identity on both sites.",
+      "identityEvidence": "The first-party website identifies Quincy’s Heating & Air Conditioning as the local contractor, with the same direct phone and identity on both sites.",
+      "providerEvidence": "The first-party website identifies Quincy’s Heating & Air Conditioning as the local contractor, with the same direct phone and identity on both sites.",
+      "customerEvidence": "Quincy’s own crew evaluates and installs attic insulation for homeowners and the legacy service page specifies blown-in cellulose installation.",
+      "customerSourceUrl": "https://quincysair.com/ductwork-and-insulation",
+      "geographicEvidence": "The current service-area page explicitly names Grayton Beach in the South Walton County coverage section, and the legacy company page also names Grayton Beach.",
+      "geographicSourceUrl": "https://quincysair.com/areas/",
+      "supportingUrls": [
+        "https://quincysair.com/",
+        "https://quincysair.com/areas/",
+        "https://quincysair.com/ductwork-and-insulation",
+        "https://quincysair.squarespace.com/",
+        "https://quincysair.squarespace.com/ductwork-and-insulation"
+      ],
+      "baselineBusiness": true,
+      "status": "deployed_and_live_verified",
+      "publicPageUrl": "https://whoknowsapro.com/grayton-beach-fl/insulation",
+      "baselineDisplayed": 11,
+      "capacityExclusions": [],
+      "expectedMainSlug": "quincy-s-heating-air-conditioning",
+      "profileUrl": "https://whoknowsapro.com/business/quincy-s-heating-air-conditioning?region=grayton-beach-fl&trade=insulation",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "cardCount": 1,
+      "cardWebsite": "https://quincysair.com/",
+      "profileWebsite": "https://quincysair.com/",
+      "websiteVerification": [
+        {
+          "url": "https://quincysair.com/",
+          "http": 200,
+          "destination": "https://quincysair.com/",
+          "identityAndServiceMatched": true
+        },
+        {
+          "url": "https://quincysair.com/",
+          "http": 200,
+          "destination": "https://quincysair.com/",
+          "identityAndServiceMatched": true
+        }
+      ],
+      "dataCommit": "2fc2dfea5849f3a485a9685ae7ce26e10471dddc",
+      "liveVerifiedOnProductionCommit": "a4402b4cd6b0daafaafcde8cb4bea7db4a05fa7e"
+    },
+    {
+      "name": "Preferred Environmental Solutions",
+      "city": "panama-city-fl",
+      "category": "water-damage-mold-remediation",
+      "regions": [
+        "panama-city-fl"
+      ],
+      "trades": [
+        "water-damage-mold-remediation"
+      ],
+      "website": "https://preferredenviro.com/",
+      "sourceUrl": "https://preferredenviro.com/about-us/",
+      "sourceVerifiedAt": "2026-12-12",
+      "evidenceNote": "The local owner and his team provide emergency water extraction, restoration and mold remediation directly for homeowners and other property owners. Preferred Environmental Solutions explicitly lists Panama City and Bay County in its service area and describes direct restoration work for local homeowners.",
+      "officialWebsiteFinalUrl": "https://preferredenviro.com/",
+      "providerRole": "direct-provider",
+      "customerScope": "residential",
+      "brandScope": "local",
+      "brandEvidence": "Preferred Environmental Solutions names owner James D. Giles, provides direct project estimates and identifies the local operation on its own website.",
+      "identityEvidence": "Preferred Environmental Solutions names owner James D. Giles, provides direct project estimates and identifies the local operation on its own website.",
+      "providerEvidence": "Preferred Environmental Solutions names owner James D. Giles, provides direct project estimates and identifies the local operation on its own website.",
+      "customerEvidence": "The local owner and his team provide emergency water extraction, restoration and mold remediation directly for homeowners and other property owners.",
+      "customerSourceUrl": "https://preferredenviro.com/mold-remediation/",
+      "geographicEvidence": "Preferred Environmental Solutions explicitly lists Panama City and Bay County in its service area and describes direct restoration work for local homeowners.",
+      "geographicSourceUrl": "https://preferredenviro.com/about-us/",
+      "supportingUrls": [
+        "https://preferredenviro.com/",
+        "https://preferredenviro.com/contact/",
+        "https://preferredenviro.com/mold-remediation/",
+        "https://preferredenviro.com/about-us/",
+        "https://preferredenviro.com/water-damage-repair/",
+        "https://preferredenviro.com/services/"
+      ],
+      "baselineBusiness": false,
+      "status": "deployed_and_live_verified",
+      "publicPageUrl": "https://whoknowsapro.com/panama-city-fl/water-damage-mold-remediation",
+      "baselineDisplayed": 20,
+      "capacityExclusions": [
+        {
+          "name": "TMaso Restoration",
+          "sourceUrls": [
+            "https://tmasorestoration.com/construction.html",
+            "https://tmasorestoration.com/lander"
+          ],
+          "reason": "The linked construction URL redirects visitors in JavaScript to a parked domain landing page rather than working official service content."
+        }
+      ],
+      "expectedMainSlug": "preferred-environmental-solutions",
+      "profileUrl": "https://whoknowsapro.com/business/preferred-environmental-solutions?region=panama-city-fl&trade=water-damage-mold-remediation",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "cardCount": 1,
+      "cardWebsite": "https://preferredenviro.com/",
+      "profileWebsite": "https://preferredenviro.com/",
+      "websiteVerification": [
+        {
+          "url": "https://preferredenviro.com/",
+          "http": 200,
+          "destination": "https://preferredenviro.com/",
+          "identityAndServiceMatched": true
+        },
+        {
+          "url": "https://preferredenviro.com/",
+          "http": 200,
+          "destination": "https://preferredenviro.com/",
+          "identityAndServiceMatched": true
+        }
+      ],
+      "dataCommit": "a4402b4cd6b0daafaafcde8cb4bea7db4a05fa7e",
+      "liveVerifiedOnProductionCommit": "a4402b4cd6b0daafaafcde8cb4bea7db4a05fa7e"
+    }
+  ],
+  "publication": {
+    "commitSha": "a4402b4cd6b0daafaafcde8cb4bea7db4a05fa7e",
+    "baseCommit": "2fc2dfea5849f3a485a9685ae7ce26e10471dddc",
+    "deploymentId": "dpl_E6dNoUhuwMrTC6iBbM8winGv6zeN",
+    "deploymentUrl": "https://vercel.com/gitmark80s-projects/who-knows-a-pro/E6dNoUhuwMrTC6iBbM8winGv6zeN",
+    "productionUrl": "https://whoknowsapro.com",
+    "state": "READY",
+    "initialDataCommit": {
+      "commitSha": "2fc2dfea5849f3a485a9685ae7ce26e10471dddc",
+      "deploymentId": "dpl_AkRfBCCgk274fmMy5KMZtrip6Jeh",
+      "deploymentUrl": "https://vercel.com/gitmark80s-projects/who-knows-a-pro/AkRfBCCgk274fmMy5KMZtrip6Jeh",
+      "ciRunId": 49009951924
+    },
+    "githubCiRunId": 49011456985,
+    "githubCiConclusion": "success",
+    "committedPlacements": 3,
+    "deployedPlacements": 3,
+    "liveVerifiedPlacements": 3,
+    "awaitingMainPublication": 0,
+    "awaitingDeployment": 0,
+    "awaitingLiveVerification": 0,
+    "nationalRemovalsAwaitingLiveVerification": 0
+  },
+  "nationalVisibilityRemovals": 0,
+  "nationalBrandReview": [
+    {
+      "name": "Stand Strong Fencing",
+      "domain": "standstrongfencing.com",
+      "sourceUrls": [
+        "https://www.standstrongfencing.com/own-a-franchise/",
+        "https://www.standstrongfencing.com/locations/",
+        "https://franchise.horsepowerbrands.com/stand-strong-fencing-registration"
+      ],
+      "decision": "The franchisor documents the same operating brand across many states. Added the exact root domain to the existing exclusion gate. The seed and baseline public name search had no match.",
+      "baselineSeedPlacements": 0,
+      "livePlacementsRemoved": 0,
+      "liveChecks": {
+        "searchUrl": "https://whoknowsapro.com/api/business-search?q=Stand%20Strong%20Fencing",
+        "searchHttp": 200,
+        "searchMatches": 0,
+        "sampledProfile": "https://whoknowsapro.com/business/stand-strong-fencing",
+        "profileHttp": 404
+      }
+    }
+  ],
+  "nationalVisibilityEvidenceFile": "reports/national-brand-fill1000gc-2026-12-12.json",
+  "placementEvidenceFile": "reports/placement-evidence-fill1000gc-2026-12-12.json",
+  "pendingCandidatesFile": "reports/pending-candidates-fill1000gc-2026-12-12.json",
+  "historicalFlagsFile": "reports/historical-flags-fill1000gc-2026-12-12.json",
+  "historicalFlagCount": 586,
+  "freshHistoricalFlagCount": 83,
+  "historicalFlagReasonCounts": {
+    "unsupported_residential_service": 142,
+    "duplicate_identity": 13,
+    "unsupported_geography": 370,
+    "intermediary_status": 5,
+    "incorrect_category": 65,
+    "national_brand": 70,
+    "unsupported_local_operator": 5,
+    "invalid_official_website": 94
+  },
+  "fullyAuditedPages": [
+    {
+      "city": "auburn-al",
+      "category": "hurricane-shutters-impact-windows",
+      "count": 0,
+      "stage": "carried_forward_exact"
+    },
+    {
+      "city": "biloxi-ms",
+      "category": "auto-body-collision",
+      "count": 4,
+      "stage": "carried_forward_exact"
+    },
+    {
+      "city": "birmingham-al",
+      "category": "hurricane-shutters-impact-windows",
+      "count": 1,
+      "stage": "carried_forward_exact"
+    },
+    {
+      "city": "crestview-fl",
+      "category": "auto-body-collision",
+      "count": 3,
+      "stage": "carried_forward_exact"
+    },
+    {
+      "city": "fairhope-al",
+      "category": "auto-body-collision",
+      "count": 3,
+      "stage": "carried_forward_exact"
+    },
+    {
+      "city": "grayton-beach-fl",
+      "category": "auto-body-collision",
+      "count": 1,
+      "stage": "carried_forward_exact"
+    },
+    {
+      "city": "gulfport-ms",
+      "category": "irrigation-sprinkler-repair",
+      "count": 3,
+      "stage": "carried_forward_exact"
+    },
+    {
+      "city": "panama-city-beach-fl",
+      "category": "auto-body-collision",
+      "count": 1,
+      "stage": "carried_forward_exact"
+    },
+    {
+      "city": "panama-city-fl",
+      "category": "auto-body-collision",
+      "count": 4,
+      "stage": "carried_forward_exact"
+    },
+    {
+      "city": "perdido-key-fl",
+      "category": "auto-body-collision",
+      "count": 2,
+      "stage": "carried_forward_exact"
+    }
+  ],
+  "partialPriorityAudits": [
+    {
+      "city": "destin-fl",
+      "category": "auto-body-collision",
+      "sourceVerifiedAt": "2026-12-10",
+      "displayed": 7,
+      "verifiedQualifyingLowerBound": 5,
+      "verifiedBusinesses": [
+        {
+          "name": "A1 Collision Repair",
+          "sourceUrls": [
+            "https://a1collisionshop.com/collision-repair-destin-fl"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "All Pro Paint and Body",
+          "sourceUrls": [
+            "https://allpropaintandbody.com/Accessibility?domain=allpropaintandbody"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "Coastal Excellence Mobile Dent Repair",
+          "sourceUrls": [
+            "https://www.coastalexcellencemobiledentrepair.com/location/destin-florida"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "Mullins Auto Body",
+          "sourceUrls": [
+            "https://www.mullinsautobody850.com/services"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "Transcendent Paintless Dent Removal",
+          "sourceUrls": [
+            "https://pensacoladentrepair.com/"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        }
+      ],
+      "verificationBlockers": [
+        {
+          "name": "Gross & Son Paint & Body Shop",
+          "sourceUrls": [
+            "https://grossandson.net/services/"
+          ],
+          "reason": "Indexed first-party page names this city for collision repair. Direct requests to the listed official destination returned HTTP 403, so destination verification remains pending."
+        },
+        {
+          "name": "Crestview Paint & Body",
+          "sourceUrls": [
+            "https://crestviewpaintandbody.com/"
+          ],
+          "reason": "The official site describes its Crestview operation and countywide reputation. City-specific or explicit countywide collision-service coverage is still unconfirmed."
+        }
+      ]
+    },
+    {
+      "city": "fort-walton-beach-fl",
+      "category": "auto-body-collision",
+      "sourceVerifiedAt": "2026-12-10",
+      "displayed": 10,
+      "verifiedQualifyingLowerBound": 8,
+      "verifiedBusinesses": [
+        {
+          "name": "A1 Collision Repair",
+          "sourceUrls": [
+            "https://a1collisionshop.com/",
+            "https://a1collisionshop.com/assets/index-_-vAXhgT.js"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "All Pro Paint and Body",
+          "sourceUrls": [
+            "https://allpropaintandbody.com/"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "Beal Paint and Body",
+          "sourceUrls": [
+            "https://bealpaintandbody.com/"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "Coastal Excellence Mobile Dent Repair",
+          "sourceUrls": [
+            "https://www.coastalexcellencemobiledentrepair.com/location/fort-walton-beach-fl"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "Emerald Coast Collision Repair",
+          "sourceUrls": [
+            "https://emeraldcoastcollisionrepair.com/"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "Fort Walton Beach Auto & Body Repair",
+          "sourceUrls": [
+            "https://www.fortwaltonbeachautoandbodyrepair.com/"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "Miracle Strip Body Shop",
+          "sourceUrls": [
+            "https://www.miraclestripbodyshop.com/"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "Transcendent Paintless Dent Removal",
+          "sourceUrls": [
+            "https://pensacoladentrepair.com/"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        }
+      ],
+      "verificationBlockers": [
+        {
+          "name": "Gross & Son Paint & Body Shop",
+          "sourceUrls": [
+            "https://grossandson.net/services/"
+          ],
+          "reason": "Indexed first-party page names this city for collision repair. Direct requests to the listed official destination returned HTTP 403, so destination verification remains pending."
+        },
+        {
+          "name": "Crestview Paint & Body",
+          "sourceUrls": [
+            "https://crestviewpaintandbody.com/"
+          ],
+          "reason": "The official site describes its Crestview operation and countywide reputation. City-specific or explicit countywide collision-service coverage is still unconfirmed."
+        }
+      ]
+    },
+    {
+      "city": "crestview-fl",
+      "category": "tree-service",
+      "sourceVerifiedAt": "2026-12-12",
+      "displayed": 21,
+      "verifiedQualifyingLowerBound": 9,
+      "verifiedBusinesses": [
+        {
+          "name": "Backridge Tree Service",
+          "sourceUrls": [
+            "https://backridgetreeservice.com/"
+          ],
+          "evidence": "Official service-area text includes Crestview, and its arborists offer residential removal and pruning."
+        },
+        {
+          "name": "Cornerstone",
+          "sourceUrls": [
+            "https://cornerstone.enterprises/service-areas/"
+          ],
+          "evidence": "The provider names Crestview and offers homeowner tree removal, trimming and palm care."
+        },
+        {
+          "name": "Dempsey’s Tree & Land Development",
+          "sourceUrls": [
+            "https://www.dempseystreeandland.com/service-areas"
+          ],
+          "evidence": "The company’s tree removal, trimming and stump grinding service expressly covers residential property and names Crestview."
+        },
+        {
+          "name": "Diven Tree Services",
+          "sourceUrls": [
+            "https://www.diventreeservices.com/"
+          ],
+          "evidence": "Local Crestview headquarters and dedicated residential tree care, trimming and removal services."
+        },
+        {
+          "name": "Happy Saplings LLC",
+          "sourceUrls": [
+            "https://happysaplingstreecare.com/"
+          ],
+          "evidence": "The company offers tree care to homeowners and explicitly names Crestview as a service area."
+        },
+        {
+          "name": "Landscaping Plus of Crestview",
+          "sourceUrls": [
+            "https://landscapingpluscrestview.com/"
+          ],
+          "evidence": "Official Crestview location and service description for residential landscaping with tree removal and trimming."
+        },
+        {
+          "name": "Octopus Solutions",
+          "sourceUrls": [
+            "https://www.octopussolutionsllc.com/services/tree-removal"
+          ],
+          "evidence": "The dedicated tree removal page describes homeowner removal and identifies Crestview as served."
+        },
+        {
+          "name": "Tri-State Tree Service",
+          "sourceUrls": [
+            "https://tristatetree.com/"
+          ],
+          "evidence": "The official site lists Crestview and offers homeowner removal and tree care from its regional operation."
+        },
+        {
+          "name": "Buck's Lawn and Tree Service",
+          "sourceUrls": [
+            "https://buckslawnandtreeservicellc.com/",
+            "https://buckslawnandtreeservicellc.com/residential-services/",
+            "https://buckslawnandtreeservicellc.com/about/"
+          ],
+          "evidence": "Buck’s residential service page describes tree removal, trimming and pruning and emergency response for homeowners and residential properties. The official homepage identifies a Crestview, Florida operation and explicitly offers tree care to homeowners in Crestview."
+        }
+      ],
+      "verificationBlockers": [
+        {
+          "name": "RCP Landscape & Maintenance",
+          "sourceUrls": [
+            "https://rcplandscapefl.com/"
+          ],
+          "reason": "The listed website was blocked by its WAF. Direct site content was unavailable."
+        },
+        {
+          "name": "Lawnmasters PC",
+          "sourceUrls": [
+            "https://lawnmasterspc.com/lawn-landscape-services-in-panama-city-fl-surrounding-areas/"
+          ],
+          "reason": "The exact official link returned no readable content in the check. Crestview residential tree care remains unverified."
+        },
+        {
+          "name": "LGM Landscape & Irrigation",
+          "sourceUrls": [
+            "https://lgmlandscapeandirrigation.com/landscaping"
+          ],
+          "reason": "Residential Crestview landscaping is supported, but a qualifying tree-service offering was not established on the listed page."
+        },
+        {
+          "name": "Stump Depot",
+          "sourceUrls": [
+            "https://stumpdepot.com/"
+          ],
+          "reason": "Residential tree care is supported. The indexed homepage gives only broad Florida Panhandle coverage. Specific coverage needs a source."
+        }
+      ],
+      "unsupportedHistoricalNames": [
+        "K & K Solutions Inc.",
+        "Logan The Tree Man",
+        "Nunez Lawn Care & Landscaping Inc.",
+        "EMP Construction & Land Development",
+        "Florida Tree Medics"
+      ],
+      "status": "partially_audited"
+    }
+  ],
+  "priorityShortages": [
+    {
+      "city_slug": "crestview-fl",
+      "category_slug": "appliance-repair",
+      "baseline_displayed": 9,
+      "current_displayed": 9,
+      "display_deficit": 11,
+      "new_business_placements_live_verified": 0,
+      "baseline_business_placements_live_verified": 0,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 2,
+      "qualifying_deficit_minimum": 13,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": "",
+      "qualifying_deficit_exact": "",
+      "qualifying_audit_status": "unknown",
+      "qualifying_count_lower_bound": 0
+    },
+    {
+      "city_slug": "destin-fl",
+      "category_slug": "water-damage-mold-remediation",
+      "baseline_displayed": 20,
+      "current_displayed": 20,
+      "display_deficit": 0,
+      "new_business_placements_live_verified": 0,
+      "baseline_business_placements_live_verified": 0,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 0,
+      "qualifying_deficit_minimum": 0,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": "",
+      "qualifying_deficit_exact": "",
+      "qualifying_audit_status": "unknown",
+      "qualifying_count_lower_bound": 0
+    },
+    {
+      "city_slug": "fort-walton-beach-fl",
+      "category_slug": "appliance-repair",
+      "baseline_displayed": 12,
+      "current_displayed": 12,
+      "display_deficit": 8,
+      "new_business_placements_live_verified": 0,
+      "baseline_business_placements_live_verified": 0,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 0,
+      "qualifying_deficit_minimum": 8,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": "",
+      "qualifying_deficit_exact": "",
+      "qualifying_audit_status": "unknown",
+      "qualifying_count_lower_bound": 0
+    },
+    {
+      "city_slug": "grayton-beach-fl",
+      "category_slug": "insulation",
+      "baseline_displayed": 11,
+      "current_displayed": 12,
+      "display_deficit": 8,
+      "new_business_placements_live_verified": 0,
+      "baseline_business_placements_live_verified": 1,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 1,
+      "qualifying_deficit_minimum": 9,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": "",
+      "qualifying_deficit_exact": "",
+      "qualifying_audit_status": "partially_audited",
+      "qualifying_count_lower_bound": 1
+    },
+    {
+      "city_slug": "gulfport-ms",
+      "category_slug": "gutters",
+      "baseline_displayed": 6,
+      "current_displayed": 6,
+      "display_deficit": 14,
+      "new_business_placements_live_verified": 0,
+      "baseline_business_placements_live_verified": 0,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 0,
+      "qualifying_deficit_minimum": 14,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": "",
+      "qualifying_deficit_exact": "",
+      "qualifying_audit_status": "unknown",
+      "qualifying_count_lower_bound": 0
+    },
+    {
+      "city_slug": "panama-city-beach-fl",
+      "category_slug": "water-damage-mold-remediation",
+      "baseline_displayed": 20,
+      "current_displayed": 21,
+      "display_deficit": 0,
+      "new_business_placements_live_verified": 1,
+      "baseline_business_placements_live_verified": 0,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 2,
+      "qualifying_deficit_minimum": 1,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": "",
+      "qualifying_deficit_exact": "",
+      "qualifying_audit_status": "partially_audited",
+      "qualifying_count_lower_bound": 1
+    },
+    {
+      "city_slug": "panama-city-fl",
+      "category_slug": "water-damage-mold-remediation",
+      "baseline_displayed": 20,
+      "current_displayed": 21,
+      "display_deficit": 0,
+      "new_business_placements_live_verified": 1,
+      "baseline_business_placements_live_verified": 0,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 1,
+      "qualifying_deficit_minimum": 0,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": "",
+      "qualifying_deficit_exact": "",
+      "qualifying_audit_status": "partially_audited",
+      "qualifying_count_lower_bound": 1
+    }
+  ],
+  "freshFullPageAudits": [],
+  "historicalCommercialNetworkChecks": [
+    {
+      "name": "Retail Fix It",
+      "sourceUrls": [
+        "https://retailfixit.com/",
+        "https://whoknowsapro.com/business/retail-fix-it"
+      ],
+      "profileHttp": 404,
+      "status": "already_excluded",
+      "evidence": "Nationwide retail facility service. No local residential locksmith evidence."
+    },
+    {
+      "name": "Command7",
+      "sourceUrls": [
+        "https://www.command7.com/",
+        "https://whoknowsapro.com/business/command7"
+      ],
+      "profileHttp": 404,
+      "status": "already_excluded",
+      "evidence": "The official company describes national building maintenance."
+    },
+    {
+      "name": "Total Building Solutions, Inc.",
+      "sourceUrls": [
+        "https://totalbuilding.solutions/services",
+        "https://whoknowsapro.com/business/total-building-solutions-inc"
+      ],
+      "profileHttp": 200,
+      "status": "historical_flag_public",
+      "evidence": "The company’s plumbing page discusses facilities. Existing residential and geographic flags remain."
+    }
+  ],
+  "retailFixIt": {
+    "name": "Retail Fix It",
+    "sourceUrls": [
+      "https://retailfixit.com/",
+      "https://whoknowsapro.com/business/retail-fix-it"
+    ],
+    "profileHttp": 404,
+    "status": "already_excluded",
+    "evidence": "Nationwide retail facility service. No local residential locksmith evidence."
+  },
+  "displayedCountDrift": [],
+  "research": {
+    "distinctNamedBusinessesAndLeadsWithRecordedDecision": 32,
+    "sourceUrlsDirectlyChecked": 108,
+    "distinctSourceDomainsDirectlyChecked": 70,
+    "currentPendingDecisions": 19,
+    "combinedPending": 912,
+    "blockers": [
+      "Many search results matched businesses already listed.",
+      "Other leads lacked working official websites, explicit residential work or precise service areas.",
+      "Some priority pages need further historical review before an opening can be established."
+    ]
+  },
+  "runCandidateDecisions": [
+    {
+      "name": "Preferred Environmental Solutions",
+      "city": "destin-fl",
+      "category": "water-damage-mold-remediation",
+      "sourceUrls": [
+        "https://preferredenviro.com/mold-remediation/"
+      ],
+      "sourceVerifiedAt": "2026-12-12",
+      "status": "pending",
+      "reason": "Official page names Destin homeowners and mold work. Page displayed 20 at the baseline. An opening backed by the page audit remains unresolved."
+    },
+    {
+      "name": "Longshore L&M Services",
+      "city": "fort-walton-beach-fl",
+      "category": "gutters",
+      "sourceUrls": [
+        "https://www.longshoreservices.com/services"
+      ],
+      "sourceVerifiedAt": "2026-12-12",
+      "status": "pending",
+      "reason": "Direct residential gutter cleaning and named city. Displayed page is at 20 and verified capacity is unresolved."
+    },
+    {
+      "name": "Longshore L&M Services",
+      "city": "fort-walton-beach-fl",
+      "category": "screen-enclosures-pool-cages",
+      "sourceUrls": [
+        "https://www.longshoreservices.com/services"
+      ],
+      "sourceVerifiedAt": "2026-12-12",
+      "status": "pending",
+      "reason": "Official page confirms window and door screen repairs. Pool-cage or porch enclosure work needs independent evidence."
+    },
+    {
+      "name": "Higgins Home Repair LLC",
+      "city": "destin-fl",
+      "category": "screen-enclosures-pool-cages",
+      "sourceUrls": [
+        "https://www.higginsrepair.com/"
+      ],
+      "sourceVerifiedAt": "2026-12-12",
+      "status": "pending",
+      "reason": "Owner-operated home repair company explicitly serves the city and advertises rescreening porches. Page displays 21 and capacity remains unresolved."
+    },
+    {
+      "name": "Higgins Home Repair LLC",
+      "city": "fort-walton-beach-fl",
+      "category": "screen-enclosures-pool-cages",
+      "sourceUrls": [
+        "https://www.higginsrepair.com/"
+      ],
+      "sourceVerifiedAt": "2026-12-12",
+      "status": "pending",
+      "reason": "Owner-operated home repair company explicitly serves the city and advertises rescreening porches. Page displays 21 and capacity remains unresolved."
+    },
+    {
+      "name": "Thomas Marine & Auto",
+      "city": "panama-city-beach-fl",
+      "category": "marine-services",
+      "sourceUrls": [
+        "https://www.thomasmarinepcb.com/"
+      ],
+      "sourceVerifiedAt": "2026-12-12",
+      "status": "pending",
+      "reason": "Pleasure boat repair is explicit. The site names Panama City and LaGrange, and its about page contains a separate San Francisco claim. Verify the specific Panama City Beach operation before any placement."
+    },
+    {
+      "name": "ML Florida Services LLC",
+      "city": "panama-city-beach-fl",
+      "category": "appliance-repair",
+      "sourceUrls": [
+        "https://mlfloridaservices.com/"
+      ],
+      "sourceVerifiedAt": "2026-12-12",
+      "status": "pending",
+      "reason": "Official website supports in-home appliance repairs, but Panama City coverage alone does not support Panama City Beach."
+    },
+    {
+      "name": "Custom Marine Service",
+      "city": "panama-city-beach-fl",
+      "category": "marine-services",
+      "sourceUrls": [
+        "https://www.customserviceco.com/outboards"
+      ],
+      "sourceVerifiedAt": "2026-12-12",
+      "status": "pending",
+      "reason": "Official outboard service information does not establish an exact Panama City Beach service area."
+    },
+    {
+      "name": "Helmer Pools",
+      "city": "panama-city-fl",
+      "category": "pool-installation",
+      "sourceUrls": [
+        "https://helmerpoolsinc.com/"
+      ],
+      "sourceVerifiedAt": "2026-12-12",
+      "status": "pending",
+      "reason": "Official destination returned 503 during direct verification. Identity, current services and coverage need a working official source."
+    },
+    {
+      "name": "Reed Tree Service",
+      "city": "panama-city-fl",
+      "category": "tree-service",
+      "sourceUrls": [
+        "https://reedtreeservice.com/"
+      ],
+      "sourceVerifiedAt": "2026-12-12",
+      "status": "pending",
+      "reason": "Confirm precise city and homeowner coverage from a current independent first-party page before adding."
+    },
+    {
+      "name": "Second Chance Used Appliances & Repair",
+      "city": "fort-walton-beach-fl",
+      "category": "appliance-repair",
+      "sourceUrls": [
+        "https://www.bbb.org/us/fl/fort-walton-beach/profile/small-appliance-services/second-chance-used-appliances-repair-0683-90022120"
+      ],
+      "sourceVerifiedAt": "2026-12-12",
+      "status": "pending",
+      "reason": "Local lead. A working official website with household appliance repair remains unconfirmed."
+    },
+    {
+      "name": "Purvis Appliance Repair LLC",
+      "city": "crestview-fl",
+      "category": "appliance-repair",
+      "sourceUrls": [
+        "https://purvisappliancerepair.com/"
+      ],
+      "sourceVerifiedAt": "2026-12-12",
+      "status": "pending",
+      "reason": "Official destination did not return readable service evidence for the direct check. Existing listing and audit flags require follow-up."
+    },
+    {
+      "name": "Garage Door Repair Tallahassee",
+      "city": "tallahassee-fl",
+      "category": "garage-door-repair",
+      "sourceUrls": [
+        "https://garagedoorrepairtallahassee.net/about-us/"
+      ],
+      "sourceVerifiedAt": "2026-12-12",
+      "status": "pending",
+      "reason": "Direct request did not confirm a working official destination. Confirm ownership and direct service before adding."
+    },
+    {
+      "name": "Gulf South Gutter Co.",
+      "city": "gulfport-ms",
+      "category": "gutters",
+      "sourceUrls": [
+        "https://gulfsouthgutterco.com/"
+      ],
+      "sourceVerifiedAt": "2026-12-12",
+      "status": "pending",
+      "reason": "The candidate domain returned an empty page. Verify a working first-party site and homeowner work."
+    },
+    {
+      "name": "Gulf Coast Gutters LLC",
+      "city": "gulfport-ms",
+      "category": "gutters",
+      "sourceUrls": [
+        "https://www.gulfcoastguttersllc.net/"
+      ],
+      "sourceVerifiedAt": "2026-12-12",
+      "status": "pending",
+      "reason": "Official site verifies residential gutters in Biloxi. Gulfport coverage remains unconfirmed."
+    },
+    {
+      "name": "Simply Seamless Guttering",
+      "city": "gulfport-ms",
+      "category": "gutters",
+      "sourceUrls": [
+        "https://www.simplyseamlessguttering.com/"
+      ],
+      "sourceVerifiedAt": "2026-12-12",
+      "status": "pending",
+      "reason": "The candidate domain redirected to an unrelated forbidden destination. A working official site is needed."
+    },
+    {
+      "name": "Gutter Done LLC",
+      "city": "gulfport-ms",
+      "category": "gutters",
+      "sourceUrls": [
+        "https://getgutterdone.com/"
+      ],
+      "sourceVerifiedAt": "2026-12-12",
+      "status": "pending",
+      "reason": "Verify the owner and Gulfport service independently against the actual website. The direct site check did not establish both."
+    },
+    {
+      "name": "Kennedy Gutter & Vinyl Siding",
+      "city": "gulfport-ms",
+      "category": "gutters",
+      "sourceUrls": [
+        "https://harrisoncountyms.com/listing/kennedy-gutter-vinyl-siding/"
+      ],
+      "sourceVerifiedAt": "2026-12-12",
+      "status": "pending",
+      "reason": "Only a directory lead was found. An official website for residential service needs confirmation."
+    },
+    {
+      "name": "Superior South",
+      "city": "gulfport-ms",
+      "category": "gutters",
+      "sourceUrls": [
+        "https://superiorsouthms.com/gutters"
+      ],
+      "sourceVerifiedAt": "2026-12-12",
+      "status": "already_present",
+      "reason": "Same Gulfport gutters placement was already in the baseline."
+    },
+    {
+      "name": "Crabtree Automatics",
+      "city": "tallahassee-fl",
+      "category": "garage-door-repair",
+      "sourceUrls": [
+        "https://www.crabtreegaragedoorrepair.com/"
+      ],
+      "sourceVerifiedAt": "2026-12-12",
+      "status": "already_present",
+      "reason": "Both official sites name Crabtree Garage Door Repair and match the same phone and operation. Tallahassee card already exists."
+    },
+    {
+      "name": "Johnson Pools",
+      "city": "fort-walton-beach-fl",
+      "category": "pool-service",
+      "sourceUrls": [
+        "https://www.johnsonpoolsinc.com/fort-walton-beach-fl"
+      ],
+      "sourceVerifiedAt": "2026-12-12",
+      "status": "already_present",
+      "reason": "First-party residential pool repairs in Fort Walton Beach confirmed. An exact existing pool-service card was found."
+    },
+    {
+      "name": "Climate Comfort",
+      "city": "panama-city-fl",
+      "category": "hvac",
+      "sourceUrls": [
+        "https://climatecomfortfl.com/about/"
+      ],
+      "sourceVerifiedAt": "2026-12-12",
+      "status": "pending",
+      "reason": "Local homeowner HVAC operation confirmed. The displayed page is above 20. Verified capacity remains unresolved."
+    },
+    {
+      "name": "Access Garage Door & More",
+      "city": "tallahassee-fl",
+      "category": "garage-door-repair",
+      "sourceUrls": [
+        "https://www.accessdoorcompany.com/tallahassee-fl/services/garage-door-installation/"
+      ],
+      "sourceVerifiedAt": "2026-12-12",
+      "status": "ineligible",
+      "reason": "First-party national network and branch confirmed. Existing national exclusion covers the brand."
+    },
+    {
+      "name": "Precision Garage Door Service",
+      "city": "tallahassee-fl",
+      "category": "garage-door-repair",
+      "sourceUrls": [
+        "https://precisiondoortallahassee.com/"
+      ],
+      "sourceVerifiedAt": "2026-12-12",
+      "status": "ineligible",
+      "reason": "Official local site explicitly identifies its national franchise affiliation. The domain is already excluded."
+    },
+    {
+      "name": "Vortex Doors",
+      "city": "tallahassee-fl",
+      "category": "garage-door-repair",
+      "sourceUrls": [
+        "https://www.vortexdoorstallahassee.com/"
+      ],
+      "sourceVerifiedAt": "2026-12-12",
+      "status": "ineligible",
+      "reason": "Site identifies national Vortex Industries ownership. The domain is already excluded."
+    },
+    {
+      "name": "ProLift Garage Doors",
+      "city": "fort-walton-beach-fl",
+      "category": "garage-door-repair",
+      "sourceUrls": [
+        "https://book.proliftdoors.com/florida-panhandle/"
+      ],
+      "sourceVerifiedAt": "2026-12-12",
+      "status": "ineligible",
+      "reason": "Exact first-party local branch uses the national ProLift operating brand and its excluded root domain."
+    },
+    {
+      "name": "Red Mountain Garage Doors",
+      "city": "mobile-al",
+      "category": "garage-door-repair",
+      "sourceUrls": [
+        "https://mobile.redmountaingaragedoors.com/"
+      ],
+      "sourceVerifiedAt": "2026-12-12",
+      "status": "ineligible",
+      "reason": "Existing country-wide brand policy already excludes the root domain. No public placement was found in the baseline review."
+    }
+  ]
+}
