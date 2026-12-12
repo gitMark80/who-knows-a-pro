@@ -1,0 +1,1672 @@
+{
+  "runDate": "2026-12-12",
+  "baselineCommit": "185ab4a468d7aad2767a88efb9abab796b2a575a",
+  "baselineTree": "7c6b27542ce973bc46c628b9f598a03cadf48a19",
+  "previousCheckpoint": "reports/evidence-fill1000ga-2026-12-12.json",
+  "baseline": {
+    "pages": 1120,
+    "pagesAtTarget": 304,
+    "pagesBelowTarget": 816,
+    "displayedEmpty": 0,
+    "displayedDeficit": 5552
+  },
+  "live": {
+    "pages": 1120,
+    "pagesAtTarget": 305,
+    "pagesBelowTarget": 815,
+    "displayedEmpty": 0,
+    "displayedDeficit": 5543
+  },
+  "activeCatalog": {
+    "activeCities": 40,
+    "visibleCategories": 28,
+    "hiddenCategories": 12,
+    "graytonBeachActive": true,
+    "pensacolaBeachActive": false
+  },
+  "qualifyingCoverage": {
+    "deficitLowerBound": 5920,
+    "pagesWithPositiveDeficitLowerBound": 873,
+    "fullyAuditedPagesAtTarget": 0,
+    "fullyAuditedPagesBelowTarget": 10,
+    "fullyAuditedPagesEmpty": 1,
+    "unknownPages": 1110,
+    "exactDeficit": null
+  },
+  "verifiedNewBusinesses": 6,
+  "newBusinessPlacements": 8,
+  "existingBusinessPlacements": 3,
+  "shortfall": 994,
+  "placements": [
+    {
+      "name": "HM Land Services LLC",
+      "city": "destin-fl",
+      "category": "irrigation-sprinkler-repair",
+      "regions": [
+        "destin-fl"
+      ],
+      "trades": [
+        "irrigation-sprinkler-repair"
+      ],
+      "website": "https://hmlandservices.com/",
+      "sourceUrl": "https://hmlandservices.com/pricing",
+      "sourceVerifiedAt": "2026-12-12",
+      "evidenceNote": "The contractor offers repair visits and ongoing maintenance for household irrigation systems, with a separate schedule for commercial contracts. The official pricing page specifically offers irrigation repair service calls in Destin, and its contact page identifies local operations.",
+      "officialWebsiteFinalUrl": "https://hmlandservices.com/",
+      "providerRole": "direct-provider",
+      "customerScope": "residential",
+      "brandScope": "local",
+      "brandEvidence": "The website names HM Land Services, LLC and offers direct quotes from the local team that performs sprinkler and irrigation work.",
+      "identityEvidence": "The website names HM Land Services, LLC and offers direct quotes from the local team that performs sprinkler and irrigation work.",
+      "providerEvidence": "The website names HM Land Services, LLC and offers direct quotes from the local team that performs sprinkler and irrigation work.",
+      "customerEvidence": "The contractor offers repair visits and ongoing maintenance for household irrigation systems, with a separate schedule for commercial contracts.",
+      "customerSourceUrl": "https://hmlandservices.com/pricing",
+      "geographicEvidence": "The official pricing page specifically offers irrigation repair service calls in Destin, and its contact page identifies local operations.",
+      "geographicSourceUrl": "https://hmlandservices.com/pricing",
+      "supportingUrls": [
+        "https://hmlandservices.com/",
+        "https://hmlandservices.com/pricing",
+        "https://hmlandservices.com/services",
+        "https://hmlandservices.com/contact-us"
+      ],
+      "baselineBusiness": false,
+      "status": "deployed_and_live_verified",
+      "publicPageUrl": "https://whoknowsapro.com/destin-fl/irrigation-sprinkler-repair",
+      "baselineDisplayed": 20,
+      "capacityExclusions": [
+        {
+          "name": "Nunez Lawn Care & Landscaping Inc.",
+          "sourceUrls": [
+            "https://www.nunezlawns.com/irrigation"
+          ],
+          "reason": "The site promotes commercial, HOA and municipal landscape work and offers no explicit residential irrigation coverage in Destin."
+        }
+      ],
+      "expectedMainSlug": "hm-land-services-llc",
+      "profileUrl": "https://whoknowsapro.com/business/hm-land-services-llc?region=destin-fl&trade=irrigation-sprinkler-repair",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "cardCount": 1,
+      "cardWebsite": "https://hmlandservices.com/",
+      "profileWebsite": "https://hmlandservices.com/",
+      "websiteVerification": [
+        {
+          "url": "https://hmlandservices.com/",
+          "http": 200,
+          "destination": "https://hmlandservices.com/",
+          "identityAndServiceMatched": true
+        },
+        {
+          "url": "https://hmlandservices.com/",
+          "http": 200,
+          "destination": "https://hmlandservices.com/",
+          "identityAndServiceMatched": true
+        }
+      ]
+    },
+    {
+      "name": "Stealth Inspection Services",
+      "city": "panama-city-beach-fl",
+      "category": "home-inspections",
+      "regions": [
+        "panama-city-beach-fl"
+      ],
+      "trades": [
+        "home-inspections"
+      ],
+      "website": "https://stealthinspectionservices.com/",
+      "sourceUrl": "https://stealthinspectionservices.com/",
+      "sourceVerifiedAt": "2026-12-12",
+      "evidenceNote": "The provider offers detailed buyer and pre-listing inspections of homes, plus new construction inspections for homeowners. The first-party site explicitly lists Panama City Beach, Florida as an area served by the residential inspector.",
+      "officialWebsiteFinalUrl": "https://stealthinspectionservices.com/",
+      "providerRole": "direct-provider",
+      "customerScope": "residential",
+      "brandScope": "local",
+      "brandEvidence": "The company identifies its local veteran-owned, family-operated inspection business and Justin Manchester as its inspector.",
+      "identityEvidence": "The company identifies its local veteran-owned, family-operated inspection business and Justin Manchester as its inspector.",
+      "providerEvidence": "The company identifies its local veteran-owned, family-operated inspection business and Justin Manchester as its inspector.",
+      "customerEvidence": "The provider offers detailed buyer and pre-listing inspections of homes, plus new construction inspections for homeowners.",
+      "customerSourceUrl": "https://stealthinspectionservices.com/",
+      "geographicEvidence": "The first-party site explicitly lists Panama City Beach, Florida as an area served by the residential inspector.",
+      "geographicSourceUrl": "https://stealthinspectionservices.com/",
+      "supportingUrls": [
+        "https://stealthinspectionservices.com/"
+      ],
+      "baselineBusiness": false,
+      "status": "deployed_and_live_verified",
+      "publicPageUrl": "https://whoknowsapro.com/panama-city-beach-fl/home-inspections",
+      "baselineDisplayed": 20,
+      "capacityExclusions": [
+        {
+          "name": "Sunshine State Home Inspections",
+          "sourceUrls": [
+            "https://whoknowsapro.com/business/sunshine-state-home-inspections"
+          ],
+          "reason": "Current first-party sources identify Central Florida counties and no relevant local branch or explicit residential inspection coverage."
+        }
+      ],
+      "expectedMainSlug": "stealth-inspection-services",
+      "profileUrl": "https://whoknowsapro.com/business/stealth-inspection-services?region=panama-city-beach-fl&trade=home-inspections",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "cardCount": 1,
+      "cardWebsite": "https://stealthinspectionservices.com/",
+      "profileWebsite": "https://stealthinspectionservices.com/",
+      "websiteVerification": [
+        {
+          "url": "https://stealthinspectionservices.com/",
+          "http": 200,
+          "destination": "https://stealthinspectionservices.com/",
+          "identityAndServiceMatched": true
+        },
+        {
+          "url": "https://stealthinspectionservices.com/",
+          "http": 200,
+          "destination": "https://stealthinspectionservices.com/",
+          "identityAndServiceMatched": true
+        }
+      ]
+    },
+    {
+      "name": "MDC Electric, Inc.",
+      "city": "panama-city-beach-fl",
+      "category": "generator-installation",
+      "regions": [
+        "panama-city-beach-fl"
+      ],
+      "trades": [
+        "generator-installation"
+      ],
+      "website": "https://mdcelectric.com/",
+      "sourceUrl": "https://mdcelectric.com/",
+      "sourceVerifiedAt": "2026-12-12",
+      "evidenceNote": "MDC Electric’s own residential services list includes whole-home generator installation, alongside electrical work directly provided to households. The contractor explicitly serves Bay County, which includes Panama City Beach. The services page also cites work for a property owner there.",
+      "officialWebsiteFinalUrl": "https://mdcelectric.com/",
+      "providerRole": "direct-provider",
+      "customerScope": "residential",
+      "brandScope": "local",
+      "brandEvidence": "The site presents MDC Electric, Inc. as a locally based electrical contractor serving Bay County since 1984 and taking direct project requests.",
+      "identityEvidence": "The site presents MDC Electric, Inc. as a locally based electrical contractor serving Bay County since 1984 and taking direct project requests.",
+      "providerEvidence": "The site presents MDC Electric, Inc. as a locally based electrical contractor serving Bay County since 1984 and taking direct project requests.",
+      "customerEvidence": "MDC Electric’s own residential services list includes whole-home generator installation, alongside electrical work directly provided to households.",
+      "customerSourceUrl": "https://mdcelectric.com/services/",
+      "geographicEvidence": "The contractor explicitly serves Bay County, which includes Panama City Beach. The services page also cites work for a property owner there.",
+      "geographicSourceUrl": "https://mdcelectric.com/",
+      "supportingUrls": [
+        "https://mdcelectric.com/",
+        "https://mdcelectric.com/services/",
+        "https://www.pcbfl.gov/",
+        "https://www.baycountyfl.gov/DocumentCenter/View/5524/Bay-County-Comprehensive-Emergency-Management-Plan-2018#page=42"
+      ],
+      "baselineBusiness": true,
+      "status": "deployed_and_live_verified",
+      "publicPageUrl": "https://whoknowsapro.com/panama-city-beach-fl/generator-installation",
+      "baselineDisplayed": 16,
+      "capacityExclusions": [],
+      "expectedMainSlug": "mdc-electric-inc",
+      "profileUrl": "https://whoknowsapro.com/business/mdc-electric-inc?region=panama-city-beach-fl&trade=generator-installation",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "cardCount": 1,
+      "cardWebsite": "https://mdcelectric.com/",
+      "profileWebsite": "https://mdcelectric.com/",
+      "websiteVerification": [
+        {
+          "url": "https://mdcelectric.com/",
+          "http": 200,
+          "destination": "https://mdcelectric.com/",
+          "identityAndServiceMatched": true
+        },
+        {
+          "url": "https://mdcelectric.com/",
+          "http": 200,
+          "destination": "https://mdcelectric.com/",
+          "identityAndServiceMatched": true
+        }
+      ]
+    },
+    {
+      "name": "Climate Care Heating & Air of Northwest Florida",
+      "city": "perdido-key-fl",
+      "category": "hvac",
+      "regions": [
+        "perdido-key-fl"
+      ],
+      "trades": [
+        "hvac"
+      ],
+      "website": "https://www.callclimatecare.com/",
+      "sourceUrl": "https://www.callclimatecare.com/service-areas/",
+      "sourceVerifiedAt": "2026-12-12",
+      "evidenceNote": "The company’s home HVAC technicians repair and install residential air conditioners and heaters and provide preventative maintenance. The official service-area and home pages explicitly name Perdido Key and describe regular HVAC coverage across the local Escambia County area.",
+      "officialWebsiteFinalUrl": "https://www.callclimatecare.com/",
+      "providerRole": "direct-provider",
+      "customerScope": "residential",
+      "brandScope": "local",
+      "brandEvidence": "The company identifies a family-operated Northwest Florida HVAC provider, with its own repair crew and Florida license CAC1822738.",
+      "identityEvidence": "The company identifies a family-operated Northwest Florida HVAC provider, with its own repair crew and Florida license CAC1822738.",
+      "providerEvidence": "The company identifies a family-operated Northwest Florida HVAC provider, with its own repair crew and Florida license CAC1822738.",
+      "customerEvidence": "The company’s home HVAC technicians repair and install residential air conditioners and heaters and provide preventative maintenance.",
+      "customerSourceUrl": "https://www.callclimatecare.com/hvac-services/ac-repair-installation/",
+      "geographicEvidence": "The official service-area and home pages explicitly name Perdido Key and describe regular HVAC coverage across the local Escambia County area.",
+      "geographicSourceUrl": "https://www.callclimatecare.com/service-areas/",
+      "supportingUrls": [
+        "https://www.callclimatecare.com/",
+        "https://www.callclimatecare.com/service-areas/",
+        "https://www.callclimatecare.com/hvac-services/ac-repair-installation/",
+        "https://www.callclimatecare.com/about-us/"
+      ],
+      "baselineBusiness": false,
+      "status": "deployed_and_live_verified",
+      "publicPageUrl": "https://whoknowsapro.com/perdido-key-fl/hvac",
+      "baselineDisplayed": 19,
+      "capacityExclusions": [],
+      "expectedMainSlug": "climate-care-heating-air-of-northwest-florida",
+      "profileUrl": "https://whoknowsapro.com/business/climate-care-heating-air-of-northwest-florida?region=perdido-key-fl&trade=hvac",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "cardCount": 1,
+      "cardWebsite": "https://www.callclimatecare.com/",
+      "profileWebsite": "https://www.callclimatecare.com/",
+      "websiteVerification": [
+        {
+          "url": "https://www.callclimatecare.com/",
+          "http": 200,
+          "destination": "https://www.callclimatecare.com/",
+          "identityAndServiceMatched": true
+        },
+        {
+          "url": "https://www.callclimatecare.com/",
+          "http": 200,
+          "destination": "https://www.callclimatecare.com/",
+          "identityAndServiceMatched": true
+        }
+      ]
+    },
+    {
+      "name": "Pelican Bayou Services",
+      "city": "fairhope-al",
+      "category": "fence-builders",
+      "regions": [
+        "fairhope-al"
+      ],
+      "trades": [
+        "fence-builders"
+      ],
+      "website": "https://pelicanbayouservices.com/",
+      "sourceUrl": "https://pelicanbayouservices.com/services/fence-installation-and-repair",
+      "sourceVerifiedAt": "2026-12-12",
+      "evidenceNote": "The Pensacola crew offers installation and repair of wood privacy, picket, vinyl and chain-link fences for houses and private yards. The official fence service page specifically names Fairhope, Alabama, and describes local residential fence repair and installation in Baldwin County.",
+      "officialWebsiteFinalUrl": "https://pelicanbayouservices.com/",
+      "providerRole": "direct-provider",
+      "customerScope": "residential",
+      "brandScope": "local",
+      "brandEvidence": "The official site identifies the Pensacola company as the direct service crew, explains its own estimating process and describes its past work.",
+      "identityEvidence": "The official site identifies the Pensacola company as the direct service crew, explains its own estimating process and describes its past work.",
+      "providerEvidence": "The official site identifies the Pensacola company as the direct service crew, explains its own estimating process and describes its past work.",
+      "customerEvidence": "The Pensacola crew offers installation and repair of wood privacy, picket, vinyl and chain-link fences for houses and private yards.",
+      "customerSourceUrl": "https://pelicanbayouservices.com/services/fence-installation-and-repair",
+      "geographicEvidence": "The official fence service page specifically names Fairhope, Alabama, and describes local residential fence repair and installation in Baldwin County.",
+      "geographicSourceUrl": "https://pelicanbayouservices.com/services/fence-installation-and-repair",
+      "supportingUrls": [
+        "https://pelicanbayouservices.com/",
+        "https://pelicanbayouservices.com/services/fence-installation-and-repair"
+      ],
+      "baselineBusiness": false,
+      "status": "deployed_and_live_verified",
+      "publicPageUrl": "https://whoknowsapro.com/fairhope-al/fence-builders",
+      "baselineDisplayed": 12,
+      "capacityExclusions": [],
+      "expectedMainSlug": "pelican-bayou-services",
+      "profileUrl": "https://whoknowsapro.com/business/pelican-bayou-services?region=fairhope-al&trade=fence-builders",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "cardCount": 1,
+      "cardWebsite": "https://pelicanbayouservices.com/",
+      "profileWebsite": "https://pelicanbayouservices.com/",
+      "websiteVerification": [
+        {
+          "url": "https://pelicanbayouservices.com/",
+          "http": 200,
+          "destination": "https://pelicanbayouservices.com/",
+          "identityAndServiceMatched": true
+        },
+        {
+          "url": "https://pelicanbayouservices.com/",
+          "http": 200,
+          "destination": "https://pelicanbayouservices.com/",
+          "identityAndServiceMatched": true
+        }
+      ]
+    },
+    {
+      "name": "Pelican Bayou Services",
+      "city": "daphne-al",
+      "category": "fence-builders",
+      "regions": [
+        "daphne-al"
+      ],
+      "trades": [
+        "fence-builders"
+      ],
+      "website": "https://pelicanbayouservices.com/",
+      "sourceUrl": "https://pelicanbayouservices.com/services/fence-installation-and-repair",
+      "sourceVerifiedAt": "2026-12-12",
+      "evidenceNote": "The Pensacola crew offers installation and repair of wood privacy, picket, vinyl and chain-link fences for houses and private yards. The official fence service page specifically names Daphne, Alabama, and describes local residential fence repair and installation in Baldwin County.",
+      "officialWebsiteFinalUrl": "https://pelicanbayouservices.com/",
+      "providerRole": "direct-provider",
+      "customerScope": "residential",
+      "brandScope": "local",
+      "brandEvidence": "The official site identifies the Pensacola company as the direct service crew, explains its own estimating process and describes its past work.",
+      "identityEvidence": "The official site identifies the Pensacola company as the direct service crew, explains its own estimating process and describes its past work.",
+      "providerEvidence": "The official site identifies the Pensacola company as the direct service crew, explains its own estimating process and describes its past work.",
+      "customerEvidence": "The Pensacola crew offers installation and repair of wood privacy, picket, vinyl and chain-link fences for houses and private yards.",
+      "customerSourceUrl": "https://pelicanbayouservices.com/services/fence-installation-and-repair",
+      "geographicEvidence": "The official fence service page specifically names Daphne, Alabama, and describes local residential fence repair and installation in Baldwin County.",
+      "geographicSourceUrl": "https://pelicanbayouservices.com/services/fence-installation-and-repair",
+      "supportingUrls": [
+        "https://pelicanbayouservices.com/",
+        "https://pelicanbayouservices.com/services/fence-installation-and-repair"
+      ],
+      "baselineBusiness": false,
+      "status": "deployed_and_live_verified",
+      "publicPageUrl": "https://whoknowsapro.com/daphne-al/fence-builders",
+      "baselineDisplayed": 13,
+      "capacityExclusions": [],
+      "expectedMainSlug": "pelican-bayou-services",
+      "profileUrl": "https://whoknowsapro.com/business/pelican-bayou-services?region=daphne-al&trade=fence-builders",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "cardCount": 1,
+      "cardWebsite": "https://pelicanbayouservices.com/",
+      "profileWebsite": "https://pelicanbayouservices.com/",
+      "websiteVerification": [
+        {
+          "url": "https://pelicanbayouservices.com/",
+          "http": 200,
+          "destination": "https://pelicanbayouservices.com/",
+          "identityAndServiceMatched": true
+        },
+        {
+          "url": "https://pelicanbayouservices.com/",
+          "http": 200,
+          "destination": "https://pelicanbayouservices.com/",
+          "identityAndServiceMatched": true
+        }
+      ]
+    },
+    {
+      "name": "First Class Fence LLC",
+      "city": "foley-al",
+      "category": "fence-builders",
+      "regions": [
+        "foley-al"
+      ],
+      "trades": [
+        "fence-builders"
+      ],
+      "website": "https://www.firstclassfence.llc/",
+      "sourceUrl": "https://www.firstclassfence.llc/",
+      "sourceVerifiedAt": "2026-12-12",
+      "evidenceNote": "First Class Fence installs wood, vinyl and metal fences and gates for residential customers, including fencing on the grounds of private homes. The official business website identifies the local Foley, Alabama operation at 1105 Almond Circle and advertises its residential installation work.",
+      "officialWebsiteFinalUrl": "https://www.firstclassfence.llc/",
+      "providerRole": "direct-provider",
+      "customerScope": "residential",
+      "brandScope": "local",
+      "brandEvidence": "The site presents the Foley business under its own First Class Fence LLC name, with direct booking and a local fence installation team.",
+      "identityEvidence": "The site presents the Foley business under its own First Class Fence LLC name, with direct booking and a local fence installation team.",
+      "providerEvidence": "The site presents the Foley business under its own First Class Fence LLC name, with direct booking and a local fence installation team.",
+      "customerEvidence": "First Class Fence installs wood, vinyl and metal fences and gates for residential customers, including fencing on the grounds of private homes.",
+      "customerSourceUrl": "https://www.firstclassfence.llc/",
+      "geographicEvidence": "The official business website identifies the local Foley, Alabama operation at 1105 Almond Circle and advertises its residential installation work.",
+      "geographicSourceUrl": "https://www.firstclassfence.llc/",
+      "supportingUrls": [
+        "https://www.firstclassfence.llc/"
+      ],
+      "baselineBusiness": false,
+      "status": "deployed_and_live_verified",
+      "publicPageUrl": "https://whoknowsapro.com/foley-al/fence-builders",
+      "baselineDisplayed": 14,
+      "capacityExclusions": [],
+      "expectedMainSlug": "first-class-fence-llc",
+      "profileUrl": "https://whoknowsapro.com/business/first-class-fence-llc?region=foley-al&trade=fence-builders",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "cardCount": 1,
+      "cardWebsite": "https://www.firstclassfence.llc/",
+      "profileWebsite": "https://www.firstclassfence.llc/",
+      "websiteVerification": [
+        {
+          "url": "https://www.firstclassfence.llc/",
+          "http": 200,
+          "destination": "https://www.firstclassfence.llc/",
+          "identityAndServiceMatched": true
+        },
+        {
+          "url": "https://www.firstclassfence.llc/",
+          "http": 200,
+          "destination": "https://www.firstclassfence.llc/",
+          "identityAndServiceMatched": true
+        }
+      ]
+    },
+    {
+      "name": "Gutter Tech",
+      "city": "fairhope-al",
+      "category": "gutters",
+      "regions": [
+        "fairhope-al"
+      ],
+      "trades": [
+        "gutters"
+      ],
+      "website": "https://guttertech.pro/",
+      "sourceUrl": "https://guttertech.pro/",
+      "sourceVerifiedAt": "2026-12-12",
+      "evidenceNote": "Gutter Tech measures and forms seamless gutter runs on site for homeowners and installs, repairs and maintains their gutter systems. The official site identifies Fairhope, Alabama as a core service community for its residential seamless gutters in Baldwin County.",
+      "officialWebsiteFinalUrl": "https://guttertech.pro/",
+      "providerRole": "direct-provider",
+      "customerScope": "residential",
+      "brandScope": "local",
+      "brandEvidence": "The provider identifies itself as Gutter Tech in Fairhope and gives a direct crew contact and examples of locally completed gutter work.",
+      "identityEvidence": "The provider identifies itself as Gutter Tech in Fairhope and gives a direct crew contact and examples of locally completed gutter work.",
+      "providerEvidence": "The provider identifies itself as Gutter Tech in Fairhope and gives a direct crew contact and examples of locally completed gutter work.",
+      "customerEvidence": "Gutter Tech measures and forms seamless gutter runs on site for homeowners and installs, repairs and maintains their gutter systems.",
+      "customerSourceUrl": "https://guttertech.pro/",
+      "geographicEvidence": "The official site identifies Fairhope, Alabama as a core service community for its residential seamless gutters in Baldwin County.",
+      "geographicSourceUrl": "https://guttertech.pro/",
+      "supportingUrls": [
+        "https://guttertech.pro/"
+      ],
+      "baselineBusiness": false,
+      "status": "deployed_and_live_verified",
+      "publicPageUrl": "https://whoknowsapro.com/fairhope-al/gutters",
+      "baselineDisplayed": 15,
+      "capacityExclusions": [],
+      "expectedMainSlug": "gutter-tech",
+      "profileUrl": "https://whoknowsapro.com/business/gutter-tech?region=fairhope-al&trade=gutters",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "cardCount": 1,
+      "cardWebsite": "https://guttertech.pro/",
+      "profileWebsite": "https://guttertech.pro/",
+      "websiteVerification": [
+        {
+          "url": "https://guttertech.pro/",
+          "http": 200,
+          "destination": "https://guttertech.pro/",
+          "identityAndServiceMatched": true
+        },
+        {
+          "url": "https://guttertech.pro/",
+          "http": 200,
+          "destination": "https://guttertech.pro/",
+          "identityAndServiceMatched": true
+        }
+      ]
+    },
+    {
+      "name": "Gutter Tech",
+      "city": "foley-al",
+      "category": "gutters",
+      "regions": [
+        "foley-al"
+      ],
+      "trades": [
+        "gutters"
+      ],
+      "website": "https://guttertech.pro/",
+      "sourceUrl": "https://guttertech.pro/",
+      "sourceVerifiedAt": "2026-12-12",
+      "evidenceNote": "Gutter Tech measures and forms seamless gutter runs on site for homeowners and installs, repairs and maintains their gutter systems. The official site identifies Foley, Alabama as a core service community for its residential seamless gutters in Baldwin County.",
+      "officialWebsiteFinalUrl": "https://guttertech.pro/",
+      "providerRole": "direct-provider",
+      "customerScope": "residential",
+      "brandScope": "local",
+      "brandEvidence": "The provider identifies itself as Gutter Tech in Fairhope and gives a direct crew contact and examples of locally completed gutter work.",
+      "identityEvidence": "The provider identifies itself as Gutter Tech in Fairhope and gives a direct crew contact and examples of locally completed gutter work.",
+      "providerEvidence": "The provider identifies itself as Gutter Tech in Fairhope and gives a direct crew contact and examples of locally completed gutter work.",
+      "customerEvidence": "Gutter Tech measures and forms seamless gutter runs on site for homeowners and installs, repairs and maintains their gutter systems.",
+      "customerSourceUrl": "https://guttertech.pro/",
+      "geographicEvidence": "The official site identifies Foley, Alabama as a core service community for its residential seamless gutters in Baldwin County.",
+      "geographicSourceUrl": "https://guttertech.pro/",
+      "supportingUrls": [
+        "https://guttertech.pro/"
+      ],
+      "baselineBusiness": false,
+      "status": "deployed_and_live_verified",
+      "publicPageUrl": "https://whoknowsapro.com/foley-al/gutters",
+      "baselineDisplayed": 13,
+      "capacityExclusions": [],
+      "expectedMainSlug": "gutter-tech",
+      "profileUrl": "https://whoknowsapro.com/business/gutter-tech?region=foley-al&trade=gutters",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "cardCount": 1,
+      "cardWebsite": "https://guttertech.pro/",
+      "profileWebsite": "https://guttertech.pro/",
+      "websiteVerification": [
+        {
+          "url": "https://guttertech.pro/",
+          "http": 200,
+          "destination": "https://guttertech.pro/",
+          "identityAndServiceMatched": true
+        },
+        {
+          "url": "https://guttertech.pro/",
+          "http": 200,
+          "destination": "https://guttertech.pro/",
+          "identityAndServiceMatched": true
+        }
+      ]
+    },
+    {
+      "name": "Jim Rillo Landscaping",
+      "city": "fairhope-al",
+      "category": "landscaping",
+      "regions": [
+        "fairhope-al"
+      ],
+      "trades": [
+        "landscaping"
+      ],
+      "website": "https://jimrillolandscaping.com/",
+      "sourceUrl": "https://jimrillolandscaping.com/",
+      "sourceVerifiedAt": "2026-12-12",
+      "evidenceNote": "Jim Rillo Landscaping offers direct residential landscape design and installation, planting, and care on homeowners’ properties. The first-party site explicitly lists Fairhope as served and identifies the company’s storefront and local operation in Fairhope, Alabama.",
+      "officialWebsiteFinalUrl": "https://jimrillolandscaping.com/",
+      "providerRole": "direct-provider",
+      "customerScope": "residential",
+      "brandScope": "local",
+      "brandEvidence": "The company identifies the Fairhope operation under its own Jim Rillo Landscaping name and directly offers estimates for work performed by its crews.",
+      "identityEvidence": "The company identifies the Fairhope operation under its own Jim Rillo Landscaping name and directly offers estimates for work performed by its crews.",
+      "providerEvidence": "The company identifies the Fairhope operation under its own Jim Rillo Landscaping name and directly offers estimates for work performed by its crews.",
+      "customerEvidence": "Jim Rillo Landscaping offers direct residential landscape design and installation, planting, and care on homeowners’ properties.",
+      "customerSourceUrl": "https://jimrillolandscaping.com/",
+      "geographicEvidence": "The first-party site explicitly lists Fairhope as served and identifies the company’s storefront and local operation in Fairhope, Alabama.",
+      "geographicSourceUrl": "https://jimrillolandscaping.com/",
+      "supportingUrls": [
+        "https://jimrillolandscaping.com/"
+      ],
+      "baselineBusiness": true,
+      "status": "deployed_and_live_verified",
+      "publicPageUrl": "https://whoknowsapro.com/fairhope-al/landscaping",
+      "baselineDisplayed": 12,
+      "capacityExclusions": [],
+      "expectedMainSlug": "jim-rillo-landscaping",
+      "profileUrl": "https://whoknowsapro.com/business/jim-rillo-landscaping?region=fairhope-al&trade=landscaping",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "cardCount": 1,
+      "cardWebsite": "https://jimrillolandscaping.com/",
+      "profileWebsite": "https://jimrillolandscaping.com/",
+      "websiteVerification": [
+        {
+          "url": "https://jimrillolandscaping.com/",
+          "http": 200,
+          "destination": "https://jimrillolandscaping.com/",
+          "identityAndServiceMatched": true
+        },
+        {
+          "url": "https://jimrillolandscaping.com/",
+          "http": 200,
+          "destination": "https://jimrillolandscaping.com/",
+          "identityAndServiceMatched": true
+        }
+      ]
+    },
+    {
+      "name": "Home Inspection Building Specialist",
+      "city": "gulfport-ms",
+      "category": "home-inspections",
+      "regions": [
+        "gulfport-ms"
+      ],
+      "trades": [
+        "home-inspections"
+      ],
+      "website": "https://www.homeinspectionbuildingspecialist.com/",
+      "sourceUrl": "https://www.homeinspectionbuildingspecialist.com/",
+      "sourceVerifiedAt": "2026-12-12",
+      "evidenceNote": "The inspection service provides home buyers and owners reports on a residence’s structure, foundation, roof and plumbing and electrical systems. The company’s official home inspection page specifically names Gulfport, Mississippi among the cities served by its local inspector.",
+      "officialWebsiteFinalUrl": "https://www.homeinspectionbuildingspecialist.com/",
+      "providerRole": "direct-provider",
+      "customerScope": "residential",
+      "brandScope": "local",
+      "brandEvidence": "The company’s official website identifies its Ocean Springs-based Mississippi home inspector and takes bookings for its own inspections.",
+      "identityEvidence": "The company’s official website identifies its Ocean Springs-based Mississippi home inspector and takes bookings for its own inspections.",
+      "providerEvidence": "The company’s official website identifies its Ocean Springs-based Mississippi home inspector and takes bookings for its own inspections.",
+      "customerEvidence": "The inspection service provides home buyers and owners reports on a residence’s structure, foundation, roof and plumbing and electrical systems.",
+      "customerSourceUrl": "https://www.homeinspectionbuildingspecialist.com/",
+      "geographicEvidence": "The company’s official home inspection page specifically names Gulfport, Mississippi among the cities served by its local inspector.",
+      "geographicSourceUrl": "https://www.homeinspectionbuildingspecialist.com/",
+      "supportingUrls": [
+        "https://www.homeinspectionbuildingspecialist.com/"
+      ],
+      "baselineBusiness": true,
+      "status": "deployed_and_live_verified",
+      "publicPageUrl": "https://whoknowsapro.com/gulfport-ms/home-inspections",
+      "baselineDisplayed": 14,
+      "capacityExclusions": [],
+      "expectedMainSlug": "home-inspection-building-specialist",
+      "profileUrl": "https://whoknowsapro.com/business/home-inspection-building-specialist?region=gulfport-ms&trade=home-inspections",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "cardCount": 1,
+      "cardWebsite": "https://www.homeinspectionbuildingspecialist.com/",
+      "profileWebsite": "https://www.homeinspectionbuildingspecialist.com/",
+      "websiteVerification": [
+        {
+          "url": "https://www.homeinspectionbuildingspecialist.com/",
+          "http": 200,
+          "destination": "https://www.homeinspectionbuildingspecialist.com/",
+          "identityAndServiceMatched": true
+        },
+        {
+          "url": "https://www.homeinspectionbuildingspecialist.com/",
+          "http": 200,
+          "destination": "https://www.homeinspectionbuildingspecialist.com/",
+          "identityAndServiceMatched": true
+        }
+      ]
+    }
+  ],
+  "publication": {
+    "commitSha": "d8e3d3faea533e841205c3ffcaa8eb085b5c564f",
+    "productionDeploymentId": "dpl_CbwNuSxLUUrzYnNwxqxRRY5W5cyt",
+    "deploymentState": "READY",
+    "deploymentUrl": "https://vercel.com/gitmark80s-projects/who-knows-a-pro/CbwNuSxLUUrzYnNwxqxRRY5W5cyt",
+    "ciRunId": 49004983066,
+    "ciState": "completed",
+    "ciConclusion": "success",
+    "awaitingMainPublication": 0,
+    "awaitingDeployment": 0,
+    "awaitingLiveVerification": 0,
+    "nationalRemovalsAwaitingLiveVerification": 0
+  },
+  "nationalVisibilityRemovals": 0,
+  "nationalBrandReview": [
+    {
+      "name": "True North Restoration",
+      "domain": "gotruenorth.com",
+      "sourceUrls": [
+        "https://www.gotruenorth.com/nw-florida/",
+        "https://www.gotruenorth.com/location/",
+        "https://truenorthfranchise.com/territories/"
+      ],
+      "decision": "Same national operating brand is used on the franchisor list and Northwest Florida branch page. Added the root domain to the public exclusion rule, including its local subdomains.",
+      "baselineSeedPlacements": 0,
+      "livePlacementsRemoved": 0,
+      "liveChecks": [
+        {
+          "url": "https://whoknowsapro.com/business/true-north-restoration-of-nw-florida",
+          "status": 404,
+          "matchingCards": []
+        },
+        {
+          "url": "https://whoknowsapro.com/business/true-north-restoration",
+          "status": 404,
+          "matchingCards": []
+        },
+        {
+          "url": "https://whoknowsapro.com/api/business-search?q=True+North+Restoration",
+          "status": 200,
+          "matchingCards": []
+        },
+        {
+          "url": "https://whoknowsapro.com/destin-fl/water-damage-mold-remediation",
+          "status": 200,
+          "matchingCards": []
+        },
+        {
+          "url": "https://whoknowsapro.com/fort-walton-beach-fl/water-damage-mold-remediation",
+          "status": 200,
+          "matchingCards": []
+        }
+      ]
+    },
+    {
+      "name": "American Service Partners",
+      "sourceUrls": [
+        "https://v2strategy.com/deal-news/american-service-partners-launch/"
+      ],
+      "decision": "The reported anchor brands in the new multi-state company had no verified match in reviewed baseline data."
+    },
+    {
+      "name": "Mr. Fence of Florida",
+      "sourceUrls": [
+        "https://gomrfencefl.com/company-credentials/",
+        "https://gomrfence.com/"
+      ],
+      "decision": "The reviewed evidence identifies Florida and Indiana operations. This did not establish a big national brand relationship."
+    },
+    {
+      "name": "Heritage Generator",
+      "sourceUrls": [
+        "https://heritagegenerator.com/about-us/",
+        "https://heritagegenerator.com/locations/"
+      ],
+      "decision": "The brand describes one regional company with three Alabama and Florida offices under Greg Greaves. No change to public status."
+    }
+  ],
+  "nationalVisibilityEvidenceFile": "reports/national-brand-fill1000gb-2026-12-12.json",
+  "placementEvidenceFile": "reports/placement-evidence-fill1000gb-2026-12-12.json",
+  "pendingCandidatesFile": "reports/pending-candidates-fill1000gb-2026-12-12.json",
+  "historicalFlagsFile": "reports/historical-flags-fill1000gb-2026-12-12.json",
+  "historicalFlagCount": 503,
+  "freshHistoricalFlagCount": 48,
+  "historicalFlagReasonCounts": {
+    "unsupported_residential_service": 142,
+    "duplicate_identity": 13,
+    "unsupported_geography": 356,
+    "intermediary_status": 5,
+    "incorrect_category": 65,
+    "national_brand": 70,
+    "unsupported_local_operator": 5,
+    "invalid_official_website": 25
+  },
+  "fullyAuditedPages": [
+    {
+      "city": "auburn-al",
+      "category": "hurricane-shutters-impact-windows",
+      "count": 0,
+      "stage": "carried_forward_exact"
+    },
+    {
+      "city": "biloxi-ms",
+      "category": "auto-body-collision",
+      "count": 4,
+      "stage": "carried_forward_exact"
+    },
+    {
+      "city": "birmingham-al",
+      "category": "hurricane-shutters-impact-windows",
+      "count": 1,
+      "stage": "carried_forward_exact"
+    },
+    {
+      "city": "crestview-fl",
+      "category": "auto-body-collision",
+      "count": 3,
+      "stage": "carried_forward_exact"
+    },
+    {
+      "city": "fairhope-al",
+      "category": "auto-body-collision",
+      "count": 3,
+      "stage": "carried_forward_exact"
+    },
+    {
+      "city": "grayton-beach-fl",
+      "category": "auto-body-collision",
+      "count": 1,
+      "stage": "carried_forward_exact"
+    },
+    {
+      "city": "gulfport-ms",
+      "category": "irrigation-sprinkler-repair",
+      "count": 3,
+      "stage": "carried_forward_exact"
+    },
+    {
+      "city": "panama-city-beach-fl",
+      "category": "auto-body-collision",
+      "count": 1,
+      "stage": "carried_forward_exact"
+    },
+    {
+      "city": "panama-city-fl",
+      "category": "auto-body-collision",
+      "count": 4,
+      "stage": "carried_forward_exact"
+    },
+    {
+      "city": "perdido-key-fl",
+      "category": "auto-body-collision",
+      "count": 2,
+      "stage": "carried_forward_exact"
+    }
+  ],
+  "partialPriorityAudits": [
+    {
+      "city": "destin-fl",
+      "category": "auto-body-collision",
+      "sourceVerifiedAt": "2026-12-10",
+      "displayed": 7,
+      "verifiedQualifyingLowerBound": 5,
+      "verifiedBusinesses": [
+        {
+          "name": "A1 Collision Repair",
+          "sourceUrls": [
+            "https://a1collisionshop.com/collision-repair-destin-fl"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "All Pro Paint and Body",
+          "sourceUrls": [
+            "https://allpropaintandbody.com/Accessibility?domain=allpropaintandbody"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "Coastal Excellence Mobile Dent Repair",
+          "sourceUrls": [
+            "https://www.coastalexcellencemobiledentrepair.com/location/destin-florida"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "Mullins Auto Body",
+          "sourceUrls": [
+            "https://www.mullinsautobody850.com/services"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "Transcendent Paintless Dent Removal",
+          "sourceUrls": [
+            "https://pensacoladentrepair.com/"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        }
+      ],
+      "verificationBlockers": [
+        {
+          "name": "Gross & Son Paint & Body Shop",
+          "sourceUrls": [
+            "https://grossandson.net/services/"
+          ],
+          "reason": "Indexed first-party page names this city for collision repair. Direct requests to the listed official destination returned HTTP 403, so destination verification remains pending."
+        },
+        {
+          "name": "Crestview Paint & Body",
+          "sourceUrls": [
+            "https://crestviewpaintandbody.com/"
+          ],
+          "reason": "The official site describes its Crestview operation and countywide reputation. City-specific or explicit countywide collision-service coverage is still unconfirmed."
+        }
+      ]
+    },
+    {
+      "city": "fort-walton-beach-fl",
+      "category": "auto-body-collision",
+      "sourceVerifiedAt": "2026-12-10",
+      "displayed": 10,
+      "verifiedQualifyingLowerBound": 8,
+      "verifiedBusinesses": [
+        {
+          "name": "A1 Collision Repair",
+          "sourceUrls": [
+            "https://a1collisionshop.com/",
+            "https://a1collisionshop.com/assets/index-_-vAXhgT.js"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "All Pro Paint and Body",
+          "sourceUrls": [
+            "https://allpropaintandbody.com/"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "Beal Paint and Body",
+          "sourceUrls": [
+            "https://bealpaintandbody.com/"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "Coastal Excellence Mobile Dent Repair",
+          "sourceUrls": [
+            "https://www.coastalexcellencemobiledentrepair.com/location/fort-walton-beach-fl"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "Emerald Coast Collision Repair",
+          "sourceUrls": [
+            "https://emeraldcoastcollisionrepair.com/"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "Fort Walton Beach Auto & Body Repair",
+          "sourceUrls": [
+            "https://www.fortwaltonbeachautoandbodyrepair.com/"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "Miracle Strip Body Shop",
+          "sourceUrls": [
+            "https://www.miraclestripbodyshop.com/"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        },
+        {
+          "name": "Transcendent Paintless Dent Removal",
+          "sourceUrls": [
+            "https://pensacoladentrepair.com/"
+          ],
+          "evidence": "Official sources confirm the local consumer vehicle collision, body repair or paintless dent repair operation for this city."
+        }
+      ],
+      "verificationBlockers": [
+        {
+          "name": "Gross & Son Paint & Body Shop",
+          "sourceUrls": [
+            "https://grossandson.net/services/"
+          ],
+          "reason": "Indexed first-party page names this city for collision repair. Direct requests to the listed official destination returned HTTP 403, so destination verification remains pending."
+        },
+        {
+          "name": "Crestview Paint & Body",
+          "sourceUrls": [
+            "https://crestviewpaintandbody.com/"
+          ],
+          "reason": "The official site describes its Crestview operation and countywide reputation. City-specific or explicit countywide collision-service coverage is still unconfirmed."
+        }
+      ]
+    },
+    {
+      "city": "crestview-fl",
+      "category": "tree-service",
+      "sourceVerifiedAt": "2026-12-12",
+      "displayed": 21,
+      "verifiedQualifyingLowerBound": 9,
+      "verifiedBusinesses": [
+        {
+          "name": "Backridge Tree Service",
+          "sourceUrls": [
+            "https://backridgetreeservice.com/"
+          ],
+          "evidence": "Official service-area text includes Crestview, and its arborists offer residential removal and pruning."
+        },
+        {
+          "name": "Cornerstone",
+          "sourceUrls": [
+            "https://cornerstone.enterprises/service-areas/"
+          ],
+          "evidence": "The provider names Crestview and offers homeowner tree removal, trimming and palm care."
+        },
+        {
+          "name": "Dempsey’s Tree & Land Development",
+          "sourceUrls": [
+            "https://www.dempseystreeandland.com/service-areas"
+          ],
+          "evidence": "The company’s tree removal, trimming and stump grinding service expressly covers residential property and names Crestview."
+        },
+        {
+          "name": "Diven Tree Services",
+          "sourceUrls": [
+            "https://www.diventreeservices.com/"
+          ],
+          "evidence": "Local Crestview headquarters and dedicated residential tree care, trimming and removal services."
+        },
+        {
+          "name": "Happy Saplings LLC",
+          "sourceUrls": [
+            "https://happysaplingstreecare.com/"
+          ],
+          "evidence": "The company offers tree care to homeowners and explicitly names Crestview as a service area."
+        },
+        {
+          "name": "Landscaping Plus of Crestview",
+          "sourceUrls": [
+            "https://landscapingpluscrestview.com/"
+          ],
+          "evidence": "Official Crestview location and service description for residential landscaping with tree removal and trimming."
+        },
+        {
+          "name": "Octopus Solutions",
+          "sourceUrls": [
+            "https://www.octopussolutionsllc.com/services/tree-removal"
+          ],
+          "evidence": "The dedicated tree removal page describes homeowner removal and identifies Crestview as served."
+        },
+        {
+          "name": "Tri-State Tree Service",
+          "sourceUrls": [
+            "https://tristatetree.com/"
+          ],
+          "evidence": "The official site lists Crestview and offers homeowner removal and tree care from its regional operation."
+        },
+        {
+          "name": "Buck's Lawn and Tree Service",
+          "sourceUrls": [
+            "https://buckslawnandtreeservicellc.com/",
+            "https://buckslawnandtreeservicellc.com/residential-services/",
+            "https://buckslawnandtreeservicellc.com/about/"
+          ],
+          "evidence": "Buck’s residential service page describes tree removal, trimming and pruning and emergency response for homeowners and residential properties. The official homepage identifies a Crestview, Florida operation and explicitly offers tree care to homeowners in Crestview."
+        }
+      ],
+      "verificationBlockers": [
+        {
+          "name": "RCP Landscape & Maintenance",
+          "sourceUrls": [
+            "https://rcplandscapefl.com/"
+          ],
+          "reason": "The listed website was blocked by its WAF. Direct site content was unavailable."
+        },
+        {
+          "name": "Lawnmasters PC",
+          "sourceUrls": [
+            "https://lawnmasterspc.com/lawn-landscape-services-in-panama-city-fl-surrounding-areas/"
+          ],
+          "reason": "The exact official link returned no readable content in the check. Crestview residential tree care remains unverified."
+        },
+        {
+          "name": "LGM Landscape & Irrigation",
+          "sourceUrls": [
+            "https://lgmlandscapeandirrigation.com/landscaping"
+          ],
+          "reason": "Residential Crestview landscaping is supported, but a qualifying tree-service offering was not established on the listed page."
+        },
+        {
+          "name": "Stump Depot",
+          "sourceUrls": [
+            "https://stumpdepot.com/"
+          ],
+          "reason": "Residential tree care is supported. The indexed homepage gives only broad Florida Panhandle coverage. Specific coverage needs a source."
+        }
+      ],
+      "unsupportedHistoricalNames": [
+        "K & K Solutions Inc.",
+        "Logan The Tree Man",
+        "Nunez Lawn Care & Landscaping Inc.",
+        "EMP Construction & Land Development",
+        "Florida Tree Medics"
+      ],
+      "status": "partially_audited"
+    }
+  ],
+  "priorityShortages": [
+    {
+      "city_slug": "crestview-fl",
+      "category_slug": "hvac",
+      "baseline_displayed": 23,
+      "current_displayed": 23,
+      "display_deficit": 0,
+      "new_business_placements_live_verified": 0,
+      "baseline_business_placements_live_verified": 0,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 0,
+      "qualifying_deficit_minimum": 0,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": "",
+      "qualifying_deficit_exact": "",
+      "qualifying_audit_status": "unknown",
+      "qualifying_count_lower_bound": 0
+    },
+    {
+      "city_slug": "daphne-al",
+      "category_slug": "fence-builders",
+      "baseline_displayed": 13,
+      "current_displayed": 14,
+      "display_deficit": 6,
+      "new_business_placements_live_verified": 1,
+      "baseline_business_placements_live_verified": 0,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 0,
+      "qualifying_deficit_minimum": 6,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": "",
+      "qualifying_deficit_exact": "",
+      "qualifying_audit_status": "partially_audited",
+      "qualifying_count_lower_bound": 1
+    },
+    {
+      "city_slug": "destin-fl",
+      "category_slug": "irrigation-sprinkler-repair",
+      "baseline_displayed": 20,
+      "current_displayed": 21,
+      "display_deficit": 0,
+      "new_business_placements_live_verified": 1,
+      "baseline_business_placements_live_verified": 0,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 2,
+      "qualifying_deficit_minimum": 1,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": "",
+      "qualifying_deficit_exact": "",
+      "qualifying_audit_status": "partially_audited",
+      "qualifying_count_lower_bound": 1
+    },
+    {
+      "city_slug": "fairhope-al",
+      "category_slug": "fence-builders",
+      "baseline_displayed": 12,
+      "current_displayed": 13,
+      "display_deficit": 7,
+      "new_business_placements_live_verified": 1,
+      "baseline_business_placements_live_verified": 0,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 0,
+      "qualifying_deficit_minimum": 7,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": "",
+      "qualifying_deficit_exact": "",
+      "qualifying_audit_status": "partially_audited",
+      "qualifying_count_lower_bound": 1
+    },
+    {
+      "city_slug": "fairhope-al",
+      "category_slug": "gutters",
+      "baseline_displayed": 15,
+      "current_displayed": 16,
+      "display_deficit": 4,
+      "new_business_placements_live_verified": 1,
+      "baseline_business_placements_live_verified": 0,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 0,
+      "qualifying_deficit_minimum": 4,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": "",
+      "qualifying_deficit_exact": "",
+      "qualifying_audit_status": "partially_audited",
+      "qualifying_count_lower_bound": 4
+    },
+    {
+      "city_slug": "fairhope-al",
+      "category_slug": "landscaping",
+      "baseline_displayed": 12,
+      "current_displayed": 13,
+      "display_deficit": 7,
+      "new_business_placements_live_verified": 0,
+      "baseline_business_placements_live_verified": 1,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 0,
+      "qualifying_deficit_minimum": 7,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": "",
+      "qualifying_deficit_exact": "",
+      "qualifying_audit_status": "partially_audited",
+      "qualifying_count_lower_bound": 1
+    },
+    {
+      "city_slug": "foley-al",
+      "category_slug": "fence-builders",
+      "baseline_displayed": 14,
+      "current_displayed": 15,
+      "display_deficit": 5,
+      "new_business_placements_live_verified": 1,
+      "baseline_business_placements_live_verified": 0,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 0,
+      "qualifying_deficit_minimum": 5,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": "",
+      "qualifying_deficit_exact": "",
+      "qualifying_audit_status": "partially_audited",
+      "qualifying_count_lower_bound": 1
+    },
+    {
+      "city_slug": "foley-al",
+      "category_slug": "gutters",
+      "baseline_displayed": 13,
+      "current_displayed": 14,
+      "display_deficit": 6,
+      "new_business_placements_live_verified": 1,
+      "baseline_business_placements_live_verified": 0,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 0,
+      "qualifying_deficit_minimum": 6,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": "",
+      "qualifying_deficit_exact": "",
+      "qualifying_audit_status": "partially_audited",
+      "qualifying_count_lower_bound": 1
+    },
+    {
+      "city_slug": "fort-walton-beach-fl",
+      "category_slug": "generator-installation",
+      "baseline_displayed": 21,
+      "current_displayed": 21,
+      "display_deficit": 0,
+      "new_business_placements_live_verified": 0,
+      "baseline_business_placements_live_verified": 0,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 2,
+      "qualifying_deficit_minimum": 1,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": "",
+      "qualifying_deficit_exact": "",
+      "qualifying_audit_status": "unknown",
+      "qualifying_count_lower_bound": 0
+    },
+    {
+      "city_slug": "gulfport-ms",
+      "category_slug": "home-inspections",
+      "baseline_displayed": 14,
+      "current_displayed": 15,
+      "display_deficit": 5,
+      "new_business_placements_live_verified": 0,
+      "baseline_business_placements_live_verified": 1,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 0,
+      "qualifying_deficit_minimum": 5,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": "",
+      "qualifying_deficit_exact": "",
+      "qualifying_audit_status": "partially_audited",
+      "qualifying_count_lower_bound": 1
+    },
+    {
+      "city_slug": "panama-city-beach-fl",
+      "category_slug": "generator-installation",
+      "baseline_displayed": 16,
+      "current_displayed": 17,
+      "display_deficit": 3,
+      "new_business_placements_live_verified": 0,
+      "baseline_business_placements_live_verified": 1,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 1,
+      "qualifying_deficit_minimum": 4,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": "",
+      "qualifying_deficit_exact": "",
+      "qualifying_audit_status": "partially_audited",
+      "qualifying_count_lower_bound": 1
+    },
+    {
+      "city_slug": "panama-city-beach-fl",
+      "category_slug": "home-inspections",
+      "baseline_displayed": 20,
+      "current_displayed": 21,
+      "display_deficit": 0,
+      "new_business_placements_live_verified": 1,
+      "baseline_business_placements_live_verified": 0,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 1,
+      "qualifying_deficit_minimum": 0,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": "",
+      "qualifying_deficit_exact": "",
+      "qualifying_audit_status": "partially_audited",
+      "qualifying_count_lower_bound": 1
+    },
+    {
+      "city_slug": "panama-city-fl",
+      "category_slug": "generator-installation",
+      "baseline_displayed": 19,
+      "current_displayed": 19,
+      "display_deficit": 1,
+      "new_business_placements_live_verified": 0,
+      "baseline_business_placements_live_verified": 0,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 1,
+      "qualifying_deficit_minimum": 2,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": "",
+      "qualifying_deficit_exact": "",
+      "qualifying_audit_status": "unknown",
+      "qualifying_count_lower_bound": 0
+    },
+    {
+      "city_slug": "perdido-key-fl",
+      "category_slug": "hvac",
+      "baseline_displayed": 19,
+      "current_displayed": 20,
+      "display_deficit": 0,
+      "new_business_placements_live_verified": 1,
+      "baseline_business_placements_live_verified": 0,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 0,
+      "qualifying_deficit_minimum": 0,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": "",
+      "qualifying_deficit_exact": "",
+      "qualifying_audit_status": "partially_audited",
+      "qualifying_count_lower_bound": 1
+    }
+  ],
+  "freshFullPageAudits": [],
+  "historicalCommercialNetworkChecks": [
+    {
+      "name": "Retail Fix It",
+      "sourceUrls": [
+        "https://retailfixit.com/",
+        "https://whoknowsapro.com/business/retail-fix-it"
+      ],
+      "profileHttp": 404,
+      "status": "already_excluded",
+      "evidence": "Nationwide retail facility service. No local residential locksmith evidence."
+    },
+    {
+      "name": "Command7",
+      "sourceUrls": [
+        "https://www.command7.com/",
+        "https://whoknowsapro.com/business/command7"
+      ],
+      "profileHttp": 404,
+      "status": "already_excluded",
+      "evidence": "The official company describes national building maintenance."
+    },
+    {
+      "name": "Total Building Solutions, Inc.",
+      "sourceUrls": [
+        "https://totalbuilding.solutions/services",
+        "https://whoknowsapro.com/business/total-building-solutions-inc"
+      ],
+      "profileHttp": 200,
+      "status": "historical_flag_public",
+      "evidence": "The company’s plumbing page discusses facilities. Existing residential and geographic flags remain."
+    }
+  ],
+  "retailFixIt": {
+    "name": "Retail Fix It",
+    "sourceUrls": [
+      "https://retailfixit.com/",
+      "https://whoknowsapro.com/business/retail-fix-it"
+    ],
+    "profileHttp": 404,
+    "status": "already_excluded",
+    "evidence": "Nationwide retail facility service. No local residential locksmith evidence."
+  },
+  "displayedCountDrift": [],
+  "research": {
+    "distinctNamedBusinessesAndLeadsWithRecordedDecision": 44,
+    "sourceUrlsDirectlyChecked": 156,
+    "distinctSourceDomainsDirectlyChecked": 133,
+    "currentPendingDecisions": 26,
+    "combinedPending": 900,
+    "blockers": [
+      "Many search results matched businesses already listed.",
+      "Other leads lacked working official websites, explicit residential work or precise service areas.",
+      "Some priority pages need further historical review before an opening can be established."
+    ]
+  },
+  "runCandidateDecisions": [
+    {
+      "name": "S&S Cooling and Heating",
+      "city": "crestview-fl",
+      "category": "hvac",
+      "sourceUrl": "https://sscoolingandheating.com/",
+      "reason": "Family-owned home HVAC offering supported. Site shows a Crestview mailbox, and distinct local coverage and a verified opening require confirmation.",
+      "status": "pending",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Gordon AC",
+      "city": "crestview-fl",
+      "category": "hvac",
+      "sourceUrl": "https://www.gordonair.com/about/",
+      "reason": "Local service supported but ownership and a qualifying opening on the page remain unresolved.",
+      "status": "pending",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Ascension Air Conditioning & Refrigeration LLC",
+      "city": "crestview-fl",
+      "category": "hvac",
+      "sourceUrl": "https://ascensionhvac.com/",
+      "reason": "Local operation and residential service supported. Crestview has 23 displayed cards, and the audit did not establish an additional opening.",
+      "status": "pending",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Air Care Air Conditioning & Heating Service Inc.",
+      "city": "crestview-fl",
+      "category": "hvac",
+      "sourceUrl": "https://aircareservice.com/heating-air-conditioning/",
+      "reason": "Family business confirms home HVAC and a Crestview address. A qualifying opening remains unproven.",
+      "status": "pending",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Baileys Air",
+      "city": "crestview-fl",
+      "category": "hvac",
+      "sourceUrl": "https://www.baileysair.com/",
+      "reason": "Official home HVAC page names Crestview. Page capacity was not established after excluding unsupported historical cards.",
+      "status": "pending",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Wisco Pen Electric LLC",
+      "city": "fort-walton-beach-fl",
+      "category": "generator-installation",
+      "sourceUrl": "https://wisco.kohlergeneratordealer.com/",
+      "reason": "Contractor identity and local coverage have corroboration, but no independently controlled, working official business site was established.",
+      "status": "pending",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Emergency Standby Power LLC",
+      "city": "fort-walton-beach-fl",
+      "category": "generator-installation",
+      "sourceUrl": "https://emergencystandbypowerllc.kohlergeneratordealer.com/",
+      "reason": "Existing listed link redirects to a generic Kohler/Rehlko dealer finder. Prior historical invalid-destination finding reconfirmed.",
+      "status": "pending",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Henderson Electric of NWF",
+      "city": "fort-walton-beach-fl",
+      "category": "generator-installation",
+      "sourceUrl": null,
+      "reason": "Search results establish a lead only. Official website and direct homeowner generator service are unconfirmed.",
+      "status": "pending",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "High Def Spray Foam",
+      "city": "fort-walton-beach-fl",
+      "category": "insulation",
+      "sourceUrl": null,
+      "reason": "Search located a local candidate but did not resolve a working official website documenting residential work.",
+      "status": "pending",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Primeline Builders LLC",
+      "city": "fort-walton-beach-fl",
+      "category": "flooring",
+      "sourceUrl": "https://primelinebuilders.com/",
+      "reason": "Official site documents residential renovation and a local operation. The page displays 22 and a qualifying opening remains unproven.",
+      "status": "pending",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Primeline Builders LLC",
+      "city": "fort-walton-beach-fl",
+      "category": "kitchen-bath-remodeling",
+      "sourceUrl": "https://primelinebuilders.com/",
+      "reason": "Local residential remodel evidence is clear. The page displayed 23, with no verified opening.",
+      "status": "pending",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Tile and Stone Concepts",
+      "city": "fort-walton-beach-fl",
+      "category": "flooring",
+      "sourceUrl": "https://www.tilestoneconcepts.com/",
+      "reason": "Business website returned an unpublished-domain 404.",
+      "status": "pending",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "PC Beach Electric",
+      "city": "panama-city-beach-fl",
+      "category": "generator-installation",
+      "sourceUrl": "https://pc-beach-electric-llc.batonstudios.site/services",
+      "reason": "The candidate’s linked website returned HTTP 522. Local and residential evidence remain pending.",
+      "status": "pending",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Urban Gate Construction",
+      "city": "panama-city-beach-fl",
+      "category": "fence-builders",
+      "sourceUrl": "https://urbangateconstruction.com/",
+      "reason": "Official destination returned a connection failure. Local residential fence work could not be verified.",
+      "status": "pending",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Affordable Panhandle Gutters",
+      "city": "panama-city-fl",
+      "category": "gutters",
+      "sourceUrl": null,
+      "reason": "Candidate surfaced in public discovery. The working first-party destination and exact home services remain unconfirmed.",
+      "status": "pending",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Zaps Pest Control",
+      "city": "panama-city-fl",
+      "category": "pest-control",
+      "sourceUrl": null,
+      "reason": "Only a third-party provider profile surfaced. An official residential service site was not verified.",
+      "status": "pending",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Apex Power Pros",
+      "city": "panama-city-fl",
+      "category": "generator-installation",
+      "sourceUrl": null,
+      "reason": "The candidate needs a verified provider-owned site with actual local generator installation evidence.",
+      "status": "pending",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Telford Reynolds Electric",
+      "city": "panama-city-fl",
+      "category": "generator-installation",
+      "sourceUrl": "https://www.telfordreynoldselectric.com/",
+      "reason": "Official generator identity already listed in Panama City.",
+      "status": "baseline_placement",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Telford Reynolds Electric",
+      "city": "panama-city-beach-fl",
+      "category": "generator-installation",
+      "sourceUrl": "https://www.telfordreynoldselectric.com/locations",
+      "reason": "A working official page confirms the Panama City operation. The reviewed location page does not explicitly establish Panama City Beach residential generator work.",
+      "status": "pending",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Anchorpoint Inspection Services",
+      "city": "panama-city-beach-fl",
+      "category": "home-inspections",
+      "sourceUrl": "https://www.anchorpointinspection.com/services",
+      "reason": "Already listed in Panama City. Reviewed services are geographically broader than a confirmed Panama City Beach placement.",
+      "status": "pending",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "ALT Home Inspections",
+      "city": "panama-city-beach-fl",
+      "category": "home-inspections",
+      "sourceUrl": "https://www.althomeins.com/",
+      "reason": "Home inspection service confirmed. Current Florida service geography and any separate operating identity require review.",
+      "status": "pending",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "True North Restoration of NW Florida",
+      "city": "destin-fl",
+      "category": "water-damage-mold-remediation",
+      "sourceUrl": "https://www.gotruenorth.com/nw-florida/",
+      "reason": "The official franchisor website markets this branch under the national True North network. Root domain and its subdomains were added to the exclusion list.",
+      "status": "national_brand",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Mr. Fence of Florida",
+      "city": "panama-city-beach-fl",
+      "category": "fence-builders",
+      "sourceUrl": "https://gomrfencefl.com/company-credentials/",
+      "reason": "Florida entity filings and a separately presented Indiana brand require further review for common ownership and scale. No conclusive big national franchise tie was found.",
+      "status": "pending",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Heritage Generator",
+      "city": "fort-walton-beach-fl",
+      "category": "generator-installation",
+      "sourceUrl": "https://heritagegenerator.com/locations/",
+      "reason": "Official source identifies a regional operator in Alabama and Florida. Existing locally documented listing.",
+      "status": "baseline_placement",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Southscapes LLC",
+      "city": "fairhope-al",
+      "category": "irrigation-sprinkler-repair",
+      "sourceUrl": "https://southscapesllc.com/areas-of-service/fairhope-sprinkler-system-repair/",
+      "reason": "Former first-party repair URL returned 404 after redirect. Verify a current exact service page.",
+      "status": "pending",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Cornerstone Home Inspection",
+      "city": "gulfport-ms",
+      "category": "home-inspections",
+      "sourceUrl": null,
+      "reason": "Recent local business filing suggests an inspector candidate. Customer-facing official site and residential service remain unresolved.",
+      "status": "pending",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Outdoor Services of Pace",
+      "city": "pace-fl",
+      "category": "irrigation-sprinkler-repair",
+      "sourceUrl": "https://osop1907.wixsite.com/paceflorida",
+      "reason": "Existing local provider site and seeded irrigation placement.",
+      "status": "baseline_placement",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Water Works Sprinkler Systems",
+      "city": "pace-fl",
+      "category": "irrigation-sprinkler-repair",
+      "sourceUrl": "https://waterworkspro.com/",
+      "reason": "Provider has a Milton operation and offers homeowner sprinkler service, but does not explicitly name Pace.",
+      "status": "pending",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "American Service Partners",
+      "city": "fort-lauderdale-fl",
+      "category": "hvac",
+      "sourceUrl": "https://v2strategy.com/deal-news/american-service-partners-launch/",
+      "reason": "National platform covers over 15 states. Reviewed anchor brands did not match the active baseline.",
+      "status": "national_brand_review",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Jim Rillo Landscaping",
+      "city": "fairhope-al",
+      "category": "irrigation-sprinkler-repair",
+      "sourceUrl": "https://jimrillolandscaping.com/",
+      "reason": "Official website names Fairhope and lists sprinkler systems. Exact repair and maintenance offering needs service-page evidence.",
+      "status": "pending",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Panama City Beach Lawn Services & Irrigation",
+      "city": "panama-city-beach-fl",
+      "category": "irrigation-sprinkler-repair",
+      "sourceUrl": "https://panamacitybeachlawnservicesirrigation.com/",
+      "reason": "Dedicated provider site matched existing seeded placement.",
+      "status": "baseline_placement",
+      "sourceVerifiedAt": "2026-12-12"
+    },
+    {
+      "name": "Insulation Panama City",
+      "city": "panama-city-beach-fl",
+      "category": "insulation",
+      "sourceUrl": "https://insulationpanamacity.com/our-history/",
+      "reason": "Existing insulation listing with local operator history. Further ownership and placement-level audit remain pending.",
+      "status": "pending",
+      "sourceVerifiedAt": "2026-12-12"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "runDate": "2026-12-12",
+  "baselineCommit": "185ab4a468d7aad2767a88efb9abab796b2a575a",
+  "publication": {
+    "commitSha": "d8e3d3faea533e841205c3ffcaa8eb085b5c564f",
+    "productionDeploymentId": "dpl_CbwNuSxLUUrzYnNwxqxRRY5W5cyt",
+    "deploymentState": "READY",
+    "deploymentUrl": "https://vercel.com/gitmark80s-projects/who-knows-a-pro/CbwNuSxLUUrzYnNwxqxRRY5W5cyt",
+    "ciRunId": 49004983066,
+    "ciState": "completed",
+    "ciConclusion": "success",
+    "awaitingMainPublication": 0,
+    "awaitingDeployment": 0,
+    "awaitingLiveVerification": 0,
+    "nationalRemovalsAwaitingLiveVerification": 0
+  },
+  "status": "prevention_rule_live",
+  "records": [],
+  "review": [
+    {
+      "name": "True North Restoration",
+      "domain": "gotruenorth.com",
+      "sourceUrls": [
+        "https://www.gotruenorth.com/nw-florida/",
+        "https://www.gotruenorth.com/location/",
+        "https://truenorthfranchise.com/territories/"
+      ],
+      "decision": "Same national operating brand is used on the franchisor list and Northwest Florida branch page. Added the root domain to the public exclusion rule, including its local subdomains.",
+      "baselineSeedPlacements": 0,
+      "livePlacementsRemoved": 0,
+      "liveChecks": [
+        {
+          "url": "https://whoknowsapro.com/business/true-north-restoration-of-nw-florida",
+          "status": 404,
+          "matchingCards": []
+        },
+        {
+          "url": "https://whoknowsapro.com/business/true-north-restoration",
+          "status": 404,
+          "matchingCards": []
+        },
+        {
+          "url": "https://whoknowsapro.com/api/business-search?q=True+North+Restoration",
+          "status": 200,
+          "matchingCards": []
+        },
+        {
+          "url": "https://whoknowsapro.com/destin-fl/water-damage-mold-remediation",
+          "status": 200,
+          "matchingCards": []
+        },
+        {
+          "url": "https://whoknowsapro.com/fort-walton-beach-fl/water-damage-mold-remediation",
+          "status": 200,
+          "matchingCards": []
+        }
+      ]
+    },
+    {
+      "name": "American Service Partners",
+      "sourceUrls": [
+        "https://v2strategy.com/deal-news/american-service-partners-launch/"
+      ],
+      "decision": "The reported anchor brands in the new multi-state company had no verified match in reviewed baseline data."
+    },
+    {
+      "name": "Mr. Fence of Florida",
+      "sourceUrls": [
+        "https://gomrfencefl.com/company-credentials/",
+        "https://gomrfence.com/"
+      ],
+      "decision": "The reviewed evidence identifies Florida and Indiana operations. This did not establish a big national brand relationship."
+    },
+    {
+      "name": "Heritage Generator",
+      "sourceUrls": [
+        "https://heritagegenerator.com/about-us/",
+        "https://heritagegenerator.com/locations/"
+      ],
+      "decision": "The brand describes one regional company with three Alabama and Florida offices under Greg Greaves. No change to public status."
+    }
+  ]
+}
