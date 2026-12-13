@@ -17,25 +17,71 @@
     "displayedEmpty": 0,
     "displayedDeficit": 5542
   },
-  "verifiedNewBusinesses": 3,
-  "shortfall": 997,
-  "newBusinessPlacements": 10,
-  "existingBusinessPlacements": 6,
+  "verifiedNewBusinesses": 8,
+  "shortfall": 992,
+  "newBusinessPlacements": 21,
+  "existingBusinessPlacements": 9,
   "validatedCandidates": {
     "newBusinessIdentities": 8,
     "newBusinessPlacements": 21,
     "existingBusinessPlacements": 9
   },
   "publication": {
-    "state": "second_batch_awaiting_deployment",
-    "initialDataCommit": "ce64dcc94c5982b1ec3c53a2c0588f1b35b4dfe6",
-    "initialDeployment": "dpl_7dBaqCy3b61nP6uNc56W3yKirBKj",
-    "initialLiveVerifiedPlacements": 16,
-    "placementsAwaitingDeployment": 14,
+    "state": "READY",
+    "commitSha": "3f45e9c3dbd209e40ecc3d267927040476269e83",
+    "deploymentId": "dpl_EHVVi5xVVy8FYGLGCbsYtLouyFx3",
+    "deploymentUrl": "https://vercel.com/gitmark80s-projects/who-knows-a-pro/EHVVi5xVVy8FYGLGCbsYtLouyFx3",
+    "productionUrl": "https://whoknowsapro.com",
+    "githubCiRunId": 49139238286,
+    "githubCiConclusion": "success",
+    "initialDataCommit": {
+      "commitSha": "ce64dcc94c5982b1ec3c53a2c0588f1b35b4dfe6",
+      "deploymentId": "dpl_7dBaqCy3b61nP6uNc56W3yKirBKj",
+      "githubCiRunId": 49138725812,
+      "githubCiConclusion": "success"
+    },
+    "committedPlacements": 30,
+    "deployedPlacements": 30,
+    "liveVerifiedPlacements": 30,
+    "awaitingMainPublication": 0,
+    "awaitingDeployment": 0,
+    "awaitingLiveVerification": 0,
     "nationalRemovalsAwaitingLiveVerification": 0
   },
   "pendingCandidates": "pending-candidates-fill1000gg-2026-12-13.json",
   "placementEvidence": "placement-evidence-fill1000gg-2026-12-13.json",
   "nationalBrandEvidence": "national-brand-fill1000gg-2026-12-13.json",
-  "historicalFlags": "historical-flags-fill1000gg-2026-12-13.json"
+  "historicalFlags": "historical-flags-fill1000gg-2026-12-13.json",
+  "live": {
+    "pages": 1120,
+    "pagesAtTarget": 307,
+    "pagesBelowTarget": 813,
+    "displayedEmpty": 0,
+    "displayedDeficit": 5516
+  },
+  "qualifyingCoverage": {
+    "deficitLowerBound": 5971,
+    "pagesWithPositiveDeficitLowerBound": 885,
+    "pagesVerifiedAtLeastTwenty": 0,
+    "fullyAuditedPagesAtTarget": 0,
+    "fullyAuditedPagesBelowTarget": 11,
+    "fullyAuditedPagesEmpty": 1,
+    "unknownPages": 1109,
+    "exactDeficit": null
+  },
+  "nationalPlacementsExcluded": 1,
+  "coverageReport": "live-coverage-fill1000gg-2026-12-13.csv",
+  "currentHistoricalFlags": 9,
+  "newHistoricalFlags": 6,
+  "combinedHistoricalFlags": 634,
+  "firstPartyAndPublicUrlsChecked": 230,
+  "detailedCandidateCount": 46,
+  "newReviewPending": 24,
+  "combinedOpenLeads": 971,
+  "verificationBlockers": [
+    "Most historical pages still lack full qualifying-identity and website evidence. The displayed counts are upper bounds, with known unsupported cards subtracted where documented.",
+    "Some of the deepest priority gaps returned baseline businesses, national brands, non-working sites, services outside the category, or uncertain provider and city evidence.",
+    "Panama City and Panama City Beach HVAC pages need further audits of current cards before participating providers can be placed under the 20-business target.",
+    "Coastal proximity and broad geographic language were insufficient for several marine-service and other candidates. No market-wide shortage was inferred from this research."
+  ]
 }
