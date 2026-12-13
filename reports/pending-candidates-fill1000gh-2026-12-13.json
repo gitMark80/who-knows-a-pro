@@ -1,8 +1,8 @@
 {
   "previousLedger": "reports/pending-candidates-fill1000gg-2026-12-13.json",
-  "checkedPublicUrls": 259,
-  "reviewedDecisionRows": 30,
-  "pendingReviewed": 16,
+  "checkedPublicUrls": 271,
+  "reviewedDecisionRows": 34,
+  "pendingReviewed": 19,
   "decisions": [
     {
       "name": "Zaps Pest Control",
@@ -333,6 +333,52 @@
       "officialDestination": "https://www.actionmarinedothan.com/",
       "sourceVerifiedAt": "2026-12-13",
       "reason": "Baseline already contains this Dothan business. Website access showed a browser challenge, which is not enough to establish a broken official link."
+    },
+    {
+      "name": "Precision Auto Body of Crestview",
+      "city": "crestview-fl",
+      "category": "auto-body-collision",
+      "status": "pending",
+      "sourceUrl": null,
+      "officialStatus": null,
+      "officialDestination": null,
+      "sourceVerifiedAt": "2026-12-13",
+      "reason": "Discovery surfaced an independent Crestview listing. A working first-party website and the relationship to current shops require verification."
+    },
+    {
+      "name": "The Dent-ist Paintless Dent Repair",
+      "city": "panama-city-beach-fl",
+      "category": "auto-body-collision",
+      "status": "pending",
+      "sourceUrl": "https://panamacitydentrepair.com/",
+      "officialStatus": 200,
+      "officialDestination": "https://panamacitydentrepair.com/",
+      "sourceVerifiedAt": "2026-12-13",
+      "reason": "The operator states Panama City coverage, while Panama City Beach coverage is unproven. Existing Panama City listing is preserved."
+    },
+    {
+      "name": "Outlaw Dent Repair",
+      "city": "panama-city-beach-fl",
+      "category": "auto-body-collision",
+      "status": "pending",
+      "sourceUrl": "https://www.outlawdentrepair.com/",
+      "officialStatus": 200,
+      "officialDestination": "https://www.outlawdentrepair.com/",
+      "sourceVerifiedAt": "2026-12-13",
+      "reason": "The official page states a service corridor from Pensacola to Panama City. It does not separately identify Panama City Beach."
+    },
+    {
+      "name": "Legends Body Shop & Classic Car Restoration",
+      "city": "panama-city-fl",
+      "category": "auto-body-collision",
+      "status": "already_listed",
+      "sourceUrl": "https://legendsautobody.com/",
+      "officialStatus": 406,
+      "officialDestination": "https://legendsautobody.com/",
+      "sourceVerifiedAt": "2026-12-13",
+      "reason": "Existing public placement. The official destination returned a ModSecurity 406 response in this check, insufficient to conclude the site is invalid. Prior category findings remain under review."
     }
-  ]
+  ],
+  "combinedOpenLeads": 974,
+  "distinctCandidatesWithDetailedEvidence": 50
 }

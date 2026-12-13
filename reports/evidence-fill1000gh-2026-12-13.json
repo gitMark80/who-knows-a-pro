@@ -17,22 +17,71 @@
     "graytonBeachActive": true,
     "pensacolaBeachActive": false
   },
-  "verifiedNewBusinesses": 5,
-  "newBusinessPlacements": 5,
-  "existingBusinessPlacements": 8,
-  "shortfall": 995,
+  "verifiedNewBusinesses": 12,
+  "newBusinessPlacements": 13,
+  "existingBusinessPlacements": 9,
+  "shortfall": 988,
   "placementEvidence": "placement-evidence-fill1000gh-2026-12-13.json",
   "pendingCandidates": "pending-candidates-fill1000gh-2026-12-13.json",
   "historicalFlags": "historical-flags-fill1000gh-2026-12-13.json",
   "nationalBrandEvidence": "national-brand-fill1000gh-2026-12-13.json",
   "publication": {
-    "state": "second_batch_awaiting_deployment",
-    "initialDataCommit": "ad2781cf61415c839a1d706bf89b5cc3bce786d5",
-    "initialDeployment": "dpl_8coyBxUaw5txPyuqLMxkhKTTeUap",
-    "initialDeployedPlacements": 14,
-    "initialLiveVerifiedPlacements": 13,
-    "awaitingDeployment": 8,
-    "initialAwaitingLiveVerification": 1,
+    "state": "READY",
+    "commitSha": "c3712488da24ec19055854951ebb9e8f394af334",
+    "deploymentId": "dpl_HEtnNvBSyC93N25h6UWBQmMBgypz",
+    "deploymentUrl": "https://vercel.com/gitmark80s-projects/who-knows-a-pro/HEtnNvBSyC93N25h6UWBQmMBgypz",
+    "productionUrl": "https://whoknowsapro.com",
+    "githubCiRunId": 49176756196,
+    "githubCiConclusion": "success",
+    "initialDataCommit": {
+      "commitSha": "ad2781cf61415c839a1d706bf89b5cc3bce786d5",
+      "deploymentId": "dpl_8coyBxUaw5txPyuqLMxkhKTTeUap",
+      "githubCiRunId": 49176049605,
+      "githubCiConclusion": "success"
+    },
+    "committedPlacements": 22,
+    "deployedPlacements": 22,
+    "liveVerifiedPlacements": 22,
+    "awaitingMainPublication": 0,
+    "awaitingDeployment": 0,
+    "awaitingLiveVerification": 0,
     "nationalPlacementsAwaitingLiveVerification": 0
-  }
+  },
+  "live": {
+    "pages": 1120,
+    "pagesAtTarget": 307,
+    "pagesBelowTarget": 813,
+    "displayedEmpty": 0,
+    "displayedDeficit": 5500
+  },
+  "qualifyingCoverage": {
+    "deficitLowerBound": 5955,
+    "pagesWithPositiveDeficitLowerBound": 886,
+    "pagesVerifiedAtLeastTwenty": 0,
+    "fullyAuditedPagesAtTarget": 0,
+    "fullyAuditedPagesBelowTarget": 11,
+    "fullyAuditedPagesEmpty": 1,
+    "unknownPages": 1109,
+    "exactDeficit": null
+  },
+  "coverageReport": "live-coverage-fill1000gh-2026-12-13.csv",
+  "historicalAudit": {
+    "findingsReviewed": 10,
+    "newFindings": 8,
+    "combinedPlacementFlags": 643
+  },
+  "nationalPlacementsExcluded": 3,
+  "research": {
+    "publicUrlsChecked": 271,
+    "distinctDetailedCandidates": 50,
+    "pendingReviewed": 19,
+    "combinedOpenLeads": 974
+  },
+  "verificationBlockers": [
+    "Several priority gaps returned profiles already present, websites blocked or expired, referral networks, or candidates without verified direct residential or local service.",
+    "Display counts alone do not verify eligibility. Retained historical flags and newly confirmed ineligible cards provide a minimum deficit while unevaluated coverage remains unknown.",
+    "Separate Panama City and Panama City Beach HVAC coverage and remaining qualifying capacity still require individual audits.",
+    "Research did not establish a market-wide shortage or completion for every pair."
+  ],
+  "unexpectedDisplayedCountChanges": {}
 }
