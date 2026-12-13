@@ -1,0 +1,181 @@
+{
+  "previousLedger": "reports/historical-flags-fill1000gf-2026-12-13.json",
+  "flags": [
+    {
+      "name": "Auburn Sports & Marine",
+      "city": "auburn-al",
+      "category": "marine-services",
+      "businessSlug": "auburn-sports-marine",
+      "websiteDomain": "auburnsportsmarineinc.com",
+      "reasonCodes": [
+        "unsupported_geography"
+      ],
+      "observedVisible": true,
+      "sourceVerifiedAt": "2026-12-13",
+      "visibilityRecheckedAt": "2026-12-13",
+      "sourceUrls": [
+        "https://www.auburnsportsmarineinc.com/",
+        "https://www.auburnsportsmarineinc.com/about-us",
+        "https://whoknowsapro.com/auburn-al/marine-services"
+      ],
+      "evidence": "Official contact and shop pages identify 810 Auburn Way N, Auburn, Washington. They provide no Alabama residential or consumer operation."
+    },
+    {
+      "name": "Alabama Trolling Motors",
+      "city": "birmingham-al",
+      "category": "marine-services",
+      "businessSlug": "alabama-trolling-motors",
+      "websiteDomain": "alabamatrollingmotors.com",
+      "reasonCodes": [
+        "invalid_official_website"
+      ],
+      "observedVisible": true,
+      "sourceVerifiedAt": "2026-12-13",
+      "visibilityRecheckedAt": "2026-12-13",
+      "sourceUrls": [
+        "https://www.alabamatrollingmotors.com/",
+        "https://www.alabamatrollingmotors.com/cgi-sys/suspendedpage.cgi",
+        "https://whoknowsapro.com/birmingham-al/marine-services"
+      ],
+      "evidence": "The listed URL redirects to a hosting account suspension notice and the bare domain shows the same notice. No operator content is accessible at either address."
+    },
+    {
+      "name": "Aqua Oasis Pool Construction",
+      "city": "destin-fl",
+      "category": "pool-service",
+      "businessSlug": "aqua-oasis-pool-construction",
+      "websiteDomain": "aquaoasispool.com",
+      "reasonCodes": [
+        "incorrect_category"
+      ],
+      "observedVisible": true,
+      "sourceVerifiedAt": "2026-12-13",
+      "visibilityRecheckedAt": "2026-12-13",
+      "sourceUrls": [
+        "https://www.aquaoasispool.com/",
+        "https://www.aquaoasispool.com/custom-inground-pools",
+        "https://whoknowsapro.com/destin-fl/pool-service"
+      ],
+      "evidence": "The business site presents residential custom pool design and construction. Its service and quote menus do not establish pool cleaning, recurring maintenance or repair."
+    },
+    {
+      "name": "ScreenIT",
+      "city": "destin-fl",
+      "category": "pool-service",
+      "businessSlug": "screenit",
+      "websiteDomain": "screenitinc.com",
+      "reasonCodes": [
+        "incorrect_category"
+      ],
+      "observedVisible": true,
+      "sourceVerifiedAt": "2026-12-13",
+      "visibilityRecheckedAt": "2026-12-13",
+      "sourceUrls": [
+        "https://screenitinc.com/",
+        "https://screenitinc.com/repair/",
+        "https://whoknowsapro.com/destin-fl/pool-service"
+      ],
+      "evidence": "The official service menu describes screening and enclosure repairs. Its repair options concern screen panels, doors, cables and enclosure framing."
+    },
+    {
+      "name": "Aqua Oasis Pool Construction",
+      "city": "panama-city-beach-fl",
+      "category": "pool-service",
+      "businessSlug": "aqua-oasis-pool-construction",
+      "websiteDomain": "aquaoasispool.com",
+      "reasonCodes": [
+        "incorrect_category"
+      ],
+      "observedVisible": true,
+      "sourceVerifiedAt": "2026-12-13",
+      "visibilityRecheckedAt": "2026-12-13",
+      "sourceUrls": [
+        "https://www.aquaoasispool.com/",
+        "https://www.aquaoasispool.com/custom-inground-pools",
+        "https://whoknowsapro.com/panama-city-beach-fl/pool-service"
+      ],
+      "evidence": "The business site presents residential custom pool design and construction. Its service and quote menus do not establish pool cleaning, recurring maintenance or repair."
+    },
+    {
+      "name": "ScreenIT",
+      "city": "panama-city-beach-fl",
+      "category": "pool-service",
+      "businessSlug": "screenit",
+      "websiteDomain": "screenitinc.com",
+      "reasonCodes": [
+        "incorrect_category"
+      ],
+      "observedVisible": true,
+      "sourceVerifiedAt": "2026-12-13",
+      "visibilityRecheckedAt": "2026-12-13",
+      "sourceUrls": [
+        "https://screenitinc.com/",
+        "https://screenitinc.com/repair/",
+        "https://whoknowsapro.com/panama-city-beach-fl/pool-service"
+      ],
+      "evidence": "The official service menu describes screening and enclosure repairs. Its repair options concern screen panels, doors, cables and enclosure framing."
+    },
+    {
+      "name": "Alphatec Marine Electronics",
+      "city": "sarasota-fl",
+      "category": "marine-services",
+      "businessSlug": "alphatec-marine-electronics",
+      "websiteDomain": "alphatecmarine.com",
+      "reasonCodes": [
+        "unsupported_geography"
+      ],
+      "observedVisible": true,
+      "sourceVerifiedAt": "2026-12-13",
+      "visibilityRecheckedAt": "2026-12-13",
+      "sourceUrls": [
+        "https://www.alphatecmarine.com/",
+        "https://whoknowsapro.com/sarasota-fl/marine-services"
+      ],
+      "evidence": "The Destin shop installs and repairs marine electronics for private boaters. Its broad Gulf Coast statement does not identify Sarasota or its county."
+    }
+  ],
+  "resolvedFlags": [],
+  "reviewedNetworks": [
+    {
+      "name": "Retail Fix It",
+      "sourceUrls": [
+        "https://retailfixit.com/",
+        "https://whoknowsapro.com/business/retail-fix-it"
+      ],
+      "observedPublicProfileHttpStatus": 404,
+      "reasonCodes": [
+        "unsupported_residential_service",
+        "incorrect_category",
+        "unsupported_geography",
+        "intermediary_status"
+      ],
+      "evidence": "Official site describes retail facility maintenance and coordinated national vendor operations. No residential locksmith work or qualifying local service was found. Existing public exclusion was observed."
+    },
+    {
+      "name": "Command7",
+      "sourceUrls": [
+        "https://command7.com/",
+        "https://whoknowsapro.com/business/command7"
+      ],
+      "observedPublicProfileHttpStatus": 404,
+      "reasonCodes": [
+        "unsupported_residential_service",
+        "intermediary_status"
+      ],
+      "evidence": "Official site markets commercial facility maintenance across a service partner network. The existing exclusion was observed."
+    },
+    {
+      "name": "Total Building Solutions, Inc.",
+      "sourceUrls": [
+        "https://totalbuilding.solutions/services",
+        "https://whoknowsapro.com/business/total-building-solutions-inc"
+      ],
+      "observedPublicProfileHttpStatus": 200,
+      "reasonCodes": [
+        "unsupported_residential_service",
+        "incorrect_category"
+      ],
+      "evidence": "The official service catalog focuses on commercial and industrial projects. The prior ledger flags stay in place. The public profile remains accessible."
+    }
+  ]
+}

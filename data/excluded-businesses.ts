@@ -47,6 +47,9 @@ export const excludedWebsiteDomains = [
 
   // Call Allen presents one nationwide appliance repair brand across multiple US regions.
   'callallenapplianceservices.com',
+
+  // Lakes Region Septic markets the same septic brand in all 50 states.
+  'lakesregionseptic.com',
   // Large multi-state pest chain and verified national brand aliases.
   'masseyservices.com',
   // ClearDefense's consumer brand operates across the Southeast, Midwest, and Texas.
