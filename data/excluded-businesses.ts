@@ -50,6 +50,11 @@ export const excludedWebsiteDomains = [
 
   // Lakes Region Septic markets the same septic brand in all 50 states.
   'lakesregionseptic.com',
+
+  // The franchise directory identifies this Bay and Walton County location.
+  'madeintheshadeblinds.com',
+  'madeintheshadeblindsfranchising.com',
+  'mitsbaywalton.com',
   // Large multi-state pest chain and verified national brand aliases.
   'masseyservices.com',
   // ClearDefense's consumer brand operates across the Southeast, Midwest, and Texas.
