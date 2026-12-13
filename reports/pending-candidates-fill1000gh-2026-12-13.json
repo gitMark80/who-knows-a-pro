@@ -1,8 +1,8 @@
 {
   "previousLedger": "reports/pending-candidates-fill1000gg-2026-12-13.json",
-  "checkedPublicUrls": 202,
-  "reviewedDecisionRows": 26,
-  "pendingReviewed": 15,
+  "checkedPublicUrls": 259,
+  "reviewedDecisionRows": 30,
+  "pendingReviewed": 16,
   "decisions": [
     {
       "name": "Zaps Pest Control",
@@ -90,7 +90,7 @@
       "officialStatus": 200,
       "officialDestination": "https://elliottsappliancellc.com/",
       "sourceVerifiedAt": "2026-12-13",
-      "reason": "The first-party site describes household appliance work. Whether this operator provides residential HVAC service for the existing HVAC listing needs corroboration."
+      "reason": "The site lists air conditioning alongside appliance and refrigeration repairs. Confirm the specific scope of residential HVAC work for the existing placement."
     },
     {
       "name": "Florida Septic & Sewer Service, Inc.",
@@ -289,6 +289,50 @@
       "officialDestination": null,
       "sourceVerifiedAt": "2026-12-13",
       "reason": "Prior gap remains open. Direct evidence of home irrigation work in Panama City as distinct from West Panama City Beach is still needed."
+    },
+    {
+      "name": "Montgomery Plumbing Pros",
+      "city": "montgomery-al",
+      "category": "plumbing",
+      "status": "rejected",
+      "sourceUrl": "https://montgomeryplumberal.com/about",
+      "officialStatus": 200,
+      "officialDestination": "https://montgomeryplumberal.com/about",
+      "sourceVerifiedAt": "2026-12-13",
+      "reason": "The site says it refers requests to independent plumbers and does not deliver the work."
+    },
+    {
+      "name": "Perk’s Electric LLC",
+      "city": "birmingham-al",
+      "category": "generator-installation",
+      "status": "pending",
+      "sourceUrl": "https://perkselectricservice.com/services/standby-generator/",
+      "officialStatus": 200,
+      "officialDestination": "https://perkselectricservice.com/services/standby-generator/",
+      "sourceVerifiedAt": "2026-12-13",
+      "reason": "Standby generator sales, repairs and maintenance are documented. New residential installation needs explicit first-party evidence."
+    },
+    {
+      "name": "Bay Area Cleaning",
+      "city": "panama-city-fl",
+      "category": "house-cleaning",
+      "status": "withheld",
+      "sourceUrl": "https://www.bay-area-cleaning.net/",
+      "officialStatus": 200,
+      "officialDestination": "https://www.bay-area-cleaning.net/",
+      "sourceVerifiedAt": "2026-12-13",
+      "reason": "The business has local residential cleaning evidence. This category is hidden in the current catalog."
+    },
+    {
+      "name": "Action Marine",
+      "city": "dothan-al",
+      "category": "marine-services",
+      "status": "already_listed",
+      "sourceUrl": "https://www.actionmarinedothan.com/",
+      "officialStatus": 403,
+      "officialDestination": "https://www.actionmarinedothan.com/",
+      "sourceVerifiedAt": "2026-12-13",
+      "reason": "Baseline already contains this Dothan business. Website access showed a browser challenge, which is not enough to establish a broken official link."
     }
   ]
 }
