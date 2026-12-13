@@ -1,8 +1,8 @@
 {
   "previousLedger": "reports/pending-candidates-fill1000gf-2026-12-13.json",
-  "checkedPublicUrls": 185,
-  "reviewedDecisionRows": 27,
-  "newReviewPending": 16,
+  "checkedPublicUrls": 230,
+  "reviewedDecisionRows": 35,
+  "newReviewPending": 24,
   "decisions": [
     {
       "name": "Bruce’s Heating & Cooling",
@@ -300,6 +300,94 @@
       "officialDestination": null,
       "sourceVerifiedAt": "2026-12-13",
       "reason": "The baseline already has this business in Navarre and Gulf Breeze."
+    },
+    {
+      "name": "Mobile Roof Pros",
+      "city": "mobile-al",
+      "category": "roofing",
+      "status": "pending",
+      "sourceUrl": "https://www.mobileroofpros.com/contact/",
+      "officialStatus": 200,
+      "officialDestination": "https://www.mobileroofpros.com/contact/",
+      "sourceVerifiedAt": "2026-12-13",
+      "reason": "The official form says other service providers may contact the customer. A named operating entity and its responsibility for the work remain unconfirmed."
+    },
+    {
+      "name": "Southern Lakes Marine Services",
+      "city": "auburn-al",
+      "category": "marine-services",
+      "status": "pending",
+      "sourceUrl": "https://www.southernlakesmarineservices.com/",
+      "officialStatus": 404,
+      "officialDestination": "https://www.southernlakesmarineservices.com/",
+      "sourceVerifiedAt": "2026-12-13",
+      "reason": "The official domain displays a hosting expiration page. Working identity and direct Auburn service remain required."
+    },
+    {
+      "name": "Anchor Bay Marina",
+      "city": "auburn-al",
+      "category": "marine-services",
+      "status": "pending",
+      "sourceUrl": "https://anchorbaymarinaal.com/",
+      "officialStatus": 200,
+      "officialDestination": "https://anchorbaymarinaal.com/",
+      "sourceVerifiedAt": "2026-12-13",
+      "reason": "Independent Eclectic marina performs customer boat repairs. Auburn service is not established by general Lake Martin service."
+    },
+    {
+      "name": "280 Marine",
+      "city": "auburn-al",
+      "category": "marine-services",
+      "status": "pending",
+      "sourceUrl": "https://280marine.net/",
+      "officialStatus": 200,
+      "officialDestination": "https://280marine.net/",
+      "sourceVerifiedAt": "2026-12-13",
+      "reason": "Independent Jackson's Gap shop performs private boat repairs. Auburn service remains unverified."
+    },
+    {
+      "name": "Russell Marine",
+      "city": "auburn-al",
+      "category": "marine-services",
+      "status": "pending",
+      "sourceUrl": "https://www.russellmarine.net/boat-service-alabama",
+      "officialStatus": 200,
+      "officialDestination": "https://www.russellmarine.net/boat-service-alabama",
+      "sourceVerifiedAt": "2026-12-13",
+      "reason": "Working site describes boat service on Lake Martin and Smith Lake. It does not establish an Auburn operation or explicit Auburn service."
+    },
+    {
+      "name": "Lewis Smith Lake Mobile Marine Services",
+      "city": "birmingham-al",
+      "category": "marine-services",
+      "status": "pending",
+      "sourceUrl": "https://www.smithlkmarine.com/",
+      "officialStatus": 200,
+      "officialDestination": "https://www.smithlkmarine.com/",
+      "sourceVerifiedAt": "2026-12-13",
+      "reason": "Main site still shows template contact details. Lewis Smith Lake marketing does not establish Birmingham placement."
+    },
+    {
+      "name": "JJH Painting & Pressure Washing LLC",
+      "city": "panama-city-fl",
+      "category": "painting",
+      "status": "pending",
+      "sourceUrl": "https://www.jjhpaintingpw.com/",
+      "officialStatus": 200,
+      "officialDestination": "https://www.jjhpaintingpw.com/",
+      "sourceVerifiedAt": "2026-12-13",
+      "reason": "The first-party page response provided the heading only. Check provider and coverage content and verify a remaining slot on the 22-card page."
+    },
+    {
+      "name": "Ranger Roofing",
+      "city": "destin-fl",
+      "category": "roofing",
+      "status": "pending",
+      "sourceUrl": "https://www.rangerroofingal.com/near-me",
+      "officialStatus": 200,
+      "officialDestination": "https://www.rangerroofingal.com/near-me",
+      "sourceVerifiedAt": "2026-12-13",
+      "reason": "Official site supports the work and names Destin. The existing 32-card page needs a deeper qualifying coverage audit."
     }
   ],
   "priorityPairsRechecked": [
