@@ -75,4 +75,30 @@ assert.ok(!(await listBusinessSlugs()).some(row => row.slug.startsWith('national
 assert.ok(!(await listIndexableBusinessSlugs()).some(row => row.slug.startsWith('national-regression-')), 'nationals absent from sitemap');
 assert.deepEqual(await listDirectoryPairCounts(), beforeCounts, 'hidden nationals do not inflate public counts');
 assert.equal((await sqlOne("SELECT COUNT(*) AS total FROM businesses WHERE id LIKE 'national-regression-%'")).total, domains.length, 'all source DB records preserved');
+const shutter = { ...regional, website: 'https://www.gulfcoastshutter.com/' };
+assert.equal(isPublicDirectoryBusiness({ ...shutter, trade: 'garage-door-repair' }), false);
+assert.equal(isPublicDirectoryBusiness({ ...shutter, trade: 'hurricane-shutters-impact-windows' }), true);
+
+const garageTrade = 'garage-door-repair';
+const shutterTrade = 'hurricane-shutters-impact-windows';
+const mixedProfile = await getBusinessProfile('gulf-coast-shutter');
+assert.ok(mixedProfile?.profile.trades.includes(shutterTrade), 'the local shutter profile remains public');
+assert.ok(!mixedProfile.profile.trades.includes(garageTrade), 'the national garage-door placement is absent from the profile');
+const garageSlug = 'brand-placement-regression';
+await sqlRun(`INSERT INTO businesses
+  (id,name,slug,main_slug,region,trade,location,summary,website,approved,is_test,owner_email,tier,stripe_customer_id,stripe_subscription_id,updated_at)
+  VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)`,
+  [garageSlug, 'Brand Placement Regression', garageSlug, garageSlug, 'crestview-fl', garageTrade,
+    'Crestview', 'Owner supplied detail', shutter.website, 1, 0, 'owner@example.test', 'featured',
+    'cus_preserved_fixture', 'sub_preserved_fixture', Date.now()]);
+assert.equal(await getBusinessProfile(garageSlug), null, 'the garage-door-only profile is hidden');
+const storedGarage = (await getBusinessProfile(garageSlug, { includeExcluded: true }))?.profile;
+assert.equal(storedGarage?.stripe_subscription_id, 'sub_preserved_fixture', 'the excluded placement keeps billing');
+assert.equal(storedGarage.owner_email, 'owner@example.test', 'the excluded placement keeps its claim');
+assert.ok(!(await listBusinessSlugs()).some(row => row.slug === garageSlug));
+assert.ok(!(await listIndexableBusinessSlugs()).some(row => row.slug === garageSlug));
+assert.equal((await searchDirectory('Brand Placement Regression', 100)).length, 0);
+assert.ok(!(await listBusinesses('crestview-fl', garageTrade, Infinity)).some(row => row.id === garageSlug));
+assert.deepEqual(await listDirectoryPairCounts(), beforeCounts);
+
 console.log(`PASS: approval/test gates; ${excludedWebsiteDomains.length} national domain rules; local overrides; public search/profile/sitemap/count exclusions; legacy claim and billing preservation`);

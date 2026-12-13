@@ -48,7 +48,7 @@ export type BusinessProfile = Business & {
 /** Public directory surfaces exclude national brands even when a legacy row is claimed. */
 export function isPublicDirectoryBusiness(business: Pick<Business, 'approved' | 'is_test' | 'website' | 'region' | 'trade'>) {
   if (business.approved !== 1 || business.is_test) return false;
-  return !isExcludedWebsite(business.website);
+  return !isExcludedWebsite(business.website, business.trade);
 }
 
 function publicBusiness(seed: (typeof directorySeed)[number]): Business {
@@ -308,12 +308,12 @@ export async function listBusinessSlugs(): Promise<{ slug: string; updated_at: n
   for (const business of publicDirectory) slugs.set(canonicalSlug(business), STATIC_UPDATED_AT);
   if (databaseConfigured()) {
     try {
-      const rows = await sqlAll<{ slug: string; website: string; updated_at: number }>(
-        `SELECT COALESCE(main_slug, slug) AS slug, website, MAX(updated_at) AS updated_at
-         FROM businesses WHERE approved = 1 AND is_test = 0 GROUP BY COALESCE(main_slug, slug), website`,
+      const rows = await sqlAll<{ slug: string; website: string; trade: string; updated_at: number }>(
+        `SELECT COALESCE(main_slug, slug) AS slug, website, trade, MAX(updated_at) AS updated_at
+         FROM businesses WHERE approved = 1 AND is_test = 0 GROUP BY COALESCE(main_slug, slug), website, trade`,
       );
       for (const row of rows) {
-        if (!isExcludedWebsite(row.website)) slugs.set(row.slug, Math.max(slugs.get(row.slug) ?? 0, row.updated_at));
+        if (!isExcludedWebsite(row.website, row.trade)) slugs.set(row.slug, Math.max(slugs.get(row.slug) ?? 0, row.updated_at));
       }
     } catch (error) {
       console.error('Could not load business sitemap overrides', error);
@@ -333,8 +333,8 @@ export async function listIndexableBusinessSlugs(): Promise<{ slug: string; upda
     if (business.summary.trim()) slugs.set(canonicalSlug(business), STATIC_UPDATED_AT);
   }
   if (!databaseConfigured()) return [...slugs].map(([slug, updated_at]) => ({ slug, updated_at }));
-  const rows = await sqlAll<{ slug: string; website: string; updated_at: number }>(
-    `SELECT COALESCE(main_slug, slug) AS slug, website, MAX(updated_at) AS updated_at
+  const rows = await sqlAll<{ slug: string; website: string; trade: string; updated_at: number }>(
+    `SELECT COALESCE(main_slug, slug) AS slug, website, trade, MAX(updated_at) AS updated_at
      FROM businesses
      WHERE approved = 1 AND is_test = 0 AND (
        TRIM(COALESCE(summary,'')) <> '' OR TRIM(COALESCE(phone,'')) <> '' OR TRIM(COALESCE(address,'')) <> ''
@@ -342,11 +342,11 @@ export async function listIndexableBusinessSlugs(): Promise<{ slug: string; upda
        OR year_founded IS NOT NULL OR TRIM(COALESCE(license_number,'')) <> '' OR TRIM(COALESCE(logo_url,'')) <> ''
        OR COALESCE(photo_urls,'[]') NOT IN ('','[]')
      )
-     GROUP BY COALESCE(main_slug, slug), website
+     GROUP BY COALESCE(main_slug, slug), website, trade
      ORDER BY slug`,
   );
   for (const row of rows) {
-    if (!isExcludedWebsite(row.website)) slugs.set(row.slug, Math.max(slugs.get(row.slug) ?? 0, row.updated_at));
+    if (!isExcludedWebsite(row.website, row.trade)) slugs.set(row.slug, Math.max(slugs.get(row.slug) ?? 0, row.updated_at));
   }
   return [...slugs].map(([slug, updated_at]) => ({ slug, updated_at })).sort((a, b) => a.slug.localeCompare(b.slug));
 }

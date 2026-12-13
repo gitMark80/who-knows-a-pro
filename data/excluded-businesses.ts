@@ -597,8 +597,11 @@ function hostOf(website: string) {
   }
 }
 
-export function isExcludedWebsite(website: string | null | undefined): boolean {
+export function isExcludedWebsite(website: string | null | undefined, trade?: string): boolean {
   if (!website) return false;
   const host = hostOf(website);
-  return excludedWebsiteDomains.some((domain) => host === domain || host.endsWith(`.${domain}`));
+  const matches = (domain: string) => host === domain || host.endsWith(`.${domain}`);
+  // Gulf Coast Shutter takes residential garage-door bookings through Overhead Door of NW Florida.
+  return excludedWebsiteDomains.some(matches)
+    || (trade === 'garage-door-repair' && matches('gulfcoastshutter.com'));
 }
