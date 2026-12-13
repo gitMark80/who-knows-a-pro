@@ -1,10 +1,10 @@
 {
   "previousLedger": "reports/pending-candidates-fill1000ge-2026-12-12.json",
   "priorCount": 941,
-  "combinedOpenLeads": 951,
+  "combinedOpenLeads": 954,
   "checkedPublicUrls": 252,
-  "reviewedDecisionRows": 60,
-  "newReviewPending": 21,
+  "reviewedDecisionRows": 69,
+  "newReviewPending": 26,
   "decisions": [
     {
       "name": "Bruce's Heating & Cooling",
@@ -665,6 +665,87 @@
       "sourceVerifiedAt": "2026-12-13",
       "officialStatus": 200,
       "officialDestination": "https://www.greenscapebrothers.com/custom-pool-design"
+    },
+    {
+      "name": "Door & Gate Services Navarre",
+      "city": "navarre-fl",
+      "category": "garage-door-repair",
+      "sourceUrl": "https://doorservicesnavarre.com/",
+      "status": "pending",
+      "reason": "The generic site has inconsistent first-party branding, including an unrelated chimney-service label. Its page does not corroborate the local operating identity.",
+      "sourceVerifiedAt": "2026-12-13"
+    },
+    {
+      "name": "Marcos Irrigation Repair",
+      "city": "crestview-fl",
+      "category": "irrigation-sprinkler-repair",
+      "sourceUrl": "https://crestview-fl.marcosirrigationrepair.com/contact",
+      "status": "pending",
+      "reason": "The city subdomain does not establish who operates the business or who performs the work. Verify an actual Crestview operation.",
+      "sourceVerifiedAt": "2026-12-13"
+    },
+    {
+      "name": "Gulf Coast Septic Service",
+      "city": "gulfport-ms",
+      "category": "septic-services",
+      "sourceUrl": "https://gulfcoastsepticservice.com/",
+      "status": "pending",
+      "reason": "The existing card’s official destination returned 503 from two first-party paths. Recheck before counting it.",
+      "sourceVerifiedAt": "2026-12-13"
+    },
+    {
+      "name": "Gulf Coast Septic Service",
+      "city": "biloxi-ms",
+      "category": "septic-services",
+      "sourceUrl": "https://gulfcoastsepticservice.com/septic-tank-pumping-near-me/",
+      "status": "pending",
+      "reason": "The existing card’s official destination returned 503 from two first-party paths. Recheck before counting it.",
+      "sourceVerifiedAt": "2026-12-13"
+    },
+    {
+      "name": "Edrington Greenscapes",
+      "city": "gulfport-ms",
+      "category": "irrigation-sprinkler-repair",
+      "sourceUrl": "https://edringtongreenscapes.com/faq/",
+      "status": "pending",
+      "reason": "The FAQ confirms irrigation repair and identifies a corridor south of I-10 from Bay St. Louis to Biloxi. Verify explicit Gulfport coverage or a precise service boundary for local residential repairs.",
+      "sourceVerifiedAt": "2026-12-13"
+    },
+    {
+      "name": "Purvis Appliance Repair LLC",
+      "city": "crestview-fl",
+      "category": "appliance-repair",
+      "sourceUrl": "https://purvisappliancerepair.com/",
+      "status": "already_listed",
+      "reason": "The provider’s existing Crestview appliance repair placement is in the fixed baseline.",
+      "sourceVerifiedAt": "2026-12-13"
+    },
+    {
+      "name": "I Can Do All Things Pest Control",
+      "city": "panama-city-fl",
+      "category": "pest-control",
+      "sourceUrl": "https://icdatpestcontrol.com/",
+      "status": "already_listed",
+      "reason": "The official site confirms the direct family-operated household service. The business already appeared on this page in the baseline.",
+      "sourceVerifiedAt": "2026-12-13"
+    },
+    {
+      "name": "Coastal Property Services 30A",
+      "city": "grayton-beach-fl",
+      "category": "gutters",
+      "sourceUrl": "https://coastalpropertyservice.com/about-us/",
+      "status": "already_listed",
+      "reason": "The separate Gulf-branded hosted domain displays the same local company. Grayton Beach was already listed.",
+      "sourceVerifiedAt": "2026-12-13"
+    },
+    {
+      "name": "National Precision Garage Door Service",
+      "city": "panama-city-fl",
+      "category": "garage-door-repair",
+      "sourceUrl": "https://precisiondoorpensacola.com/",
+      "status": "excluded",
+      "reason": "Official site explicitly says the Pensacola and Panama City service is backed by the national franchise. Existing public exclusion applies.",
+      "sourceVerifiedAt": "2026-12-13"
     }
   ]
 }
