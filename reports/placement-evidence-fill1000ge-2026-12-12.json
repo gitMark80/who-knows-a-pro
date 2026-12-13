@@ -1,7 +1,30 @@
 {
   "runDate": "2026-12-12",
   "baselineCommit": "9e690912aec504de3e502df2ee7764218d63a1f7",
-  "status": "prepared_for_main",
+  "publication": {
+    "commitSha": "67ed748372b308bac2d36802af3be9618b7d75ba",
+    "deploymentId": "dpl_FegLW6SkiPr6pCqS1P9vvvbDq4Rm",
+    "deploymentUrl": "https://vercel.com/gitmark80s-projects/who-knows-a-pro/FegLW6SkiPr6pCqS1P9vvvbDq4Rm",
+    "productionUrl": "https://whoknowsapro.com",
+    "state": "READY",
+    "githubCiRunId": 49069589748,
+    "githubCiConclusion": "success",
+    "initialDataCommit": {
+      "commitSha": "f3bcd909a45a9394a3381b3a37a92e10ea82c319",
+      "deploymentId": "dpl_3qaFqw4ty7VZN57AqSiiD2536Xt1",
+      "deploymentUrl": "https://vercel.com/gitmark80s-projects/who-knows-a-pro/3qaFqw4ty7VZN57AqSiiD2536Xt1",
+      "githubCiRunId": 49069324976,
+      "githubCiConclusion": "success"
+    },
+    "committedPlacements": 8,
+    "deployedPlacements": 8,
+    "liveVerifiedPlacements": 8,
+    "awaitingMainPublication": 0,
+    "awaitingDeployment": 0,
+    "awaitingLiveVerification": 0,
+    "nationalRemovalsAwaitingLiveVerification": 0
+  },
+  "status": "deployed_and_live_verified",
   "placements": [
     {
       "name": "Perdido Marine Supply",
@@ -33,7 +56,7 @@
         "https://floridadep.gov/rcp/coastal-access-guide/content/escambia-county"
       ],
       "baselineBusiness": false,
-      "status": "prepared_for_main",
+      "status": "deployed_and_live_verified",
       "publicPageUrl": "https://whoknowsapro.com/perdido-key-fl/marine-services",
       "baselineDisplayed": 20,
       "capacityExclusions": [
@@ -45,7 +68,29 @@
           "evidence": "This displayed card is covered by an existing unsupported-geography finding. The official website identifies the Destin shop and a generic Gulf Coast footprint."
         }
       ],
-      "expectedMainSlug": "perdido-marine-supply"
+      "expectedMainSlug": "perdido-marine-supply",
+      "profileUrl": "https://whoknowsapro.com/business/perdido-marine-supply?region=perdido-key-fl&trade=marine-services",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "cardCount": 1,
+      "cardWebsite": "https://perdidotradingcompany.com/",
+      "profileWebsite": "https://perdidotradingcompany.com/",
+      "websiteVerification": [
+        {
+          "url": "https://perdidotradingcompany.com/",
+          "http": 200,
+          "destination": "https://perdidotradingcompany.com/",
+          "identityAndServiceMatched": true
+        },
+        {
+          "url": "https://perdidotradingcompany.com/",
+          "http": 200,
+          "destination": "https://perdidotradingcompany.com/",
+          "identityAndServiceMatched": true
+        }
+      ],
+      "dataCommit": "f3bcd909a45a9394a3381b3a37a92e10ea82c319",
+      "liveVerifiedOnProductionCommit": "67ed748372b308bac2d36802af3be9618b7d75ba"
     },
     {
       "name": "SHMS, LLC",
@@ -77,11 +122,33 @@
         "https://shms-llc.com/services/painting/"
       ],
       "baselineBusiness": false,
-      "status": "prepared_for_main",
+      "status": "deployed_and_live_verified",
       "publicPageUrl": "https://whoknowsapro.com/gulfport-ms/painting",
       "baselineDisplayed": 8,
       "capacityExclusions": [],
-      "expectedMainSlug": "shms-llc"
+      "expectedMainSlug": "shms-llc",
+      "profileUrl": "https://whoknowsapro.com/business/shms-llc?region=gulfport-ms&trade=painting",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "cardCount": 1,
+      "cardWebsite": "https://shms-llc.com/",
+      "profileWebsite": "https://shms-llc.com/",
+      "websiteVerification": [
+        {
+          "url": "https://shms-llc.com/",
+          "http": 200,
+          "destination": "https://shms-llc.com/",
+          "identityAndServiceMatched": true
+        },
+        {
+          "url": "https://shms-llc.com/",
+          "http": 200,
+          "destination": "https://shms-llc.com/",
+          "identityAndServiceMatched": true
+        }
+      ],
+      "dataCommit": "f3bcd909a45a9394a3381b3a37a92e10ea82c319",
+      "liveVerifiedOnProductionCommit": "67ed748372b308bac2d36802af3be9618b7d75ba"
     },
     {
       "name": "Barrier Construction and Roofing",
@@ -113,11 +180,33 @@
         "https://www.barrierbuilt.com/roofing"
       ],
       "baselineBusiness": false,
-      "status": "prepared_for_main",
+      "status": "deployed_and_live_verified",
       "publicPageUrl": "https://whoknowsapro.com/gulfport-ms/roofing",
       "baselineDisplayed": 7,
       "capacityExclusions": [],
-      "expectedMainSlug": "barrier-construction-and-roofing"
+      "expectedMainSlug": "barrier-construction-and-roofing",
+      "profileUrl": "https://whoknowsapro.com/business/barrier-construction-and-roofing?region=gulfport-ms&trade=roofing",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "cardCount": 1,
+      "cardWebsite": "https://www.barrierbuilt.com/",
+      "profileWebsite": "https://www.barrierbuilt.com/",
+      "websiteVerification": [
+        {
+          "url": "https://www.barrierbuilt.com/",
+          "http": 200,
+          "destination": "https://www.barrierbuilt.com/",
+          "identityAndServiceMatched": true
+        },
+        {
+          "url": "https://www.barrierbuilt.com/",
+          "http": 200,
+          "destination": "https://www.barrierbuilt.com/",
+          "identityAndServiceMatched": true
+        }
+      ],
+      "dataCommit": "f3bcd909a45a9394a3381b3a37a92e10ea82c319",
+      "liveVerifiedOnProductionCommit": "67ed748372b308bac2d36802af3be9618b7d75ba"
     },
     {
       "name": "iDry Restoration",
@@ -151,11 +240,33 @@
         "https://idrypro.com/team"
       ],
       "baselineBusiness": false,
-      "status": "prepared_for_main",
+      "status": "deployed_and_live_verified",
       "publicPageUrl": "https://whoknowsapro.com/auburn-al/water-damage-mold-remediation",
       "baselineDisplayed": 5,
       "capacityExclusions": [],
-      "expectedMainSlug": "idry-restoration"
+      "expectedMainSlug": "idry-restoration",
+      "profileUrl": "https://whoknowsapro.com/business/idry-restoration?region=auburn-al&trade=water-damage-mold-remediation",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "cardCount": 1,
+      "cardWebsite": "https://idrypro.com/",
+      "profileWebsite": "https://idrypro.com/",
+      "websiteVerification": [
+        {
+          "url": "https://idrypro.com/",
+          "http": 200,
+          "destination": "https://idrypro.com/",
+          "identityAndServiceMatched": true
+        },
+        {
+          "url": "https://idrypro.com/",
+          "http": 200,
+          "destination": "https://idrypro.com/",
+          "identityAndServiceMatched": true
+        }
+      ],
+      "dataCommit": "f3bcd909a45a9394a3381b3a37a92e10ea82c319",
+      "liveVerifiedOnProductionCommit": "67ed748372b308bac2d36802af3be9618b7d75ba"
     },
     {
       "name": "Pool Commander",
@@ -189,11 +300,33 @@
         "https://poolcommander.com/residential-pools/"
       ],
       "baselineBusiness": true,
-      "status": "prepared_for_main",
+      "status": "deployed_and_live_verified",
       "publicPageUrl": "https://whoknowsapro.com/panama-city-fl/pool-installation",
       "baselineDisplayed": 19,
       "capacityExclusions": [],
-      "expectedMainSlug": "pool-commander"
+      "expectedMainSlug": "pool-commander",
+      "profileUrl": "https://whoknowsapro.com/business/pool-commander?region=panama-city-fl&trade=pool-installation",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "cardCount": 1,
+      "cardWebsite": "https://poolcommander.com/",
+      "profileWebsite": "https://poolcommander.com/",
+      "websiteVerification": [
+        {
+          "url": "https://poolcommander.com/",
+          "http": 200,
+          "destination": "https://poolcommander.com/",
+          "identityAndServiceMatched": true
+        },
+        {
+          "url": "https://poolcommander.com/",
+          "http": 200,
+          "destination": "https://poolcommander.com/",
+          "identityAndServiceMatched": true
+        }
+      ],
+      "dataCommit": "f3bcd909a45a9394a3381b3a37a92e10ea82c319",
+      "liveVerifiedOnProductionCommit": "67ed748372b308bac2d36802af3be9618b7d75ba"
     },
     {
       "name": "Pool Commander",
@@ -228,11 +361,33 @@
         "https://poolcommander.com/pool-repairs/"
       ],
       "baselineBusiness": true,
-      "status": "prepared_for_main",
+      "status": "deployed_and_live_verified",
       "publicPageUrl": "https://whoknowsapro.com/grayton-beach-fl/pool-service",
       "baselineDisplayed": 19,
       "capacityExclusions": [],
-      "expectedMainSlug": "pool-commander"
+      "expectedMainSlug": "pool-commander",
+      "profileUrl": "https://whoknowsapro.com/business/pool-commander?region=grayton-beach-fl&trade=pool-service",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "cardCount": 1,
+      "cardWebsite": "https://poolcommander.com/",
+      "profileWebsite": "https://poolcommander.com/",
+      "websiteVerification": [
+        {
+          "url": "https://poolcommander.com/",
+          "http": 200,
+          "destination": "https://poolcommander.com/",
+          "identityAndServiceMatched": true
+        },
+        {
+          "url": "https://poolcommander.com/",
+          "http": 200,
+          "destination": "https://poolcommander.com/",
+          "identityAndServiceMatched": true
+        }
+      ],
+      "dataCommit": "f3bcd909a45a9394a3381b3a37a92e10ea82c319",
+      "liveVerifiedOnProductionCommit": "67ed748372b308bac2d36802af3be9618b7d75ba"
     },
     {
       "name": "Willis Hauling Inc.",
@@ -266,11 +421,33 @@
         "https://www.willishaulinginc.com/about.html"
       ],
       "baselineBusiness": false,
-      "status": "prepared_for_main",
+      "status": "deployed_and_live_verified",
       "publicPageUrl": "https://whoknowsapro.com/fairhope-al/tree-service",
       "baselineDisplayed": 15,
       "capacityExclusions": [],
-      "expectedMainSlug": "willis-hauling-inc"
+      "expectedMainSlug": "willis-hauling-inc",
+      "profileUrl": "https://whoknowsapro.com/business/willis-hauling-inc?region=fairhope-al&trade=tree-service",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "cardCount": 1,
+      "cardWebsite": "https://www.willishaulinginc.com/",
+      "profileWebsite": "https://www.willishaulinginc.com/",
+      "websiteVerification": [
+        {
+          "url": "https://www.willishaulinginc.com/",
+          "http": 200,
+          "destination": "https://www.willishaulinginc.com/",
+          "identityAndServiceMatched": true
+        },
+        {
+          "url": "https://www.willishaulinginc.com/",
+          "http": 200,
+          "destination": "https://www.willishaulinginc.com/",
+          "identityAndServiceMatched": true
+        }
+      ],
+      "dataCommit": "67ed748372b308bac2d36802af3be9618b7d75ba",
+      "liveVerifiedOnProductionCommit": "67ed748372b308bac2d36802af3be9618b7d75ba"
     },
     {
       "name": "Willis Hauling Inc.",
@@ -304,11 +481,33 @@
         "https://www.willishaulinginc.com/about.html"
       ],
       "baselineBusiness": false,
-      "status": "prepared_for_main",
+      "status": "deployed_and_live_verified",
       "publicPageUrl": "https://whoknowsapro.com/foley-al/tree-service",
       "baselineDisplayed": 13,
       "capacityExclusions": [],
-      "expectedMainSlug": "willis-hauling-inc"
+      "expectedMainSlug": "willis-hauling-inc",
+      "profileUrl": "https://whoknowsapro.com/business/willis-hauling-inc?region=foley-al&trade=tree-service",
+      "livePageHttp": 200,
+      "liveProfileHttp": 200,
+      "cardCount": 1,
+      "cardWebsite": "https://www.willishaulinginc.com/",
+      "profileWebsite": "https://www.willishaulinginc.com/",
+      "websiteVerification": [
+        {
+          "url": "https://www.willishaulinginc.com/",
+          "http": 200,
+          "destination": "https://www.willishaulinginc.com/",
+          "identityAndServiceMatched": true
+        },
+        {
+          "url": "https://www.willishaulinginc.com/",
+          "http": 200,
+          "destination": "https://www.willishaulinginc.com/",
+          "identityAndServiceMatched": true
+        }
+      ],
+      "dataCommit": "67ed748372b308bac2d36802af3be9618b7d75ba",
+      "liveVerifiedOnProductionCommit": "67ed748372b308bac2d36802af3be9618b7d75ba"
     }
   ]
 }

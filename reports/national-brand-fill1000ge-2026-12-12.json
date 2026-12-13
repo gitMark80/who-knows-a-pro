@@ -1,0 +1,83 @@
+{
+  "runDate": "2026-12-12",
+  "baselineCommit": "9e690912aec504de3e502df2ee7764218d63a1f7",
+  "publication": {
+    "commitSha": "67ed748372b308bac2d36802af3be9618b7d75ba",
+    "deploymentId": "dpl_FegLW6SkiPr6pCqS1P9vvvbDq4Rm",
+    "deploymentUrl": "https://vercel.com/gitmark80s-projects/who-knows-a-pro/FegLW6SkiPr6pCqS1P9vvvbDq4Rm",
+    "productionUrl": "https://whoknowsapro.com",
+    "state": "READY",
+    "githubCiRunId": 49069589748,
+    "githubCiConclusion": "success",
+    "initialDataCommit": {
+      "commitSha": "f3bcd909a45a9394a3381b3a37a92e10ea82c319",
+      "deploymentId": "dpl_3qaFqw4ty7VZN57AqSiiD2536Xt1",
+      "deploymentUrl": "https://vercel.com/gitmark80s-projects/who-knows-a-pro/3qaFqw4ty7VZN57AqSiiD2536Xt1",
+      "githubCiRunId": 49069324976,
+      "githubCiConclusion": "success"
+    },
+    "committedPlacements": 8,
+    "deployedPlacements": 8,
+    "liveVerifiedPlacements": 8,
+    "awaitingMainPublication": 0,
+    "awaitingDeployment": 0,
+    "awaitingLiveVerification": 0,
+    "nationalRemovalsAwaitingLiveVerification": 0
+  },
+  "status": "reviewed_existing_exclusions",
+  "records": [],
+  "review": [
+    {
+      "name": "Poseidon Marine National LLC",
+      "decision": "Both profiles and directory search remain excluded under the prior verified national-brand decision.",
+      "livePlacementsRemoved": 0,
+      "liveChecks": [
+        {
+          "url": "https://whoknowsapro.com/business/poseidon-marine",
+          "http": 404
+        },
+        {
+          "url": "https://whoknowsapro.com/business/poseidon-mobile-marine-mechanic",
+          "http": 404
+        },
+        {
+          "url": "https://whoknowsapro.com/api/business-search?q=Poseidon%20Marine",
+          "http": 200
+        }
+      ]
+    },
+    {
+      "name": "Coastal Insulation / TruTeam",
+      "sourceUrls": [
+        "https://www.truteam.com/branches/fl/ft-walton-beach/62/"
+      ],
+      "decision": "The exact Fort Walton Beach branch is already covered by the established national TruTeam domain exclusion.",
+      "livePlacementsRemoved": 0
+    },
+    {
+      "name": "GroundWorks Baton Rouge landscape operator",
+      "sourceUrls": [
+        "https://www.groundworksla.com/",
+        "https://www.groundworksla.com/about",
+        "https://www.groundworks.com/about-us/"
+      ],
+      "decision": "The seeded Louisiana irrigation operator uses a distinct domain, landscape services and regional identity. No link to the national foundation company was established.",
+      "livePlacementsRemoved": 0
+    },
+    {
+      "name": "Retail Fix It and Command7",
+      "decision": "Current profiles retain existing public exclusions.",
+      "liveChecks": [
+        {
+          "url": "https://whoknowsapro.com/business/retail-fix-it",
+          "http": 404
+        },
+        {
+          "url": "https://whoknowsapro.com/business/command7",
+          "http": 404
+        }
+      ],
+      "livePlacementsRemoved": 0
+    }
+  ]
+}
