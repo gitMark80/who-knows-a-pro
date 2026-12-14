@@ -24,6 +24,6 @@ export async function currentAdminEmail(): Promise<string | null> {
   );
   if (!session) return null;
   const adminEmail = config('ADMIN_EMAIL').toLowerCase();
-  return session.email.toLowerCase() === adminEmail ? session.email : null;
+  return adminEmail && session.email.toLowerCase() === adminEmail ? session.email : null;
 }
 

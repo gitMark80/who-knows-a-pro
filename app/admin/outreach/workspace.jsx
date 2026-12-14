@@ -3,6 +3,8 @@ import { useEffect, useState, useRef } from "react";
 import Link from "next/link";
 import {
   brand,
+  focusCities,
+  focusCategories,
   stages,
   manual,
   render,
@@ -20,6 +22,7 @@ const pages = [
   "Website Development Leads",
   "Analytics",
   "Settings",
+  "Prospecting",
 ];
 const initial = { type: "membership" };
 const date = (n) => (n ? new Date(n).toLocaleString() : "—");
@@ -34,10 +37,10 @@ async function api(b) {
     body: JSON.stringify(b),
   });
   if (r.status === 403) throw Error("Sign in at /admin");
-  if (b.op === "csv" && r.ok) {
+  if (["csv", "audit"].includes(b.op) && r.ok) {
     const a = document.createElement("a");
     a.href = URL.createObjectURL(await r.blob());
-    a.download = "contacts.csv";
+    a.download = b.op === "audit" ? "directory-audit.csv" : "contacts.csv";
     a.click();
     setTimeout(() => URL.revokeObjectURL(a.href), 5000);
     return;
@@ -161,7 +164,11 @@ function Chart({ series }) {
     </article>
   );
 }
-function Contact({ c, d, run, close }) {
+function Contact({ c, d, run, close, f }) {
+  const [note, setNote] = useState(""),
+    [basis, setBasis] = useState(""),
+    [us, setUS] = useState(false);
+
   const [v, set] = useState(c),
     [ref, reference] = useState(""),
     [amount, paid] = useState(0),
@@ -243,6 +250,67 @@ function Contact({ c, d, run, close }) {
           value={v.stage}
         />
       </div>
+      {f.type === "prospecting" && (
+        <article>
+          <h3>Personalized introduction</h3>
+          <Preview
+            step={d.cfg.templates.prospecting[0]}
+            c={{ ...c, ...match(c, f) }}
+            d={d}
+            f={f}
+            run={run}
+          />
+          <p>
+            Business prospecting requires a separate approved provider. This
+            review does not grant marketing consent.
+          </p>
+          {c.b2b && (
+            <p>
+              Last review · {c.b2b.basis} · expires {date(c.b2b.expires)}
+            </p>
+          )}
+          <Area
+            title="Business relevance, lawful basis, source and provider policy reviewed"
+            value={basis}
+            on={setBasis}
+          />
+          <Tick
+            title="I verified the saved address, US business jurisdiction, vendor policy and mailbox permission for this introduction"
+            value={us}
+            on={setUS}
+          />
+          <button
+            disabled={!us || basis.trim().length < 20 || !c.email || d.readOnly}
+            onClick={() =>
+              run(
+                { op: "businessReview", id: c.id, email: c.email, basis, us },
+                close,
+              )
+            }
+          >
+            Record B2B review
+          </button>
+        </article>
+      )}
+      <details open={f.type === "prospecting"}>
+        <summary>Phone conversations</summary>
+        <Area
+          title="Call outcome, next step and permission discussed"
+          value={note}
+          on={setNote}
+          rows={3}
+        />
+        <button
+          disabled={d.readOnly || !note.trim()}
+          onClick={() => run({ op: "call", id: c.id, note }, () => setNote(""))}
+        >
+          Log call
+        </button>
+        <small>
+          A call note alone does not opt anyone in. Record affirmative
+          permission below.
+        </small>
+      </details>
       <h3>Consent · {c.reason || "Eligible"}</h3>
       <Area
         title="Document permission, date, jurisdiction and evidence for this address"
@@ -251,7 +319,9 @@ function Contact({ c, d, run, close }) {
         rows={2}
       />
       <div className="o-row">
-        {["membership", "website", "reminder"].map((x) => list("consent", x))}
+        {["membership", "updates", "website", "reminder"].map((x) =>
+          list("consent", x),
+        )}
       </div>
       <Area
         title="Internal notes and conversation history"
@@ -676,6 +746,53 @@ function Campaign({ d, f, run }) {
     </>
   );
 }
+function SavedPreview({ id, run }) {
+  const [result, set] = useState(null);
+  function show(job) {
+    run({ op: "review", id, job }, set);
+  }
+  return (
+    <article>
+      <button className="primary" onClick={() => show()}>
+        Preview saved recipients
+      </button>
+      {result && (
+        <>
+          <Select
+            title="Review recipient"
+            options={result.recipients.map((r) => [
+              r.id,
+              r.name + " · " + r.email,
+            ])}
+            value={result.target.id}
+            on={show}
+          />
+          <p>
+            {brand} · {result.from || "Sender address required"} →{" "}
+            {result.target.email}
+          </p>
+          {result.messages.map((m, i) => (
+            <details open={i === 0} key={i}>
+              <summary>
+                {date(m.due)} · {m.variant} · {m.subject}
+              </summary>
+              <iframe
+                title={"Message " + (i + 1)}
+                sandbox=""
+                srcDoc={
+                  `<meta http-equiv="Content-Security-Policy" content="default-src 'none'">` +
+                  m.html
+                }
+              />
+              <pre>{m.text}</pre>
+            </details>
+          ))}
+          <small>Unsubscribe actions are inert in previews.</small>
+        </>
+      )}
+    </article>
+  );
+}
 function Reports({ d, run }) {
   return (
     <>
@@ -689,7 +806,7 @@ function Reports({ d, run }) {
               {k.state} {k.sandbox ? " · sandbox" : ""}
             </b>
             <span>
-              {k.f.type} · {date(k.start)}
+              {k.f.type} · {k.route || "Default"} · {date(k.start)}
             </span>
           </div>
           <p>
@@ -716,6 +833,7 @@ function Reports({ d, run }) {
               </p>
             ))}
           </details>
+          {k.state === "draft" && <SavedPreview id={k.id} run={run} />}
           <div className="o-row">
             {(
               {
@@ -790,7 +908,7 @@ export default function Workspace() {
       paginate(0);
     };
   }
-  const list = [1, 5, 6].includes(tab);
+  const list = [1, 5, 6, 9].includes(tab);
   return (
     <main className="outreach">
       <aside>
@@ -805,7 +923,13 @@ export default function Workspace() {
               className={tab === i ? "active" : ""}
               onClick={() => {
                 go(i);
-                filter(i === 6 ? { type: "website", sort: "score" } : initial);
+                filter(
+                  i === 9
+                    ? { type: "prospecting", priority: true }
+                    : i === 6
+                      ? { type: "website", sort: "score" }
+                      : initial,
+                );
                 paginate(0);
                 warn("");
               }}
@@ -852,19 +976,62 @@ export default function Workspace() {
               <>
                 <p>Directory and sales activity · refreshes every minute</p>
                 <Grid values={d.stats} />
+                <button
+                  disabled={d.readOnly}
+                  onClick={() => run({ op: "audit" })}
+                >
+                  Download city and category audit
+                </button>
                 <Reports d={d} run={run} />
               </>
+            )}
+            {tab === 9 && (
+              <article>
+                <h2>Northwest Florida prospecting</h2>
+                <p>{focusCities.join(" · ")}</p>
+                <p>{focusCategories.join(" · ")}</p>
+                <Tick
+                  title="Only priority city and service combinations"
+                  value={f.priority}
+                  on={change("priority")}
+                />
+                <p>
+                  No active catalog entry for{" "}
+                  {[
+                    ...focusCities.filter((x) => !d.options.city.includes(x)),
+                    ...focusCategories.filter(
+                      (x) => !d.options.category.includes(x),
+                    ),
+                  ].join(", ") || "—"}
+                  . Earlier account or marketing activity can exclude
+                  recipients.
+                </p>
+                <Grid
+                  values={{
+                    "Businesses in view": d.total,
+                    "Passed contact checks": d.audience.count,
+                    Excluded: d.audience.skipped,
+                    Provider: d.provider,
+                  }}
+                />
+                <p>
+                  Select a business to preview the introduction, record a
+                  conversation or document permission.
+                </p>
+              </article>
             )}
             {(list || [2, 3, 4].includes(tab)) && (
               <article>
                 <div className="o-grid">
-                  {tab !== 6 && (
+                  {tab !== 6 && tab !== 9 && (
                     <Select
                       title="Outreach purpose"
                       value={f.type}
                       on={change("type")}
                       options={[
                         "membership",
+                        "updates",
+                        "prospecting",
                         "website",
                         ...([3, 4].includes(tab) ? ["reminder"] : []),
                       ]}
@@ -980,7 +1147,8 @@ export default function Workspace() {
                         </small>
                       </span>
                       <span>
-                        {c.places[0].city} · {c.places[0].category}
+                        {(match(c, f) || c.places[0]).city} ·{" "}
+                        {(match(c, f) || c.places[0]).category}
                         <small>
                           {c.places.length} placements · {c.tier}
                         </small>
@@ -1007,6 +1175,10 @@ export default function Workspace() {
             )}
             {tab === 2 && (
               <>
+                <p>
+                  Delivery route · {d.provider}{" "}
+                  {f.priority ? " · Priority markets only" : ""}
+                </p>
                 <Campaign key={f.type} d={d} f={f} run={run} />
                 <Reports d={d} run={run} />
               </>
@@ -1074,6 +1246,7 @@ export default function Workspace() {
             )}
             {selected && d.selected?.id === selected && (
               <Contact
+                f={f}
                 c={d.selected}
                 d={d}
                 run={run}

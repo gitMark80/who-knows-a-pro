@@ -1,3 +1,4 @@
+import { audit } from "@/lib/outreach/audit.mjs";
 import { currentAdminEmail } from "@/db/auth";
 import { sameOrigin } from "@/lib/security";
 import { config } from "@/db/runtime";
@@ -31,6 +32,14 @@ export async function POST(req) {
         },
         { status: 409, headers },
       );
+    if (b.op === "audit")
+      return new Response(audit((await data()).contacts), {
+        headers: {
+          ...headers,
+          "Content-Type": "text/csv; charset=utf-8",
+          "Content-Disposition": 'attachment; filename="audit.csv"',
+        },
+      });
     if (b.op === "csv") {
       const rows = (await data()).contacts.filter((c) => match(c, b.f));
       const csv = [

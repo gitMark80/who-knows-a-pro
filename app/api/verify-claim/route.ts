@@ -38,7 +38,8 @@ export async function POST(request: Request) {
     return NextResponse.redirect(new URL('/claim?error=expired', request.url), 303);
   }
   let token = '';
-  try { token = String((await request.formData()).get('token') || ''); } catch {}
+  let wantsUpdates = false;
+  try { const form = await request.formData(); token = String(form.get('token') || ''); wantsUpdates = process.env.CRM_ENABLED === 'true' && form.get('directoryUpdates') === 'yes'; } catch {}
   if (!token || token.length > 200) return NextResponse.redirect(new URL('/claim?error=invalid', request.url), 303);
 
   const claim = await sqlOne<ClaimVerification>(
@@ -62,19 +63,33 @@ export async function POST(request: Request) {
   const sessionHash = await sha256(session);
   const expiresAt = Date.now() + 30 * 86_400_000;
   const now = Date.now();
-  await sqlBatch([
-    { sql: `UPDATE claims SET status = 'verified', token_hash = NULL WHERE id = ?`, args: [claim.id] },
+  // Authorize all writes against the same unconsumed token in a single write batch.
+  const result = await sqlBatch([
+    { sql: `UPDATE claims SET status='verified',token_hash=NULL
+      WHERE id=? AND token_hash=? AND status=? AND expires_at>?
+      AND EXISTS (SELECT 1 FROM businesses b WHERE b.id=claims.business_id
+        AND (claims.status='approved' OR COALESCE(b.owner_email,'')='' OR lower(b.owner_email)=lower(claims.email)))`,
+      args:[claim.id,await sha256(token),claim.status,now] },
     {
-      sql: `UPDATE businesses SET owner_email = ?, approved = 1, updated_at = ? WHERE id = ?`,
+      sql: `UPDATE businesses SET owner_email = ?, approved = 1, updated_at = ? WHERE id = ? AND changes()=1`,
       args: [claim.email, now, claim.business_id],
     },
-    // An approved transfer signs out any previous owner.
-    { sql: `DELETE FROM sessions WHERE business_id = ? AND LOWER(email) <> LOWER(?)`, args: [claim.business_id, claim.email] },
     {
-      sql: `INSERT INTO sessions (token_hash,business_id,email,expires_at) VALUES (?,?,?,?)`,
+      sql: `INSERT INTO sessions (token_hash,business_id,email,expires_at) SELECT ?,?,?,? WHERE changes()=1`,
       args: [sessionHash, claim.business_id, claim.email, expiresAt],
     },
+    { sql: `DELETE FROM sessions WHERE business_id=? AND lower(email)<>lower(?) AND EXISTS(SELECT 1 FROM sessions WHERE token_hash=?)`,args:[claim.business_id,claim.email,sessionHash] },
   ]);
+  if (result[2].rowsAffected !== 1) return NextResponse.redirect(new URL('/claim?error=expired', request.url),303);
+  // An unavailable CRM must never prevent account verification.
+  if (wantsUpdates) {
+    try {
+      await sqlBatch([{sql:`INSERT OR IGNORE INTO crm_permission(claim,business,email,purpose,at,version)
+        SELECT ?,?,lower(?),'updates',?,'membership-offers-v1'
+        WHERE NOT EXISTS(SELECT 1 FROM crm_block WHERE email=lower(?))`,
+        args:[claim.id,claim.main_slug || claim.slug,claim.email,now,claim.email]}]);
+    } catch { console.warn('Optional membership permission could not be recorded'); }
+  }
 
   if (owner !== claim.email.toLowerCase()) {
     await recordEvent('claim_verified', {
