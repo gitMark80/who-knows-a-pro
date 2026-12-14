@@ -12,7 +12,8 @@ export async function POST(req) {
     return new Response(null, { status: 403 });
   const actor = await currentAdminEmail();
   if (!actor) return new Response(null, { status: 403 });
-  if (config("CRM_ENABLED") !== "true")
+  const readOnly = config("CRM_ENABLED") !== "true";
+  if (readOnly && config("VERCEL_ENV") !== "preview")
     return Response.json(
       { error: "CRM disabled. Verify backup and migration first." },
       { status: 503 },
@@ -22,6 +23,14 @@ export async function POST(req) {
     const raw = await req.text();
     if (raw.length > 100000) return new Response(null, { status: 413 });
     const b = JSON.parse(raw);
+    if (readOnly && b.op !== "read")
+      return Response.json(
+        {
+          error:
+            "Read-only preview. CRM writes require a migrated staging database.",
+        },
+        { status: 409, headers },
+      );
     if (b.op === "csv") {
       const rows = (await data()).contacts.filter((c) => match(c, b.f));
       const csv = [
@@ -95,7 +104,7 @@ export async function POST(req) {
     }
     return Response.json(
       b.op === "read"
-        ? await dashboard(b)
+        ? await dashboard(b, readOnly)
         : (await action(b, actor)) || { ok: true },
       { headers },
     );

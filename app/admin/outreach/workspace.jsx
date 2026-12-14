@@ -195,7 +195,7 @@ function Contact({ c, d, run, close }) {
         View public profile ↗
       </a>{" "}
       · {c.tier} · {c.claimed ? "Claimed" : "Unclaimed"} ·{" "}
-      {usd(c.revenue / 100)} gross
+      {usd(c.revenue == null ? null : c.revenue / 100)} gross
       <p>
         {c.places
           .map((p) => p.city + ", " + p.state + " / " + p.category)
@@ -630,8 +630,8 @@ function Campaign({ d, f, run }) {
             on={schedule}
           />
           <p>
-            Daily worker · 15:00 UTC · up to {Math.min(10, d.cfg.limit)} per
-            run. A draft requires separate approval.
+            Worker every 15 minutes · up to {Math.min(10, d.cfg.limit)} per run.
+            A draft requires separate approval.
           </p>
           <Select
             title="Preview recipient"
@@ -824,12 +824,26 @@ export default function Workspace() {
                 {d.live ? "Live configured" : "Test mode"} ·{" "}
                 {d.cfg.paused ? "Paused" : "Monitor active"}
               </b>
-              <button className="stop" onClick={() => run({ op: "stop" })}>
+              <button
+                disabled={d.readOnly}
+                className="stop"
+                onClick={() => run({ op: "stop" })}
+              >
                 Stop all sends
               </button>
             </>
           )}
         </div>
+        {d?.readOnly && (
+          <article>
+            <strong>Read-only preview</strong>
+            <p>
+              Showing the preview directory. CRM storage, exports and delivery
+              are disabled until a separate database is prepared. Dashes
+              indicate unavailable data.
+            </p>
+          </article>
+        )}
         {error && <p role="alert">{error}</p>}
         {!d && !error && <p>Loading directory…</p>}
         {d && (
@@ -976,7 +990,9 @@ export default function Workspace() {
                         <small>{c.reason || "Eligible"}</small>
                       </span>
                       <span>
-                        {tab === 6 ? c.score + "/100" : usd(c.revenue / 100)}
+                        {tab === 6
+                          ? c.score + "/100"
+                          : usd(c.revenue == null ? null : c.revenue / 100)}
                         <small>
                           {tab === 6
                             ? [...c.auto, ...(c.issues || [])].join(", ") ||
