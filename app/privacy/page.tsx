@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   alternates: { canonical: '/privacy' },
 };
 
-const updated = 'September 29, 2026';
+const updated = 'December 14, 2026';
 
 export default function PrivacyPage() {
   return <><Header/><main className="bg-[#f5f7fa]">
@@ -27,6 +27,11 @@ export default function PrivacyPage() {
 
         <h2 className="text-xl font-black text-[#142c4c]">Public business listings</h2>
         <p>Many listings are compiled from publicly available business information, such as a business name, category, service area, and official website. Listings are informational and are not endorsements. See “Correcting or removing a listing” below.</p>
+
+        <h2 className="text-xl font-black text-[#142c4c]">Business email and contact preferences</h2>
+        <p>When you verify a listing, you can choose to receive membership news and offers. You can manage a listing without signing up for marketing. We record your choice, the verified address, the date and the notice you accepted. Necessary account, security and billing messages are separate.</p>
+        <p>Where permitted, we may review a published business contact for a relevant introduction about its listing. We may keep the public source, business contact details, call notes and a record of the review. A published address or a call alone does not give us permission to send marketing updates. We do not use consumer quote requests for these campaigns.</p>
+        <p>We share delivery details with service providers that process email and feedback for us. To stop promotional messages, use the unsubscribe link or contact us below. We retain a record of opt-outs and delivery problems to prevent further marketing.</p>
 
         <h2 className="text-xl font-black text-[#142c4c]">Analytics and cookies</h2>
         <p>We use privacy-conscious analytics to understand how the site is used, and we count profile views and outbound website clicks so businesses can see results. Business owners who sign in use a session cookie to stay signed in.</p>

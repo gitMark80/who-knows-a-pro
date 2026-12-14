@@ -268,8 +268,8 @@ export async function withFounding<T extends Business>(rows: T[]): Promise<T[]> 
 }
 
 // Admin only. Fail closed on read failures instead of falling back to stale seed data.
-export async function outreachDirectory() {
-  const rows = await sqlAll<Business>('SELECT * FROM businesses ORDER BY owner_email IS NOT NULL DESC, updated_at DESC');
+export async function outreachDirectory(snapshot?: Business[]) {
+  const rows = snapshot ?? await sqlAll<Business>('SELECT * FROM businesses ORDER BY owner_email IS NOT NULL DESC, updated_at DESC');
   const overrides = new Map<string,Business>();
   for(const row of rows) if(!overrides.has(canonicalSlug(row))) overrides.set(canonicalSlug(row),row);
   const ids = new Set(publicDirectory.map(x=>x.id));

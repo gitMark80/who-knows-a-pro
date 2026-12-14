@@ -112,7 +112,16 @@ try {
   assert(read.ok && read.headers.get("cache-control").includes("no-store"));
   const view = await read.json();
   assert(!view.live && !view.readOnly && view.cfg.paused && view.total > 0);
-  assert((await post(cookie, { op: "audit" })).ok);
+  const audit = await post(cookie, { op: "audit" });
+  assert(audit.ok);
+  const totals = (await audit.text())
+    .split("\r\n")
+    .filter((s) => /^"(All|Priority)"/.test(s));
+  assert(
+    totals.length === 2 &&
+      totals.every((s) => /^"(All|Priority)","",""(,"[0-9]+")+$/.test(s)),
+  );
+  console.log("CRM staging aggregates", totals.join(" | "));
   console.log(
     "CRM hosted HTTP checks passed",
     JSON.stringify({ priority: view.total, admin: true, delivery: false }),

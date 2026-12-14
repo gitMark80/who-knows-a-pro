@@ -283,7 +283,14 @@ function Contact({ c, d, run, close, f }) {
             disabled={!us || basis.trim().length < 20 || !c.email || d.readOnly}
             onClick={() =>
               run(
-                { op: "businessReview", id: c.id, email: c.email, basis, us },
+                {
+                  op: "businessReview",
+                  revision: c.revision,
+                  id: c.id,
+                  email: c.email,
+                  basis,
+                  us,
+                },
                 close,
               )
             }
@@ -319,10 +326,19 @@ function Contact({ c, d, run, close, f }) {
         rows={2}
       />
       <div className="o-row">
-        {["membership", "updates", "website", "reminder"].map((x) =>
-          list("consent", x),
-        )}
+        {[
+          "membership",
+          ...(c.ownerVerified ? ["updates"] : []),
+          "website",
+          "reminder",
+        ].map((x) => list("consent", x))}
       </div>
+      {!c.ownerVerified && (
+        <small>
+          Membership updates require the owner’s optional selection during
+          account verification.
+        </small>
+      )}
       <Area
         title="Internal notes and conversation history"
         value={v.notes}
@@ -363,6 +379,7 @@ function Contact({ c, d, run, close, f }) {
       <div className="o-row">
         <button
           className="primary"
+          disabled={d.readOnly}
           onClick={() => run({ op: "contact", id: c.id, value: v }, close)}
         >
           Save contact
@@ -618,11 +635,13 @@ function Editor({ d, f, run, tab }) {
                 on={(n) => change(0, n)}
               />
               <Input
+                disabled={f.type === "prospecting"}
                 title="Subject A"
                 value={step[1]}
                 on={(n) => change(1, n)}
               />
               <Input
+                disabled={f.type === "prospecting"}
                 title="Subject B · optional 50/50 split"
                 value={step[4]}
                 on={(n) => change(4, n)}
@@ -791,6 +810,70 @@ function SavedPreview({ id, run }) {
         </>
       )}
     </article>
+  );
+}
+function Research({ d, run }) {
+  const [city, setCity] = useState("Cantonment"),
+    [category, setCategory] = useState("General contractors"),
+    [business, setName] = useState(""),
+    [note, setNote] = useState("");
+  return (
+    <details>
+      <summary>
+        Research an unlisted business · {d.research?.length || 0} recent notes
+      </summary>
+      <p>
+        Track leads in all six cities and all eight trades here. These notes are
+        private. Saving one leaves the public directory and campaign audience
+        unchanged.
+      </p>
+      <div className="o-grid">
+        <Select
+          title="Florida city"
+          options={focusCities}
+          value={city}
+          on={setCity}
+        />
+        <Select
+          title="Service"
+          options={focusCategories}
+          value={category}
+          on={setCategory}
+        />
+        <Input
+          title="Business name"
+          value={business}
+          on={setName}
+          maxLength={150}
+        />
+      </div>
+      <Area
+        title="Website, call outcome and next step"
+        value={note}
+        on={setNote}
+        rows={3}
+      />
+      <button
+        disabled={d.readOnly || !business.trim() || !note.trim()}
+        onClick={() =>
+          run({ op: "research", city, category, business, note }, () => {
+            setNote("");
+            setName("");
+          })
+        }
+      >
+        Save research note
+      </button>
+      {d.research?.map((r, i) => (
+        <article key={i}>
+          <b>
+            {r.business} · {r.city} · {r.category}
+          </b>
+          <small>{date(r.at)}</small>
+          <pre>{r.note}</pre>
+        </article>
+      ))}
+    </details>
   );
 }
 function Reports({ d, run }) {
@@ -996,28 +1079,31 @@ export default function Workspace() {
                   on={change("priority")}
                 />
                 <p>
-                  No active catalog entry for{" "}
+                  Missing from the directory ·{" "}
                   {[
                     ...focusCities.filter((x) => !d.options.city.includes(x)),
                     ...focusCategories.filter(
                       (x) => !d.options.category.includes(x),
                     ),
                   ].join(", ") || "—"}
-                  . Earlier account or marketing activity can exclude
-                  recipients.
+                  . Priority results start with Pensacola roofing. Earlier
+                  contact or membership can exclude a business.
                 </p>
                 <Grid
                   values={{
                     "Businesses in view": d.total,
                     "Passed contact checks": d.audience.count,
                     Excluded: d.audience.skipped,
-                    Provider: d.provider,
+                    Provider: d.providerReady ? d.provider : "Offline",
+                    "Eligible for live delivery":
+                      d.live && !d.cfg.paused ? d.audience.count : 0,
                   }}
                 />
                 <p>
                   Select a business to preview the introduction, record a
                   conversation or document permission.
                 </p>
+                <Research d={d} run={run} />
               </article>
             )}
             {(list || [2, 3, 4].includes(tab)) && (
@@ -1078,7 +1164,10 @@ export default function Workspace() {
               <>
                 <div className="o-row">
                   <h2>{d.total} businesses</h2>
-                  <button onClick={() => run({ op: "csv", f })}>
+                  <button
+                    disabled={d.readOnly}
+                    onClick={() => run({ op: "csv", f })}
+                  >
                     Export filtered CSV
                   </button>
                   <button onClick={() => go(2)}>Plan campaign</button>
