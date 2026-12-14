@@ -113,6 +113,8 @@ export const excludedWebsiteDomains = [
   'donovanac.com',
   'getbest.com',
   'redcapnow.com',
+  // Florida corporate filings identify Snyder as an Apex operating company.
+  'snyderac.com',
 
   // Sun Auto acquired both Gulf Coast operations. Retain records under their original domains.
   'tandaamericancarcare.com',

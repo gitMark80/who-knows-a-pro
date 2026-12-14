@@ -129,6 +129,7 @@ for (const website of [
   'https://www.donovanac.com/',
   'https://www.getbest.com/',
   'https://redcapnow.com/',
+  'https://snyderac.com/about-us/',
   'https://airnowhvac.com/',
   'https://calldunns.com/',
   'https://cunninghamhvac.com/',

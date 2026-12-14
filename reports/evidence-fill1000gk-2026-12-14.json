@@ -1,0 +1,78 @@
+{
+  "runDate": "2026-12-14",
+  "baselineCommit": "4215f4d32c00e1269ed66be3621fcb31626314db",
+  "baselineTree": "2f6cbcd6bf20e3c9088ab0d50ed59a5a916c27ae",
+  "baselineProductionDeployment": "dpl_GikSRAv2JPNMPCLMnQQYnPpQHb6h",
+  "priorCoverageReport": "live-coverage-fill1000gj-2026-12-14.csv",
+  "catalog": {
+    "cities": 40,
+    "visibleCategories": 28,
+    "hiddenCategories": 12,
+    "publicPages": 1120
+  },
+  "baselineDisplayed": {
+    "atLeast20": 310,
+    "below20": 810,
+    "empty": 0,
+    "deficit": 5465
+  },
+  "catalogAndCoverageSource": "data/catalog.ts and live city index counts",
+  "runConcurrency": "One active automation run was observed, this run. GitHub schedule and workflow dispatch returned zero runs on the baseline commit.",
+  "baselineIdentityChecks": [
+    {
+      "name": "Stitchin Post-Gulf-Shores",
+      "searchUrl": "https://whoknowsapro.com/api/business-search?q=Stitchin%20Post-Gulf-Shores",
+      "httpStatus": 200,
+      "results": {
+        "results": []
+      }
+    },
+    {
+      "name": "Concrete Legacy LLC",
+      "searchUrl": "https://whoknowsapro.com/api/business-search?q=Concrete%20Legacy%20LLC",
+      "httpStatus": 200,
+      "results": {
+        "results": []
+      }
+    },
+    {
+      "name": "FL BREES Inc.",
+      "searchUrl": "https://whoknowsapro.com/api/business-search?q=FL%20BREES%20Inc.",
+      "httpStatus": 200,
+      "results": {
+        "results": []
+      }
+    },
+    {
+      "name": "Estes Heating & Air",
+      "searchUrl": "https://whoknowsapro.com/api/business-search?q=Estes%20Heating%20%26%20Air",
+      "httpStatus": 200,
+      "results": {
+        "results": []
+      }
+    },
+    {
+      "name": "GI Jade Upholstery and Canvas",
+      "searchUrl": "https://whoknowsapro.com/api/business-search?q=GI%20Jade%20Upholstery%20and%20Canvas",
+      "httpStatus": 200,
+      "results": {
+        "results": []
+      }
+    },
+    {
+      "name": "Superior Interiors of the Gulf Coast",
+      "searchUrl": "https://whoknowsapro.com/api/business-search?q=Superior%20Interiors%20of%20the%20Gulf%20Coast",
+      "httpStatus": 200,
+      "results": {
+        "results": []
+      }
+    }
+  ],
+  "researchedDocumentedIdentities": 74,
+  "candidatesPending": 22,
+  "stagedPlacements": 20,
+  "stagedDistinctNewBusinesses": 6,
+  "runTargetDistinctNewBusinesses": 1000,
+  "distinctNewBusinessesLiveVerified": 0,
+  "publicationStatus": "staged"
+}
