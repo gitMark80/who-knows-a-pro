@@ -43,6 +43,9 @@ export function validateQualifyingCandidate(candidate, { catalog, finalUrl } = {
   assert(!(refersQuotationsToPartners && disclaimsResponsibilityForProviders), `Third-party service quote disclosure rejected for ${label}`);
   assert(!(forwardsCallsToIndependentContractor && contractorQuotesAndPerformsOwnWork), `Independent contractor dispatch disclosure rejected for ${label}`);
   assert(!homeownerConnectionService.test(combined) && !localProviderReferral.test(combined), `Homeowner referral disclosure rejected for ${label}`);
+  const sendsRequestToProfessional = /\bshare your request with the local (?:[a-z]+ ){0,4}professional who will perform the (?:estimate or )?work\b/i.test(combined);
+  const professionalHoldsAgreement = /\bwork is governed by the written estimate or agreement you accept with the professional performing the work\b/i.test(combined);
+  assert(!(sendsRequestToProfessional && professionalHoldsAgreement), `Direct-provider responsibility needs verification for ${label}`);
   if (vagueGeography.test(candidate.geographicEvidence)) {
     assert(/\b(city|county|metro|branch|street address|location|service area)\b/i.test(candidate.geographicEvidence), `Broad geography without a specific local connection rejected for ${label}`);
   }

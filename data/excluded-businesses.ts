@@ -527,6 +527,8 @@ export const excludedWebsiteDomains = [
   'fivestarpainting.com',
   'floorcoveringsinternational.com',
   'gerbercollision.com',
+  // Legacy Tallahassee brand now operated by Gerber Collision & Glass.
+  'universalcollision.com',
   'ibpmiami.com',
   'ibppanhandle.com',
   'ibptampa.com',

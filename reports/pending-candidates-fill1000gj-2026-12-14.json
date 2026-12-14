@@ -1,0 +1,466 @@
+{
+  "previousLedger": "reports/pending-candidates-fill1000gi-2026-12-13.json",
+  "reviewedCandidateIdentities": 54,
+  "checkedPageUrls": 251,
+  "pendingPlacementsReviewed": 25,
+  "decisions": [
+    {
+      "name": "Kutthroat Kustoms",
+      "city": "panama-city-fl",
+      "category": "auto-body-collision",
+      "status": "pending",
+      "sourceUrl": "https://www.kutthroatkustoms.com/",
+      "sourceVerifiedAt": "2026-12-14",
+      "officialStatus": 503,
+      "officialDestination": "https://www.kutthroatkustoms.com/",
+      "reason": "The HTTP site identifies a Panama City collision shop and its own insurance repair service. The HTTPS website and contact page returned 503, so a working official destination remains unresolved.",
+      "corroborationUrls": [
+        "http://www.kutthroatkustoms.com/"
+      ]
+    },
+    {
+      "name": "Professional Auto Body",
+      "city": "panama-city-fl",
+      "category": "auto-body-collision",
+      "status": "pending",
+      "sourceUrl": null,
+      "sourceVerifiedAt": "2026-12-14",
+      "officialStatus": null,
+      "officialDestination": null,
+      "reason": "Public discovery identified an independent-looking repair shop. Its first-party website and current operator remain unconfirmed."
+    },
+    {
+      "name": "Warehouse of Speed",
+      "city": "fort-walton-beach-fl",
+      "category": "auto-body-collision",
+      "status": "pending",
+      "sourceUrl": "https://warehouseofspeed.com/pages/about-us",
+      "sourceVerifiedAt": "2026-12-14",
+      "officialStatus": 200,
+      "officialDestination": "https://warehouseofspeed.com/pages/about-us",
+      "reason": "The site supports automotive performance work. A direct consumer collision and body-repair offering at the Fort Walton Beach operation remains unverified."
+    },
+    {
+      "name": "Automotive Finish Pro",
+      "city": "pensacola-fl",
+      "category": "auto-body-collision",
+      "status": "pending",
+      "sourceUrl": "https://automotivefinishpro.com/",
+      "sourceVerifiedAt": "2026-12-14",
+      "officialStatus": 200,
+      "officialDestination": "https://automotivefinishpro.com/",
+      "reason": "The destination returned 200 without usable provider identity or current consumer bodywork evidence."
+    },
+    {
+      "name": "Patiño's Auto Body Shop",
+      "city": "fort-walton-beach-fl",
+      "category": "auto-body-collision",
+      "status": "pending",
+      "sourceUrl": null,
+      "sourceVerifiedAt": "2026-12-14",
+      "officialStatus": null,
+      "officialDestination": null,
+      "reason": "A working official site operated by the business remains unverified."
+    },
+    {
+      "name": "Pete's Paint & Restoration",
+      "city": "fort-walton-beach-fl",
+      "category": "auto-body-collision",
+      "status": "pending",
+      "sourceUrl": null,
+      "sourceVerifiedAt": "2026-12-14",
+      "officialStatus": null,
+      "officialDestination": null,
+      "reason": "A company name surfaced, with no verified working website operated by the business."
+    },
+    {
+      "name": "Kingsbury's Auto Body",
+      "city": "panama-city-fl",
+      "category": "auto-body-collision",
+      "status": "pending",
+      "sourceUrl": null,
+      "sourceVerifiedAt": "2026-12-14",
+      "officialStatus": null,
+      "officialDestination": null,
+      "reason": "A working first-party site and independent shop coverage remain unverified."
+    },
+    {
+      "name": "Father & Son Appliance Repair",
+      "city": "fort-walton-beach-fl",
+      "category": "appliance-repair",
+      "status": "rejected",
+      "sourceUrl": "https://fatherandsonappliancerepair.com/",
+      "sourceVerifiedAt": "2026-12-14",
+      "officialStatus": 200,
+      "officialDestination": "https://fatherandsonappliancerepair.com/",
+      "reason": "The root site publishes appliance landing pages from Hawaii to the East Coast. The Fort Walton Beach marketing page has no separately supported local operating identity."
+    },
+    {
+      "name": "Second Chance Used Appliances & Repair",
+      "city": "fort-walton-beach-fl",
+      "category": "appliance-repair",
+      "status": "pending",
+      "sourceUrl": null,
+      "sourceVerifiedAt": "2026-12-14",
+      "officialStatus": null,
+      "officialDestination": null,
+      "reason": "A working first-party site and customer home appliance service details remain unverified."
+    },
+    {
+      "name": "Purvis Appliance Repair",
+      "city": "crestview-fl",
+      "category": "appliance-repair",
+      "status": "already_listed",
+      "sourceUrl": "https://purvisappliancerepair.com/",
+      "sourceVerifiedAt": "2026-12-14",
+      "officialStatus": 200,
+      "officialDestination": "https://purvisappliancerepair.com/",
+      "reason": "A baseline placement exists. The latest 200 response lacked readable official content, so a fresh service check is still needed."
+    },
+    {
+      "name": "Elliott's Appliance LLC",
+      "city": "panama-city-beach-fl",
+      "category": "appliance-repair",
+      "status": "pending",
+      "sourceUrl": "https://elliottsappliancellc.com/",
+      "sourceVerifiedAt": "2026-12-14",
+      "officialStatus": 200,
+      "officialDestination": "https://elliottsappliancellc.com/",
+      "reason": "The official domain supports service in Panama City. Independent evidence specifically linking residential repair to Panama City Beach remains unverified."
+    },
+    {
+      "name": "30A Appliance Repair",
+      "city": "grayton-beach-fl",
+      "category": "appliance-repair",
+      "status": "already_listed",
+      "sourceUrl": "https://30aappliance.wordpress.com/",
+      "sourceVerifiedAt": "2026-12-14",
+      "officialStatus": 200,
+      "officialDestination": "https://30aappliance.wordpress.com/",
+      "reason": "Same business and official website already appear in the baseline for this placement."
+    },
+    {
+      "name": "Doorwize",
+      "city": "fort-walton-beach-fl",
+      "category": "garage-door-repair",
+      "status": "pending",
+      "sourceUrl": "https://doorwize850.com/",
+      "sourceVerifiedAt": "2026-12-14",
+      "officialStatus": 503,
+      "officialDestination": "https://doorwize850.com/",
+      "reason": "Official domain failed to return usable content. The actual service area and current first-party contact remain unresolved."
+    },
+    {
+      "name": "Strickland Garage Door Company",
+      "city": "crestview-fl",
+      "category": "garage-door-repair",
+      "status": "pending",
+      "sourceUrl": "https://stricklandgaragedoorcompany.com/",
+      "sourceVerifiedAt": "2026-12-14",
+      "officialStatus": 200,
+      "officialDestination": "https://stricklandgaragedoorcompany.com/",
+      "reason": "The root returned 200 without readable company, residential service or city evidence."
+    },
+    {
+      "name": "Garage Door Repair & More",
+      "city": "panama-city-fl",
+      "category": "garage-door-repair",
+      "status": "pending",
+      "sourceUrl": "https://garagedoorrepairandmor.com/cities/",
+      "sourceVerifiedAt": "2026-12-14",
+      "officialStatus": 200,
+      "officialDestination": "https://garagedoorrepairandmor.com/cities/",
+      "reason": "The company's official base and homeowner service are in Marianna. The official list did not establish coverage for Panama City."
+    },
+    {
+      "name": "AllSet Garage Care",
+      "city": "fort-walton-beach-fl",
+      "category": "garage-door-repair",
+      "status": "pending",
+      "sourceUrl": "https://allsetgaragedoorrepair.com/services/",
+      "sourceVerifiedAt": "2026-12-14",
+      "officialStatus": 200,
+      "officialDestination": "https://allsetgaragedoorrepair.com/services/",
+      "reason": "The existing operator advertises residential service in named Santa Rosa and Escambia communities. The official site does not establish service in Fort Walton Beach."
+    },
+    {
+      "name": "Hometown Garage Doors",
+      "city": "crestview-fl",
+      "category": "garage-door-repair",
+      "status": "duplicate_identity",
+      "sourceUrl": "https://www.hometowngaragedoorsnf.com/",
+      "sourceVerifiedAt": "2026-12-14",
+      "officialStatus": 200,
+      "officialDestination": "https://www.hometowngaragedoorsnf.com/",
+      "reason": "The alternate site matches the official Hometown Garage Doors LLC website's contact and shop address. One existing business identity.",
+      "corroborationUrls": [
+        "https://www.hometowngaragenwfl.com/contact-us"
+      ]
+    },
+    {
+      "name": "Adams Electric Company LLC",
+      "city": "panama-city-beach-fl",
+      "category": "generator-installation",
+      "status": "pending",
+      "sourceUrl": null,
+      "sourceVerifiedAt": "2026-12-14",
+      "officialStatus": null,
+      "officialDestination": null,
+      "reason": "Bay County permit records identify the local applicant. The similarly named teamadams.com is a different operator serving Wisconsin and Illinois.",
+      "corroborationUrls": [
+        "https://www.baycountyfl.gov/DocumentCenter/View/21493/OCTOBER-2026-PERMIT-REPORT"
+      ]
+    },
+    {
+      "name": "Port City Power Associates",
+      "city": "panama-city-fl",
+      "category": "generator-installation",
+      "status": "pending",
+      "sourceUrl": null,
+      "sourceVerifiedAt": "2026-12-14",
+      "officialStatus": null,
+      "officialDestination": null,
+      "reason": "Bay County permits confirm generator projects under this name. A working official website tied to that operator remains unverified.",
+      "corroborationUrls": [
+        "https://www.baycountyfl.gov/DocumentCenter/View/20012/MARCH-2026-PERMIT-REPORT"
+      ]
+    },
+    {
+      "name": "Southeastern Power Systems",
+      "city": "dothan-al",
+      "category": "generator-installation",
+      "status": "pending",
+      "sourceUrl": "https://www.sepower.net/alabama",
+      "sourceVerifiedAt": "2026-12-14",
+      "officialStatus": 200,
+      "officialDestination": "https://www.sepower.net/alabama",
+      "reason": "The site mentions homeowner generators in Alabama, with no independently verified Dothan residential operation or dedicated city coverage."
+    },
+    {
+      "name": "JJC Electric",
+      "city": "dothan-al",
+      "category": "generator-installation",
+      "status": "rejected",
+      "sourceUrl": "https://dothan-al.jjcelectric.com/services/generator-installation/",
+      "sourceVerifiedAt": "2026-12-14",
+      "officialStatus": 200,
+      "officialDestination": "https://dothan-al.jjcelectric.com/services/generator-installation/",
+      "reason": "Official footer markets nationwide service and does not substantiate a qualifying independent local Dothan identity."
+    },
+    {
+      "name": "Poolside Dreams",
+      "city": "panama-city-beach-fl",
+      "category": "pool-installation",
+      "status": "pending",
+      "sourceUrl": null,
+      "sourceVerifiedAt": "2026-12-14",
+      "officialStatus": null,
+      "officialDestination": null,
+      "reason": "County permit and the state license corroborate a residential project. A working first-party business website remains unverified.",
+      "corroborationUrls": [
+        "https://www.baycountyfl.gov/DocumentCenter/View/21601/NOVEMBER-2026-PERMIT-REPORT"
+      ]
+    },
+    {
+      "name": "Southern Blue Pool/Spa & Construction",
+      "city": "panama-city-beach-fl",
+      "category": "pool-installation",
+      "status": "pending",
+      "sourceUrl": null,
+      "sourceVerifiedAt": "2026-12-14",
+      "officialStatus": null,
+      "officialDestination": null,
+      "reason": "Permit evidence supports residential pool projects; no working website operated by this entity was verified.",
+      "corroborationUrls": [
+        "https://www.baycountyfl.gov/DocumentCenter/View/21493/OCTOBER-2026-PERMIT-REPORT"
+      ]
+    },
+    {
+      "name": "FNF Pools",
+      "city": "panama-city-beach-fl",
+      "category": "pool-installation",
+      "status": "already_listed",
+      "sourceUrl": "https://fnfpools.com/",
+      "sourceVerifiedAt": "2026-12-14",
+      "officialStatus": 503,
+      "officialDestination": "https://fnfpools.com/",
+      "reason": "The company is in the baseline and named in county permits. The official site returned HTTP 503 this run."
+    },
+    {
+      "name": "Marinho Pools and Spas",
+      "city": "panama-city-beach-fl",
+      "category": "pool-installation",
+      "status": "rejected",
+      "sourceUrl": null,
+      "sourceVerifiedAt": "2026-12-14",
+      "officialStatus": null,
+      "officialDestination": null,
+      "reason": "Bay County records identify the applicant as a Premier Pools and Spas operator. That national brand already has a public exclusion.",
+      "corroborationUrls": [
+        "https://www.baycountyfl.gov/DocumentCenter/View/21493/OCTOBER-2026-PERMIT-REPORT"
+      ]
+    },
+    {
+      "name": "Gulf Coast Pool Consulting & Construction",
+      "city": "panama-city-beach-fl",
+      "category": "pool-installation",
+      "status": "already_listed",
+      "sourceUrl": "https://gulfcoastpoolconstruction.com/",
+      "sourceVerifiedAt": "2026-12-14",
+      "officialStatus": 200,
+      "officialDestination": "https://gulfcoastpoolconstruction.com/",
+      "reason": "First-party service and county permits support the operator. Its city and category already appear in the baseline."
+    },
+    {
+      "name": "BioClean Remediation",
+      "city": "foley-al",
+      "category": "water-damage-mold-remediation",
+      "status": "pending",
+      "sourceUrl": "https://getbioclean.com/company/",
+      "sourceVerifiedAt": "2026-12-14",
+      "officialStatus": 200,
+      "officialDestination": "https://getbioclean.com/company/",
+      "reason": "The official company material supports direct homeowner mold remediation. It does not identify a verified Foley operation or explicitly place Foley in its service area."
+    },
+    {
+      "name": "Mobile AL Tree Services",
+      "city": "mobile-al",
+      "category": "tree-service",
+      "status": "pending",
+      "sourceUrl": "https://mobilealtreeservices.com/privacy-policy/",
+      "sourceVerifiedAt": "2026-12-14",
+      "officialStatus": 200,
+      "officialDestination": "https://mobilealtreeservices.com/privacy-policy/",
+      "reason": "The privacy policy describes forwarding a request to the professional who will do the work. The terms place the work under an agreement with that professional. Responsibility for the actual service remains unverified.",
+      "corroborationUrls": [
+        "https://mobilealtreeservices.com/terms/",
+        "https://mobilealtreeservices.com/about/"
+      ]
+    },
+    {
+      "name": "The Mold Man",
+      "city": "dothan-al",
+      "category": "water-damage-mold-remediation",
+      "status": "pending",
+      "sourceUrl": "https://themoldmanllc.com/dothan-al/water-extraction-and-removal/",
+      "sourceVerifiedAt": "2026-12-14",
+      "officialStatus": 200,
+      "officialDestination": "https://themoldmanllc.com/dothan-al/water-extraction-and-removal/",
+      "reason": "The same marketing page attributes the Dothan work to AquaRestore, leaving the actual operating identity and service responsibility unverified."
+    },
+    {
+      "name": "EcoLogical Insulation",
+      "city": "auburn-al",
+      "category": "insulation",
+      "status": "duplicate_identity",
+      "sourceUrl": "https://ecoinsulationauburn.com/about-us/",
+      "sourceVerifiedAt": "2026-12-14",
+      "officialStatus": 200,
+      "officialDestination": "https://ecoinsulationauburn.com/about-us/",
+      "reason": "The Auburn landing domain names the same operator, founding history and offices as the EcoLogical Insulation record already in Auburn.",
+      "corroborationUrls": [
+        "https://ecologicalinsulation.com/"
+      ]
+    },
+    {
+      "name": "Golden Eagle Pool Construction",
+      "city": "pace-fl",
+      "category": "pool-installation",
+      "status": "pending",
+      "sourceUrl": "https://gepool.com/",
+      "sourceVerifiedAt": "2026-12-14",
+      "officialStatus": 200,
+      "officialDestination": "https://gepool.com/",
+      "reason": "The company names Pace Island in the Fleming Island market. The official site does not support work for the separate city of Pace, Florida."
+    },
+    {
+      "name": "Emergency Standby Power LLC",
+      "city": "fort-walton-beach-fl",
+      "category": "generator-installation",
+      "status": "already_listed",
+      "sourceUrl": "https://emergencystandbypowerllc.kohlergeneratordealer.com/service/installation",
+      "sourceVerifiedAt": "2026-12-14",
+      "officialStatus": 200,
+      "officialDestination": "https://www.kohlerhomeenergy.rehlko.com/find-a-dealer",
+      "reason": "The old dealer link redirects to a general generator dealer locator. The historical business is already listed and the linked destination needs review."
+    },
+    {
+      "name": "WPR Inc.",
+      "city": "pensacola-fl",
+      "category": "septic-services",
+      "status": "already_listed",
+      "sourceUrl": "https://www.wprincfl.com/faqs",
+      "sourceVerifiedAt": "2026-12-14",
+      "officialStatus": 200,
+      "officialDestination": "https://www.wprincfl.com/faqs",
+      "reason": "The official site substantiates Pensacola household septic work. The same identity already occupies the target placement."
+    },
+    {
+      "name": "Ake's Septic Tank",
+      "city": "panama-city-fl",
+      "category": "septic-services",
+      "status": "pending",
+      "sourceUrl": null,
+      "sourceVerifiedAt": "2026-12-14",
+      "officialStatus": null,
+      "officialDestination": null,
+      "reason": "The regional public health contractor list corroborates licensing in Gulf County. A working official business site and city coverage remain unverified.",
+      "corroborationUrls": [
+        "https://gulf.floridahealth.gov/wp-content/uploads/sites/24/2025/05/abandonment-packet.pdf"
+      ]
+    },
+    {
+      "name": "A1 Septic Tank Service",
+      "city": "panama-city-fl",
+      "category": "septic-services",
+      "status": "pending",
+      "sourceUrl": null,
+      "sourceVerifiedAt": "2026-12-14",
+      "officialStatus": null,
+      "officialDestination": null,
+      "reason": "The state license corroborates an operator in Southport. A working official business site and the target city's service coverage remain unverified.",
+      "corroborationUrls": [
+        "https://gulf.floridahealth.gov/wp-content/uploads/sites/24/2025/05/abandonment-packet.pdf"
+      ]
+    },
+    {
+      "name": "Overhead Door Professional Services",
+      "city": "panama-city-fl",
+      "category": "garage-door-repair",
+      "status": "pending",
+      "sourceUrl": "https://www.overheadprofessionaldoors.com/",
+      "sourceVerifiedAt": "2026-12-14",
+      "officialStatus": 404,
+      "officialDestination": "https://www.overheadprofessionaldoors.com/",
+      "reason": "The old domain displayed a website expiration notice. Working first-party identity and city coverage remain unverified."
+    },
+    {
+      "name": "Cockrell's Body Shop",
+      "city": "daphne-al",
+      "category": "auto-body-collision",
+      "status": "already_listed",
+      "sourceUrl": "https://cockrellsbodyshop.com/",
+      "sourceVerifiedAt": "2026-12-14",
+      "officialStatus": 200,
+      "officialDestination": "https://cockrellsbodyshop.com/",
+      "reason": "The current website identifies independently operated Daphne and Spanish Fort shops. The separately acquired Bay Minette and Robertsdale locations do not establish ownership of the two remaining shops.",
+      "corroborationUrls": [
+        "https://classiccollision.com/news/classic-collision-acquires-location-in-alabama/"
+      ]
+    },
+    {
+      "name": "Universal Collision",
+      "city": "tallahassee-fl",
+      "category": "auto-body-collision",
+      "status": "rejected",
+      "sourceUrl": "https://universalcollision.com/",
+      "sourceVerifiedAt": "2026-12-14",
+      "officialStatus": 200,
+      "officialDestination": "https://www.gerbercollision.com/",
+      "reason": "The legacy domain now redirects to Gerber. Gerber's official release confirms its acquisition of the three Tallahassee shops, and the legacy domain is included in the public exclusion.",
+      "corroborationUrls": [
+        "https://www.gerbercollision.com/news/gerber-collision-glass-acquires-three-repair-centers-in-tallahassee-florida"
+      ]
+    }
+  ]
+}
