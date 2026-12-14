@@ -55,6 +55,16 @@ Keep every credential server-only. None belongs in NEXT_PUBLIC_ variables. Use s
 3. Require affirmative opt-in for all marketing, including promotional updates. The separate US prospecting review described below never counts as consent. Record evidence, date, applicable jurisdiction, source and verified email. A listing, public address, inquiry or claim alone is insufficient. Never route prospecting through Resend. Review recipient jurisdiction, lawful basis, sender identity, subject accuracy, ad disclosure, mailing address, offer terms, opt-out functionality and privacy notice before approval. Review customized copy manually. The template renderer controls the footer, it cannot verify physical address ownership or legal sufficiency. Retain minimal evidence and protect audit and suppression data. Review retention and privacy obligations before launch.
 4. Use Settings for daily UTC caps and emergency pause. The worker reserves at most 10 messages per invocation with a five-minute lease and a one-day same-address cooldown. It checks prior steps, consent, claims, purchases, recipient changes, suppression and approval. A job UUID is reused as the idempotency key. Retry transient failures up to four attempts. Investigate uncertain outcomes after 23 hours manually. Pausing cannot recall a message already handed to the provider. Monitor failed/stopped jobs, delivery events and webhook retries before increasing limits.
 
+## Scheduling after approval
+
+This branch leaves Vercel Cron unscheduled. The worker remains available at `/api/outreach/cron`. Keep scheduling off while outreach is disabled. The second linked Vercel project rejected the 15-minute interval on its Hobby plan.
+
+After approval, configure the worker secret and confirm that all projects receiving the configuration support the interval. To run the worker every 15 minutes, add this schedule to the root `vercel.json` and verify that only the intended production project runs it.
+
+```json
+{"crons":[{"path":"/api/outreach/cron","schedule":"*/15 * * * *"}]}
+```
+
 ## Operating the workspace
 
 - Select membership, Pensacola, FL, Roofing, unclaimed and eligible. Review count, excluded contacts, duplicate addresses, messages, offsets and start time. Limit each draft to 200 recipients. A separate approval is required. Recreate the draft if the audience, sender or templates changed. For website proposals select website and filter to the intended business. No pricing is collected automatically.
