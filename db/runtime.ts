@@ -258,6 +258,25 @@ export async function upsertBusinessRecord(business: Business) {
   );
 }
 
+// Only apply read-time entitlements. Never persist a promotional tier in Stripe state.
+export async function withFounding<T extends Business>(rows: T[]): Promise<T[]> {
+  if (config('CRM_TRIALS') !== 'tested' || !databaseConfigured()) return rows;
+  try {
+    const active = new Set((await sqlAll<{id:string}>('SELECT id FROM crm_trial WHERE expiry > ?', [Date.now()])).map(x=>x.id));
+    return rows.map(row=>row.tier==='free' && active.has(canonicalSlug(row)) ? {...row, tier:'enhanced'} : row);
+  } catch { return rows; }
+}
+
+// Admin only. Fail closed on read failures instead of falling back to stale seed data.
+export async function outreachDirectory(snapshot?: Business[]) {
+  const rows = snapshot ?? await sqlAll<Business>('SELECT * FROM businesses ORDER BY owner_email IS NOT NULL DESC, updated_at DESC');
+  const overrides = new Map<string,Business>();
+  for(const row of rows) if(!overrides.has(canonicalSlug(row))) overrides.set(canonicalSlug(row),row);
+  const ids = new Set(publicDirectory.map(x=>x.id));
+  return publicDirectory.map(b=>mergeBusiness(b,overrides.get(canonicalSlug(b))))
+    .concat(rows.filter(b=>!ids.has(b.id))).filter(isPublicDirectoryBusiness);
+}
+
 export async function listBusinesses(region?: string, trade?: string, limit = 200): Promise<Business[]> {
   const base = publicDirectory.filter((business) => (!region || business.region === region) && (!trade || business.trade === trade));
   let databaseRows: Business[] = [];
@@ -283,7 +302,7 @@ export async function listBusinesses(region?: string, trade?: string, limit = 20
   }
 
   const seen = new Set<string>();
-  return combined
+  return (await withFounding(combined))
     .filter(isPublicDirectoryBusiness)
     .filter((business) => {
       let website = business.website.trim().toLowerCase().replace(/\/+$/, '');
@@ -545,7 +564,7 @@ export async function getBusinessProfile(slug: string, options: { includeExclude
     placements,
   };
   const legacy = direct.slug === slug && mainSlug !== slug;
-  return { profile, legacy };
+  return { profile: (await withFounding([profile]))[0], legacy };
 }
 
 export async function sha256(text: string): Promise<string> {
@@ -557,3 +576,4 @@ export async function sha256(text: string): Promise<string> {
 export function randomToken() {
   return Array.from(crypto.getRandomValues(new Uint8Array(32)), (byte) => byte.toString(16).padStart(2, '0')).join('');
 }
+

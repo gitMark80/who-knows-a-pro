@@ -15,7 +15,14 @@ function testOutbox() {
   return config('VERCEL') ? '' : config('EMAIL_OUTBOX_FILE');
 }
 
+// Keep every transport offline on the CRM preview, even with inherited mail credentials.
+function crmPreview() {
+  return config('VERCEL_ENV') === 'preview' &&
+    (config('VERCEL_GIT_COMMIT_REF') === 'dev/outreach-crm' || config('CRM_ENABLED') === 'true');
+}
+
 export function emailConfigured() {
+  if (crmPreview()) return false;
   return Boolean(testOutbox() || (config('RESEND_API_KEY') && config('CLAIM_EMAIL_FROM')));
 }
 
@@ -24,6 +31,7 @@ export function brandedEmail(subject: string, html: string) {
 }
 
 export async function sendEmail(to: string, subject: string, html: string) {
+  if (crmPreview()) throw new Error('Email disabled in CRM preview');
   const outbox = testOutbox();
   if (outbox) {
     const { appendFile } = await import('node:fs/promises');

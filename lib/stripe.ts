@@ -7,6 +7,7 @@ export function stripe() {
   if (stripeClient) return stripeClient;
   const secretKey = config('STRIPE_SECRET_KEY');
   if (!secretKey) throw new Error('STRIPE_SECRET_KEY is not configured');
+  if (config('VERCEL_ENV') === 'preview' && !secretKey.startsWith('sk_test_')) throw new Error('Preview requires Stripe test credentials');
   if (!secretKey.startsWith('sk_test_') && config('STRIPE_LIVE_MODE') !== 'true') {
     throw new Error('Live Stripe keys are disabled until STRIPE_LIVE_MODE=true is explicitly set');
   }

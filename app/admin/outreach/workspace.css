@@ -1,0 +1,268 @@
+.outreach {
+  --ink: #142c4c;
+  --line: #dce4ec;
+  display: grid;
+  grid-template-columns: 230px minmax(0, 1fr);
+  background: #f5f7fa;
+  color: var(--ink);
+  font:
+    14px/1.5 Arial,
+    sans-serif;
+  min-height: 100vh;
+  overflow-wrap: anywhere;
+}
+.outreach * {
+  box-sizing: border-box;
+}
+.outreach aside {
+  background: var(--ink);
+  padding: 32px 14px;
+  color: white;
+}
+.outreach aside a {
+  font-weight: 900;
+  font-size: 17px;
+  color: white;
+  text-decoration: none;
+  padding-left: 8px;
+}
+.outreach aside span {
+  color: #ec7d2c;
+}
+.outreach small {
+  display: block;
+  color: #597086;
+  font-size: 12px;
+  font-weight: 500;
+}
+.outreach aside small {
+  color: #b9cada;
+  letter-spacing: 2px;
+  margin: 6px 8px 24px;
+  font-size: 10px;
+}
+.outreach section {
+  padding: clamp(14px, 3vw, 48px);
+  min-width: 0;
+}
+.outreach fieldset {
+  padding: 0;
+  margin: 0;
+  border: 0;
+  min-width: 0;
+}
+.outreach button {
+  background: white;
+  color: var(--ink);
+  font: inherit;
+  font-weight: 700;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 10px 14px;
+  cursor: pointer;
+}
+.outreach nav button {
+  display: block;
+  text-align: left;
+  width: 100%;
+  background: none;
+  color: #e5eef7;
+  border: none;
+  padding: 14px 10px;
+}
+.outreach button:hover,
+.outreach button.active,
+.outreach button.primary {
+  background: #ec7d2c;
+  color: #142238;
+}
+.outreach button.stop {
+  color: #a53122;
+  border-color: #e5b9b0;
+  background: #fff8f6;
+}
+.outreach button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+.outreach h1,
+.outreach h2,
+.outreach h3 {
+  font-weight: 800;
+  margin: 8px 0;
+  line-height: 1.2;
+  margin-right: auto;
+}
+.outreach h1 {
+  font-size: 30px;
+  letter-spacing: -1px;
+}
+.outreach h2 {
+  font-size: 21px;
+}
+.outreach h3 {
+  font-size: 16px;
+}
+.outreach p {
+  margin: 12px 0;
+  color: #506680;
+}
+.outreach article,
+.outreach dialog {
+  background: white;
+  border: 1px solid var(--line);
+  padding: 20px;
+  border-radius: 16px;
+  margin: 12px 0;
+  min-width: 0;
+  color: var(--ink);
+}
+.outreach dialog {
+  width: min(800px, 96vw);
+  max-height: 92dvh;
+  margin: auto;
+}
+.outreach dialog::backdrop {
+  background: #142c4c99;
+}
+.outreach .o-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 14px 0;
+}
+.outreach .o-grid,
+.outreach .o-columns,
+.outreach .o-record {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(175px, 100%), 1fr));
+  gap: 12px;
+  margin: 12px 0;
+}
+.outreach .o-columns {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.outreach .o-grid article {
+  margin: 0;
+}
+.outreach .o-grid strong {
+  display: block;
+  font-size: 26px;
+  letter-spacing: -0.7px;
+  margin-top: 8px;
+}
+.outreach .o-record {
+  grid-template-columns: 1.5fr 1.2fr 1fr 1fr;
+  text-align: left;
+  align-items: center;
+  width: 100%;
+  margin: 6px 0;
+  padding: 15px;
+}
+.outreach .o-record:hover {
+  background: #ffefe2;
+}
+.outreach label {
+  display: block;
+  text-transform: capitalize;
+  font-size: 13px;
+  font-weight: bold;
+  min-width: 0;
+  margin: 5px 0;
+}
+.outreach input,
+.outreach textarea,
+.outreach select {
+  display: block;
+  font:
+    14px Arial,
+    sans-serif;
+  padding: 10px;
+  border: 1px solid #bdcbd9;
+  border-radius: 8px;
+  width: 100%;
+  margin-top: 4px;
+  background: white;
+  color: var(--ink);
+  line-height: 1.4;
+}
+.outreach input[type="checkbox"] {
+  display: inline;
+  width: auto;
+  margin: 0 6px;
+}
+.outreach iframe {
+  width: 100%;
+  height: 520px;
+  border: 0;
+}
+.outreach pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font: 14px/1.5 monospace;
+}
+.outreach summary {
+  cursor: pointer;
+  margin: 10px 0;
+}
+.outreach .o-board {
+  display: flex;
+  gap: 12px;
+  overflow: auto;
+  min-height: 420px;
+}
+.outreach .o-board > div {
+  flex: 0 0 242px;
+  background: #e6edf5;
+  padding: 10px;
+  border-radius: 14px;
+}
+.outreach .o-board article {
+  padding: 10px;
+}
+.outreach .o-bar {
+  display: grid;
+  grid-template-columns: 85px 1fr 95px;
+  gap: 10px;
+  margin: 10px 0;
+}
+.outreach .o-bar i {
+  background: #27715c;
+  border-radius: 6px;
+}
+.outreach [role="alert"] {
+  color: #a53122;
+}
+@media (max-width: 850px) {
+  .outreach {
+    display: block;
+  }
+  .outreach aside {
+    padding: 14px;
+  }
+  .outreach aside small {
+    display: none;
+  }
+  .outreach nav {
+    display: flex;
+    overflow: auto;
+    margin-top: 10px;
+  }
+  .outreach nav button {
+    width: auto;
+    white-space: nowrap;
+  }
+  .outreach .o-columns {
+    display: block;
+  }
+  .outreach .o-record {
+    grid-template-columns: 1fr 1fr;
+  }
+  .outreach article {
+    padding: 14px;
+  }
+  .outreach h1 {
+    width: 100%;
+  }
+}

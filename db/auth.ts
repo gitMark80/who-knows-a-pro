@@ -1,5 +1,5 @@
 import { cookies } from 'next/headers';
-import { config, databaseConfigured, getBusiness, sha256, sqlOne, type Business } from '@/db/runtime';
+import { withFounding, config, databaseConfigured, getBusiness, sha256, sqlOne, type Business } from '@/db/runtime';
 
 export async function currentBusiness(): Promise<Business | null> {
   if (!databaseConfigured()) return null;
@@ -10,7 +10,8 @@ export async function currentBusiness(): Promise<Business | null> {
     [await sha256(token), Date.now()],
   );
   if (!session) return null;
-  return getBusiness(session.business_id);
+  const business = await getBusiness(session.business_id);
+  return business ? (await withFounding([business]))[0] : null;
 }
 
 export async function currentAdminEmail(): Promise<string | null> {
@@ -23,5 +24,6 @@ export async function currentAdminEmail(): Promise<string | null> {
   );
   if (!session) return null;
   const adminEmail = config('ADMIN_EMAIL').toLowerCase();
-  return session.email.toLowerCase() === adminEmail ? session.email : null;
+  return adminEmail && session.email.toLowerCase() === adminEmail ? session.email : null;
 }
+

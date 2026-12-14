@@ -22,6 +22,10 @@ export default async function VerifyClaimPage({ searchParams }: { searchParams: 
         <p className="mt-3 leading-7 text-slate-600">One more click confirms it’s really you. This step keeps automated email scanners from using your link before you do.</p>
         <form action="/api/verify-claim" method="post" className="mt-7">
           <input type="hidden" name="token" value={value}/>
+          {process.env.CRM_ENABLED === 'true' && <label className="mb-5 flex items-start gap-3 text-left text-sm text-slate-700">
+            <input type="checkbox" name="directoryUpdates" value="yes" className="mt-1 size-4 shrink-0"/>
+            <span>Email me occasional Who Knows a Pro membership updates and offers at this verified address. This is optional. I can unsubscribe at any time. Account, security and billing messages are separate.</span>
+          </label>}
           <button type="submit" className="h-12 w-full rounded-xl bg-[#ec7d2c] px-5 font-extrabold text-white hover:bg-[#d96c20]">Confirm and continue</button>
         </form>
         <p className="mt-4 text-xs leading-5 text-slate-500">The link works once and expires 24 hours after it was sent.</p>
