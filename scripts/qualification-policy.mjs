@@ -27,7 +27,13 @@ export function validateQualifyingCandidate(candidate, { catalog, finalUrl } = {
   assert(candidate.officialWebsiteFinalUrl?.startsWith('https://'), `Official final URL missing for ${label}`);
   assert(typeof candidate.evidenceNote === 'string' && candidate.evidenceNote.length >= 100, `Joint placement evidence missing for ${label}`);
 
-  const combined = [candidate.evidenceNote, candidate.customerEvidence, candidate.providerEvidence, candidate.officialServiceExcerpt].join(' ');
+  const combined = [
+    candidate.evidenceNote,
+    candidate.customerEvidence,
+    candidate.providerEvidence,
+    candidate.officialServiceExcerpt,
+    candidate.officialPolicyExcerpt,
+  ].join(' ');
   const refersQuotationsToPartners = /\bpartner companies to fulfill some or all of the services\b/i.test(combined);
   const forwardsCallsToIndependentContractor = /\bcalls? (?:may|can|will) be forwarded to an independent (?:electrical |plumbing |service )?contractor\b/i.test(combined);
   const contractorQuotesAndPerformsOwnWork = /\bquotes and performs (?:its|their) own work\b/i.test(combined);

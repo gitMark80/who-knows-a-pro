@@ -517,6 +517,8 @@ export const excludedWebsiteDomains = [
   'asppoolco.com',
   'belfor.com',
   'bluehaven.com',
+  // Gulf Coast website of the national Blue Haven Pools brand.
+  'bluehavenpotg.com',
   'certapro.com',
   'chemdryacadiana.com',
   'chemdrynona.com',
