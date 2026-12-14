@@ -56,9 +56,1530 @@
   },
   "stagedPlacements": 11,
   "stagedNewIdentities": 7,
-  "distinctNewBusinessesLiveVerified": 0,
+  "distinctNewBusinessesLiveVerified": 7,
   "targetNewBusinesses": 1000,
-  "publicationStatus": "staged",
+  "publicationStatus": "production_deployed",
   "officialDomainsScreened": 141,
-  "documentedPendingCandidates": 24
+  "documentedPendingCandidates": 25,
+  "productionDeployment": {
+    "commit": "208c1ce902f3f0bd187e57b00fcbe800bc5a21f7",
+    "id": "dpl_Feq3AKuSfX9mLXpSkPFB4h1DUq66",
+    "state": "READY",
+    "url": "https://vercel.com/gitmark80s-projects/who-knows-a-pro/Feq3AKuSfX9mLXpSkPFB4h1DUq66",
+    "ci": "success",
+    "workflowId": 49415588909
+  },
+  "newBusinessTargetShortfall": 993,
+  "newBusinessPlacementsLiveVerified": 9,
+  "baselineBusinessPlacementsLiveVerified": 2,
+  "nationalPublicPlacementsRemoved": 0,
+  "placementsAwaitingDeployment": 0,
+  "placementsAwaitingLiveVerification": 0,
+  "historicalFlagsAndRechecks": 7,
+  "observedCoverage": {
+    "total": 1120,
+    "displayAtLeast20": 315,
+    "displayBelow20": 805,
+    "displayEmpty": 0,
+    "displayDeficit": 5453,
+    "verifiedAtLeast20": 0,
+    "provenBelow20": 875,
+    "fullyAuditedBelow20": 11,
+    "qualifyingEmpty": 1,
+    "unknownExact": 1109,
+    "qualifyingDeficitMinimum": 5897,
+    "qualifyingDeficitExact": null
+  },
+  "unreconciledObservedPageChanges": [],
+  "sourceScreen": [
+    {
+      "domain": "a2zrecoveringpcb.com",
+      "exampleSourceUrl": "https://a2zrecoveringpcb.com/",
+      "observedDestination": "https://a2zrecoveringpcb.com/",
+      "httpStatus": 200,
+      "pageTitle": "A2Z Recovering - Panama City Beach, FL",
+      "baselineIdentityMatches": [],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "affordablegarage.repair",
+      "exampleSourceUrl": "https://affordablegarage.repair/",
+      "observedDestination": "https://affordablegarage.repair/",
+      "httpStatus": 200,
+      "pageTitle": "Garage Door Company | Affordable Garage Door Repair",
+      "baselineIdentityMatches": [
+        "Affordable Garage Door Repair"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "ajsyachtservice.com",
+      "exampleSourceUrl": "https://www.ajsyachtservice.com/",
+      "observedDestination": "https://www.ajsyachtservice.com/",
+      "httpStatus": 200,
+      "pageTitle": "Boat Repair & Yacht Care in Fort Myers | AJ's Yacht Service",
+      "baselineIdentityMatches": [],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "allaboutroofs.com",
+      "exampleSourceUrl": "https://allaboutroofs.com/",
+      "observedDestination": "https://allaboutroofs.com/",
+      "httpStatus": 200,
+      "pageTitle": "Roofing Contractor in Dothan, AL | All About Roofs",
+      "baselineIdentityMatches": [
+        "All About Roofs"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "allseasonspoolal.com",
+      "exampleSourceUrl": "https://allseasonspoolal.com/",
+      "observedDestination": "https://allseasonspoolal.com/",
+      "httpStatus": 200,
+      "pageTitle": "All Seasons Full Service Pool Co. | David Peacock | Montgomery",
+      "baselineIdentityMatches": [
+        "All Seasons Full Service Pool Co."
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "amenappliancerepair.com",
+      "exampleSourceUrl": "https://www.amenappliancerepair.com/",
+      "observedDestination": "https://www.amenappliancerepair.com/",
+      "httpStatus": 200,
+      "pageTitle": "Amen Appliance Repair",
+      "baselineIdentityMatches": [
+        "Amen Appliance Repair"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "americandoorsolutions.squarespace.com",
+      "exampleSourceUrl": "https://americandoorsolutions.squarespace.com/residential",
+      "observedDestination": "https://americandoorsolutions.squarespace.com/residential",
+      "httpStatus": 200,
+      "pageTitle": "Residential | Enhance Your Home Today — American Door Solutions",
+      "baselineIdentityMatches": [],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "andersonpowerservices.com",
+      "exampleSourceUrl": "https://andersonpowerservices.com/about/dothan-local-office/",
+      "observedDestination": "https://andersonpowerservices.com/about/dothan-local-office/",
+      "httpStatus": 200,
+      "pageTitle": "Dothan Local Office - Anderson Power Services",
+      "baselineIdentityMatches": [
+        "Anderson Power Services"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "andersontreeandlawncare.com",
+      "exampleSourceUrl": "https://www.andersontreeandlawncare.com/",
+      "observedDestination": "https://www.andersontreeandlawncare.com/",
+      "httpStatus": 200,
+      "pageTitle": "Tree Services | Crestview, Florida | Anderson Tree & Lawn",
+      "baselineIdentityMatches": [
+        "Anderson Tree & Lawn Care"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "appliancedoctorfl.com",
+      "exampleSourceUrl": "https://appliancedoctorfl.com/",
+      "observedDestination": "https://appliancedoctorfl.com/",
+      "httpStatus": 200,
+      "pageTitle": "Appliance Repair & Gas Services in Panama City, FL",
+      "baselineIdentityMatches": [
+        "Appliance Doctor"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "appliancepensacola.com",
+      "exampleSourceUrl": "https://www.appliancepensacola.com/",
+      "observedDestination": "https://www.appliancepensacola.com/",
+      "httpStatus": 200,
+      "pageTitle": "Home | appliancepensacola.com",
+      "baselineIdentityMatches": [
+        "Budget Appliance Repair of Pensacola"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "applianceserviceauburn.com",
+      "exampleSourceUrl": "https://applianceserviceauburn.com/",
+      "observedDestination": "https://applianceserviceauburn.com/",
+      "httpStatus": 200,
+      "pageTitle": "Appliance repair at your home — Appliance Service Auburn",
+      "baselineIdentityMatches": [
+        "Appliance Service Auburn"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "apsgaragedoor.com",
+      "exampleSourceUrl": "https://www.apsgaragedoor.com/about-us",
+      "observedDestination": "https://www.apsgaragedoor.com/about-us",
+      "httpStatus": 200,
+      "pageTitle": "About Us | APS Garage Door",
+      "baselineIdentityMatches": [
+        "APS Garage Door"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "auburninsulationcompany.com",
+      "exampleSourceUrl": "https://www.auburninsulationcompany.com/",
+      "observedDestination": "https://www.auburninsulationcompany.com/",
+      "httpStatus": 200,
+      "pageTitle": "Expert Insulation Contractor Auburn AL | Auburn Insulation",
+      "baselineIdentityMatches": [
+        "Auburn Insulation"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "auburnpoolcompany.com",
+      "exampleSourceUrl": "https://www.auburnpoolcompany.com/about.html",
+      "observedDestination": "https://www.auburnpoolcompany.com/about.html",
+      "httpStatus": 406,
+      "pageTitle": "Not Acceptable!",
+      "baselineIdentityMatches": [
+        "Clear H2O"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "auburnwindowreplacement.com",
+      "exampleSourceUrl": "https://www.auburnwindowreplacement.com/services/impact-hurricane-windows/",
+      "observedDestination": "https://www.auburnwindowreplacement.com/services/impact-hurricane-windows/",
+      "httpStatus": 200,
+      "pageTitle": "Auburn Impact Window Installation | AL",
+      "baselineIdentityMatches": [],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "baldwinappliance.com",
+      "exampleSourceUrl": "https://baldwinappliance.com/service-areas/fairhope",
+      "observedDestination": "https://baldwinappliance.com/service-areas/fairhope",
+      "httpStatus": 200,
+      "pageTitle": "Appliance repair and heating & air in Fairhope, AL | Baldwin Appliance & HVAC",
+      "baselineIdentityMatches": [
+        "Baldwin Appliance & HVAC"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "bamaflooring.com",
+      "exampleSourceUrl": "https://bamaflooring.com/",
+      "observedDestination": "https://bamaflooring.com/",
+      "httpStatus": 200,
+      "pageTitle": "Bama Flooring Store - Sales and Professional Installations - Foley, AL",
+      "baselineIdentityMatches": [
+        "Bama Flooring"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "batonrougeappliance.com",
+      "exampleSourceUrl": "https://www.batonrougeappliance.com/about/",
+      "observedDestination": "https://www.batonrougeappliance.com/about/",
+      "httpStatus": 200,
+      "pageTitle": "About | Baton Rouge Appliance Repair",
+      "baselineIdentityMatches": [
+        "Baton Rouge Appliance Repair"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "bayseamlessgutters.com",
+      "exampleSourceUrl": "https://www.bayseamlessgutters.com/",
+      "observedDestination": "https://www.bayseamlessgutters.com/",
+      "httpStatus": 200,
+      "pageTitle": "Bay Seamless Gutters | Gutter Services | Panama City, FL",
+      "baselineIdentityMatches": [
+        "Bay Seamless Gutters"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "bluewatermarineelectronicsinc.com",
+      "exampleSourceUrl": "https://bluewatermarineelectronicsinc.com/contact/",
+      "observedDestination": "https://bluewatermarineelectronicsinc.com/contact/",
+      "httpStatus": 200,
+      "pageTitle": "Contact Us - Information Form - Bluewater Marine Electronics, Inc 2025",
+      "baselineIdentityMatches": [
+        "Bluewater Marine Electronics"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "boatservicebarnettllc.com",
+      "exampleSourceUrl": "https://boatservicebarnettllc.com/",
+      "observedDestination": "https://boatservicebarnettllc.com/",
+      "httpStatus": 503,
+      "pageTitle": "",
+      "baselineIdentityMatches": [
+        "Boat Services Barnett LLC"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "boatsunlimitedla.com",
+      "exampleSourceUrl": "https://www.boatsunlimitedla.com/service-department",
+      "observedDestination": "https://www.boatsunlimitedla.com/service-department",
+      "httpStatus": 403,
+      "pageTitle": "Just a moment...",
+      "baselineIdentityMatches": [
+        "Boats Unlimited"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "boatworldinc.com",
+      "exampleSourceUrl": "https://www.boatworldinc.com/services/",
+      "observedDestination": "https://www.boatworldinc.com/services/",
+      "httpStatus": 200,
+      "pageTitle": "Boat Service and Repairs in Biloxi, MS | Boat World",
+      "baselineIdentityMatches": [
+        "Boat World"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "brechmarine.com",
+      "exampleSourceUrl": "https://www.brechmarine.com/index.php/contact-us",
+      "observedDestination": "https://www.brechmarine.com/index.php/contact-us",
+      "httpStatus": 200,
+      "pageTitle": "Contact Us!",
+      "baselineIdentityMatches": [],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "briansmobileboatrepair.com",
+      "exampleSourceUrl": "https://www.briansmobileboatrepair.com/about",
+      "observedDestination": "https://www.briansmobileboatrepair.com/about",
+      "httpStatus": 200,
+      "pageTitle": "Mobile Boat Repair Fort Myers FL | Brian's Mobile Boat Repair",
+      "baselineIdentityMatches": [],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "buckslawnandtreeservicellc.com",
+      "exampleSourceUrl": "https://buckslawnandtreeservicellc.com/",
+      "observedDestination": "https://buckslawnandtreeservicellc.com/",
+      "httpStatus": 200,
+      "pageTitle": "Home - Buck's Lawn and Tree Service",
+      "baselineIdentityMatches": [
+        "Buck's Lawn and Tree Service"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "bugoutwf.com",
+      "exampleSourceUrl": "https://www.bugoutwf.com/about/meet-the-team",
+      "observedDestination": "https://www.bugoutwf.com/about/meet-the-team",
+      "httpStatus": 200,
+      "pageTitle": "Meet Our Team | Bug Out Service | Pest Control",
+      "baselineIdentityMatches": [
+        "Bug Out Service",
+        "Bug Out Service of West Florida"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "callbob.com",
+      "exampleSourceUrl": "https://callbob.com/hvac/residential/spray-foam-insulation/",
+      "observedDestination": "https://callbob.com/hvac/residential/spray-foam-insulation/",
+      "httpStatus": 200,
+      "pageTitle": "Spray Foam Insulation Dothan AL | Bob Woodall",
+      "baselineIdentityMatches": [
+        "Bob Woodall Air Care Systems"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "calsappliancerepair.com",
+      "exampleSourceUrl": "https://www.calsappliancerepair.com/",
+      "observedDestination": "https://www.calsappliancerepair.com/",
+      "httpStatus": 200,
+      "pageTitle": "Appliance Repairs | Niceville, FL | Cal's Appliance Repair",
+      "baselineIdentityMatches": [
+        "Cal's Appliance Repair"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "ceelectricllcal.com",
+      "exampleSourceUrl": "https://www.ceelectricllcal.com/about-us",
+      "observedDestination": "https://www.ceelectricllcal.com/about-us",
+      "httpStatus": 503,
+      "pageTitle": "",
+      "baselineIdentityMatches": [],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "chandlerappliancerepairs.com",
+      "exampleSourceUrl": "https://chandlerappliancerepairs.com/our-services/",
+      "observedDestination": "https://chandlerappliancerepairs.com/our-services/",
+      "httpStatus": 404,
+      "pageTitle": "404 Not Found",
+      "baselineIdentityMatches": [
+        "Chandler Appliance Repair"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "cmdappliancerepair.com",
+      "exampleSourceUrl": "https://www.cmdappliancerepair.com/",
+      "observedDestination": "https://www.cmdappliancerepair.com/",
+      "httpStatus": 200,
+      "pageTitle": "HOME | CMD Appliance Repair",
+      "baselineIdentityMatches": [
+        "CMD Appliance Repair"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "coastallawnsprinkler.com",
+      "exampleSourceUrl": "https://coastallawnsprinkler.com/",
+      "observedDestination": "https://coastallawnsprinkler.com/",
+      "httpStatus": 200,
+      "pageTitle": "Home",
+      "baselineIdentityMatches": [
+        "Coastal Lawn Sprinkler"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "coastaltreeandland.com",
+      "exampleSourceUrl": "https://www.coastaltreeandland.com/",
+      "observedDestination": "https://www.coastaltreeandland.com/",
+      "httpStatus": 200,
+      "pageTitle": "Tree Removal & Tree Service Fairhope AL | Coastal Tree & Land",
+      "baselineIdentityMatches": [
+        "Coastal Tree and Land"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "coastpoolco.com",
+      "exampleSourceUrl": "https://www.coastpoolco.com/",
+      "observedDestination": "https://www.coastpoolco.com/",
+      "httpStatus": 200,
+      "pageTitle": "Coast Pool Company | Gulf Coast Pool Installer | Gulfport, MS, USA",
+      "baselineIdentityMatches": [
+        "Coast Pool Company"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "cochranpools.com",
+      "exampleSourceUrl": "https://cochranpools.com/services/",
+      "observedDestination": "https://cochranpools.com/services/",
+      "httpStatus": 200,
+      "pageTitle": "Services | Cochran Pools",
+      "baselineIdentityMatches": [
+        "Cochran Pools"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "colsonselectric.com",
+      "exampleSourceUrl": "https://www.colsonselectric.com/",
+      "observedDestination": "https://www.colsonselectric.com/",
+      "httpStatus": 200,
+      "pageTitle": "Electrician in Crestview, FL | Colson's Electrical Services",
+      "baselineIdentityMatches": [
+        "Colson's Electrical Services"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "concretecontractorgulfport.com",
+      "exampleSourceUrl": "https://concretecontractorgulfport.com/",
+      "observedDestination": "https://concretecontractorgulfport.com/",
+      "httpStatus": 530,
+      "pageTitle": "",
+      "baselineIdentityMatches": [
+        "Kemp's Construction & Lawn Care"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "cosbyheatingcooling.com",
+      "exampleSourceUrl": "https://www.cosbyheatingcooling.com/appliance-repair",
+      "observedDestination": "https://www.cosbyheatingcooling.com/appliance-repair",
+      "httpStatus": 200,
+      "pageTitle": "Appliance Maintenance | Dothan, AL | Cosby's Heating & Cooling - Appliance Services, Inc",
+      "baselineIdentityMatches": [
+        "Cosby's Heating & Cooling - Appliance Services"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "customserviceco.com",
+      "exampleSourceUrl": "https://www.customserviceco.com/about",
+      "observedDestination": "https://www.customserviceco.com/about",
+      "httpStatus": 200,
+      "pageTitle": "About | Custom Marine Service LLC",
+      "baselineIdentityMatches": [
+        "Custom Marine Service"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "davidwademarine.com",
+      "exampleSourceUrl": "https://www.davidwademarine.com/",
+      "observedDestination": "https://www.davidwademarine.com/",
+      "httpStatus": 200,
+      "pageTitle": "David Wade Marine - Baton Rouge, Louisiana",
+      "baselineIdentityMatches": [
+        "David Wade Marine"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "davisappliances.com",
+      "exampleSourceUrl": "https://www.davisappliances.com/",
+      "observedDestination": "https://www.davisappliances.com/",
+      "httpStatus": 200,
+      "pageTitle": "Davis Appliance | Household appliance service, parts, installation, and repair",
+      "baselineIdentityMatches": [
+        "Davis Appliance"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "dempseystreeandland.com",
+      "exampleSourceUrl": "https://www.dempseystreeandland.com/",
+      "observedDestination": "https://www.dempseystreeandland.com/",
+      "httpStatus": 200,
+      "pageTitle": "Dempsey's Tree & Land Development, LLC | Pensacola, FL | Tree Service Company",
+      "baselineIdentityMatches": [
+        "Dempsey's Tree & Land",
+        "Dempsey's Tree & Land Development"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "diventreeservices.com",
+      "exampleSourceUrl": "https://www.diventreeservices.com/",
+      "observedDestination": "https://www.diventreeservices.com/",
+      "httpStatus": 200,
+      "pageTitle": "Residential Tree & Stump Removal, Tree Care & Trimming Service Company Crestview FL - Diven Tree Services",
+      "baselineIdentityMatches": [
+        "Diven Tree Services"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "dobbsappliance.com",
+      "exampleSourceUrl": "https://dobbsappliance.com/",
+      "observedDestination": "https://dobbsappliance.com/",
+      "httpStatus": 200,
+      "pageTitle": "Dobbs appliance repair llc",
+      "baselineIdentityMatches": [
+        "Dobbs Appliance Repair LLC"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "doorresponders.com",
+      "exampleSourceUrl": "https://doorresponders.com/",
+      "observedDestination": "https://doorresponders.com/",
+      "httpStatus": 200,
+      "pageTitle": "Garage Door Repair - Door Responders",
+      "baselineIdentityMatches": [
+        "Door Responders"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "dothanconcretecontractor.com",
+      "exampleSourceUrl": "https://www.dothanconcretecontractor.com/terms-and-conditions",
+      "observedDestination": "https://www.dothanconcretecontractor.com/terms-and-conditions",
+      "httpStatus": 200,
+      "pageTitle": "Terms and Conditions | Dothan Concrete Company",
+      "baselineIdentityMatches": [],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "dothaninsulation.com",
+      "exampleSourceUrl": "https://www.dothaninsulation.com/terms-and-conditions",
+      "observedDestination": "https://www.dothaninsulation.com/terms-and-conditions",
+      "httpStatus": 200,
+      "pageTitle": "Terms and Conditions | Dothan Insulation",
+      "baselineIdentityMatches": [
+        "Dothan Insulation"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "dothansprayfoaminsulation.com",
+      "exampleSourceUrl": "https://dothansprayfoaminsulation.com/contact-us.html",
+      "observedDestination": "https://dothansprayfoaminsulation.com/contact-us.html",
+      "httpStatus": 200,
+      "pageTitle": "Contact Us | Dothan, AL",
+      "baselineIdentityMatches": [],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "emeraldcoastmarine.com",
+      "exampleSourceUrl": "https://www.emeraldcoastmarine.com/canvas-upholstery/",
+      "observedDestination": "https://www.emeraldcoastmarine.com/canvas-upholstery/",
+      "httpStatus": 403,
+      "pageTitle": "",
+      "baselineIdentityMatches": [],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "emeraldcoasttrees.com",
+      "exampleSourceUrl": "https://emeraldcoasttrees.com/services/tree-trimming/",
+      "observedDestination": "https://emeraldcoasttrees.com/services/tree-trimming/",
+      "httpStatus": 200,
+      "pageTitle": "Tree Trimming – Fort Walton Beach Tree Care Company | Tree Trimming & Tree Removal In Ft Walton Beach",
+      "baselineIdentityMatches": [
+        "All About Trees on the Emerald Coast"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "englishpoolinc.com",
+      "exampleSourceUrl": "https://www.englishpoolinc.com/",
+      "observedDestination": "https://www.englishpoolinc.com/",
+      "httpStatus": 200,
+      "pageTitle": "English Pool Inc.",
+      "baselineIdentityMatches": [
+        "English Pool, Inc."
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "exodusmarineservices.com",
+      "exampleSourceUrl": "https://www.exodusmarineservices.com/",
+      "observedDestination": "https://www.exodusmarineservices.com/",
+      "httpStatus": 200,
+      "pageTitle": "Mobile Boat Repair & Boating Instruction | Mobile AL • Gulfport MS • Pensacola FL | Exodus Marine Services",
+      "baselineIdentityMatches": [
+        "Exodus Marine Services"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "fairhopeappliancerepair.com",
+      "exampleSourceUrl": "https://fairhopeappliancerepair.com/",
+      "observedDestination": "https://fairhopeappliancerepair.com/",
+      "httpStatus": 200,
+      "pageTitle": "Fairhope Appliance Repair | (251) 286-9379",
+      "baselineIdentityMatches": [],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "fatherandsonlandscape.com",
+      "exampleSourceUrl": "https://fatherandsonlandscape.com/services/pest-control/navarre-fl",
+      "observedDestination": "https://fatherandsonlandscape.com/services/pest-control/navarre-fl",
+      "httpStatus": 200,
+      "pageTitle": "Pest Control in Navarre, FL | Reliable Service Since 2003 | Pest Control Near Me | Father and Son",
+      "baselineIdentityMatches": [
+        "Father and Son Pest and Lawn Solutions"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "floordelisflooringsupply.com",
+      "exampleSourceUrl": "https://www.floordelisflooringsupply.com/copy-of-installers-contractors",
+      "observedDestination": "https://www.floordelisflooringsupply.com/copy-of-installers-contractors",
+      "httpStatus": 200,
+      "pageTitle": "Installers/Contractors | Floor-De-Lis Flooring Supply",
+      "baselineIdentityMatches": [],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "fortwaltonbeachinsulation.com",
+      "exampleSourceUrl": "https://www.fortwaltonbeachinsulation.com/terms-and-conditions",
+      "observedDestination": "https://www.fortwaltonbeachinsulation.com/terms-and-conditions",
+      "httpStatus": 200,
+      "pageTitle": "Terms and Conditions | Fort Walton Beach Insulation",
+      "baselineIdentityMatches": [],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "front2backboatservice.com",
+      "exampleSourceUrl": "https://www.front2backboatservice.com/",
+      "observedDestination": "https://www.front2backboatservice.com/",
+      "httpStatus": 200,
+      "pageTitle": "Marine Shop | Baton Rouge, LA | Front 2 Back Boat Service",
+      "baselineIdentityMatches": [
+        "Front 2 Back Boat Service"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "gandlaluminum.com",
+      "exampleSourceUrl": "https://gandlaluminum.com/contact/",
+      "observedDestination": "https://gandlaluminum.com/contact/",
+      "httpStatus": 200,
+      "pageTitle": "Contact G&L - G&L Aluminum Inc. | Seamless Rain Gutters",
+      "baselineIdentityMatches": [
+        "G&L Aluminum Inc."
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "garagedoorrepairfortwalton.com",
+      "exampleSourceUrl": "https://garagedoorrepairfortwalton.com/",
+      "observedDestination": "https://chaitanyainternational.com/terms-of-services/",
+      "httpStatus": 301,
+      "pageTitle": "",
+      "baselineIdentityMatches": [],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "glassiq.net",
+      "exampleSourceUrl": "https://glassiq.net/service-area/sarasota/",
+      "observedDestination": "https://glassiq.net/service-area/sarasota/",
+      "httpStatus": 200,
+      "pageTitle": "Impact Windows & Doors in Sarasota, FL | Local Installer — GlassIQ",
+      "baselineIdentityMatches": [],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "gspsmarine.com",
+      "exampleSourceUrl": "https://www.gspsmarine.com/service-request-boats-dealership--xservice_request",
+      "observedDestination": "https://www.gspsmarine.com/service-request-boats-dealership--xservice_request",
+      "httpStatus": 200,
+      "pageTitle": "Service Request | GSPS Marine | Gulf Shores Alabama",
+      "baselineIdentityMatches": [
+        "GSPS Marine"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "gulfcoastgaragepros.com",
+      "exampleSourceUrl": "https://gulfcoastgaragepros.com/",
+      "observedDestination": "https://gulfcoastgaragepros.com/",
+      "httpStatus": 200,
+      "pageTitle": "Fairhope AL - Garage Door Repair",
+      "baselineIdentityMatches": [
+        "Gulf Coast Garage Pros"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "gulfcoastpoolandspa.com",
+      "exampleSourceUrl": "https://www.gulfcoastpoolandspa.com/in-ground-pools",
+      "observedDestination": "https://www.gulfcoastpoolandspa.com/in-ground-pools",
+      "httpStatus": 200,
+      "pageTitle": "In-Ground Pools | Pensacola & Pace, FL | Gulf Coast Pool and Spa Inc.",
+      "baselineIdentityMatches": [
+        "Gulf Coast Pool & Spa",
+        "Gulf Coast Pool and Spa"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "handymandestin.com",
+      "exampleSourceUrl": "https://www.handymandestin.com/",
+      "observedDestination": "https://www.handymandestin.com/",
+      "httpStatus": 200,
+      "pageTitle": "Destin Handyman",
+      "baselineIdentityMatches": [
+        "Destin Handyman"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "hernandezlawnscape.com",
+      "exampleSourceUrl": "https://hernandezlawnscape.com/services/sprinkler-system-repair/",
+      "observedDestination": "https://hernandezlawnscape.com/services/sprinkler-system-repair/",
+      "httpStatus": 403,
+      "pageTitle": "Attention Required! | Cloudflare",
+      "baselineIdentityMatches": [
+        "Hernandez Lawnscape"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "hurricanewindowssarasota.com",
+      "exampleSourceUrl": "https://hurricanewindowssarasota.com/about/",
+      "observedDestination": "https://hurricanewindowssarasota.com/about/",
+      "httpStatus": 200,
+      "pageTitle": "About",
+      "baselineIdentityMatches": [],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "icdatpestcontrol.com",
+      "exampleSourceUrl": "https://icdatpestcontrol.com/about-us/",
+      "observedDestination": "https://icdatpestcontrol.com/about-us/",
+      "httpStatus": 200,
+      "pageTitle": "About Us – I Can do All Things Pest Control",
+      "baselineIdentityMatches": [
+        "I Can Do All Things Pest Control"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "independentappliance.com",
+      "exampleSourceUrl": "https://www.independentappliance.com/",
+      "observedDestination": "https://www.independentappliance.com/",
+      "httpStatus": 200,
+      "pageTitle": "Independent Appliance | Appliance Repair & Parts in Panama City, FL",
+      "baselineIdentityMatches": [
+        "Independent Appliance"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "jandbapplianceal.com",
+      "exampleSourceUrl": "https://www.jandbapplianceal.com/refrigerator-repair-services",
+      "observedDestination": "https://www.jandbapplianceal.com/refrigerator-repair-services",
+      "httpStatus": 200,
+      "pageTitle": "J and B Appliance Repair-About Us",
+      "baselineIdentityMatches": [
+        "J & B Appliance Repair"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "jandlelectricservice.com",
+      "exampleSourceUrl": "https://jandlelectricservice.com/electrical-service-dothan-al/",
+      "observedDestination": "https://jandlelectricservice.com/electrical-service-dothan-al/",
+      "httpStatus": 200,
+      "pageTitle": "Generator Transfer Switch Installation Dothan | J&L Electric Service",
+      "baselineIdentityMatches": [],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "johnsondiesel.com",
+      "exampleSourceUrl": "https://www.johnsondiesel.com/diesel-marine",
+      "observedDestination": "https://www.johnsondiesel.com/diesel-marine",
+      "httpStatus": 200,
+      "pageTitle": "Johnson Diesel Marine in Biloxi",
+      "baselineIdentityMatches": [
+        "Johnson Diesel"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "johnsonsupholsteryllc.lovable.app",
+      "exampleSourceUrl": "https://johnsonsupholsteryllc.lovable.app/services",
+      "observedDestination": "https://johnsonsupholsteryllc.lovable.app/services",
+      "httpStatus": 200,
+      "pageTitle": "Services — Johnson's Upholstery LLC",
+      "baselineIdentityMatches": [],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "josephservicesmarine.com",
+      "exampleSourceUrl": "https://www.josephservicesmarine.com/",
+      "observedDestination": "https://www.josephservicesmarine.com/",
+      "httpStatus": 200,
+      "pageTitle": "Marine Repair & Maintenance | Joseph Marine Services",
+      "baselineIdentityMatches": [],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "kmgwindows.com",
+      "exampleSourceUrl": "https://www.kmgwindows.com/services",
+      "observedDestination": "https://www.kmgwindows.com/services",
+      "httpStatus": 401,
+      "pageTitle": "Private Site",
+      "baselineIdentityMatches": [],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "leesonlandscape.com",
+      "exampleSourceUrl": "https://leesonlandscape.com/landscape-installation-enhancements/",
+      "observedDestination": "https://leesonlandscape.com/landscape-installation-enhancements/",
+      "httpStatus": 403,
+      "pageTitle": "Attention Required! | Cloudflare",
+      "baselineIdentityMatches": [
+        "Leeson Landscape"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "loprettomarine.com",
+      "exampleSourceUrl": "https://www.loprettomarine.com/contact",
+      "observedDestination": "https://www.loprettomarine.com/contact",
+      "httpStatus": 200,
+      "pageTitle": "Contact | Lopretto Marine",
+      "baselineIdentityMatches": [],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "m1performanceautomotive.com",
+      "exampleSourceUrl": "https://www.m1performanceautomotive.com/",
+      "observedDestination": "https://www.m1performanceautomotive.com/",
+      "httpStatus": 200,
+      "pageTitle": "Mobile Mechanic in Fort Walton Beach-M1 Performance Automotive | Get Mobile Repairs Now",
+      "baselineIdentityMatches": [
+        "M1 Performance Automotive"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "macconstructionofdothan.com",
+      "exampleSourceUrl": "https://macconstructionofdothan.com/",
+      "observedDestination": "https://macconstructionofdothan.com/",
+      "httpStatus": 200,
+      "pageTitle": "Roofing Company in Dothan AL: BBB A+, Trusted Since 1991",
+      "baselineIdentityMatches": [
+        "MAC Construction"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "makeitsewonthego.com",
+      "exampleSourceUrl": "https://makeitsewonthego.com/services/",
+      "observedDestination": "https://makeitsewonthego.com/services/",
+      "httpStatus": 500,
+      "pageTitle": "IIS 10.0 Detailed Error - 500.0 - Internal Server Error",
+      "baselineIdentityMatches": [],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "mangoliagarageexperts.com",
+      "exampleSourceUrl": "https://mangoliagarageexperts.com/",
+      "observedDestination": "https://mangoliagarageexperts.com/",
+      "httpStatus": 200,
+      "pageTitle": "Magnolia Garage Experts of Fairhope | 24/7 Garage Door Repair",
+      "baselineIdentityMatches": [],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "mikesflorida.com",
+      "exampleSourceUrl": "https://www.mikesflorida.com/about-us",
+      "observedDestination": "https://www.mikesflorida.com/about-us",
+      "httpStatus": 200,
+      "pageTitle": "About Mike's Marine Supply | Tallahassee, FL | Yamaha Outboards",
+      "baselineIdentityMatches": [
+        "Mike's Marine Supply"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "montgomerymarine.com",
+      "exampleSourceUrl": "https://montgomerymarine.com/parts-service/",
+      "observedDestination": "https://montgomerymarine.com/parts-service/",
+      "httpStatus": 200,
+      "pageTitle": "Parts & Service - Montgomery Marine",
+      "baselineIdentityMatches": [
+        "Montgomery Marine"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "mooremarine-mechanics.com",
+      "exampleSourceUrl": "https://mooremarine-mechanics.com/",
+      "observedDestination": "https://mooremarine-mechanics.com/",
+      "httpStatus": 200,
+      "pageTitle": "Moore Marine Mechanics | Boat & Jet Ski Repair — Orange Beach, AL",
+      "baselineIdentityMatches": [
+        "Moore Marine Mechanics"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "motordockmarine.com",
+      "exampleSourceUrl": "https://motordockmarine.com/contact-us/",
+      "observedDestination": "https://motordockmarine.com/contact-us/",
+      "httpStatus": 200,
+      "pageTitle": "Contact us - Motor Dock Marine",
+      "baselineIdentityMatches": [],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "mullinsautobody850.com",
+      "exampleSourceUrl": "https://www.mullinsautobody850.com/services",
+      "observedDestination": "https://www.mullinsautobody850.com/services",
+      "httpStatus": 200,
+      "pageTitle": "Services | Mullins Auto Body",
+      "baselineIdentityMatches": [
+        "Mullins Auto Body"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "mygulfcoastpool.com",
+      "exampleSourceUrl": "https://www.mygulfcoastpool.com/pool-maintenance",
+      "observedDestination": "https://www.mygulfcoastpool.com/pool-maintenance",
+      "httpStatus": 200,
+      "pageTitle": "Pool Maintenance | Gulf Coast Pool And Spa | Ocean Springs",
+      "baselineIdentityMatches": [
+        "Gulf Coast Pool & Spa (Ocean Springs)"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "navarrepestcontrol.com",
+      "exampleSourceUrl": "https://www.navarrepestcontrol.com/",
+      "observedDestination": "https://www.navarrepestcontrol.com/",
+      "httpStatus": 200,
+      "pageTitle": "Pest Solutions | Gulf Breeze, FL | Navarre Pest Control",
+      "baselineIdentityMatches": [
+        "Navarre Pest Control"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "osop1907.wixsite.com",
+      "exampleSourceUrl": "https://osop1907.wixsite.com/paceflorida",
+      "observedDestination": "https://osop1907.wixsite.com/paceflorida",
+      "httpStatus": 200,
+      "pageTitle": "Home | Outdoor Services of Pace, LLC",
+      "baselineIdentityMatches": [
+        "Outdoor Services of Pace"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "panhandlebucketworkllc.com",
+      "exampleSourceUrl": "https://panhandlebucketworkllc.com/",
+      "observedDestination": "https://panhandlebucketworkllc.com/",
+      "httpStatus": 200,
+      "pageTitle": "Panhandle Bucket Work LLC - Panama City Beach, FL",
+      "baselineIdentityMatches": [
+        "Panhandle Bucket Work LLC"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "peadenmarinecanvas.com",
+      "exampleSourceUrl": "https://peadenmarinecanvas.com/",
+      "observedDestination": "https://peadenmarinecanvas.com/",
+      "httpStatus": 503,
+      "pageTitle": "",
+      "baselineIdentityMatches": [],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "pentonsautotrim.com",
+      "exampleSourceUrl": "https://www.pentonsautotrim.com/recreation-upholstery",
+      "observedDestination": "https://www.pentonsautotrim.com/recreation-upholstery",
+      "httpStatus": 200,
+      "pageTitle": "RV / MARINE / MOTORCYCLE / GOLF CART | Penton's Auto Trim",
+      "baselineIdentityMatches": [],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "people1sthomeservices.com",
+      "exampleSourceUrl": "https://people1sthomeservices.com/services",
+      "observedDestination": "https://people1sthomeservices.com/services",
+      "httpStatus": 200,
+      "pageTitle": "Appliance Repair Services | People 1st Home Services",
+      "baselineIdentityMatches": [
+        "People 1st Home Services"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "persaclawn.com",
+      "exampleSourceUrl": "https://www.persaclawn.com/about",
+      "observedDestination": "https://www.persaclawn.com/about",
+      "httpStatus": 200,
+      "pageTitle": "About — Persac Lawn and Landscape",
+      "baselineIdentityMatches": [
+        "Persac Lawn & Landscape"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "phoenixservicellc.com",
+      "exampleSourceUrl": "https://phoenixservicellc.com/about-us/",
+      "observedDestination": "https://phoenixservicellc.com/about-us/",
+      "httpStatus": 200,
+      "pageTitle": "About Phoenix Pool Services | Crestview Pool Services",
+      "baselineIdentityMatches": [
+        "Phoenix Services LLC"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "pinckardgaragedoors.com",
+      "exampleSourceUrl": "https://www.pinckardgaragedoors.com/",
+      "observedDestination": "https://www.pinckardgaragedoors.com/",
+      "httpStatus": 200,
+      "pageTitle": "Pinckard Garage Doors | Sales, Install & Repair Since 1969",
+      "baselineIdentityMatches": [
+        "Pinckard Garage Doors"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "plainsman-pumping.com",
+      "exampleSourceUrl": "https://plainsman-pumping.com/",
+      "observedDestination": "https://plainsman-pumping.com/",
+      "httpStatus": 403,
+      "pageTitle": "Attention Required! | Cloudflare",
+      "baselineIdentityMatches": [
+        "Plainsman Pumping"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "pooleasphaltandconcretellc.com",
+      "exampleSourceUrl": "https://www.pooleasphaltandconcretellc.com/",
+      "observedDestination": "https://www.pooleasphaltandconcretellc.com/",
+      "httpStatus": 200,
+      "pageTitle": "POOLE ASPHALT & CONCRETE LLC - Home",
+      "baselineIdentityMatches": [
+        "Poole Asphalt & Concrete LLC"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "primetymeinsulation.com",
+      "exampleSourceUrl": "https://www.primetymeinsulation.com/",
+      "observedDestination": "https://www.primetymeinsulation.com/",
+      "httpStatus": 403,
+      "pageTitle": "Attention Required! | Cloudflare",
+      "baselineIdentityMatches": [
+        "Prime Tyme Insulation, LLC"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "purvisappliancerepair.com",
+      "exampleSourceUrl": "https://purvisappliancerepair.com/",
+      "observedDestination": "https://purvisappliancerepair.com/",
+      "httpStatus": 200,
+      "pageTitle": "",
+      "baselineIdentityMatches": [
+        "Purvis Appliance Repair LLC"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "qualityinsulation.net",
+      "exampleSourceUrl": "https://www.qualityinsulation.net/spray-foam-insulation",
+      "observedDestination": "https://www.qualityinsulation.net/spray-foam-insulation",
+      "httpStatus": 200,
+      "pageTitle": "Spray Foam Insulating | Gulfport, MS | Quality Insulation",
+      "baselineIdentityMatches": [
+        "Quality Insulation"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "qualitypaintandbody.biz",
+      "exampleSourceUrl": "https://qualitypaintandbody.biz/",
+      "observedDestination": "https://qualitypaintandbody.biz/",
+      "httpStatus": 200,
+      "pageTitle": "Quailty Paint and Body – Gulfport's #1 Collision Shop",
+      "baselineIdentityMatches": [
+        "Quality Paint and Body"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "redroadorion.com",
+      "exampleSourceUrl": "https://www.redroadorion.com/gutters",
+      "observedDestination": "https://www.redroadorion.com/gutters",
+      "httpStatus": 200,
+      "pageTitle": "Gutter Repairs & Installation Services | Panama City & Lynn Haven, FL | Red Road Remodel and Gutter",
+      "baselineIdentityMatches": [
+        "Red Road Remodel and Gutter"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "retailfixit.com",
+      "exampleSourceUrl": "https://retailfixit.com/",
+      "observedDestination": "https://retailfixit.com/",
+      "httpStatus": 200,
+      "pageTitle": "Retail Fix It | Nationwide Retail Facilities Maintenance & Repair",
+      "baselineIdentityMatches": [],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "robertspaintingllc.com",
+      "exampleSourceUrl": "https://robertspaintingllc.com/",
+      "observedDestination": "https://robertspaintingllc.com/",
+      "httpStatus": 200,
+      "pageTitle": "Robert's Painting LLC | Painters in Gulf Shores & Baldwin County, AL",
+      "baselineIdentityMatches": [
+        "Robert's Painting",
+        "Robert's Painting LLC"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "rogansproappliance.com",
+      "exampleSourceUrl": "https://www.rogansproappliance.com/panama-city-appliance-repair",
+      "observedDestination": "https://www.rogansproappliance.com/panama-city-appliance-repair",
+      "httpStatus": 200,
+      "pageTitle": "Panama City, FL Appliance Repair | Rogan's Pro Appliance Repair",
+      "baselineIdentityMatches": [
+        "Rogan's Pro Appliance Repair"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "seasideautocare.com",
+      "exampleSourceUrl": "https://www.seasideautocare.com/our-team",
+      "observedDestination": "https://www.seasideautocare.com/our-team",
+      "httpStatus": 200,
+      "pageTitle": "Our Team | Seaside auto care LLC",
+      "baselineIdentityMatches": [
+        "Seaside Auto Care"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "sevencsmarine.com",
+      "exampleSourceUrl": "https://sevencsmarine.com/",
+      "observedDestination": "https://sevencsmarine.com/",
+      "httpStatus": 200,
+      "pageTitle": "Seven C's Marine - Boat Dealers, Boat Sales, Boat Repairs",
+      "baselineIdentityMatches": [
+        "Seven C's Marine"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "shawnsapplianceservices.com",
+      "exampleSourceUrl": "https://shawnsapplianceservices.com/faq.html",
+      "observedDestination": "https://shawnsapplianceservices.com/faq.html",
+      "httpStatus": 200,
+      "pageTitle": "FAQ | Shawn’s Appliance Repair & HVAC Services",
+      "baselineIdentityMatches": [
+        "Shawn's Appliance Repair & HVAC Services"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "skipperpools.com",
+      "exampleSourceUrl": "https://www.skipperpools.com/about",
+      "observedDestination": "https://www.skipperpools.com/about",
+      "httpStatus": 200,
+      "pageTitle": "Skipper Pools - Swimming Pool Maintenance and Repairs",
+      "baselineIdentityMatches": [
+        "Skipper Pools"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "skpumping.com",
+      "exampleSourceUrl": "https://www.skpumping.com/",
+      "observedDestination": "https://www.skpumping.com/",
+      "httpStatus": 200,
+      "pageTitle": "Home",
+      "baselineIdentityMatches": [
+        "SK Pumping"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "soundsidemobilemarine.com",
+      "exampleSourceUrl": "https://soundsidemobilemarine.com/",
+      "observedDestination": "https://soundsidemobilemarine.com/",
+      "httpStatus": 200,
+      "pageTitle": "Soundside Mobile Marine | Mobile Outboard Service | Navarre, FL",
+      "baselineIdentityMatches": [
+        "Soundside Mobile Marine"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "soundsidetrollingmotor.com",
+      "exampleSourceUrl": "https://www.soundsidetrollingmotor.com/boat-services-engine-repairs",
+      "observedDestination": "https://www.soundsidetrollingmotor.com/boat-services-engine-repairs",
+      "httpStatus": 200,
+      "pageTitle": "Boat Service & Outboard Repair | Yamaha & Mercury | Milton FL",
+      "baselineIdentityMatches": [
+        "Soundside Marine Electronics"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "southeast-insulation.com",
+      "exampleSourceUrl": "https://southeast-insulation.com/",
+      "observedDestination": "https://southeast-insulation.com/",
+      "httpStatus": 200,
+      "pageTitle": "Southeast Spray Foam Insulation, LLC | Insulation Contractor",
+      "baselineIdentityMatches": [
+        "Southeast Spray Foam Insulation"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "southerndoordothan.com",
+      "exampleSourceUrl": "https://southerndoordothan.com/about-us/",
+      "observedDestination": "https://southerndoordothan.com/about-us/",
+      "httpStatus": 200,
+      "pageTitle": "About Us - Southern Door Company",
+      "baselineIdentityMatches": [
+        "Southern Door Company"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "southerngaragedoorsllc.com",
+      "exampleSourceUrl": "https://www.southerngaragedoorsllc.com/",
+      "observedDestination": "https://www.southerngaragedoorsllc.com/",
+      "httpStatus": 200,
+      "pageTitle": "Southern Garage Doors LLC / Same Day Garage Door Repair / Serving NW Florida",
+      "baselineIdentityMatches": [
+        "Southern Garage Doors LLC"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "southernmarinebr.wixsite.com",
+      "exampleSourceUrl": "https://southernmarinebr.wixsite.com/southernmarine",
+      "observedDestination": "https://southernmarinebr.wixsite.com/southernmarine",
+      "httpStatus": 200,
+      "pageTitle": "SOUTHERN MARINE SPECIALISTS, LLC",
+      "baselineIdentityMatches": [
+        "Southern Marine Specialists LLC"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "southerntidepools.com",
+      "exampleSourceUrl": "https://www.southerntidepools.com/contact-us",
+      "observedDestination": "https://www.southerntidepools.com/contact-us",
+      "httpStatus": 404,
+      "pageTitle": "404 Error: Page Not Found",
+      "baselineIdentityMatches": [
+        "Southern Tide Pools"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "southlandpoolandlawn.com",
+      "exampleSourceUrl": "https://southlandpoolandlawn.com/about-us/",
+      "observedDestination": "https://southlandpoolandlawn.com/about-us/",
+      "httpStatus": 200,
+      "pageTitle": "About us - Southland Pool & Lawn LLC",
+      "baselineIdentityMatches": [
+        "Southland Pool & Lawn LLC"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "steeds-collisions-site.yolasite.com",
+      "exampleSourceUrl": "https://steeds-collisions-site.yolasite.com/",
+      "observedDestination": "https://steeds-collisions-site.yolasite.com/",
+      "httpStatus": 403,
+      "pageTitle": "Just a moment...",
+      "baselineIdentityMatches": [],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "suncoastimpactwindows.com",
+      "exampleSourceUrl": "https://suncoastimpactwindows.com/services/impact-windows/",
+      "observedDestination": "https://suncoastimpactwindows.com/services/impact-windows/",
+      "httpStatus": 200,
+      "pageTitle": "Impact Window Installation in Sarasota, FL",
+      "baselineIdentityMatches": [],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "sunkissedpools.com",
+      "exampleSourceUrl": "https://sunkissedpools.com/",
+      "observedDestination": "https://sunkissedpools.com/",
+      "httpStatus": 200,
+      "pageTitle": "Sunkissed Pools",
+      "baselineIdentityMatches": [
+        "Sunkissed Pools"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "sunshineboatsandmotors.net",
+      "exampleSourceUrl": "https://www.sunshineboatsandmotors.net/",
+      "observedDestination": "https://www.sunshineboatsandmotors.net/",
+      "httpStatus": 200,
+      "pageTitle": "Outboard motor repair | Sunshine Boats and Motors | United States",
+      "baselineIdentityMatches": [
+        "Sunshine Boats and Motors"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "superiorscapesgulfcoast.com",
+      "exampleSourceUrl": "https://superiorscapesgulfcoast.com/irrigation-sprinkler-repair",
+      "observedDestination": "https://superiorscapesgulfcoast.com/irrigation-sprinkler-repair",
+      "httpStatus": 200,
+      "pageTitle": "Sprinkler & Irrigation Repair, Mobile AL | Superior Scapes",
+      "baselineIdentityMatches": [
+        "Superior Scapes"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "swflhandsondeck.com",
+      "exampleSourceUrl": "https://swflhandsondeck.com/about/",
+      "observedDestination": "https://swflhandsondeck.com/about/",
+      "httpStatus": 200,
+      "pageTitle": "About Hands On Deck Marine Maintenance | Fort Myers",
+      "baselineIdentityMatches": [],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "tallahasseeboatcanvas.com",
+      "exampleSourceUrl": "https://tallahasseeboatcanvas.com/",
+      "observedDestination": "https://tallahasseeboatcanvas.com/",
+      "httpStatus": 200,
+      "pageTitle": "Tallahassee boat canvas and repair",
+      "baselineIdentityMatches": [
+        "Tallahassee Boat Canvas and Repair"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "tamtechpools.net",
+      "exampleSourceUrl": "https://www.tamtechpools.net/",
+      "observedDestination": "https://www.tamtechpools.net/",
+      "httpStatus": 200,
+      "pageTitle": "Tamtech Pool & Spa | Miramar Beach, FL",
+      "baselineIdentityMatches": [
+        "Tamtech Pool & Spa"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "thatguttercompany.com",
+      "exampleSourceUrl": "https://www.thatguttercompany.com/",
+      "observedDestination": "https://www.thatguttercompany.com/",
+      "httpStatus": 200,
+      "pageTitle": "That Gutter Company | Seamless Gutters Panama City, Bay County FL",
+      "baselineIdentityMatches": [
+        "That Gutter Company"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "thecanvasladyofdestin.com",
+      "exampleSourceUrl": "https://thecanvasladyofdestin.com/",
+      "observedDestination": "https://thecanvasladyofdestin.com/",
+      "httpStatus": 200,
+      "pageTitle": "Marine Canvas Upholstery by The Canvas Lady Of Destin",
+      "baselineIdentityMatches": [],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "theleappartners.com",
+      "exampleSourceUrl": "https://www.theleappartners.com/our-companies/",
+      "observedDestination": "https://www.theleappartners.com/our-companies/",
+      "httpStatus": 403,
+      "pageTitle": "Attention Required! | Cloudflare",
+      "baselineIdentityMatches": [],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "tieronegaragedoors.com",
+      "exampleSourceUrl": "https://tieronegaragedoors.com/locations/florida/destin/",
+      "observedDestination": "https://tieronegaragedoors.com/locations/florida/destin/",
+      "httpStatus": 200,
+      "pageTitle": "Garage Door Companies in Destin, FL | Tier One Garage Doors",
+      "baselineIdentityMatches": [],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "totalbuilding.solutions",
+      "exampleSourceUrl": "https://totalbuilding.solutions/",
+      "observedDestination": "https://totalbuilding.solutions/",
+      "httpStatus": 200,
+      "pageTitle": "Total Business Solutions, Inc.",
+      "baselineIdentityMatches": [
+        "Total Building Solutions, Inc."
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "tristatehardscapes.com",
+      "exampleSourceUrl": "https://www.tristatehardscapes.com/about-us",
+      "observedDestination": "https://www.tristatehardscapes.com/about-us",
+      "httpStatus": 200,
+      "pageTitle": "About Tri-State Hardscapes | Dothan, AL Landscaping",
+      "baselineIdentityMatches": [
+        "Tri-State Hardscapes"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "tropicalsunpools.com",
+      "exampleSourceUrl": "https://www.tropicalsunpools.com/pools-pace-fl",
+      "observedDestination": "https://www.tropicalsunpools.com/pools-pace-fl",
+      "httpStatus": 200,
+      "pageTitle": "Tropical Sun Pools | Pools Pace, FL",
+      "baselineIdentityMatches": [
+        "Tropical Sun Pools"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "tvmarine.com",
+      "exampleSourceUrl": "https://tvmarine.com/",
+      "observedDestination": "https://tvmarine.com/",
+      "httpStatus": 200,
+      "pageTitle": "Tennessee Valley Marine | Just another WordPress site",
+      "baselineIdentityMatches": [
+        "Tennessee Valley Marine"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "uniquecollisioncenter.com",
+      "exampleSourceUrl": "https://uniquecollisioncenter.com/about-us/",
+      "observedDestination": "https://uniquecollisioncenter.com/about-us/",
+      "httpStatus": 200,
+      "pageTitle": "About Us - Unique Collision Center Auto Body and Collision Repair Services",
+      "baselineIdentityMatches": [
+        "Unique Collision Center"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "wandwflooring.com",
+      "exampleSourceUrl": "https://www.wandwflooring.com/",
+      "observedDestination": "https://www.wandwflooring.com/",
+      "httpStatus": 200,
+      "pageTitle": "Hardwood Flooring | Foley, AL | W & W Flooring & Design",
+      "baselineIdentityMatches": [
+        "W & W Flooring and Design"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "whittonworks.com",
+      "exampleSourceUrl": "https://whittonworks.com/meet-the-family/",
+      "observedDestination": "https://whittonworks.com/meet-the-family/",
+      "httpStatus": 200,
+      "pageTitle": "Meet the Whitton Family | Whitton Works",
+      "baselineIdentityMatches": [
+        "Whitton Works"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "williamsmithpaintandbody.com",
+      "exampleSourceUrl": "https://www.williamsmithpaintandbody.com/",
+      "observedDestination": "https://www.williamsmithpaintandbody.com/",
+      "httpStatus": 200,
+      "pageTitle": "William Smith Paint and Body | Bumper Repairs | Gulfport, MS",
+      "baselineIdentityMatches": [
+        "William Smith Paint and Body"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    },
+    {
+      "domain": "wrightappliancerepair.com",
+      "exampleSourceUrl": "https://www.wrightappliancerepair.com/montgomery-al/",
+      "observedDestination": "https://www.wrightappliancerepair.com/montgomery-al/",
+      "httpStatus": 200,
+      "pageTitle": "Appliance Repair Montgomery, AL | 334-339-7314 | Wright Appliance Repair",
+      "baselineIdentityMatches": [
+        "Wright Appliance Repair"
+      ],
+      "sourceCheckDate": "2026-12-14"
+    }
+  ]
 }
