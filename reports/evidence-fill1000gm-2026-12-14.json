@@ -53,9 +53,9 @@
   },
   "stagedPlacements": 10,
   "stagedNewIdentities": 6,
-  "distinctNewBusinessesLiveVerified": 5,
+  "distinctNewBusinessesLiveVerified": 6,
   "targetNewBusinesses": 1000,
-  "publicationStatus": "first_batch_live_followup_staged",
+  "publicationStatus": "production_deployed",
   "officialDomainsScreened": 157,
   "screenedDomains": [
     "a1patioandscreen.com",
@@ -217,10 +217,46 @@
     "zanzoniflooring.com"
   ],
   "documentedPendingCandidates": 19,
-  "newBusinessPlacementsLiveVerified": 5,
+  "newBusinessPlacementsLiveVerified": 6,
   "baselineBusinessPlacementsLiveVerified": 4,
-  "placementsAwaitingDeployment": 1,
+  "placementsAwaitingDeployment": 0,
   "nationalPublicPlacementsRemoved": 5,
-  "newBusinessTargetShortfall": 995,
-  "firstRunGitHubCI": "success"
+  "newBusinessTargetShortfall": 994,
+  "firstRunGitHubCI": "success",
+  "productionDeployment": {
+    "state": "READY",
+    "id": "dpl_ED3Wfjp27hfwmMR45bSbVYUX567N",
+    "commit": "2e21e213b33763c0d55cb5a99cd8cc1dbb26324a",
+    "ci": "success"
+  },
+  "nationalPublicBrandsRemoved": 2,
+  "placementsAwaitingLiveVerification": 0,
+  "historicalFlagsAndRechecks": 17,
+  "observedCoverage": {
+    "total": 1120,
+    "displayAtLeast20": 315,
+    "displayBelow20": 805,
+    "displayEmpty": 0,
+    "displayDeficit": 5452,
+    "verifiedAtLeast20": 0,
+    "provenBelow20": 874,
+    "fullyAuditedBelow20": 12,
+    "qualifyingEmpty": 1,
+    "unknownExact": 1108,
+    "qualifyingDeficitMinimum": 5896,
+    "qualifyingDeficitExact": null
+  },
+  "unreconciledObservedPageChanges": [],
+  "additionalPriorityPagesScreened": 8,
+  "historicalWebsiteRechecksBlocked": 11,
+  "productionPublicationCommits": [
+    "45b766f3a6e26dc16c09e5416dd687eb51191fd6",
+    "2e21e213b33763c0d55cb5a99cd8cc1dbb26324a"
+  ],
+  "baselineQualificationBounds": {
+    "qualifyingDeficitMinimum": 5897,
+    "exactQualifyingCountsUnknown": 1109,
+    "pagesKnownBelowTarget": 875,
+    "pagesVerifiedAtTarget": 0
+  }
 }
