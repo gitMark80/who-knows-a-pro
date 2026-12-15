@@ -2,7 +2,7 @@
   "runDate": "2026-12-15",
   "baselineCommit": "ce0c7e8425f4bdad59511e4e4ec85a0f4507e689",
   "previousCoverageLedger": "reports/live-coverage-fill1000go-2026-12-15.csv",
-  "publicationStatus": "initial_batch_live_supplement_staged",
+  "publicationStatus": "production_deployed",
   "sourceDomainsScreened": [
     "30north.com",
     "a1aoverheaddoors.com",
@@ -164,7 +164,7 @@
   "targetNewBusinesses": 1000,
   "stagedPlacements": 18,
   "historicalFlagsAndRechecks": 4,
-  "nationalPlacementsNewlySuppressed": 0,
+  "nationalPlacementsNewlySuppressed": 4,
   "nationalReview": [
     {
       "name": "Arrow Pest Service",
@@ -205,16 +205,16 @@
     }
   ],
   "productionDeployment": {
-    "id": "dpl_HVorUQs8gJD3nEHFuP2psHNsuMtf",
+    "id": "dpl_DyhrBog1ZPLnA7DKgNajEsWUdm4c",
     "state": "READY",
-    "commit": "4083d9d41f36eaaa0a2a8408e2aa719237779f52",
-    "ci": "in_progress"
+    "commit": "e90138feec078c8f49f6ddb0ea2b9103f007ff91",
+    "ci": "success"
   },
-  "distinctNewBusinessesLiveVerified": 8,
-  "verifiedNewBusinessPlacements": 10,
-  "verifiedExistingBusinessPlacements": 2,
-  "shortfallNewBusinesses": 992,
-  "placementsAwaitingDeployment": 6,
+  "distinctNewBusinessesLiveVerified": 13,
+  "verifiedNewBusinessPlacements": 15,
+  "verifiedExistingBusinessPlacements": 3,
+  "shortfallNewBusinesses": 987,
+  "placementsAwaitingDeployment": 0,
   "placementsAwaitingLiveVerification": 0,
   "baselineCoverage": {
     "activePages": 1120,
@@ -230,15 +230,15 @@
   },
   "coverage": {
     "activePages": 1120,
-    "displaying20OrMore": 324,
-    "displayingBelow20": 796,
+    "displaying20OrMore": 323,
+    "displayingBelow20": 797,
     "displayingEmpty": 0,
-    "displayedDeficit": 5425,
+    "displayedDeficit": 5424,
     "verifiedAt20OrMore": 0,
     "confirmedBelow20": 866,
     "confirmedZeroQualifying": 1,
     "unknownExactQualifying": 1109,
-    "minimumQualifyingDeficit": 5861,
+    "minimumQualifyingDeficit": 5859,
     "exactQualifyingDeficit": null
   },
   "unreconciledObservedPageChanges": [],
@@ -248,5 +248,12 @@
     "commit": "4083d9d41f36eaaa0a2a8408e2aa719237779f52",
     "ci": "success"
   },
-  "nationalSuppressionCommitStatus": "staged"
+  "nationalSuppressionCommitStatus": "production_deployed",
+  "supplementProductionDeployment": {
+    "state": "READY",
+    "id": "dpl_DBYfQciRabF5MxciiRSahAUmBkwH",
+    "commit": "138f07d971ed5718aefccd741e1de551c5e67e1b",
+    "ci": "success"
+  },
+  "nationalSuppressionsAwaitingLiveVerification": 0
 }
