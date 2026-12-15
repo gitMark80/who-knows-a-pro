@@ -1,7 +1,7 @@
 {
   "runDate": "2026-12-15",
   "baselineCommit": "8df8de0019f096a161ca2b8b2033f565b1caf2d0",
-  "publicationParent": "8df8de0019f096a161ca2b8b2033f565b1caf2d0",
+  "publicationParent": "0ddf748863b208eddf7e2c9016693a56423bfb89",
   "priorCoverageLedger": "reports/live-coverage-fill1000gm-2026-12-14.csv",
   "baselinePublicIdentityChecks": [
     {
@@ -51,9 +51,15 @@
       "url": "https://whoknowsapro.com/api/business-search?q=Everything%20for%20the%20Home%20Inc.",
       "httpStatus": 200,
       "returnedOtherResults": 0
+    },
+    {
+      "name": "H.E. Roberts Roofing",
+      "url": "https://whoknowsapro.com/api/business-search?q=H.E.%20Roberts%20Roofing",
+      "httpStatus": 200,
+      "returnedOtherResults": 1
     }
   ],
-  "officialDomainsScreened": 108,
+  "officialDomainsScreened": 120,
   "screenedDomains": [
     "abetterviewsnd.com",
     "adamsairandelectric.com",
@@ -63,7 +69,9 @@
     "alphatecmarine.com",
     "amaxapplianceservices.com",
     "americancanvasmarine.com",
+    "americandoorsolutionsllc.com",
     "amsroofing.com",
+    "andrewsroofingpanamacity.com",
     "anthonysscreens.com",
     "apluspatioandscreens.com",
     "aquatechirrigationfl.com",
@@ -84,6 +92,7 @@
     "cushionkingnaples.com",
     "custommarinejax.com",
     "ecruffmarine.com",
+    "emeraldcoastnursery.com",
     "evenflowelectric.com",
     "everythingforthehomeinc.com",
     "fixadent.wixsite.com",
@@ -104,6 +113,7 @@
     "gulfcoastpoolcagepros.com",
     "gulffencecon.com",
     "hartmanappliancerepair.com",
+    "herobertsroofing.com",
     "homeinsulationpanamacity.com",
     "hostetlerirrigation.com",
     "house2houselawns.com",
@@ -112,11 +122,15 @@
     "jcirrigationservice.com",
     "jjcustomdesign.com",
     "johnsonsepticservices.com",
+    "jrglandscapingandirrigation.com",
     "kellyspaintingservice.com",
     "lameyelectric.com",
+    "landscapingpluscrestview.com",
     "lawnmasterspc.com",
     "lgmlandscapeandirrigation.com",
     "mathisandsonsseptic.com",
+    "mitchellbrosroof.com",
+    "murphyshomeservices.com",
     "novumhs.com",
     "oasispoolmgmt.com",
     "oasisscreen.com",
@@ -131,8 +145,10 @@
     "pelicangutterco.com",
     "pensacoladentrepair.com",
     "pinckardandsongaragedoors.com",
+    "precisionpoolandpatio.com",
     "professionalpatioandpoolenclosuresfl.com",
     "quillfish-green-8ybt.squarespace.com",
+    "ralphmessickroofing.wordpress.com",
     "renuityhome.com",
     "retailfixit.com",
     "rogersgrantseptic.com",
@@ -151,7 +167,9 @@
     "spspoolcare.com",
     "srqmarine.com",
     "sun.auto",
+    "sunshineirrigationco.com",
     "superiorinteriorsg.wixsite.com",
+    "superiorsepticsewer.com",
     "tajmahome.com",
     "tallahasseeboatcanvas.com",
     "tectaamerica.com",
@@ -167,9 +185,27 @@
   "candidatesPending": 13,
   "candidatesRequiringEvidence": 11,
   "qualifiedCandidatesAwaitingCapacity": 2,
-  "stagedPlacements": 11,
-  "stagedNewIdentities": 8,
-  "publicationStatus": "staged",
-  "distinctNewBusinessesLiveVerified": 0,
-  "targetNewBusinesses": 1000
+  "stagedPlacements": 13,
+  "stagedNewIdentities": 9,
+  "publicationStatus": "first_batch_live_followup_staged",
+  "distinctNewBusinessesLiveVerified": 8,
+  "targetNewBusinesses": 1000,
+  "firstProductionDeployment": {
+    "state": "READY",
+    "id": "dpl_5z2fvhAKMmfgLHoQ1S7f4jvVvLgC",
+    "commit": "0ddf748863b208eddf7e2c9016693a56423bfb89",
+    "ci": "success"
+  },
+  "firstPublishedCounts": {
+    "newBusinesses": 8,
+    "newBusinessPlacements": 10,
+    "baselineBusinessPlacements": 1,
+    "nationalPlacementsRemoved": 1
+  },
+  "newBusinessTargetShortfall": 992,
+  "newBusinessPlacementsLiveVerified": 10,
+  "baselineBusinessPlacementsLiveVerified": 1,
+  "nationalPublicPlacementsRemoved": 1,
+  "placementsAwaitingDeployment": 2,
+  "placementsAwaitingLiveVerification": 0
 }
