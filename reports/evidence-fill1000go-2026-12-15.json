@@ -110,7 +110,7 @@
     "yoderseptic.com"
   ],
   "officialDomainsScreened": 104,
-  "candidatesPending": 16,
+  "candidatesPending": 15,
   "baselinePublicIdentityChecks": [
     {
       "name": "TRU Canvas",
@@ -171,11 +171,54 @@
       "searchUrl": "https://whoknowsapro.com/api/business-search?q=Harborside%20Marine%20Canvas%20and%20Upholstery",
       "httpStatus": 200,
       "alternatePublicResults": 0
+    },
+    {
+      "name": "JM Ocean Marine",
+      "searchUrl": "https://whoknowsapro.com/api/business-search?q=JM%20Ocean%20Marine",
+      "httpStatus": 200,
+      "alternatePublicResults": 0
     }
   ],
-  "stagedPlacements": 11,
-  "stagedNewIdentities": 10,
-  "publicationStatus": "staged",
-  "distinctNewBusinessesLiveVerified": 0,
-  "targetNewBusinesses": 1000
+  "stagedPlacements": 12,
+  "stagedNewIdentities": 11,
+  "publicationStatus": "first_batch_live_supplement_staged",
+  "distinctNewBusinessesLiveVerified": 10,
+  "targetNewBusinesses": 1000,
+  "newBusinessTargetShortfall": 990,
+  "newBusinessPlacementsLiveVerified": 10,
+  "baselineBusinessPlacementsLiveVerified": 1,
+  "nationalPublicPlacementsRemoved": 0,
+  "placementsAwaitingDeployment": 1,
+  "placementsAwaitingLiveVerification": 0,
+  "historicalFlagsAndRechecks": 4,
+  "baselineCoverage": {
+    "total": 1120,
+    "displayAtLeast20": 317,
+    "displayBelow20": 803,
+    "displayEmpty": 0,
+    "displayDeficit": 5444,
+    "qualifyingDeficitMinimum": 5885
+  },
+  "observedCoverage": {
+    "total": 1120,
+    "displayAtLeast20": 321,
+    "displayBelow20": 799,
+    "displayEmpty": 0,
+    "displayDeficit": 5434,
+    "verifiedAtLeast20": 0,
+    "provenBelow20": 869,
+    "fullyAuditedBelow20": 11,
+    "qualifyingEmpty": 1,
+    "unknownExact": 1109,
+    "qualifyingDeficitMinimum": 5874,
+    "qualifyingDeficitExact": null
+  },
+  "unreconciledObservedPageChanges": [],
+  "earlierProductionDeployment": {
+    "state": "READY",
+    "id": "dpl_52X1QUBqmcrXqtmz5FzTYTvHKPjt",
+    "commit": "846e931429cd76a4b246955b52fad794fe424fcf",
+    "ci": "success"
+  },
+  "supplementPublicationParent": "846e931429cd76a4b246955b52fad794fe424fcf"
 }
