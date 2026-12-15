@@ -49,6 +49,76 @@ async function api(b) {
   if (!r.ok) throw Error(x.error);
   return x;
 }
+function Bavimail({ connection, run }) {
+  const [result, setResult] = useState(null);
+  const pending = result?.status === "pending_verification";
+  const active = result?.status === "active";
+  return (
+    <article>
+      <h2>Bavimail replies</h2>
+      <strong>{connection.sender}</strong>
+      <p>
+        Read replies in Bavimail. The CRM records matching replies and stops
+        follow-ups for that campaign. Connecting leaves Gmail and sending
+        settings unchanged.
+      </p>
+      {!connection.available ? (
+        <small>
+          Connection checks require the production CRM and its private API key.
+        </small>
+      ) : (
+        <>
+          <div className="o-row">
+            <button onClick={() => run({ op: "bavimailCheck" }, setResult)}>
+              Check connection
+            </button>
+            {(result?.status === "missing" || pending) && (
+              <button
+                className="primary"
+                onClick={() => run({ op: "bavimailConnect" }, setResult)}
+              >
+                {pending ? "Retry verification" : "Connect replies"}
+              </button>
+            )}
+          </div>
+          {result && (
+            <div role="status">
+              <strong>
+                {active
+                  ? "Reply connection active"
+                  : pending
+                    ? "Verification pending"
+                    : result.status === "missing"
+                      ? "Inbox verified"
+                      : "Webhook disabled"}
+              </strong>
+              <p>
+                {active
+                  ? "Bavimail reports an active webhook. Confirm with a controlled reply before enabling a campaign."
+                  : pending
+                    ? "Check again in a minute. Retry verification if it is still pending."
+                    : result.status === "missing"
+                      ? "Connect replies to register a signed webhook for replies, delivery, failures, bounces and complaints."
+                      : "Review the webhook in Bavimail."}
+              </p>
+              {!result.mailFrom && (
+                <p>
+                  Return path verification is pending. Delivery stays blocked.
+                </p>
+              )}
+              {result.signature && (
+                <p>
+                  Remove the extra inbox signature in Bavimail before sending
+                  approved copy.
+                </p>
+              )}
+            </div>
+          )}
+        </>
+      )}
+    </article>
+  );
+}
 function Grid({ values }) {
   return (
     <div className="o-grid">
@@ -719,8 +789,8 @@ function Campaign({ d, f, run }) {
             on={schedule}
           />
           <p>
-            Worker every 15 minutes · up to {Math.min(10, d.cfg.limit)} per run.
-            A draft requires separate approval.
+            Each draft needs approval. Delivery requires a scheduled worker and
+            allows up to {Math.min(10, d.cfg.limit)} messages per run.
           </p>
           <Select
             title="Preview recipient"
@@ -977,7 +1047,8 @@ export default function Workspace() {
     try {
       const x = await api(b);
       callback?.(x);
-      if (!["csv", "test"].includes(b.op)) reload((n) => n + 1);
+      if (!["csv", "test", "bavimailCheck", "bavimailConnect"].includes(b.op))
+        reload((n) => n + 1);
     } catch (e) {
       warn(e.message);
       if (selected) alert(e.message);
@@ -1282,6 +1353,9 @@ export default function Workspace() {
                   and bounces stop future sends.
                 </p>
               </article>
+            )}
+            {tab === 8 && d.bavimail && (
+              <Bavimail connection={d.bavimail} run={run} />
             )}
             {[3, 4, 8].includes(tab) && (
               <Editor

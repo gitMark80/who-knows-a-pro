@@ -81,6 +81,27 @@ try {
     assert(r.ok, response.error);
     return response;
   };
+  assert.equal(
+    (await post("/api/outreach", { op: "bavimailConnect" })).status,
+    403,
+  );
+  assert.equal(
+    (await post("/api/outreach", { op: "bavimailConnect" }, session)).status,
+    400,
+  );
+  assert.equal(
+    (
+      await post("/api/outreach/bavimail", {
+        event_type: "email.outbound.bounced",
+      })
+    ).status,
+    401,
+  );
+  assert.equal(
+    (await post("/api/outreach/bavimail", { padding: "x".repeat(256001) }))
+      .status,
+    413,
+  );
   const base = { region: "pensacola-fl", trade: "roofing" };
   let owner;
   for (const name of ["first", "second"]) {
