@@ -242,6 +242,8 @@ export const excludedWebsiteDomains = [
   // National/franchise brands and local aliases confirmed November 15, 2026.
   // Official-source evidence: reports/local-regional-only-2026-11-15.md.
   'pestdefense.com',
+  // HomeTeam Pest Defense acquired Anchor and operates its Pensacola location.
+  'anchorpestcontrol.com',
   'servicemasteralabama.com',
   'precisiondoormobile.com',
   'oxifresh.com',
