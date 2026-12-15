@@ -1,0 +1,196 @@
+{
+  "runDate": "2026-12-14",
+  "previousLedger": "historical-flags-fill1000gl-2026-12-14.json",
+  "flags": [
+    {
+      "name": "Dothan Insulation",
+      "slug": "dothan-insulation",
+      "domain": "dothaninsulation.com",
+      "city": "tallahassee-fl",
+      "category": "insulation",
+      "reasonCodes": [
+        "intermediary_status"
+      ],
+      "note": "The official terms explain the site matches customers to independent third-party contractors and does not perform the insulation work.",
+      "sourceUrls": [
+        "https://www.dothaninsulation.com/terms-and-conditions",
+        "https://whoknowsapro.com/tallahassee-fl/insulation",
+        "https://whoknowsapro.com/business/dothan-insulation"
+      ],
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": true,
+      "publicVisibilityChange": false,
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "name": "Wright Appliance Repair",
+      "slug": "wright-appliance-repair",
+      "domain": "wrightappliancerepair.com",
+      "city": "montgomery-al",
+      "category": "appliance-repair",
+      "reasonCodes": [
+        "intermediary_status"
+      ],
+      "note": "The official Montgomery page footer discloses that the site connects homeowners to independent service providers and disclaims responsibility for the work.",
+      "sourceUrls": [
+        "https://www.wrightappliancerepair.com/montgomery-al/",
+        "https://whoknowsapro.com/montgomery-al/appliance-repair",
+        "https://whoknowsapro.com/business/wright-appliance-repair"
+      ],
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": true,
+      "publicVisibilityChange": false,
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "name": "Total Building Solutions, Inc.",
+      "slug": "total-building-solutions-inc",
+      "domain": "totalbuilding.solutions",
+      "city": "panama-city-fl",
+      "category": "plumbing",
+      "reasonCodes": [
+        "unsupported_residential_service",
+        "unsupported_geography"
+      ],
+      "note": "The official site focuses on building systems for commercial and industrial clients. A Panama City household plumbing service remains unsupported.",
+      "sourceUrls": [
+        "https://totalbuilding.solutions/",
+        "https://whoknowsapro.com/panama-city-fl/plumbing",
+        "https://whoknowsapro.com/business/total-building-solutions-inc"
+      ],
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": true,
+      "publicVisibilityChange": false,
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "name": "Bug Out Service of West Florida",
+      "slug": "bug-out-service-of-west-florida",
+      "domain": "bugoutwf.com",
+      "city": "pace-fl",
+      "category": "pest-control",
+      "reasonCodes": [
+        "duplicate_identity"
+      ],
+      "note": "The two canonical profiles named Bug Out Service and Bug Out Service of West Florida use the same Gulf Coast operator’s site. Treat them as one business for cross-directory counts.",
+      "sourceUrls": [
+        "https://www.bugoutwf.com/",
+        "https://www.bugoutwf.com/about/meet-the-team",
+        "https://whoknowsapro.com/business/bug-out-service",
+        "https://whoknowsapro.com/pace-fl/pest-control",
+        "https://whoknowsapro.com/business/bug-out-service-of-west-florida"
+      ],
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "publicVisibilityChange": false,
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "name": "Retail Fix It",
+      "slug": "retail-fix-it",
+      "domain": "retailfixit.com",
+      "city": null,
+      "category": null,
+      "reasonCodes": [
+        "unsupported_residential_service",
+        "incorrect_category",
+        "unsupported_geography",
+        "intermediary_status"
+      ],
+      "note": "The official site describes nationwide retail facility maintenance. The public profile returned 404 again. No homeowner locksmith service was established.",
+      "sourceUrls": [
+        "https://retailfixit.com/",
+        "https://whoknowsapro.com/business/retail-fix-it"
+      ],
+      "observedVisible": false,
+      "excludeFromQualifyingUpperBound": false,
+      "publicVisibilityChange": false,
+      "checkedAt": "2026-12-14",
+      "profileHttpStatus": 404
+    },
+    {
+      "name": "Command7",
+      "slug": "command7",
+      "domain": "command7.com",
+      "city": null,
+      "category": null,
+      "reasonCodes": [
+        "unsupported_residential_service",
+        "intermediary_status"
+      ],
+      "note": "Previously documented national commercial facilities network. The public profile returned 404 again.",
+      "sourceUrls": [
+        "https://command7.com/",
+        "https://whoknowsapro.com/business/command7"
+      ],
+      "observedVisible": false,
+      "excludeFromQualifyingUpperBound": false,
+      "publicVisibilityChange": false,
+      "checkedAt": "2026-12-14",
+      "profileHttpStatus": 404
+    },
+    {
+      "name": "Auburn Insulation",
+      "slug": "auburn-insulation",
+      "domain": "auburninsulationcompany.com",
+      "city": "auburn-al",
+      "category": "insulation",
+      "reasonCodes": [
+        "intermediary_status"
+      ],
+      "note": "The first-party terms identify a referral or matching service, while the homepage advertises installation. Direct provision is unsupported.",
+      "sourceUrls": [
+        "https://www.auburninsulationcompany.com/terms-and-conditions",
+        "https://whoknowsapro.com/auburn-al/insulation",
+        "https://whoknowsapro.com/business/auburn-insulation"
+      ],
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": true,
+      "publicVisibilityChange": false,
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "name": "Rettig Collision Pros",
+      "slug": "rettig-collision-pros",
+      "domain": "rettigcollision.squarespace.com",
+      "city": "daphne-al",
+      "category": "auto-body-collision",
+      "reasonCodes": [
+        "duplicate_identity"
+      ],
+      "note": "Both live cards describe the same Rettig collision shop. The Rettig Auto Body official domain redirects to the current Rettig Collision Pros site and both official contact pages show the same Daphne shop and phone. Deduct one displayed record when estimating distinct coverage.",
+      "sourceUrls": [
+        "https://www.rettigautobody.com/contact",
+        "https://rettigcollision.com/contact",
+        "https://rettigcollision.squarespace.com/contact",
+        "https://whoknowsapro.com/daphne-al/auto-body-collision",
+        "https://whoknowsapro.com/business/rettig-collision-pros"
+      ],
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": true,
+      "publicVisibilityChange": false,
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "name": "ATC Hilyer Services",
+      "slug": "atc-hilyer-services",
+      "domain": "atcservices.us",
+      "city": "huntsville-al",
+      "category": "plumbing",
+      "reasonCodes": [
+        "unsupported_geography"
+      ],
+      "note": "The company’s services include plumbing, but its service area page names states rather than residential plumbing coverage in Huntsville. The historic prior ledger flagged this placement.",
+      "sourceUrls": [
+        "https://www.atcservices.us/services",
+        "https://www.atcservices.us/service-area",
+        "https://whoknowsapro.com/huntsville-al/plumbing",
+        "https://whoknowsapro.com/business/atc-hilyer-services"
+      ],
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": true,
+      "publicVisibilityChange": false,
+      "checkedAt": "2026-12-14"
+    }
+  ]
+}

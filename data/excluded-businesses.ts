@@ -7,6 +7,10 @@
  * and billing are preserved. Do not add local-branch exceptions for nationals.
  */
 export const excludedWebsiteDomains = [
+  // One Source operates within Legacy Service Partners. Northwest is a Rollins brand.
+  'onesourceair.com',
+  'callnorthwest.com',
+
   // Tadlock Roofing and Ridge operate within national home-services groups.
   'tadlockroofing.com',
   'ridgeac.com',
