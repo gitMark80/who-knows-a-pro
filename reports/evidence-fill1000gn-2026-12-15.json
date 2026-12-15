@@ -187,8 +187,8 @@
   "qualifiedCandidatesAwaitingCapacity": 2,
   "stagedPlacements": 13,
   "stagedNewIdentities": 9,
-  "publicationStatus": "first_batch_live_followup_staged",
-  "distinctNewBusinessesLiveVerified": 8,
+  "publicationStatus": "production_deployed",
+  "distinctNewBusinessesLiveVerified": 9,
   "targetNewBusinesses": 1000,
   "firstProductionDeployment": {
     "state": "READY",
@@ -202,10 +202,43 @@
     "baselineBusinessPlacements": 1,
     "nationalPlacementsRemoved": 1
   },
-  "newBusinessTargetShortfall": 992,
-  "newBusinessPlacementsLiveVerified": 10,
-  "baselineBusinessPlacementsLiveVerified": 1,
+  "newBusinessTargetShortfall": 991,
+  "newBusinessPlacementsLiveVerified": 11,
+  "baselineBusinessPlacementsLiveVerified": 2,
   "nationalPublicPlacementsRemoved": 1,
-  "placementsAwaitingDeployment": 2,
-  "placementsAwaitingLiveVerification": 0
+  "placementsAwaitingDeployment": 0,
+  "placementsAwaitingLiveVerification": 0,
+  "productionDeployment": {
+    "state": "READY",
+    "id": "dpl_GqwiZsauCSZSKb853ddrqaihAKmv",
+    "commit": "31f933e322d60bc304f0476e7c0f2c2cee03e968",
+    "ci": "success"
+  },
+  "historicalFlagsAndRechecks": 13,
+  "baselineCoverage": {
+    "total": 1120,
+    "displayAtLeast20": 315,
+    "displayBelow20": 805,
+    "displayEmpty": 0,
+    "displayDeficit": 5452,
+    "qualifyingDeficitMinimum": 5896
+  },
+  "observedCoverage": {
+    "total": 1120,
+    "displayAtLeast20": 317,
+    "displayBelow20": 803,
+    "displayEmpty": 0,
+    "displayDeficit": 5444,
+    "verifiedAtLeast20": 0,
+    "provenBelow20": 871,
+    "fullyAuditedBelow20": 11,
+    "qualifyingEmpty": 1,
+    "unknownExact": 1109,
+    "qualifyingDeficitMinimum": 5885,
+    "qualifyingDeficitExact": null
+  },
+  "unreconciledObservedPageChanges": [],
+  "freshlyQualifiedBaselinePlacements": 8,
+  "additionalPriorityPagesAudited": 2,
+  "coverageCorrection": "The fifth Panama City collision listing remains unresolved. A fresh check established four qualifying listings. The prior exact count of four was relaxed to a range of four to five."
 }

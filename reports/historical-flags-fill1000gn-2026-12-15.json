@@ -23,7 +23,8 @@
       "publicVisibilityChange": false,
       "excludeFromQualifyingUpperBound": false,
       "observedVisible": false,
-      "profileHttpStatus": 404
+      "profileHttpStatus": 404,
+      "liveProfileStatus": 404
     },
     {
       "name": "Command7",
@@ -44,7 +45,8 @@
       "publicVisibilityChange": false,
       "excludeFromQualifyingUpperBound": false,
       "observedVisible": false,
-      "profileHttpStatus": 404
+      "profileHttpStatus": 404,
+      "liveProfileStatus": 404
     },
     {
       "name": "All Captains Mobile Marine",
@@ -65,7 +67,8 @@
       "checkedAt": "2026-12-15",
       "publicVisibilityChange": false,
       "excludeFromQualifyingUpperBound": true,
-      "observedVisible": true
+      "observedVisible": true,
+      "recheckedVisible": true
     },
     {
       "name": "Alphatec Marine Electronics",
@@ -85,7 +88,8 @@
       "checkedAt": "2026-12-15",
       "publicVisibilityChange": false,
       "excludeFromQualifyingUpperBound": true,
-      "observedVisible": true
+      "observedVisible": true,
+      "recheckedVisible": true
     },
     {
       "name": "EC Ruff Marine",
@@ -107,7 +111,8 @@
       "checkedAt": "2026-12-15",
       "publicVisibilityChange": false,
       "excludeFromQualifyingUpperBound": true,
-      "observedVisible": true
+      "observedVisible": true,
+      "recheckedVisible": true
     },
     {
       "name": "Alphatec Marine Electronics",
@@ -127,7 +132,8 @@
       "checkedAt": "2026-12-15",
       "publicVisibilityChange": false,
       "excludeFromQualifyingUpperBound": true,
-      "observedVisible": true
+      "observedVisible": true,
+      "recheckedVisible": true
     },
     {
       "name": "EC Ruff Marine",
@@ -149,7 +155,8 @@
       "checkedAt": "2026-12-15",
       "publicVisibilityChange": false,
       "excludeFromQualifyingUpperBound": true,
-      "observedVisible": true
+      "observedVisible": true,
+      "recheckedVisible": true
     },
     {
       "name": "Top Tier Marine",
@@ -169,7 +176,8 @@
       "checkedAt": "2026-12-15",
       "publicVisibilityChange": false,
       "excludeFromQualifyingUpperBound": false,
-      "observedVisible": true
+      "observedVisible": true,
+      "recheckedVisible": true
     },
     {
       "name": "Rettig Collision Pros",
@@ -190,7 +198,8 @@
       "checkedAt": "2026-12-15",
       "publicVisibilityChange": false,
       "excludeFromQualifyingUpperBound": true,
-      "observedVisible": true
+      "observedVisible": true,
+      "recheckedVisible": true
     },
     {
       "name": "Lawnmasters PC",
@@ -211,7 +220,8 @@
       "checkedAt": "2026-12-15",
       "publicVisibilityChange": false,
       "excludeFromQualifyingUpperBound": true,
-      "observedVisible": true
+      "observedVisible": true,
+      "recheckedVisible": true
     },
     {
       "name": "Central Shades",
@@ -233,7 +243,8 @@
       "checkedAt": "2026-12-15",
       "publicVisibilityChange": false,
       "excludeFromQualifyingUpperBound": true,
-      "observedVisible": true
+      "observedVisible": true,
+      "recheckedVisible": true
     },
     {
       "name": "Central Shades",
@@ -255,7 +266,145 @@
       "checkedAt": "2026-12-15",
       "publicVisibilityChange": false,
       "excludeFromQualifyingUpperBound": true,
-      "observedVisible": true
+      "observedVisible": true,
+      "recheckedVisible": true
+    },
+    {
+      "name": "LuxLine Automotive Refinishing",
+      "slug": "luxline-automotive-refinishing",
+      "domain": "luxlinerefinishing.com",
+      "city": "panama-city-fl",
+      "category": "auto-body-collision",
+      "reasonCodes": [
+        "website_content_recheck_blocked"
+      ],
+      "sourceUrls": [
+        "https://luxlinerefinishing.com/",
+        "https://whoknowsapro.com/panama-city-fl/auto-body-collision"
+      ],
+      "checkedAt": "2026-12-15",
+      "note": "The live card resolves to the branded site. The available page response exposed a title but insufficient operator and service details for fresh qualification.",
+      "observedVisible": true,
+      "officialHttpStatus": 200,
+      "excludeFromQualifyingUpperBound": false,
+      "publicVisibilityChange": false
+    }
+  ],
+  "freshlyQualifiedBaselinePlacements": [
+    {
+      "name": "A1 Collision Repair",
+      "slug": "a1-collision-repair",
+      "city": "crestview-fl",
+      "category": "auto-body-collision",
+      "checkedAt": "2026-12-15",
+      "officialWebsiteFinalUrl": "https://a1collisionshop.com/collision-repair-crestview-fl",
+      "sourceUrls": [
+        "https://a1collisionshop.com/collision-repair-crestview-fl",
+        "https://whoknowsapro.com/crestview-fl/auto-body-collision"
+      ],
+      "evidenceNote": "The site identifies the Fort Walton Beach shop, where it performs collision and body repair for private drivers. Its Crestview page expressly invites drivers from Crestview to book repairs there.",
+      "coverageStatus": "already_listed_freshly_qualified"
+    },
+    {
+      "name": "All Pro Paint and Body",
+      "slug": "all-pro-paint-and-body",
+      "city": "crestview-fl",
+      "category": "auto-body-collision",
+      "checkedAt": "2026-12-15",
+      "officialWebsiteFinalUrl": "https://allpropaintandbody.com/",
+      "sourceUrls": [
+        "https://allpropaintandbody.com/",
+        "https://allpropaintandbody.com/Accessibility?domain=allpropaintandbody",
+        "https://whoknowsapro.com/crestview-fl/auto-body-collision"
+      ],
+      "evidenceNote": "The local Fort Walton Beach shop advertises direct collision repair and refinishing. Its own service page’s accessible version identifies Crestview among the locations it serves.",
+      "coverageStatus": "already_listed_freshly_qualified"
+    },
+    {
+      "name": "Crestview Paint & Body",
+      "slug": "crestview-paint-body",
+      "city": "crestview-fl",
+      "category": "auto-body-collision",
+      "checkedAt": "2026-12-15",
+      "officialWebsiteFinalUrl": "https://crestviewpaintandbody.com/",
+      "sourceUrls": [
+        "https://crestviewpaintandbody.com/",
+        "https://whoknowsapro.com/crestview-fl/auto-body-collision"
+      ],
+      "evidenceNote": "The site identifies a local family-owned Crestview shop and describes private vehicle collision repair, paint and body panel work done at the shop.",
+      "coverageStatus": "already_listed_freshly_qualified"
+    },
+    {
+      "name": "Transcendent Paintless Dent Removal",
+      "slug": "transcendent-paintless-dent-removal",
+      "city": "crestview-fl",
+      "category": "auto-body-collision",
+      "checkedAt": "2026-12-15",
+      "officialWebsiteFinalUrl": "https://pensacoladentrepair.com/",
+      "sourceUrls": [
+        "https://pensacoladentrepair.com/",
+        "https://whoknowsapro.com/crestview-fl/auto-body-collision"
+      ],
+      "evidenceNote": "The Pensacola operator directly provides mobile dent and hail repair for consumers and explicitly names Crestview in its official service area.",
+      "coverageStatus": "already_listed_freshly_qualified"
+    },
+    {
+      "name": "Legends Body Shop",
+      "slug": "legends-body-shop-classic-car-restoration",
+      "city": "panama-city-fl",
+      "category": "auto-body-collision",
+      "checkedAt": "2026-12-15",
+      "officialWebsiteFinalUrl": "https://legendsautobody.com/",
+      "sourceUrls": [
+        "https://legendsautobody.com/",
+        "https://legendsautobody.com/about/",
+        "https://whoknowsapro.com/panama-city-fl/auto-body-collision"
+      ],
+      "evidenceNote": "The company performs body and frame repair for privately owned classic, specialty and collector cars. Its official pages identify its Panama City shop and list the city in its coverage.",
+      "coverageStatus": "already_listed_freshly_qualified"
+    },
+    {
+      "name": "Mike’s Auto Collision",
+      "slug": "mike-s-auto-collision",
+      "city": "panama-city-fl",
+      "category": "auto-body-collision",
+      "checkedAt": "2026-12-15",
+      "officialWebsiteFinalUrl": "https://www.mikesautocollision.net/",
+      "sourceUrls": [
+        "https://www.mikesautocollision.net/",
+        "https://whoknowsapro.com/panama-city-fl/auto-body-collision"
+      ],
+      "evidenceNote": "The locally owned shop’s site puts its full-service collision, body and frame repair operation on Jenks Avenue in Panama City.",
+      "coverageStatus": "already_listed_freshly_qualified"
+    },
+    {
+      "name": "Outlaw Dent Repair",
+      "slug": "outlaw-dent-repair",
+      "city": "panama-city-fl",
+      "category": "auto-body-collision",
+      "checkedAt": "2026-12-15",
+      "officialWebsiteFinalUrl": "https://www.outlawdentrepair.com/",
+      "sourceUrls": [
+        "https://www.outlawdentrepair.com/",
+        "https://www.outlawdentrepair.com/about-outlaw-dent-repair-pensacola-fl",
+        "https://whoknowsapro.com/panama-city-fl/auto-body-collision"
+      ],
+      "evidenceNote": "Its official site names its Gulf Coast owner and offers direct paintless dent repairs for private vehicles, with Panama City at the eastern end of its stated service area.",
+      "coverageStatus": "already_listed_freshly_qualified"
+    },
+    {
+      "name": "The Dent-ist Paintless Dent Repair",
+      "slug": "the-dent-ist-paintless-dent-repair",
+      "city": "panama-city-fl",
+      "category": "auto-body-collision",
+      "checkedAt": "2026-12-15",
+      "officialWebsiteFinalUrl": "https://panamacitydentrepair.com/",
+      "sourceUrls": [
+        "https://panamacitydentrepair.com/",
+        "https://whoknowsapro.com/panama-city-fl/auto-body-collision"
+      ],
+      "evidenceNote": "The locally owned business offers on-site dent repair for personal cars and trucks and names Panama City in its service and contact information.",
+      "coverageStatus": "already_listed_freshly_qualified"
     }
   ]
 }
