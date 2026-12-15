@@ -52,7 +52,7 @@ assert.ok(!(await listBusinesses(seed.region, seed.trade, Infinity)).some(row =>
 // Legacy approved/claimed nationals remain stored and owner-accessible, but not
 // discoverable publicly. This also exercises aliases, not just the old bypasses.
 const beforeCounts = await listDirectoryPairCounts();
-const domains = ['orkin.com', 'terminix.com', 'searshomeservices.com', 'pestdefense.com', 'servicemasteralabama.com', 'precisiondoormobile.com', 'oxifresh.com', 'merrymaids.com', 'precisiontune.com', 'onesourceair.com', 'callnorthwest.com'];
+const domains = ['orkin.com', 'terminix.com', 'searshomeservices.com', 'pestdefense.com', 'servicemasteralabama.com', 'precisiondoormobile.com', 'oxifresh.com', 'merrymaids.com', 'precisiontune.com', 'onesourceair.com', 'callnorthwest.com', 'siyachts.com', 'germainyachts.com'];
 for (const [i, domain] of domains.entries()) {
   const id = `national-regression-${i}`;
   await sqlRun(`INSERT INTO businesses

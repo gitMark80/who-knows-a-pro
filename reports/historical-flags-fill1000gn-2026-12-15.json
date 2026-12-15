@@ -1,0 +1,261 @@
+{
+  "runDate": "2026-12-15",
+  "previousLedger": "historical-flags-fill1000gm-2026-12-14.json",
+  "flags": [
+    {
+      "name": "Retail Fix It",
+      "slug": "retail-fix-it",
+      "domain": "retailfixit.com",
+      "city": null,
+      "category": null,
+      "reasonCodes": [
+        "unsupported_residential_service",
+        "incorrect_category",
+        "unsupported_geography",
+        "intermediary_status"
+      ],
+      "note": "The provider advertises nationwide facilities maintenance for commercial clients and a separate service-provider network. The public profile remains unavailable.",
+      "sourceUrls": [
+        "https://retailfixit.com/",
+        "https://whoknowsapro.com/business/retail-fix-it"
+      ],
+      "checkedAt": "2026-12-15",
+      "publicVisibilityChange": false,
+      "excludeFromQualifyingUpperBound": false,
+      "observedVisible": false,
+      "profileHttpStatus": 404
+    },
+    {
+      "name": "Command7",
+      "slug": "command7",
+      "domain": "command7.com",
+      "city": null,
+      "category": null,
+      "reasonCodes": [
+        "unsupported_residential_service",
+        "intermediary_status"
+      ],
+      "note": "The official destination advertises a national facilities maintenance network. Homeowner service remains unsupported and the public profile returned 404.",
+      "sourceUrls": [
+        "https://www.command7.com/",
+        "https://whoknowsapro.com/business/command7"
+      ],
+      "checkedAt": "2026-12-15",
+      "publicVisibilityChange": false,
+      "excludeFromQualifyingUpperBound": false,
+      "observedVisible": false,
+      "profileHttpStatus": 404
+    },
+    {
+      "name": "All Captains Mobile Marine",
+      "slug": "all-captains-mobile-marine",
+      "domain": "allcaptainsmobilemarine.com",
+      "city": "sarasota-fl",
+      "category": "marine-services",
+      "reasonCodes": [
+        "invalid_official_website"
+      ],
+      "note": "The link in the public card redirects to a domain identifying a winery. It provides no working operator destination for the marine business.",
+      "sourceUrls": [
+        "https://allcaptainsmobilemarine.com/",
+        "https://www.cherokeecellarswinery.com/",
+        "https://whoknowsapro.com/business/all-captains-mobile-marine",
+        "https://whoknowsapro.com/sarasota-fl/marine-services"
+      ],
+      "checkedAt": "2026-12-15",
+      "publicVisibilityChange": false,
+      "excludeFromQualifyingUpperBound": true,
+      "observedVisible": true
+    },
+    {
+      "name": "Alphatec Marine Electronics",
+      "slug": "alphatec-marine-electronics",
+      "domain": "alphatecmarine.com",
+      "city": "sarasota-fl",
+      "category": "marine-services",
+      "reasonCodes": [
+        "unsupported_geography"
+      ],
+      "note": "The official business site places the company in Destin and broadly mentions the Gulf Coast. The official source does not establish service in this city. This rechecks the prior geographic flag.",
+      "sourceUrls": [
+        "https://www.alphatecmarine.com/",
+        "https://whoknowsapro.com/business/alphatec-marine-electronics",
+        "https://whoknowsapro.com/sarasota-fl/marine-services"
+      ],
+      "checkedAt": "2026-12-15",
+      "publicVisibilityChange": false,
+      "excludeFromQualifyingUpperBound": true,
+      "observedVisible": true
+    },
+    {
+      "name": "EC Ruff Marine",
+      "slug": "ec-ruff-marine",
+      "domain": "ecruffmarine.com",
+      "city": "sarasota-fl",
+      "category": "marine-services",
+      "reasonCodes": [
+        "unsupported_geography",
+        "website_recheck_blocked"
+      ],
+      "note": "The previous official-source audit could not establish this service city. The website blocked the present HTTP check, so the earlier geographic limitation remains unresolved.",
+      "sourceUrls": [
+        "https://ecruffmarine.com/contact-us/",
+        "https://ecruffmarine.com/24-hour-emergency-service/",
+        "https://whoknowsapro.com/business/ec-ruff-marine",
+        "https://whoknowsapro.com/sarasota-fl/marine-services"
+      ],
+      "checkedAt": "2026-12-15",
+      "publicVisibilityChange": false,
+      "excludeFromQualifyingUpperBound": true,
+      "observedVisible": true
+    },
+    {
+      "name": "Alphatec Marine Electronics",
+      "slug": "alphatec-marine-electronics",
+      "domain": "alphatecmarine.com",
+      "city": "naples-fl",
+      "category": "marine-services",
+      "reasonCodes": [
+        "unsupported_geography"
+      ],
+      "note": "The official business site places the company in Destin and broadly mentions the Gulf Coast. The official source does not establish service in this city. This rechecks the prior geographic flag.",
+      "sourceUrls": [
+        "https://www.alphatecmarine.com/",
+        "https://whoknowsapro.com/business/alphatec-marine-electronics",
+        "https://whoknowsapro.com/naples-fl/marine-services"
+      ],
+      "checkedAt": "2026-12-15",
+      "publicVisibilityChange": false,
+      "excludeFromQualifyingUpperBound": true,
+      "observedVisible": true
+    },
+    {
+      "name": "EC Ruff Marine",
+      "slug": "ec-ruff-marine",
+      "domain": "ecruffmarine.com",
+      "city": "naples-fl",
+      "category": "marine-services",
+      "reasonCodes": [
+        "unsupported_geography",
+        "website_recheck_blocked"
+      ],
+      "note": "The previous official-source audit could not establish this service city. The website blocked the present HTTP check, so the earlier geographic limitation remains unresolved.",
+      "sourceUrls": [
+        "https://ecruffmarine.com/contact-us/",
+        "https://ecruffmarine.com/24-hour-emergency-service/",
+        "https://whoknowsapro.com/business/ec-ruff-marine",
+        "https://whoknowsapro.com/naples-fl/marine-services"
+      ],
+      "checkedAt": "2026-12-15",
+      "publicVisibilityChange": false,
+      "excludeFromQualifyingUpperBound": true,
+      "observedVisible": true
+    },
+    {
+      "name": "Top Tier Marine",
+      "slug": "top-tier-marine",
+      "domain": "toptierswfl.com",
+      "city": "naples-fl",
+      "category": "marine-services",
+      "reasonCodes": [
+        "website_recheck_blocked"
+      ],
+      "note": "The current card leads to a 503 after redirecting to the www host. The operating identity and service are still unresolved on this pass.",
+      "sourceUrls": [
+        "https://toptierswfl.com/service",
+        "https://whoknowsapro.com/business/top-tier-marine",
+        "https://whoknowsapro.com/naples-fl/marine-services"
+      ],
+      "checkedAt": "2026-12-15",
+      "publicVisibilityChange": false,
+      "excludeFromQualifyingUpperBound": false,
+      "observedVisible": true
+    },
+    {
+      "name": "Rettig Collision Pros",
+      "slug": "rettig-collision-pros",
+      "domain": "rettigcollision.squarespace.com",
+      "city": "daphne-al",
+      "category": "auto-body-collision",
+      "reasonCodes": [
+        "duplicate_identity"
+      ],
+      "note": "The official Rettig Auto Body domain still redirects to the same company site and Daphne shop as the second public listing.",
+      "sourceUrls": [
+        "https://www.rettigautobody.com/contact",
+        "https://rettigcollision.com/contact",
+        "https://whoknowsapro.com/business/rettig-collision-pros",
+        "https://whoknowsapro.com/daphne-al/auto-body-collision"
+      ],
+      "checkedAt": "2026-12-15",
+      "publicVisibilityChange": false,
+      "excludeFromQualifyingUpperBound": true,
+      "observedVisible": true
+    },
+    {
+      "name": "Lawnmasters PC",
+      "slug": "lawnmasters-pc",
+      "domain": "lawnmasterspc.com",
+      "city": "destin-fl",
+      "category": "landscaping",
+      "reasonCodes": [
+        "unsupported_geography"
+      ],
+      "note": "The provider’s current official homepage expressly identifies Panama City and the surrounding Bay County communities. Its official local coverage does not establish service in Destin, which is in Okaloosa County.",
+      "sourceUrls": [
+        "https://lawnmasterspc.com/",
+        "https://lawnmasterspc.com/lawn-landscape-services-in-panama-city-fl-surrounding-areas/",
+        "https://whoknowsapro.com/business/lawnmasters-pc",
+        "https://whoknowsapro.com/destin-fl/landscaping"
+      ],
+      "checkedAt": "2026-12-15",
+      "publicVisibilityChange": false,
+      "excludeFromQualifyingUpperBound": true,
+      "observedVisible": true
+    },
+    {
+      "name": "Central Shades",
+      "slug": "central-shades",
+      "domain": "centralshades.com",
+      "city": "panama-city-fl",
+      "category": "screen-enclosures-pool-cages",
+      "reasonCodes": [
+        "incorrect_category",
+        "unsupported_geography"
+      ],
+      "note": "The linked domain redirects to an online supplier of roller and honeycomb window shades. It does not establish local residential screened enclosure construction or repair in this city.",
+      "sourceUrls": [
+        "https://www.centralshades.com/",
+        "https://centralshades.com/",
+        "https://whoknowsapro.com/business/central-shades",
+        "https://whoknowsapro.com/panama-city-fl/screen-enclosures-pool-cages"
+      ],
+      "checkedAt": "2026-12-15",
+      "publicVisibilityChange": false,
+      "excludeFromQualifyingUpperBound": true,
+      "observedVisible": true
+    },
+    {
+      "name": "Central Shades",
+      "slug": "central-shades",
+      "domain": "centralshades.com",
+      "city": "panama-city-beach-fl",
+      "category": "screen-enclosures-pool-cages",
+      "reasonCodes": [
+        "incorrect_category",
+        "unsupported_geography"
+      ],
+      "note": "The linked domain redirects to an online supplier of roller and honeycomb window shades. It does not establish local residential screened enclosure construction or repair in this city.",
+      "sourceUrls": [
+        "https://www.centralshades.com/",
+        "https://centralshades.com/",
+        "https://whoknowsapro.com/business/central-shades",
+        "https://whoknowsapro.com/panama-city-beach-fl/screen-enclosures-pool-cages"
+      ],
+      "checkedAt": "2026-12-15",
+      "publicVisibilityChange": false,
+      "excludeFromQualifyingUpperBound": true,
+      "observedVisible": true
+    }
+  ]
+}
