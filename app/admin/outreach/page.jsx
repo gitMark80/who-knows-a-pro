@@ -6,7 +6,7 @@ export const metadata = {
   title: "Sales & outreach",
   robots: { index: false, follow: false },
 };
-export default async function Page() {
+export default async function Page({ searchParams }) {
   if (!(await currentAdminEmail())) redirect("/admin");
-  return <Workspace />;
+  return <Workspace openSettings={(await searchParams)?.tab === "settings"} />;
 }

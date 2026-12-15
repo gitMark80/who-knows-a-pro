@@ -13,6 +13,14 @@ The integration uses [Bavimail's REST API](https://bavimail.com/docs/api/referen
 
 The signing secret is encrypted with AES-256-GCM using a key derived from the server API key and webhook ID. Preserve that credential during recovery. If the API key or signing secret changes, pause delivery and reconcile the existing callback in Bavimail. Retire only the confirmed CRM callback before reconnecting with the new key. Check missed events against provider history before resuming.
 
+### One private delivery test
+
+Open [CRM settings](https://whoknowsapro.com/admin/outreach?tab=settings) in production and keep **Pause All Delivery** checked. Review the only recipient under **Test your inbox**. **Send Test Email to Myself** opens a confirmation. **Send one test** submits one real message from the verified inbox to the signed-in administrator. Only the saved first membership template is used, with a fictional Pensacola roofer and a category link. The regular local test inbox remains a preview.
+
+Reply from that same address in the original thread. Use the link in the email and confirm **Test unsubscribe**. Return to Settings and select **Refresh test status**. Provider acceptance, delivery, a matching reply, the follow-up stop rule and test unsubscribe are separate results. The stop decision is simulated without scheduling follow-ups. Check the received headers and sender name separately. A test never enables live delivery or changes opt-ins.
+
+The server rejects recipient overrides, disabled connections, blocked addresses, duplicate requests and unpaused delivery. Tests are limited to one per minute and five per rolling 24 hours. An uncertain handoff is never retried automatically. Check provider history before requesting another test. Each random test link is scoped to one receipt. Only its digest is stored. The append-only CRM log keeps test events separate from campaign reports, contacts and suppression. No migration or new credentials are required.
+
 ### Delivery remains a separate release
 
 Choose one purpose for this inbox, keeping the other channel isolated. For opted-in campaigns use `OUTREACH_PROVIDER=bavimail` and `OUTREACH_FROM=mark@outreach.whoknowsapro.com`. For separately reviewed introductions use `B2B_PROVIDER=bavimail` and `B2B_FROM=mark@outreach.whoknowsapro.com` with the existing business review and policy gates. Both routes fail closed if they try to use this inbox together. Do not copy the Bavimail key to either gateway key variable.

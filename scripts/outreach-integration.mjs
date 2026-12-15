@@ -21,6 +21,7 @@ try {
     ...[
       "audit",
       "bavimail",
+      "self-test",
       "delivery",
       "provider",
       "model",
