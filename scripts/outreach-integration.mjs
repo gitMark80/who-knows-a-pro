@@ -18,9 +18,15 @@ try {
     "db/setup.ts",
     "lib/stripe.ts",
     "data/catalog.ts",
-    ...["audit", "delivery", "provider", "model", "server", "schema"].map(
-      (n) => "lib/outreach/" + n + ".mjs",
-    ),
+    ...[
+      "audit",
+      "bavimail",
+      "delivery",
+      "provider",
+      "model",
+      "server",
+      "schema",
+    ].map((n) => "lib/outreach/" + n + ".mjs"),
   ])
     copyFileSync(file, tmp + "/" + file);
   writeFileSync(
@@ -38,23 +44,25 @@ try {
     tmp + "/data/directory.ts",
     "export const directorySeed=Array.from({length:3},(_,i)=>({id:'fixture'+i,slug:'fixture'+i,mainSlug:i<2?'fixture':'other',name:i<2?'A & B Roofing':'Other',website:'',region:i===1?'pace-fl':'pensacola-fl',trade:'roofing',location:'',summary:'',sourceUrl:null,sourceVerifiedAt:null,publicEmail:'test@example.invalid',emailSourceUrl:'fixture',emailVerifiedAt:'2026-01-01',is_test:0}))\n",
   );
-  writeFileSync(
-    tmp + "/test.mjs",
-    readFileSync("scripts/outreach-fixture.mjs", "utf8"),
-  );
-  execFileSync(process.execPath, ["--import", "tsx", "test.mjs"], {
-    cwd: tmp,
-    stdio: "inherit",
-    env: {
-      PATH: process.env.PATH,
-      TURSO_DATABASE_URL: "file:fixture.db",
-      CRM_ENABLED: "true",
-      CRM_TRIALS: "tested",
-      OUTREACH_SECRET: "x".repeat(40),
-      OUTREACH_ADDRESS: "Local test only",
-      OUTREACH_FROM: "test@example.invalid",
-    },
-  });
+  for (const fixture of ["outreach", "bavimail"]) {
+    writeFileSync(
+      tmp + "/test.mjs",
+      readFileSync("scripts/" + fixture + "-fixture.mjs", "utf8"),
+    );
+    execFileSync(process.execPath, ["--import", "tsx", "test.mjs"], {
+      cwd: tmp,
+      stdio: "inherit",
+      env: {
+        PATH: process.env.PATH,
+        TURSO_DATABASE_URL: "file:" + fixture + ".db",
+        CRM_ENABLED: "true",
+        CRM_TRIALS: "tested",
+        OUTREACH_SECRET: "x".repeat(40),
+        OUTREACH_ADDRESS: "Local test only",
+        OUTREACH_FROM: "test@example.invalid",
+      },
+    });
+  }
 } finally {
   rmSync(tmp, { recursive: true, force: true });
 }
