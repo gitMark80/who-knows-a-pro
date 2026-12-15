@@ -24,9 +24,9 @@
       "name": "G M B Appliances",
       "city": "fort-walton-beach-fl",
       "category": "appliance-repair",
-      "sourceUrl": null,
-      "status": "pending",
-      "reason": "A business index surfaced this name. Current direct repair and a first-party website remain unconfirmed.",
+      "sourceUrl": "https://gmbappliancesprotech.com/",
+      "status": "baseline_verified_recheck",
+      "reason": "The business is already displayed in Fort Walton Beach. The company site offers in-home major appliance repair and explicitly names Fort Walton Beach in its service area.",
       "checkedAt": "2026-12-15"
     },
     {
@@ -70,8 +70,8 @@
       "city": "panama-city-fl",
       "category": "septic-services",
       "sourceUrl": "https://www.yoderseptic.com/",
-      "status": "pending",
-      "reason": "Already listed elsewhere. Its official page gives both northeast Bay County and a broad Bay County statement. Specific Panama City household service remains unresolved.",
+      "status": "baseline_historical_flag",
+      "reason": "Already publicly listed in Panama City. The company site gives both northeast Bay County and a broad Bay County claim. The coverage discrepancy remains unresolved.",
       "checkedAt": "2026-12-15"
     },
     {
@@ -142,7 +142,7 @@
       "city": "fort-lauderdale-fl",
       "category": "marine-services",
       "sourceUrl": "https://jmmarinecanvas.com/",
-      "status": "qualified_staged",
+      "status": "live_verified",
       "reason": "The official site serves Broward County and names Fort Lauderdale. The city identifies itself as the Broward County seat. The operating workshop and state-registered address are in Pembroke Park.",
       "checkedAt": "2026-12-15",
       "sourceUrls": [
@@ -167,6 +167,33 @@
       "sourceUrl": "https://www.cooperappliance.com/",
       "status": "pending",
       "reason": "Bradenton operation identified. Confirm direct household service in Sarasota city before placement.",
+      "checkedAt": "2026-12-15"
+    },
+    {
+      "name": "Flyte Marine Canvas",
+      "city": "crestview-fl",
+      "category": "marine-services",
+      "sourceUrl": "https://flytemarinecanvas.com/",
+      "status": "pending",
+      "reason": "The direct check returned HTTP 406. Indexed official material describes recreational boat work around Niceville, Destin and Fort Walton Beach. Crestview service remains unconfirmed.",
+      "checkedAt": "2026-12-15"
+    },
+    {
+      "name": "Total Marine Canvas",
+      "city": "destin-fl",
+      "category": "marine-services",
+      "sourceUrl": "https://totalmarinecanvas.com/",
+      "status": "awaiting_page_qualification",
+      "reason": "The official homepage describes custom work for boats and names Destin. Destin already displays 25 businesses. Audit historical placements to establish a qualifying gap before adding.",
+      "checkedAt": "2026-12-15"
+    },
+    {
+      "name": "Marine Upholstery and Canvas",
+      "city": "panama-city-beach-fl",
+      "category": "marine-services",
+      "sourceUrl": "https://marineupholsteryandcanvas.com/",
+      "status": "pending",
+      "reason": "The indexed official site describes work for boat owners in Panama City Beach. The direct check returned HTTP 406 and readable current company content was unavailable.",
       "checkedAt": "2026-12-15"
     }
   ]
