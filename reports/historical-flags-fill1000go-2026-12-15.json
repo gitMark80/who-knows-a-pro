@@ -1,0 +1,92 @@
+{
+  "runDate": "2026-12-15",
+  "previousLedger": "historical-flags-fill1000gn-2026-12-15.json",
+  "flags": [
+    {
+      "name": "Retail Fix It",
+      "slug": "retail-fix-it",
+      "domain": "retailfixit.com",
+      "city": null,
+      "category": null,
+      "reasonCodes": [
+        "unsupported_residential_service",
+        "incorrect_category",
+        "unsupported_geography",
+        "intermediary_status"
+      ],
+      "note": "The first-party site describes nationwide commercial facilities maintenance and a separate provider network. Its public directory profile returned 404.",
+      "sourceUrls": [
+        "https://retailfixit.com/",
+        "https://whoknowsapro.com/business/retail-fix-it"
+      ],
+      "checkedAt": "2026-12-15",
+      "publicVisibilityChange": false,
+      "observedVisible": false,
+      "profileHttpStatus": 404,
+      "excludeFromQualifyingUpperBound": false
+    },
+    {
+      "name": "Command7",
+      "slug": "command7",
+      "domain": "command7.com",
+      "city": null,
+      "category": null,
+      "reasonCodes": [
+        "unsupported_residential_service",
+        "intermediary_status"
+      ],
+      "note": "The official site describes national commercial building maintenance and a vendor network. Its public directory profile returned 404.",
+      "sourceUrls": [
+        "https://www.command7.com/",
+        "https://whoknowsapro.com/business/command7"
+      ],
+      "checkedAt": "2026-12-15",
+      "publicVisibilityChange": false,
+      "observedVisible": false,
+      "profileHttpStatus": 404,
+      "excludeFromQualifyingUpperBound": false
+    },
+    {
+      "name": "Disaster Appliance Master",
+      "slug": "disaster-appliance-master",
+      "domain": "disasterappliancemaster.com",
+      "city": "fort-walton-beach-fl",
+      "category": "appliance-repair",
+      "reasonCodes": [
+        "website_recheck_blocked"
+      ],
+      "note": "The listed operator’s service page returned HTTP 406. Current homeowner service and city coverage remain unconfirmed on this pass.",
+      "sourceUrls": [
+        "https://disasterappliancemaster.com/services/",
+        "https://whoknowsapro.com/business/disaster-appliance-master",
+        "https://whoknowsapro.com/fort-walton-beach-fl/appliance-repair"
+      ],
+      "checkedAt": "2026-12-15",
+      "publicVisibilityChange": false,
+      "observedVisible": true,
+      "profileHttpStatus": null,
+      "excludeFromQualifyingUpperBound": false
+    },
+    {
+      "name": "LuxLine Automotive Refinishing",
+      "slug": "luxline-automotive-refinishing",
+      "domain": "luxlinerefinishing.com",
+      "city": "panama-city-fl",
+      "category": "auto-body-collision",
+      "reasonCodes": [
+        "website_content_recheck_blocked"
+      ],
+      "note": "Previous checks reached the site title without confirming the operator and the relevant category. This entry remains pending for historical qualification.",
+      "sourceUrls": [
+        "https://luxlinerefinishing.com/",
+        "https://whoknowsapro.com/business/luxline-automotive-refinishing",
+        "https://whoknowsapro.com/panama-city-fl/auto-body-collision"
+      ],
+      "checkedAt": "2026-12-15",
+      "publicVisibilityChange": false,
+      "observedVisible": true,
+      "profileHttpStatus": null,
+      "excludeFromQualifyingUpperBound": false
+    }
+  ]
+}
