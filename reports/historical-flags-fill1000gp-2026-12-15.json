@@ -1,0 +1,89 @@
+{
+  "baselineCommit": "ce0c7e8425f4bdad59511e4e4ec85a0f4507e689",
+  "previousLedger": "historical-flags-fill1000go-2026-12-15.json",
+  "flags": [
+    {
+      "name": "Retail Fix It",
+      "slug": "retail-fix-it",
+      "domain": "retailfixit.com",
+      "city": null,
+      "category": null,
+      "reasons": [
+        "unsupported_residential_service",
+        "unsupported_geography",
+        "incorrect_category",
+        "intermediary_status"
+      ],
+      "note": "The official site markets nationwide retail facilities maintenance. No placement was found in the current seed and the known public profile returned 404.",
+      "sourceUrls": [
+        "https://retailfixit.com/",
+        "https://whoknowsapro.com/business/retail-fix-it"
+      ],
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-15",
+      "profileHttpStatus": 404,
+      "observedVisible": false
+    },
+    {
+      "name": "Command7",
+      "slug": "command7",
+      "domain": "command7.com",
+      "city": null,
+      "category": null,
+      "reasons": [
+        "unsupported_residential_service",
+        "intermediary_status"
+      ],
+      "note": "The first-party site presents national facility maintenance and a service-provider network. Its known public profile returned 404.",
+      "sourceUrls": [
+        "https://www.command7.com/",
+        "https://whoknowsapro.com/business/command7"
+      ],
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-15",
+      "profileHttpStatus": 404,
+      "observedVisible": false
+    },
+    {
+      "name": "Exceptional Dent Repair",
+      "slug": "exceptional-dent-repair",
+      "domain": "exceptionaldentrepair.com",
+      "city": "pensacola-fl",
+      "category": "auto-body-collision",
+      "reasons": [
+        "possible_duplicate_identity"
+      ],
+      "note": "Exceptional Dent Repair and Transcendent both display in this category, advertise the same mobile dent service, and publish the same booking telephone. Keep the probable duplicate flagged. The active public profiles were preserved.",
+      "sourceUrls": [
+        "https://www.exceptionaldentrepair.com/",
+        "https://pensacoladentrepair.com/pensacoladentcontact",
+        "https://whoknowsapro.com/business/exceptional-dent-repair",
+        "https://whoknowsapro.com/pensacola-fl/auto-body-collision"
+      ],
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-15",
+      "observedVisible": true
+    },
+    {
+      "name": "Emerald Coast Insulation & Restoration",
+      "slug": "emerald-coast-insulation-restoration",
+      "domain": "emeraldcoastinsulationandrestoration.com",
+      "city": "navarre-fl",
+      "category": "insulation",
+      "reasons": [
+        "official_website_link_unavailable",
+        "possible_duplicate_identity"
+      ],
+      "note": "The older Navarre listing points to a separate domain that returned HTTP 503. A similarly named active installer also appears in Navarre. There is insufficient evidence to merge the older record.",
+      "sourceUrls": [
+        "https://www.emeraldcoastinsulationandrestoration.com/",
+        "https://emeraldcoastinsulation.com/",
+        "https://whoknowsapro.com/business/emerald-coast-insulation-restoration",
+        "https://whoknowsapro.com/navarre-fl/insulation"
+      ],
+      "excludeFromQualifyingUpperBound": true,
+      "checkedAt": "2026-12-15",
+      "observedVisible": true
+    }
+  ]
+}
