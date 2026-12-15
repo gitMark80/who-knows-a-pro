@@ -266,3 +266,29 @@
     width: 100%;
   }
 }
+.outreach .o-self-to {
+  padding: 12px;
+  border-radius: 10px;
+  background: #f2f6fb;
+  margin-bottom: 14px;
+}
+.outreach .o-self h3 {
+  border-top: 1px solid var(--line);
+  padding-top: 16px;
+  margin-top: 18px;
+}
+.outreach .o-self ul {
+  padding-left: 20px;
+  line-height: 1.8;
+  margin-bottom: 14px;
+  list-style: disc;
+}
+.outreach .o-self [role="alert"] {
+  color: #a53122;
+}
+@media (max-width: 520px) {
+  .outreach .o-self button {
+    width: 100%;
+    min-height: 44px;
+  }
+}

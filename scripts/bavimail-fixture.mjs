@@ -9,7 +9,7 @@ import {
   bavimailMailbox,
 } from "./lib/outreach/bavimail.mjs";
 import { dashboard, action, live } from "./lib/outreach/server.mjs";
-import { record, work } from "./lib/outreach/delivery.mjs";
+import { record, work, unsubscribe } from "./lib/outreach/delivery.mjs";
 import { channel } from "./lib/outreach/provider.mjs";
 
 assert.equal(process.env.TURSO_DATABASE_URL, "file:bavimail.db");
@@ -36,7 +36,8 @@ const hookId = randomUUID(),
   thread = randomUUID(),
   inbound = randomUUID();
 const email = "local@example.invalid";
-let hook,
+let lastBody,
+  hook,
   requests = 0,
   sends = 0,
   reads = 0,
@@ -74,6 +75,7 @@ globalThis.fetch = async (url, options) => {
   }
   if (pathname === "/outbound-emails") {
     sends++;
+    lastBody = body;
     assert.equal(body.inbox_id, box.id);
     assert.equal(body.track_opens, false);
     assert.equal(body.track_clicks, false);
@@ -316,4 +318,130 @@ assert.equal(await work(), 0);
 assert.equal(sends, 2);
 console.log(
   "Bavimail mock passed registration, signatures, verification, inbox binding, opt-in, thread matching, suppression and no resend after a lost receipt",
+);
+
+// The private test uses the saved template and authenticated admin inbox only.
+process.env.ADMIN_EMAIL = email;
+const testRequest = () => ({
+  op: "sendSelfTest",
+  confirm: true,
+  requestId: randomUUID(),
+});
+const status = () => action({ op: "selfTestStatus" }, email);
+const send = (b = testRequest()) => action(b, email);
+const firstRequest = testRequest();
+const priorJobs = await sqlOne("SELECT count(*) n FROM crm_job");
+await assert.rejects(send(), /Pause/);
+await act("stop");
+process.env.VERCEL_ENV = "preview";
+await assert.rejects(send());
+process.env.VERCEL_ENV = "production";
+delete process.env.OUTREACH_LIVE;
+delete process.env.OUTREACH_NATIVE_VERIFIED;
+delete process.env.OUTREACH_ADDRESS;
+delete process.env.OUTREACH_SECRET;
+delete process.env.OUTREACH_PROVIDER;
+await assert.rejects(action(testRequest(), "someone@example.invalid"));
+await assert.rejects(send({ ...testRequest(), confirm: false }));
+await assert.rejects(
+  send({ ...testRequest(), email: "customer@example.invalid" }),
+);
+await assert.rejects(
+  send({ ...testRequest(), cc: ["customer@example.invalid"] }),
+);
+hook.status = "disabled";
+await assert.rejects(send(), /No test was sent/);
+hook.status = "active";
+await sqlRun("INSERT INTO crm_block VALUES(?,?,?)", [
+  email,
+  "unsubscribe",
+  Date.now(),
+]);
+await assert.rejects(send(), /No new test/);
+await sqlRun("DELETE FROM crm_block WHERE email=?", [email]);
+assert.equal(sends, 2);
+assert.equal((await status()).requested, null);
+dropResponse = false;
+const attempts = await Promise.allSettled([
+  send(firstRequest),
+  send(firstRequest),
+]);
+assert.equal(attempts.filter((r) => r.status === "fulfilled").length, 1);
+assert.equal(sends, 3);
+await assert.rejects(send(), /No new test/);
+const current = await status();
+assert(current.events.accepted);
+assert(!current.events.delivered);
+assert(!JSON.stringify(current).includes("self_"));
+assert.equal(current.email, email);
+assert.match(lastBody.subject, /^\[Test [a-f0-9]+\] Sample Roofing/);
+assert.match(lastBody.body, /Private test/);
+assert.match(lastBody.body, /Pensacola/);
+assert.deepEqual(lastBody.to_emails, [email]);
+assert(!lastBody.cc_emails && !lastBody.bcc_emails);
+const link = lastBody.headers["List-Unsubscribe"].slice(1, -1);
+const opt = new URL(link).searchParams.get("t");
+assert.match(opt, /^self_[a-f0-9]{64}$/);
+assert.equal(await unsubscribe("self_" + "0".repeat(64)), false);
+assert.equal(await submit(event("delivered")), 204);
+assert((await status()).events.delivered);
+const diagnosticReply = { ...reply, event_id: randomUUID() };
+detailThread = randomUUID();
+await submit(diagnosticReply);
+assert(!(await status()).events.reply);
+detailThread = thread;
+await submit(diagnosticReply);
+await submit(diagnosticReply);
+assert((await status()).events.reply && (await status()).events.stopped);
+assert.equal(await unsubscribe(opt), true);
+assert.equal(await unsubscribe(opt), true);
+assert((await status()).events.unsubscribe);
+assert.equal(
+  (await sqlOne("SELECT count(*) n FROM crm_log WHERE event='self.reply'")).n,
+  1,
+);
+assert.equal(
+  (
+    await sqlOne(
+      "SELECT count(*) n FROM crm_log WHERE event='self.unsubscribe'",
+    )
+  ).n,
+  1,
+);
+assert.equal(
+  await sqlOne("SELECT 1 FROM crm_block WHERE email=?", [email]),
+  null,
+);
+assert.equal((await sqlOne("SELECT count(*) n FROM crm_job")).n, priorJobs.n);
+assert.equal(
+  await sqlOne("SELECT 1 FROM crm_log WHERE detail LIKE ?", ["%" + opt + "%"]),
+  null,
+);
+assert.equal((await view()).cfg.paused, true);
+assert.equal((await view()).stats.Sent, 0);
+assert.equal(await work(), 0);
+const clock = Date.now;
+try {
+  let now = clock() + 61000;
+  Date.now = () => now;
+  await assert.rejects(send(firstRequest), /No new test/);
+  dropResponse = true;
+  for (let i = 0; i < 4; i++) {
+    assert((await send()).events.unknown);
+    now += 61000;
+  }
+  await assert.rejects(send(), /No new test/);
+  assert.equal(sends, 7);
+  await submit(event("bounced"));
+  assert.equal(
+    await sqlOne("SELECT 1 FROM crm_block WHERE email=?", [email]),
+    null,
+  );
+  now += 2 * 86400000;
+  await assert.rejects(send(), /No new test/);
+} finally {
+  Date.now = clock;
+}
+console.log(
+  "Self-test passed admin binding, pause, isolation, replay, rate limits, receipts, replies, stop decision and test-only opt-out",
 );

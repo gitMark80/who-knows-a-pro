@@ -102,6 +102,37 @@ try {
       .status,
     413,
   );
+  const privateTest = {
+    op: "sendSelfTest",
+    confirm: true,
+    requestId: "11111111-2222-4333-8444-555555555555",
+  };
+  assert.equal((await post("/api/outreach", privateTest)).status, 403);
+  assert.equal((await post("/api/outreach", privateTest, session)).status, 400);
+  assert.equal(
+    (
+      await fetchLocal("/api/outreach", {
+        method: "POST",
+        headers: {
+          origin: "https://other.invalid",
+          cookie: session,
+          "content-type": "application/json",
+        },
+        body: JSON.stringify(privateTest),
+      })
+    ).status,
+    403,
+  );
+  const invalidTest = "/api/outreach/unsubscribe?t=self_" + "0".repeat(64);
+  assert.match(
+    await (await fetchLocal(invalidTest)).text(),
+    /Test unsubscribe/,
+  );
+  assert.equal((await post(invalidTest, {})).status, 400);
+  assert.match(
+    await (await fetchLocal("/api/outreach/unsubscribe?t=regular")).text(),
+    /Unsubscribe from all marketing/,
+  );
   const base = { region: "pensacola-fl", trade: "roofing" };
   let owner;
   for (const name of ["first", "second"]) {

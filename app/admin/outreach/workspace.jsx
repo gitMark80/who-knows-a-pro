@@ -119,6 +119,159 @@ function Bavimail({ connection, run }) {
     </article>
   );
 }
+function SelfTest({ paused }) {
+  const [test, setTest] = useState(null);
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState("");
+  const [confirming, confirm] = useState(false);
+  const lock = useRef(false);
+  useEffect(() => {
+    let current = true;
+    api({ op: "selfTestStatus" })
+      .then((x) => {
+        if (current) setTest(x);
+      })
+      .catch((e) => {
+        if (current) setError(e.message);
+      });
+    return () => {
+      current = false;
+    };
+  }, []);
+  async function submit(send) {
+    if (lock.current) return;
+    lock.current = true;
+    setBusy(true);
+    setError("");
+    confirm(false);
+    try {
+      setTest(
+        await api(
+          send
+            ? {
+                op: "sendSelfTest",
+                requestId: crypto.randomUUID(),
+                confirm: true,
+              }
+            : { op: "selfTestStatus" },
+        ),
+      );
+    } catch (e) {
+      setError(e.message);
+    } finally {
+      setBusy(false);
+      lock.current = false;
+    }
+  }
+  const events = test?.events || {};
+  const failure = events.bounced
+    ? "Bounced"
+    : events.complained
+      ? "Complaint received"
+      : events.failed
+        ? "Delivery failed"
+        : "";
+  return (
+    <article className="o-self" aria-busy={busy}>
+      <h2>Test your inbox</h2>
+      <p>
+        Send one real email with the first saved membership template and a
+        sample Pensacola business. No contacts or follow-ups are added.
+      </p>
+      {test && (
+        <div className="o-self-to">
+          <small>Only recipient · signed-in administrator</small>
+          <strong>{test.email}</strong>
+        </div>
+      )}
+      {!paused ? (
+        <p>Pause campaign delivery before testing.</p>
+      ) : confirming ? (
+        <div>
+          <p>
+            Send one real email to <strong>{test.email}</strong> now? Campaigns
+            will stay paused.
+          </p>
+          <div className="o-row">
+            <button
+              type="button"
+              className="primary"
+              disabled={busy}
+              onClick={() => submit(true)}
+            >
+              Send one test
+            </button>
+            <button
+              type="button"
+              disabled={busy}
+              onClick={() => confirm(false)}
+            >
+              Cancel
+            </button>
+          </div>
+        </div>
+      ) : (
+        <button
+          type="button"
+          className="primary"
+          disabled={!test || busy || !!events.bounced || !!events.complained}
+          onClick={() => confirm(true)}
+        >
+          Send Test Email to Myself
+        </button>
+      )}
+      {error && <p role="alert">{error}</p>}
+      <div role="status">
+        {busy && <p>Checking test status…</p>}
+        {test?.requested && (
+          <>
+            <h3>Latest test</h3>
+            <small>{date(test.requested)}</small>
+            <p>
+              {failure ||
+                (events.delivered
+                  ? "Bavimail confirmed delivery."
+                  : events.accepted
+                    ? "Bavimail accepted the email. Delivery confirmation is pending."
+                    : "Delivery is unconfirmed. Check your inbox and Bavimail before sending another test.")}
+            </p>
+            {events.accepted && (
+              <>
+                <ul>
+                  <li>
+                    {events.reply ? "Reply matched" : "Waiting for a reply"}
+                  </li>
+                  <li>
+                    {events.unsubscribe
+                      ? "Test unsubscribe confirmed"
+                      : "Unsubscribe link untested"}
+                  </li>
+                  <li>
+                    {events.stopped
+                      ? "Follow-up stop rule triggered"
+                      : "Follow-up stop rule untested"}
+                  </li>
+                </ul>
+                {!failure && (!events.reply || !events.unsubscribe) && (
+                  <p>
+                    Reply to the test from this address, then use the
+                    unsubscribe link in the same email. Refresh below to check
+                    both results. Your marketing preferences stay unchanged.
+                  </p>
+                )}
+              </>
+            )}
+          </>
+        )}
+      </div>
+      {(test?.requested || error) && (
+        <button type="button" disabled={busy} onClick={() => submit(false)}>
+          Refresh test status
+        </button>
+      )}
+    </article>
+  );
+}
 function Grid({ values }) {
   return (
     <div className="o-grid">
@@ -1012,9 +1165,9 @@ function Reports({ d, run }) {
     </>
   );
 }
-export default function Workspace() {
+export default function Workspace({ openSettings = false }) {
   const [d, set] = useState(),
-    [tab, go] = useState(0),
+    [tab, go] = useState(openSettings ? pages.indexOf("Settings") : 0),
     [f, filter] = useState(initial),
     [page, paginate] = useState(0),
     [selected, select] = useState(""),
@@ -1355,7 +1508,10 @@ export default function Workspace() {
               </article>
             )}
             {tab === 8 && d.bavimail && (
-              <Bavimail connection={d.bavimail} run={run} />
+              <>
+                <Bavimail connection={d.bavimail} run={run} />
+                {d.bavimail.available && <SelfTest paused={d.cfg.paused} />}
+              </>
             )}
             {[3, 4, 8].includes(tab) && (
               <Editor
