@@ -254,9 +254,13 @@ function SelfTest({ paused }) {
                 </ul>
                 {!failure && (!events.reply || !events.unsubscribe) && (
                   <p>
-                    Reply to the test from this address, then use the
-                    unsubscribe link in the same email. Refresh below to check
-                    both results. Your marketing preferences stay unchanged.
+                    {!events.reply &&
+                      (test.gmailReplyEnabled
+                        ? "Reply to the original test from your admin address or your linked Gmail account. "
+                        : "Reply to the original test from your admin address. ")}
+                    {!events.unsubscribe &&
+                      "Use the unsubscribe link in the original email. Your preferences will stay unchanged. "}
+                    Tap Refresh test status to check the result.
                   </p>
                 )}
               </>
