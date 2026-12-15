@@ -1,6 +1,6 @@
 // Loaded by outreach-integration.mjs inside a disposable directory and database.
 import assert from "node:assert/strict";
-import { createHmac, randomUUID } from "node:crypto";
+import { createHash, createHmac, randomUUID } from "node:crypto";
 import { sqlBatch, sqlOne, sqlRun } from "./db/runtime.ts";
 import { ddl } from "./lib/outreach/schema.mjs";
 import {
@@ -43,6 +43,8 @@ let lastBody,
   reads = 0,
   registrations = 0,
   detailThread = thread,
+  detailSender = email,
+  dmarc = "PASS",
   dropResponse = false;
 globalThis.fetch = async (url, options) => {
   requests++;
@@ -104,7 +106,8 @@ globalThis.fetch = async (url, options) => {
       id: inbound,
       inbox_id: box.id,
       inbox_address: sender,
-      from_address: email,
+      from_address: detailSender,
+      verdicts: { dmarc },
       thread_id: detailThread,
       body_text: "do not persist this",
     });
@@ -243,6 +246,27 @@ assert.equal(
   await submit({ ...reply, data: { ...reply.data, inbox_id: randomUUID() } }),
   204,
 );
+// A private reply address never expands the recipient list of an actual campaign.
+const forwarded = "mock" + randomUUID().replaceAll("-", "") + "@gmail.com";
+const pair = createHash("sha256")
+  .update(email + "\n" + forwarded)
+  .digest("hex");
+const forwardedReply = {
+  ...reply,
+  event_id: randomUUID(),
+  data: { ...reply.data, from_email: forwarded.toUpperCase() },
+};
+process.env.ADMIN_EMAIL = email;
+process.env.CRM_TEST_REPLY_PAIR_SHA256 = pair;
+detailSender = forwarded;
+assert.equal(await submit(forwardedReply), 204);
+assert.equal((await view()).stats.Replies, 0);
+assert.equal(
+  (await sqlOne("SELECT count(*) n FROM crm_job WHERE state='pending'")).n,
+  3,
+);
+delete process.env.CRM_TEST_REPLY_PAIR_SHA256;
+detailSender = email;
 assert.equal(reads, 0);
 detailThread = randomUUID();
 assert.equal(await submit(reply), 204);
@@ -389,13 +413,60 @@ const diagnosticReply = { ...reply, event_id: randomUUID() };
 detailThread = randomUUID();
 await submit(diagnosticReply);
 assert(!(await status()).events.reply);
+// A reply from the linked Gmail account may arrive after a test unsubscribe
+// and after deployment. Never infer the mapping from the test recipient alone.
+assert.equal(await unsubscribe(opt), true);
+assert.equal(await unsubscribe(opt), true);
+assert((await status()).events.unsubscribe && (await status()).events.stopped);
+detailSender = forwarded;
 detailThread = thread;
-await submit(diagnosticReply);
-await submit(diagnosticReply);
+const priorReads = reads;
+assert.equal((await status()).gmailReplyEnabled, false);
+await submit(forwardedReply);
+process.env.CRM_TEST_REPLY_PAIR_SHA256 = pair;
+process.env.ADMIN_EMAIL = "new-admin@example.invalid";
+await submit(forwardedReply);
+process.env.ADMIN_EMAIL = email;
+await submit({
+  ...forwardedReply,
+  data: { ...forwardedReply.data, from_email: "unrelated@example.invalid" },
+});
+assert.equal(reads, priorReads);
+assert.equal((await status()).gmailReplyEnabled, true);
+assert(!JSON.stringify(await status()).includes(pair));
+assert(!JSON.stringify(await status()).includes(forwarded));
+assert.equal(await submit(forwardedReply, 0, " "), 401);
+await submit({
+  ...forwardedReply,
+  data: { ...forwardedReply.data, inbox_id: randomUUID() },
+});
+assert.equal(reads, priorReads);
+detailSender = email;
+await submit(forwardedReply);
+detailSender = forwarded;
+dmarc = "FAIL";
+await submit(forwardedReply);
+dmarc = undefined;
+await submit(forwardedReply);
+dmarc = "PASS";
+detailThread = randomUUID();
+await submit(forwardedReply);
+assert(!(await status()).events.reply);
+detailThread = thread;
+assert.equal(await submit(forwardedReply), 204);
+assert.equal(await submit(forwardedReply), 204);
 assert((await status()).events.reply && (await status()).events.stopped);
-assert.equal(await unsubscribe(opt), true);
-assert.equal(await unsubscribe(opt), true);
-assert((await status()).events.unsubscribe);
+assert.equal(
+  await sqlOne("SELECT 1 FROM crm_log WHERE actor=? OR detail LIKE ?", [
+    forwarded,
+    "%" + forwarded + "%",
+  ]),
+  null,
+);
+assert.equal(
+  (await sqlOne("SELECT count(*) n FROM crm_log WHERE event='self.stopped'")).n,
+  1,
+);
 assert.equal(
   (await sqlOne("SELECT count(*) n FROM crm_log WHERE event='self.reply'")).n,
   1,
@@ -411,6 +482,14 @@ assert.equal(
 assert.equal(
   await sqlOne("SELECT 1 FROM crm_block WHERE email=?", [email]),
   null,
+);
+// Test replies from the original admin address must still work as before.
+detailSender = email;
+await submit(diagnosticReply);
+await submit(diagnosticReply);
+assert.equal(
+  (await sqlOne("SELECT count(*) n FROM crm_log WHERE event='self.reply'")).n,
+  2,
 );
 assert.equal((await sqlOne("SELECT count(*) n FROM crm_job")).n, priorJobs.n);
 assert.equal(
@@ -443,5 +522,5 @@ try {
   Date.now = clock;
 }
 console.log(
-  "Self-test passed admin binding, pause, isolation, replay, rate limits, receipts, replies, stop decision and test-only opt-out",
+  "Self-test passed private Gmail reply matching, campaign isolation, admin binding, pause, isolation, replay, rate limits, receipts, replies, stop decision and test-only opt-out",
 );
