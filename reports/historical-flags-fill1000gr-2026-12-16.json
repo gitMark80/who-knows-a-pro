@@ -1,0 +1,214 @@
+{
+  "baselineCommit": "5351a5d761fee05db5cbd0ce18dee15b613569ae",
+  "previousLedger": "historical-flags-fill1000gq-2026-12-15.json",
+  "flags": [
+    {
+      "name": "Retail Fix It",
+      "slug": "retail-fix-it",
+      "domain": "retailfixit.com",
+      "city": null,
+      "category": null,
+      "reasons": [
+        "unsupported_residential_service",
+        "incorrect_category",
+        "unsupported_geography",
+        "intermediary_status"
+      ],
+      "note": "The official site describes nationwide retail facilities maintenance, coordinated through one contact across multiple trades. It does not substantiate local residential locksmith work. The known public profile returned HTTP 404.",
+      "sourceUrls": [
+        "https://retailfixit.com/",
+        "https://whoknowsapro.com/business/retail-fix-it"
+      ],
+      "observedVisible": false,
+      "officialHttpStatus": 200,
+      "officialFinalDestination": "https://retailfixit.com/",
+      "directoryHttpStatus": 404,
+      "checkedAt": "2026-12-16",
+      "excludeFromQualifyingUpperBound": false
+    },
+    {
+      "name": "Command7",
+      "slug": "command7",
+      "domain": "command7.com",
+      "city": null,
+      "category": null,
+      "reasons": [
+        "unsupported_residential_service",
+        "intermediary_status",
+        "unsupported_geography"
+      ],
+      "note": "The official site offers national building and facility maintenance through a provider network. The known public profile returned HTTP 404.",
+      "sourceUrls": [
+        "https://www.command7.com/",
+        "https://whoknowsapro.com/business/command7"
+      ],
+      "observedVisible": false,
+      "officialHttpStatus": 200,
+      "officialFinalDestination": "https://www.command7.com/",
+      "directoryHttpStatus": 404,
+      "checkedAt": "2026-12-16",
+      "excludeFromQualifyingUpperBound": false
+    },
+    {
+      "name": "Appliance Service Auburn",
+      "slug": "appliance-service-auburn-auburn-al-appliance-repair",
+      "domain": "applianceserviceauburn.com",
+      "city": "auburn-al",
+      "category": "appliance-repair",
+      "reasons": [
+        "invalid_official_website_identity",
+        "unsupported_business_identity"
+      ],
+      "note": "The site advertises 334-555-0142 as its call and text number. NANPA reserves 555-0100 through 555-0199 for fictitious nonworking numbers. Independent evidence of the operating business remains missing. Flagged for review while preserving the record.",
+      "sourceUrls": [
+        "https://applianceserviceauburn.com/areas",
+        "https://whoknowsapro.com/auburn-al/appliance-repair",
+        "https://applianceserviceauburn.com/contact",
+        "https://nanpa.com/numbering/555-line-numbers"
+      ],
+      "observedVisible": true,
+      "officialHttpStatus": 200,
+      "officialFinalDestination": "https://applianceserviceauburn.com/areas",
+      "directoryHttpStatus": 200,
+      "checkedAt": "2026-12-16",
+      "excludeFromQualifyingUpperBound": true
+    },
+    {
+      "name": "WaterSports Central",
+      "slug": "watersports-central",
+      "domain": "watersportscentral.com",
+      "city": "panama-city-fl",
+      "category": "marine-services",
+      "reasons": [
+        "website_recheck_blocked"
+      ],
+      "note": "The Huntsville service page responded HTTP 403. The source could not confirm the proposed Huntsville placement. Recheck the official domain and existing Panama City profile before relying on it.",
+      "sourceUrls": [
+        "https://www.watersportscentral.com/huntsville-al-mobile-boat-repair-service/",
+        "https://whoknowsapro.com/panama-city-fl/marine-services"
+      ],
+      "observedVisible": true,
+      "officialHttpStatus": 403,
+      "officialFinalDestination": "https://www.watersportscentral.com/huntsville-al-mobile-boat-repair-service/",
+      "directoryHttpStatus": 200,
+      "checkedAt": "2026-12-16",
+      "excludeFromQualifyingUpperBound": false
+    }
+  ],
+  "confirmedHistoricalPlacements": [
+    {
+      "name": "Hittman Services",
+      "city": "new-orleans-la",
+      "category": "appliance-repair",
+      "domain": "hittmanservices.com",
+      "directoryPage": "https://whoknowsapro.com/new-orleans-la/appliance-repair",
+      "profileUrl": "https://whoknowsapro.com/business/hittman-services?region=new-orleans-la&trade=appliance-repair",
+      "officialWebsite": "https://www.hittmanservices.com/",
+      "officialFinalDestination": "https://www.hittmanservices.com/",
+      "sourceUrls": [
+        "https://www.hittmanservices.com/residential-appliance-services",
+        "https://www.hittmanservices.com/about-us"
+      ],
+      "note": "The local family company describes household appliance diagnostics and repairs by its technicians, and its official About page expressly names the listed city.",
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "name": "Hittman Services",
+      "city": "baton-rouge-la",
+      "category": "appliance-repair",
+      "domain": "hittmanservices.com",
+      "directoryPage": "https://whoknowsapro.com/baton-rouge-la/appliance-repair",
+      "profileUrl": "https://whoknowsapro.com/business/hittman-services?region=baton-rouge-la&trade=appliance-repair",
+      "officialWebsite": "https://www.hittmanservices.com/",
+      "officialFinalDestination": "https://www.hittmanservices.com/",
+      "sourceUrls": [
+        "https://www.hittmanservices.com/residential-appliance-services",
+        "https://www.hittmanservices.com/about-us"
+      ],
+      "note": "The local family company describes household appliance diagnostics and repairs by its technicians, and its official About page expressly names the listed city.",
+      "checkedAt": "2026-12-16"
+    }
+  ],
+  "brandAndIntermediaryChecks": [
+    {
+      "name": "Calenta Insulation",
+      "sourceUrl": "https://calentarestoration.com/services/mobile-al",
+      "httpStatus": 200,
+      "finalUrl": "https://calentarestoration.com/services/mobile-al",
+      "reason": "Its quote form states that requests can be passed to as many as five unrelated local companies that may contact the user directly. The location page does not establish a direct Mobile operation.",
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "name": "Cost Plus Appliances",
+      "sourceUrl": "https://costplusappliances.com/locations/dothan-al.html",
+      "httpStatus": 200,
+      "finalUrl": "https://costplusappliances.com/locations/dothan-al.html",
+      "reason": "The Dothan page is a directory of other companies and identifies its affiliation with National Home Service Pros.",
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "name": "Patriot Spray Foam",
+      "sourceUrl": "https://www.patriotfoam.com/warranty",
+      "httpStatus": 200,
+      "finalUrl": "https://www.patriotfoam.com/warranty",
+      "reason": "The warranty describes a product manufacturer and installation by independently licensed dealers or contractors.",
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "name": "Precision Garage Door Service",
+      "sourceUrl": "https://precisiondoorpensacola.com/",
+      "httpStatus": 200,
+      "finalUrl": "https://precisiondoorpensacola.com/",
+      "reason": "The Pensacola franchise was already covered by the national-brand exclusion.",
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "name": "Arrow Exterminators",
+      "sourceUrl": "https://www.arrowexterminators.com/why-arrow/news/arrow-exterminators-acquires-davis-exterminators-in-panama-city-fl",
+      "httpStatus": 200,
+      "finalUrl": "https://www.arrowexterminators.com/why-arrow/news/arrow-exterminators-acquires-davis-exterminators-in-panama-city-fl",
+      "reason": "The national Arrow Exterminators acquired Davis. The separately reviewed Arrow Pest Service official site describes Glover family ownership and remains distinct.",
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "name": "Gerber Collision & Glass",
+      "sourceUrl": "https://www.gerbercollision.com/locations/crestview-fl",
+      "httpStatus": 200,
+      "finalUrl": "https://www.gerbercollision.com/locations/crestview-fl",
+      "reason": "The Crestview branch was already covered by the national-brand exclusion.",
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "name": "Classic Collision",
+      "sourceUrl": "https://classiccollision.com/locations/classic-collision-crestview/",
+      "httpStatus": 403,
+      "finalUrl": "https://classiccollision.com/locations/classic-collision-crestview/",
+      "reason": "The Crestview shop is part of the Classic Collision network. The seed and the directory results reviewed for Crestview did not show it.",
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "name": "Anchor Pest Control",
+      "sourceUrl": "https://whoknowsapro.com/business/anchor-pest-control",
+      "httpStatus": 404,
+      "finalUrl": "https://whoknowsapro.com/business/anchor-pest-control",
+      "reason": "The prior national-brand removal was checked again using the known public profile URL.",
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "name": "Premier Pools of Tallahassee",
+      "sourceUrl": "https://premierpoolstallahassee.com/about",
+      "httpStatus": 200,
+      "finalUrl": "https://premierpoolstallahassee.com/about",
+      "reason": "The national franchisor’s disclosure identifies the Tallahassee operator as a separately competing user of the name. No national affiliation was established for the local operator.",
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "name": "Brakes Plus Huntsville",
+      "sourceUrl": "https://brakesplushuntsville.com/about-us/",
+      "httpStatus": 200,
+      "finalUrl": "https://brakesplushuntsville.com/about-us/",
+      "reason": "The local shop describes family ownership. The similar national chain brand does not establish ownership of this Alabama location.",
+      "checkedAt": "2026-12-16"
+    }
+  ]
+}

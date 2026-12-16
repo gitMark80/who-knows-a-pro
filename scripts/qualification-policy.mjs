@@ -9,6 +9,7 @@ const outsourcedService = /\b(?:(?:we (?:match|connect) (?:you|homeowners|proper
 const contractorContractDisclosure = /\byour contract for (?:that|the) work is with the (?:licensed )?contractor who performs it, not with us\b/i;
 const homeownerMatchingDisclaimer = /\b(?:assist(?:s|ing)? homeowners in connecting with (?:local|independent) service providers|(?:we|this site) (?:are|is) not (?:a contractor|a service provider)(?=[.!,:;]|$)|(?:an? (?:informational )?resource), not (?:a contractor|a service provider)(?=[.!,:;]|$)|all contractors(?:\/providers)? are independent and [^.!?\n]{0,100}does not warrant or guarantee any work performed)\b/i;
 const thirdPartyConnectionDisclosure = /\bfacilitat(?:e[sd]?|ing) connections? between (?:users|customers|homeowners) and third[- ]party service providers\b/i;
+const directContactReferralDisclosure = /\bpass your request to (?:up to \d+ )?local companies,? who may contact you directly\b/i;
 const referralDirectoryDisclosure = /\b(?:this (?:site|website) is|we are|operates? (?:solely as )?)\s*(?:an? )?(?:free )?(?:referral directory|referral and lead[- ]matching service)\b/i;
 const homeownerConnectionService = /\b(?:a )?free service for homeowners to get connected with local service providers\b/i;
 const localProviderReferral = /\b(?:assist(?:s|ing)? homeowners in connecting with local service contractors|get connected with an? independent(?:,? licensed and insured)? (?:residential )?(?:painter|contractor|installer|technician)|connect to local gutter pros)\b/i;
@@ -43,6 +44,7 @@ export function validateQualifyingCandidate(candidate, { catalog, finalUrl } = {
   assert(!(refersQuotationsToPartners && disclaimsResponsibilityForProviders), `Third-party service quote disclosure rejected for ${label}`);
   assert(!(forwardsCallsToIndependentContractor && contractorQuotesAndPerformsOwnWork), `Independent contractor dispatch disclosure rejected for ${label}`);
   assert(!homeownerConnectionService.test(combined) && !localProviderReferral.test(combined), `Homeowner referral disclosure rejected for ${label}`);
+  assert(!directContactReferralDisclosure.test(combined), `Request forwarded to local companies for direct contact needs review for ${label}`);
   const sendsRequestToProfessional = /\bshare your request with the local (?:[a-z]+ ){0,4}professional who will perform the (?:estimate or )?work\b/i.test(combined);
   const professionalHoldsAgreement = /\bwork is governed by the written estimate or agreement you accept with the professional performing the work\b/i.test(combined);
   assert(!(sendsRequestToProfessional && professionalHoldsAgreement), `Direct-provider responsibility needs verification for ${label}`);
