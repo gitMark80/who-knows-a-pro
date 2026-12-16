@@ -1,0 +1,110 @@
+{
+  "baselineCommit": "26ff21333b1ff8a546417accdcc3879ccdbee3db",
+  "previousLedger": "historical-flags-fill1000gp-2026-12-15.json",
+  "flags": [
+    {
+      "name": "Retail Fix It",
+      "slug": "retail-fix-it",
+      "domain": "retailfixit.com",
+      "city": null,
+      "category": null,
+      "reasons": [
+        "unsupported_residential_service",
+        "incorrect_category",
+        "unsupported_geography",
+        "intermediary_status"
+      ],
+      "note": "The official site describes national retail facility work and matching jobs to other technicians. Its known public profile was unavailable.",
+      "sourceUrls": [
+        "https://retailfixit.com/",
+        "https://whoknowsapro.com/business/retail-fix-it"
+      ],
+      "observedVisible": false,
+      "profileHttpStatus": 404,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-15"
+    },
+    {
+      "name": "Command7",
+      "slug": "command7",
+      "domain": "command7.com",
+      "city": null,
+      "category": null,
+      "reasons": [
+        "unsupported_residential_service",
+        "intermediary_status"
+      ],
+      "note": "The official site presents a national commercial maintenance network. Its known public profile was unavailable.",
+      "sourceUrls": [
+        "https://www.command7.com/",
+        "https://whoknowsapro.com/business/command7"
+      ],
+      "observedVisible": false,
+      "profileHttpStatus": 404,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-15"
+    },
+    {
+      "name": "Walton Electric",
+      "slug": "walton-electric",
+      "domain": "waltonelectricians.com",
+      "city": "grayton-beach-fl",
+      "category": "generator-installation",
+      "reasons": [
+        "website_recheck_blocked"
+      ],
+      "note": "The official services URL returned HTTP 520 on this pass. Current link availability and content require rechecking.",
+      "sourceUrls": [
+        "https://waltonelectricians.com/services/",
+        "https://whoknowsapro.com/business/walton-electric",
+        "https://whoknowsapro.com/grayton-beach-fl/generator-installation"
+      ],
+      "observedVisible": true,
+      "profileHttpStatus": null,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-15"
+    },
+    {
+      "name": "Clear H2O",
+      "slug": "clear-h2o",
+      "domain": "auburnpoolcompany.com",
+      "city": "auburn-al",
+      "category": "pool-service",
+      "reasons": [
+        "website_recheck_blocked"
+      ],
+      "note": "The company’s weekly maintenance URL returned HTTP 406. The current service content was unavailable to the direct audit client.",
+      "sourceUrls": [
+        "https://www.auburnpoolcompany.com/service-weekly-maintenance.html",
+        "https://whoknowsapro.com/business/clear-h2o",
+        "https://whoknowsapro.com/auburn-al/pool-service"
+      ],
+      "observedVisible": true,
+      "profileHttpStatus": null,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-15"
+    },
+    {
+      "name": "McNorton Mechanical",
+      "slug": "mcnorton-mechanical",
+      "domain": "mcnortonhvac.com",
+      "city": "pensacola-fl",
+      "category": "generator-installation",
+      "reasons": [
+        "renamed_operating_identity"
+      ],
+      "note": "Hiller’s September announcement says the former McNorton operation serves under the Hiller brand. Hiller identifies its footprint as regional. The old profile warrants identity reconciliation and remains visible.",
+      "sourceUrls": [
+        "https://www.mcnortonhvac.com/generators/",
+        "https://happyhiller.com/press/hiller-expands-in-florida-with-mcnorton-mechanical/",
+        "https://happyhiller.com/locations/pensacola/",
+        "https://whoknowsapro.com/business/mcnorton-mechanical",
+        "https://whoknowsapro.com/pensacola-fl/generator-installation"
+      ],
+      "observedVisible": true,
+      "profileHttpStatus": null,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-15"
+    }
+  ]
+}
