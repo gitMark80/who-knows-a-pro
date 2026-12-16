@@ -1,0 +1,1268 @@
+{
+  "baselineCommit": "ca758a8d804517e315b4148b981e6876c8088d2c",
+  "previousLedger": "historical-flags-fill1000gr-2026-12-16.json",
+  "flags": [
+    {
+      "name": "Retail Fix It",
+      "city": null,
+      "category": null,
+      "domain": "retailfixit.com",
+      "reasons": [
+        "unsupported_residential_service",
+        "incorrect_category",
+        "unsupported_geography",
+        "intermediary_status"
+      ],
+      "note": "The previously audited official website describes national retail facilities maintenance. The known public profile returned 404 again and no public search result matched the name.",
+      "sourceUrls": [
+        "https://retailfixit.com/",
+        "https://whoknowsapro.com/business/retail-fix-it"
+      ],
+      "directoryHttpStatus": 404,
+      "observedVisible": false,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "name": "Command7",
+      "city": null,
+      "category": null,
+      "domain": "command7.com",
+      "reasons": [
+        "unsupported_residential_service",
+        "intermediary_status"
+      ],
+      "note": "The official site describes nationwide facility maintenance and provider coordination. The known public profile returned 404 again and no public search result matched the name.",
+      "sourceUrls": [
+        "https://www.command7.com/",
+        "https://whoknowsapro.com/business/command7"
+      ],
+      "directoryHttpStatus": 404,
+      "observedVisible": false,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "name": "Garage Door Guru LLC",
+      "city": "fort-walton-beach-fl",
+      "category": "garage-door-repair",
+      "domain": "garagedoorgurullc.com",
+      "reasons": [
+        "website_recheck_blocked"
+      ],
+      "note": "The directory website link returned 503. A temporary access or server failure prevents a current identity and service check.",
+      "sourceUrls": [
+        "https://garagedoorgurullc.com/",
+        "https://whoknowsapro.com/fort-walton-beach-fl/garage-door-repair"
+      ],
+      "directoryHttpStatus": 200,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "name": "A to Z Appliance Repair",
+      "city": "crestview-fl",
+      "category": "appliance-repair",
+      "domain": "appliance-repairs-destin.fl-biz.com",
+      "reasons": [
+        "website_recheck_blocked",
+        "unsupported_geography_for_recheck"
+      ],
+      "note": "The linked site returned 503 and its hostname references Destin. Whether it belongs to the intended business and supports Crestview needs independent confirmation.",
+      "sourceUrls": [
+        "https://appliance-repairs-destin.fl-biz.com/",
+        "https://whoknowsapro.com/crestview-fl/appliance-repair"
+      ],
+      "directoryHttpStatus": 200,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "name": "Appliance Service Auburn",
+      "city": "auburn-al",
+      "category": "appliance-repair",
+      "domain": "applianceserviceauburn.com",
+      "reasons": [
+        "invalid_official_website_identity",
+        "unsupported_business_identity"
+      ],
+      "note": "Prior audits found the displayed contact was 334-555-0142, which is reserved for fictitious use. The published entry requires independent operating-identity evidence.",
+      "sourceUrls": [
+        "https://applianceserviceauburn.com/contact",
+        "https://whoknowsapro.com/auburn-al/appliance-repair",
+        "https://nanpa.com/numbering/555-line-numbers"
+      ],
+      "directoryHttpStatus": 200,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": true,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "name": "Disaster Appliance Master",
+      "city": "orange-beach-al",
+      "category": "appliance-repair",
+      "domain": "disasterappliancemaster.com",
+      "reasons": [
+        "geographic_boundary_recheck"
+      ],
+      "note": "The official services page supports residential appliance repairs and covers the southern part of Baldwin and Mobile counties. The partial-county boundary or a specific service statement needs confirmation for this city.",
+      "sourceUrls": [
+        "https://disasterappliancemaster.com/services/",
+        "https://whoknowsapro.com/orange-beach-al/appliance-repair"
+      ],
+      "directoryHttpStatus": 200,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "name": "Disaster Appliance Master",
+      "city": "gulf-shores-al",
+      "category": "appliance-repair",
+      "domain": "disasterappliancemaster.com",
+      "reasons": [
+        "geographic_boundary_recheck"
+      ],
+      "note": "The official services page supports residential appliance repairs and covers the southern part of Baldwin and Mobile counties. The partial-county boundary or a specific service statement needs confirmation for this city.",
+      "sourceUrls": [
+        "https://disasterappliancemaster.com/services/",
+        "https://whoknowsapro.com/gulf-shores-al/appliance-repair"
+      ],
+      "directoryHttpStatus": 200,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "name": "Disaster Appliance Master",
+      "city": "foley-al",
+      "category": "appliance-repair",
+      "domain": "disasterappliancemaster.com",
+      "reasons": [
+        "geographic_boundary_recheck"
+      ],
+      "note": "The official services page supports residential appliance repairs and covers the southern part of Baldwin and Mobile counties. The partial-county boundary or a specific service statement needs confirmation for this city.",
+      "sourceUrls": [
+        "https://disasterappliancemaster.com/services/",
+        "https://whoknowsapro.com/foley-al/appliance-repair"
+      ],
+      "directoryHttpStatus": 200,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "name": "GroundWorks",
+      "city": "new-orleans-la",
+      "category": "irrigation-sprinkler-repair",
+      "domain": "groundworksla.com",
+      "reasons": [
+        "residential_category_scope_recheck"
+      ],
+      "note": "The local landscape contractor has general irrigation and homeowner landscaping offerings. The customer list specifically assigns irrigation maintenance to managed properties. Confirm its single-home irrigation scope before treating the current placement as verified.",
+      "sourceUrls": [
+        "https://www.groundworksla.com/services/irrigation-design-installation-maintenance-repair",
+        "https://whoknowsapro.com/new-orleans-la/irrigation-sprinkler-repair",
+        "https://www.groundworksla.com/who-we-work-with"
+      ],
+      "directoryHttpStatus": 200,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "name": "GroundWorks",
+      "city": "baton-rouge-la",
+      "category": "irrigation-sprinkler-repair",
+      "domain": "groundworksla.com",
+      "reasons": [
+        "residential_category_scope_recheck"
+      ],
+      "note": "The local landscape contractor has general irrigation and homeowner landscaping offerings. The customer list specifically assigns irrigation maintenance to managed properties. Confirm its single-home irrigation scope before treating the current placement as verified.",
+      "sourceUrls": [
+        "https://www.groundworksla.com/services/irrigation-design-installation-maintenance-repair",
+        "https://whoknowsapro.com/baton-rouge-la/irrigation-sprinkler-repair",
+        "https://www.groundworksla.com/who-we-work-with"
+      ],
+      "directoryHttpStatus": 200,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-16"
+    }
+  ],
+  "publicIdentitySearch": {
+    "Retail Fix It": {
+      "url": "https://whoknowsapro.com/api/business-search?q=Retail%20Fix%20It",
+      "status": 200,
+      "results": []
+    },
+    "Command7": {
+      "url": "https://whoknowsapro.com/api/business-search?q=Command7",
+      "status": 200,
+      "results": []
+    },
+    "Anchor Pest Control": {
+      "url": "https://whoknowsapro.com/api/business-search?q=Anchor%20Pest%20Control",
+      "status": 200,
+      "results": []
+    }
+  },
+  "brandChecks": [
+    {
+      "name": "Anchor Pest Control",
+      "url": "https://whoknowsapro.com/business/anchor-pest-control",
+      "notes": "Prior suppression rechecked through the public profile.",
+      "httpStatus": 404
+    },
+    {
+      "name": "Red Mountain Garage Doors",
+      "url": "https://northbham.redmountaingaragedoors.com/about/",
+      "notes": "The domain is already excluded. The announced Guild Garage Group acquisition covers this brand.",
+      "httpStatus": 200
+    },
+    {
+      "name": "Overhead Door Company of Northwest Florida",
+      "url": "https://destinoverheaddoor.com/",
+      "notes": "The Northwest Florida branch uses the national Overhead Door brand and its alias is already excluded.",
+      "httpStatus": 200
+    },
+    {
+      "name": "United Water Restoration Group of Mobile",
+      "url": "https://uwrgmobile.com/service-areas/baldwin-county-al/",
+      "notes": "National franchise alias already excluded.",
+      "httpStatus": 200
+    },
+    {
+      "name": "PoolReady",
+      "url": "https://poolready.com/locations/alabama/baldwin-county",
+      "notes": "The site promotes a multi-state franchise and the domain is already excluded.",
+      "httpStatus": 200
+    },
+    {
+      "name": "All Clear Restoration",
+      "url": "https://www.allclearrestoration.com/about",
+      "notes": "The site describes its own operations in two countries, multi-state deployment and nationwide service locations. Withheld as a national provider.",
+      "httpStatus": 200
+    },
+    {
+      "name": "Wright Generator Pros",
+      "url": "https://emeraldcoastgenerators.com/",
+      "notes": "The site displays a phone in the fictional 555-0100 range. Ownership and actual local operation were not confirmed.",
+      "httpStatus": 200
+    },
+    {
+      "name": "Wreck A Mended Collision",
+      "url": "https://www.wreckamendedcollision.com/services",
+      "notes": "The official website discovered is for the Purvis, Mississippi business. It must not be used for the similarly named Panama City shop.",
+      "httpStatus": 200
+    }
+  ],
+  "priorityLinkScreen": [
+    {
+      "url": "https://www.superiorsepticsewer.com/",
+      "status": 200,
+      "finalUrl": "https://www.superiorsepticsewer.com/",
+      "title": "Superior Septic Sewer | Septic Repairs | Panama City, FL",
+      "placeholder": false
+    },
+    {
+      "url": "https://arrowps.com/",
+      "status": 200,
+      "finalUrl": "https://arrowps.com/",
+      "title": "Arrow Pest Service: Pest Control Experts in Panama City, FL",
+      "placeholder": false
+    },
+    {
+      "url": "https://www.emeraldcoastwastewatersolution.com/services",
+      "status": 200,
+      "finalUrl": "https://www.emeraldcoastwastewatersolution.com/services",
+      "title": "Services | ECWS",
+      "placeholder": false
+    },
+    {
+      "url": "https://dobbsappliance.com/",
+      "status": 200,
+      "finalUrl": "https://dobbsappliance.com/",
+      "title": "Dobbs appliance repair llc",
+      "placeholder": false
+    },
+    {
+      "url": "https://jrpeadenseptic.com/about-us",
+      "status": 200,
+      "finalUrl": "https://jrpeadenseptic.com/about-us",
+      "title": "About us",
+      "placeholder": false
+    },
+    {
+      "url": "https://callchorus.com/locations/panama-city-pest-control/",
+      "status": 200,
+      "finalUrl": "https://callchorus.com/locations/panama-city-pest-control/",
+      "title": "Pest Control in Panama City, FL",
+      "placeholder": false
+    },
+    {
+      "url": "https://affordablegarage.repair/crestview-fl/",
+      "status": 200,
+      "finalUrl": "https://affordablegarage.repair/crestview-fl/",
+      "title": "Garage Door Services in Crestview, FL | Affordable Garage Door Repair",
+      "placeholder": false
+    },
+    {
+      "url": "https://www.rockystermite.com/service-area",
+      "status": 200,
+      "finalUrl": "https://www.rockystermite.com/service-area",
+      "title": "Rocky's Termite & Pest Control | Pest Control Service Pensacola, Gulf Breeze, Navarre, & Milton",
+      "placeholder": false
+    },
+    {
+      "url": "https://www.hebertplumbing.net/about-us",
+      "status": 200,
+      "finalUrl": "https://www.hebertplumbing.net/about-us",
+      "title": "About Us | Navarre & Gulf Breeze, FL | Hebert Plumbing",
+      "placeholder": false
+    },
+    {
+      "url": "https://www.statewidegaragedoors.com/",
+      "status": 200,
+      "finalUrl": "https://www.statewidegaragedoors.com/",
+      "title": "Garage Door Repair Companies Bradenton, FL | Sarasota, FL",
+      "placeholder": false
+    },
+    {
+      "url": "https://elliottsappliancellc.com/",
+      "status": 200,
+      "finalUrl": "https://elliottsappliancellc.com/",
+      "title": "Elliott's Appliance: Your Trusted Appliance Store",
+      "placeholder": false
+    },
+    {
+      "url": "https://denttechfwb.com/",
+      "status": 200,
+      "finalUrl": "https://denttechfwb.com/",
+      "title": "Denttech - Paintless Dent and Hail Damage Repair",
+      "placeholder": false
+    },
+    {
+      "url": "https://www.outlawdentrepair.com/",
+      "status": 200,
+      "finalUrl": "https://www.outlawdentrepair.com/",
+      "title": "Outlaw Dent Repair Pensacola FL | Expert Paintless Dent Repair | Call 402-221-4645",
+      "placeholder": false
+    },
+    {
+      "url": "https://allpropaintandbody.com/",
+      "status": 200,
+      "finalUrl": "https://allpropaintandbody.com/",
+      "title": "All Pro Paint and Body - Fort Walton Beach, FL",
+      "placeholder": false
+    },
+    {
+      "url": "https://brockpest.com/",
+      "status": 200,
+      "finalUrl": "https://brockpest.com/",
+      "title": "Lawn & Pest Control Panama City FL | Brock Lawn & Pest Control",
+      "placeholder": false
+    },
+    {
+      "url": "https://davesgaragedoors.net/",
+      "status": 200,
+      "finalUrl": "https://davesgaragedoors.net/",
+      "title": "Garage Door Services in Panama City, FL, Bay County",
+      "placeholder": false
+    },
+    {
+      "url": "https://seasideapplianceworld.com/",
+      "status": 200,
+      "finalUrl": "https://seasideapplianceworld.com/",
+      "title": "Home - Seaside Appliance World",
+      "placeholder": false
+    },
+    {
+      "url": "https://www.patriotpest.net/",
+      "status": 200,
+      "finalUrl": "https://www.patriotpest.net/",
+      "title": "Pest Control Pensacola FL | Patriot Pest Management",
+      "placeholder": false
+    },
+    {
+      "url": "https://invertechsolutions.com/",
+      "status": 200,
+      "finalUrl": "https://invertechsolutions.com/",
+      "title": "Septic, Plumbing & Utility Contractor in Florida - Invertech",
+      "placeholder": false
+    },
+    {
+      "url": "https://gilbertssepticservices.com/",
+      "status": 200,
+      "finalUrl": "https://gilbertssepticservices.com/",
+      "title": "HOME - Gilbert’s Septic Services",
+      "placeholder": false
+    },
+    {
+      "url": "https://a1collisionshop.com/",
+      "status": 200,
+      "finalUrl": "https://a1collisionshop.com/",
+      "title": "Collision Repair Fort Walton Beach FL | A1 Collision Repair",
+      "placeholder": false
+    },
+    {
+      "url": "https://www.maddensepticservices.com/",
+      "status": 200,
+      "finalUrl": "https://www.maddensepticservices.com/",
+      "title": "Septic System Expert | Crestview, FL | Madden Septic Service",
+      "placeholder": false
+    },
+    {
+      "url": "https://www.rogansproappliance.com/",
+      "status": 200,
+      "finalUrl": "https://www.rogansproappliance.com/",
+      "title": "Appliance Repair in the Florida Panhandle.",
+      "placeholder": false
+    },
+    {
+      "url": "https://www.bryanpestcontrol.com/locations",
+      "status": 200,
+      "finalUrl": "https://www.bryanpestcontrol.com/locations",
+      "title": "Pest Control and Lawn Care Near Me | Bryan Pest Control",
+      "placeholder": false
+    },
+    {
+      "url": "https://www.appliancespot.com/services",
+      "status": 200,
+      "finalUrl": "https://www.appliancespot.com/services",
+      "title": "Appliance Repair Santa Rosa Beach FL | The Appliance Spot | Santa Rosa Beach, FL",
+      "placeholder": false
+    },
+    {
+      "url": "https://grossandson.net/",
+      "status": 403,
+      "finalUrl": "https://grossandson.net/",
+      "title": "Attention Required! | Cloudflare",
+      "placeholder": false
+    },
+    {
+      "url": "https://stateupgrades.com/",
+      "status": 200,
+      "finalUrl": "https://stateupgrades.com/",
+      "title": "Licensed Florida General Contractor | State Upgrades",
+      "placeholder": false
+    },
+    {
+      "url": "https://bealpaintandbody.com/",
+      "status": 200,
+      "finalUrl": "https://bealpaintandbody.com/",
+      "title": "Beal Paint and Body Inc.",
+      "placeholder": false
+    },
+    {
+      "url": "https://www.coastalexcellencemobiledentrepair.com/",
+      "status": 200,
+      "finalUrl": "https://www.coastalexcellencemobiledentrepair.com/",
+      "title": "Paintless Dent Removal | Coastal Excellence Mobile Dent Repair | PDR Destin, FL",
+      "placeholder": false
+    },
+    {
+      "url": "https://www.alltrustpestcontrol.com/",
+      "status": 200,
+      "finalUrl": "https://www.alltrustpestcontrol.com/",
+      "title": "AllTrust – Pest control you can trust",
+      "placeholder": false
+    },
+    {
+      "url": "https://www.mullinsautobody850.com/",
+      "status": 200,
+      "finalUrl": "https://www.mullinsautobody850.com/",
+      "title": "HOME | Mullins Auto Body",
+      "placeholder": false
+    },
+    {
+      "url": "https://odoperator.com/",
+      "status": 200,
+      "finalUrl": "https://odoperator.com/",
+      "title": "Garage Door Repair | Overhead Door & Operator",
+      "placeholder": false
+    },
+    {
+      "url": "https://locksmithchick.com/emergency-garage-door-repair/grayton-beach/",
+      "status": 200,
+      "finalUrl": "https://locksmithchick.com/emergency-garage-door-repair/grayton-beach/",
+      "title": "24/7 Emergency Garage Door Repair Grayton Beach FL | Locksmith Chick | (850) 726-4602",
+      "placeholder": false
+    },
+    {
+      "url": "https://www.carterseptictankservice.com/",
+      "status": 200,
+      "finalUrl": "https://www.carterseptictankservice.com/",
+      "title": "Septic Tank Pumping Milton FL | Installation | Repair | Service",
+      "placeholder": false
+    },
+    {
+      "url": "https://www.tayloredservices.net/",
+      "status": 200,
+      "finalUrl": "https://www.tayloredservices.net/",
+      "title": "HOME | Taylored Services Garage Doors & Fences",
+      "placeholder": false
+    },
+    {
+      "url": "https://www.ameriprogaragedoors.com/",
+      "status": 200,
+      "finalUrl": "https://www.ameriprogaragedoors.com/",
+      "title": "Local Garage Door Contractor, Overhead Door, Residential, Commercial Garage Door Repair & Custom Garage Door Installation Panama City, Lynn Haven, Panama City Beach, Port St. Joe, FL - Ameripro Garage Doors",
+      "placeholder": false
+    },
+    {
+      "url": "https://sandsappliance.com/",
+      "status": 406,
+      "finalUrl": "https://sandsappliance.com/",
+      "title": "Not Acceptable!",
+      "placeholder": false
+    },
+    {
+      "url": "https://a1collisionshop.com/collision-repair-destin-fl",
+      "status": 200,
+      "finalUrl": "https://a1collisionshop.com/collision-repair-destin-fl",
+      "title": "Collision Repair near Destin, FL | A1 Collision Repair",
+      "placeholder": false
+    },
+    {
+      "url": "https://elbrusconsulting.wordpress.com/",
+      "status": 200,
+      "finalUrl": "https://elbrusconsulting.wordpress.com/",
+      "title": "Florida Septic and Sewer | Septic Tank work serving Destin, Fort Walton Beach, Okaloosa and Walton Counties",
+      "placeholder": false
+    },
+    {
+      "url": "https://garagedoordoctorfl.com/",
+      "status": 200,
+      "finalUrl": "https://garagedoordoctorfl.com/",
+      "title": "Best Garage Door Repair and Services in Panama City Beach",
+      "placeholder": false
+    },
+    {
+      "url": "https://emeraldcoastcollisionrepair.com/",
+      "status": 200,
+      "finalUrl": "https://emeraldcoastcollisionrepair.com/",
+      "title": "Emerald Coast Collision Repair",
+      "placeholder": false
+    },
+    {
+      "url": "https://www.dynamicgaragedoorsfl.com/",
+      "status": 200,
+      "finalUrl": "https://www.dynamicgaragedoorsfl.com/",
+      "title": "Certified Expert Garage Door Company in Florida",
+      "placeholder": false
+    },
+    {
+      "url": "https://www.mikesautocollision.net/",
+      "status": 200,
+      "finalUrl": "https://www.mikesautocollision.net/",
+      "title": "Mike's Auto Collision | Frame Straightening | Panama City FL",
+      "placeholder": false
+    },
+    {
+      "url": "https://cookspest.com/branch/panama-city/",
+      "status": 200,
+      "finalUrl": "https://cookspest.com/branch/panama-city/",
+      "title": "Panama City - Cook's Pest Control",
+      "placeholder": false
+    },
+    {
+      "url": "https://www.ensec.net/",
+      "status": 403,
+      "finalUrl": "https://www.ensec.net/",
+      "title": "Just a moment...",
+      "placeholder": false
+    },
+    {
+      "url": "https://dapi-fl.com/",
+      "status": 200,
+      "finalUrl": "https://dapi-fl.com/",
+      "title": "Home | Distributor Appliance Parts, Inc.",
+      "placeholder": false
+    },
+    {
+      "url": "https://affordablegarage.repair/",
+      "status": 200,
+      "finalUrl": "https://affordablegarage.repair/",
+      "title": "Garage Door Company | Affordable Garage Door Repair",
+      "placeholder": false
+    },
+    {
+      "url": "https://www.oceansideserviceco.com/",
+      "status": 200,
+      "finalUrl": "https://www.oceansideserviceco.com/",
+      "title": "Oceanside Service Co.: Appliance Repair & Home Services | Gulf Breeze, FL",
+      "placeholder": false
+    },
+    {
+      "url": "https://southwindpestandtermite.com/",
+      "status": 403,
+      "finalUrl": "https://southwindpestandtermite.com/",
+      "title": "Attention Required! | Cloudflare",
+      "placeholder": false
+    },
+    {
+      "url": "https://www.yoderseptic.com/",
+      "status": 200,
+      "finalUrl": "https://www.yoderseptic.com/",
+      "title": "Yoder Septic Service, Inc. - Yoder Septic Service",
+      "placeholder": false
+    },
+    {
+      "url": "https://emmonsgaragedoors.com/",
+      "status": 200,
+      "finalUrl": "https://emmonsgaragedoors.com/",
+      "title": "Panama City Garage Door Service | Emmons Gates & Garage Doors",
+      "placeholder": false
+    },
+    {
+      "url": "https://spearspestcontrol.com/about-us/",
+      "status": 406,
+      "finalUrl": "https://spearspestcontrol.com/about-us/",
+      "title": "Not Acceptable!",
+      "placeholder": false
+    },
+    {
+      "url": "https://primeplumbingseptic.com/",
+      "status": 200,
+      "finalUrl": "https://primeplumbingseptic.com/",
+      "title": "Plumber & Septic Service Panama City to Destin | Prime Plumbing",
+      "placeholder": false
+    },
+    {
+      "url": "https://corbittmoseleyplumbing.com/",
+      "status": 200,
+      "finalUrl": "https://corbittmoseleyplumbing.com/",
+      "title": "Corbitt Moseley Plumbing",
+      "placeholder": false
+    },
+    {
+      "url": "https://www.independentappliance.com/",
+      "status": 200,
+      "finalUrl": "https://www.independentappliance.com/",
+      "title": "Independent Appliance | Appliance Repair & Parts in Panama City, FL",
+      "placeholder": false
+    },
+    {
+      "url": "https://resolvepainting.com/",
+      "status": 200,
+      "finalUrl": "https://resolvepainting.com/",
+      "title": "Painting, Handyman, Garage Door & STR Services | Resolve",
+      "placeholder": false
+    },
+    {
+      "url": "https://www.rogersgrantseptic.com/",
+      "status": 200,
+      "finalUrl": "https://www.rogersgrantseptic.com/",
+      "title": "Home",
+      "placeholder": false
+    },
+    {
+      "url": "https://hasdestin.com/",
+      "status": 200,
+      "finalUrl": "https://hasdestin.com/",
+      "title": "Home Appliance Services of Destin",
+      "placeholder": false
+    },
+    {
+      "url": "https://www.handymandestin.com/",
+      "status": 200,
+      "finalUrl": "https://www.handymandestin.com/",
+      "title": "Destin Handyman",
+      "placeholder": false
+    },
+    {
+      "url": "https://www.rockystermite.com/service-area-fort-walton-florida",
+      "status": 200,
+      "finalUrl": "https://www.rockystermite.com/service-area-fort-walton-florida",
+      "title": "Rocky's Termite & Pest Control | Pest Control Fort Walton, FL",
+      "placeholder": false
+    },
+    {
+      "url": "https://a1collisionshop.com/collision-repair-crestview-fl",
+      "status": 200,
+      "finalUrl": "https://a1collisionshop.com/collision-repair-crestview-fl",
+      "title": "Collision Repair near Crestview, FL | A1 Collision Repair",
+      "placeholder": false
+    },
+    {
+      "url": "https://trunorthpest.com/areas-we-serve/",
+      "status": 406,
+      "finalUrl": "https://trunorthpest.com/areas-we-serve/",
+      "title": "Not Acceptable!",
+      "placeholder": false
+    },
+    {
+      "url": "https://www.theappliancesolution.com/",
+      "status": 200,
+      "finalUrl": "https://www.theappliancesolution.com/",
+      "title": "The Appliance Solution - Port St. Joe, Florida",
+      "placeholder": false
+    },
+    {
+      "url": "https://www.aceoverheadgaragedoors.com/garage-door-repair-fort-walton-beach-fl",
+      "status": 200,
+      "finalUrl": "https://www.aceoverheadgaragedoors.com/garage-door-repair-fort-walton-beach-fl",
+      "title": "Garage Door Repair Fort Walton Beach FL | Ace Overhead Garage Doors",
+      "placeholder": false
+    },
+    {
+      "url": "https://www.allaboutgaragedoorsinc.com/",
+      "status": 200,
+      "finalUrl": "https://www.allaboutgaragedoorsinc.com/",
+      "title": "Garage Door Repair, Service, Installation - Panama City, Destin, and more",
+      "placeholder": false
+    },
+    {
+      "url": "https://www.southerngaragedoorsllc.com/",
+      "status": 200,
+      "finalUrl": "https://www.southerngaragedoorsllc.com/",
+      "title": "Southern Garage Doors LLC / Same Day Garage Door Repair / Serving NW Florida",
+      "placeholder": false
+    },
+    {
+      "url": "https://www.aceoverheadgaragedoors.com/garage-door-repair-panama-city-fl",
+      "status": 200,
+      "finalUrl": "https://www.aceoverheadgaragedoors.com/garage-door-repair-panama-city-fl",
+      "title": "Garage Door Repair Panama City FL | Ace Overhead Garage Doors",
+      "placeholder": false
+    },
+    {
+      "url": "https://www.thecrownplumbing.com/",
+      "status": 200,
+      "finalUrl": "https://www.thecrownplumbing.com/",
+      "title": "Crown Plumbing | #1 Crestview Plumber",
+      "placeholder": false
+    },
+    {
+      "url": "https://mlfloridaservices.com/",
+      "status": 200,
+      "finalUrl": "https://mlfloridaservices.com/",
+      "title": "ML Florida Services LLC | Appliance Repair Panama City, FL",
+      "placeholder": false
+    },
+    {
+      "url": "https://www.davisappliances.com/",
+      "status": 200,
+      "finalUrl": "https://www.davisappliances.com/",
+      "title": "Davis Appliance | Household appliance service, parts, installation, and repair",
+      "placeholder": false
+    },
+    {
+      "url": "https://www.guardianonceayear.com/",
+      "status": 200,
+      "finalUrl": "https://www.guardianonceayear.com/",
+      "title": "Pest, Termite Control | Crestview, Panama City Beach FL | Guardian",
+      "placeholder": false
+    },
+    {
+      "url": "https://www.850garagedoors.com/",
+      "status": 200,
+      "finalUrl": "https://www.850garagedoors.com/",
+      "title": "Garage Door Repair Panama City FL | 850 Garage Doors",
+      "placeholder": false
+    },
+    {
+      "url": "https://gulflinegaragedoorexpert.com/service-areas/crestview-fl/",
+      "status": 200,
+      "finalUrl": "https://gulflinegaragedoorexpert.com/service-areas/crestview-fl/",
+      "title": "Garage Door Repair in Crestview, FL | Gulf Line Garage Door",
+      "placeholder": false
+    },
+    {
+      "url": "https://www.beebespest.com/",
+      "status": 200,
+      "finalUrl": "https://www.beebespest.com/",
+      "title": "Beebe's Pest & Termite Control | Quality Pest Control",
+      "placeholder": false
+    },
+    {
+      "url": "https://www.southviewpest.com/",
+      "status": 200,
+      "finalUrl": "https://www.southviewpest.com/",
+      "title": "Pest Control & Lawn Care | SOUTHVIEW PEST AND TURF",
+      "placeholder": false
+    },
+    {
+      "url": "https://www.garagedoorus.com/fl/",
+      "status": 200,
+      "finalUrl": "https://www.garagedoorus.com/fl/",
+      "title": "Our Service Area | American Garage Door",
+      "placeholder": false
+    },
+    {
+      "url": "https://landperc.com/",
+      "status": 200,
+      "finalUrl": "https://landperc.com/",
+      "title": "Land Perc: Septic System Design & Inspections Serving All Florida",
+      "placeholder": false
+    },
+    {
+      "url": "https://www.paceseptic.com/",
+      "status": 301,
+      "finalUrl": "https://paceseptic.com/",
+      "title": "",
+      "placeholder": false
+    },
+    {
+      "url": "https://disasterappliancemaster.com/",
+      "status": 406,
+      "finalUrl": "https://disasterappliancemaster.com/",
+      "title": "Not Acceptable!",
+      "placeholder": false
+    },
+    {
+      "url": "https://www.ensec.net/about-us/",
+      "status": 403,
+      "finalUrl": "https://www.ensec.net/about-us/",
+      "title": "Just a moment...",
+      "placeholder": false
+    },
+    {
+      "url": "https://garagedoorgurullc.com/",
+      "status": 503,
+      "finalUrl": "https://garagedoorgurullc.com/",
+      "title": "",
+      "placeholder": false
+    },
+    {
+      "url": "https://crestviewpaintandbody.com/",
+      "status": 200,
+      "finalUrl": "https://crestviewpaintandbody.com/",
+      "title": "Auto Body & Towing in Crestview, FL | Crestview Paint & Body",
+      "placeholder": false
+    },
+    {
+      "url": "https://people1sthomeservices.com/",
+      "status": 200,
+      "finalUrl": "https://people1sthomeservices.com/",
+      "title": "Appliance Repair in Walton County",
+      "placeholder": false
+    },
+    {
+      "url": "https://garage-doors-masters.com/",
+      "status": 200,
+      "finalUrl": "https://garage-doors-masters.com/",
+      "title": "Garage Door Repair Panama City Beach, FL | 24/7 Fast Service",
+      "placeholder": false
+    },
+    {
+      "url": "https://www.pinckardandsongaragedoors.com/",
+      "status": 200,
+      "finalUrl": "https://www.pinckardandsongaragedoors.com/",
+      "title": "Pinckard & Son Garage Doors | Panama City, FL | Garage Door Repair",
+      "placeholder": false
+    },
+    {
+      "url": "https://www.pestcontrolpc.com/pest-control-services",
+      "status": 200,
+      "finalUrl": "https://www.pestcontrolpc.com/pest-control-services",
+      "title": "Pest Control Services | Panama City, FL | SWAT Pest Control",
+      "placeholder": false
+    },
+    {
+      "url": "https://appliance-repairs-destin.fl-biz.com/",
+      "status": 503,
+      "finalUrl": "https://appliance-repairs-destin.fl-biz.com/",
+      "title": "",
+      "placeholder": false
+    },
+    {
+      "url": "https://www.coastalanimalremoval.com/crestviewanimalremoval",
+      "status": 200,
+      "finalUrl": "https://www.coastalanimalremoval.com/crestviewanimalremoval",
+      "title": "Crestview Animal Removal — Coastal Wildlife Removal",
+      "placeholder": false
+    },
+    {
+      "url": "https://gmbappliancesprotech.com/",
+      "status": 200,
+      "finalUrl": "https://gmbappliancesprotech.com/",
+      "title": "G.M.B Appliances LLC - Top Appliance Service Company in FL",
+      "placeholder": false
+    },
+    {
+      "url": "https://arnettseptic.com/",
+      "status": 200,
+      "finalUrl": "https://arnettseptic.com/",
+      "title": "arnettseptic.com",
+      "placeholder": false
+    },
+    {
+      "url": "https://www.superiorspray.com/",
+      "status": 200,
+      "finalUrl": "https://www.superiorspray.com/",
+      "title": "Central Florida Pest Control | Superior Spray",
+      "placeholder": false
+    },
+    {
+      "url": "https://luxlinerefinishing.com/",
+      "status": 200,
+      "finalUrl": "https://luxlinerefinishing.com/",
+      "title": "Auto Body Shop Panama City | Car Paint & Collision Repair - LuxLine",
+      "placeholder": false
+    },
+    {
+      "url": "https://gulflinegaragedoorexpert.com/service-areas/fort-walton-beach-fl/",
+      "status": 200,
+      "finalUrl": "https://gulflinegaragedoorexpert.com/service-areas/fort-walton-beach-fl/",
+      "title": "Garage Door Repair in Fort Walton Beach, FL | Gulf Line",
+      "placeholder": false
+    },
+    {
+      "url": "https://www.parkersepticpanamacity.com/",
+      "status": 200,
+      "finalUrl": "https://www.parkersepticpanamacity.com/",
+      "title": "Septic Pumping | Panama City, FL | Parker Septic",
+      "placeholder": false
+    },
+    {
+      "url": "https://www.dontbugme.com/pest-control/milton-fl",
+      "status": 200,
+      "finalUrl": "https://www.dontbugme.com/pest-control/milton-fl",
+      "title": "Pest Control Milton FL | Cadenhead Services Since 1983",
+      "placeholder": false
+    },
+    {
+      "url": "https://purvisappliancerepair.com/",
+      "status": 200,
+      "finalUrl": "https://purvisappliancerepair.com/",
+      "title": "",
+      "placeholder": false
+    },
+    {
+      "url": "https://www.xtremefl.com/",
+      "status": 200,
+      "finalUrl": "https://www.xtremefl.com/",
+      "title": "Xtreme, FL | Pensacola's One-Stop-Shop | Plumbing & Septic Services",
+      "placeholder": false
+    },
+    {
+      "url": "https://www.miraclestripbodyshop.com/",
+      "status": 200,
+      "finalUrl": "https://www.miraclestripbodyshop.com/",
+      "title": "Collision Repair | MIRACLE STRIP BODY SHOP, INC.",
+      "placeholder": false
+    },
+    {
+      "url": "https://www.garagedoorrepairofnwflorida.com/about/",
+      "status": 200,
+      "finalUrl": "https://www.garagedoorrepairofnwflorida.com/about/",
+      "title": "About",
+      "placeholder": false
+    },
+    {
+      "url": "https://www.coastalanimalremoval.com/",
+      "status": 200,
+      "finalUrl": "https://www.coastalanimalremoval.com/",
+      "title": "Coastal Wildlife Removal - Animal Removal Specialists",
+      "placeholder": false
+    },
+    {
+      "url": "https://primeplumbingservicesfl.com/",
+      "status": 200,
+      "finalUrl": "https://primeplumbingservicesfl.com/",
+      "title": "Plumbing Services in Freeport | Prime Plumbing Services (850) 201-1808",
+      "placeholder": false
+    },
+    {
+      "url": "https://www.rtsallamericangaragedoors.com/contact-us",
+      "status": 200,
+      "finalUrl": "https://www.rtsallamericangaragedoors.com/contact-us",
+      "title": "Contact Us - RTS All-American Garage Doors",
+      "placeholder": false
+    },
+    {
+      "url": "https://icdatpestcontrol.com/",
+      "status": 200,
+      "finalUrl": "https://icdatpestcontrol.com/",
+      "title": "I Can do All Things Pest Control – Work Hard, Control Harder, LET US SPRAY!",
+      "placeholder": false
+    },
+    {
+      "url": "https://360hi.pro/",
+      "status": 200,
+      "finalUrl": "https://360hi.pro/",
+      "title": "360 Home Improvements — Licensed Florida Contractor",
+      "placeholder": false
+    },
+    {
+      "url": "https://www.wprincfl.com/",
+      "status": 200,
+      "finalUrl": "https://www.wprincfl.com/",
+      "title": "WPR Inc. | Milton & Pensacola, FL | Septic Tank Manufacturer and Installer",
+      "placeholder": false
+    },
+    {
+      "url": "https://laserappliancefl.com/",
+      "status": 200,
+      "finalUrl": "https://laserappliancefl.com/",
+      "title": "LASER APPLIANCE REPAIR LLC | Appliance Repair Service in Fort Lauderdale, FL",
+      "placeholder": false
+    },
+    {
+      "url": "https://www.jonesvaultandseptic.com/",
+      "status": 200,
+      "finalUrl": "https://www.jonesvaultandseptic.com/",
+      "title": "Vault & Septic Tank Services in Abbeville, AL",
+      "placeholder": false
+    },
+    {
+      "url": "https://gulfcoastappliancefl.net/",
+      "status": 200,
+      "finalUrl": "https://gulfcoastappliancefl.net/",
+      "title": "Gulf Coast Appliance | 5-Star Rated Appliance Repair",
+      "placeholder": false
+    },
+    {
+      "url": "https://gulflinegaragedoorexpert.com/service-areas/destin-fl/",
+      "status": 200,
+      "finalUrl": "https://gulflinegaragedoorexpert.com/service-areas/destin-fl/",
+      "title": "Garage Door Repair in Destin, FL | Gulf Line Garage Door",
+      "placeholder": false
+    },
+    {
+      "url": "https://pensacoladentrepair.com/",
+      "status": 200,
+      "finalUrl": "https://pensacoladentrepair.com/",
+      "title": "Transcendent Paintless Dent Removal Inc.",
+      "placeholder": false
+    },
+    {
+      "url": "https://www.boyetts.com/",
+      "status": 200,
+      "finalUrl": "https://www.boyetts.com/",
+      "title": "Boyett's - Portable Sanitation and Pumping Services for Northwest Florida",
+      "placeholder": false
+    },
+    {
+      "url": "https://www.pinckardgaragedoors.com/",
+      "status": 200,
+      "finalUrl": "https://www.pinckardgaragedoors.com/",
+      "title": "Pinckard Garage Doors | Sales, Install & Repair Since 1969",
+      "placeholder": false
+    },
+    {
+      "url": "https://cruddsseptic.com/",
+      "status": 200,
+      "finalUrl": "https://cruddsseptic.com/",
+      "title": "Crudd's Septic Service – Welcome to Crudd's Septic Services, your trusted partner for reliable, professional, and affordable septic solutions. With years of expertise in the septic industry, we specialize in septic system installation, maintenance, pumping, and repairs for residential and commercial properties. At Crudd's, we take pride in delivering exceptional service with a commitment to keeping your system running smoothly and efficiently. Our team of skilled technicians is dedicated to providing top-notch care while ensuring your property's waste management is handled with the utmost professionalism. Explore our website to learn more about our services, schedule an appointment, or get a free quote today. Crudd's Septic Services—your dependable choice for all things septic!",
+      "placeholder": false
+    },
+    {
+      "url": "https://www.landslawn.com/",
+      "status": 200,
+      "finalUrl": "https://www.landslawn.com/",
+      "title": "Land's Lawn and Pest | landscaping, irrigation, lawncare, pest control, weed control, privacy fence | 7530 FL-77, Panama City, FL, USA",
+      "placeholder": false
+    },
+    {
+      "url": "https://appliancedoctorfl.com/",
+      "status": 200,
+      "finalUrl": "https://appliancedoctorfl.com/",
+      "title": "Appliance Repair & Gas Services in Panama City, FL",
+      "placeholder": false
+    },
+    {
+      "url": "https://www.hometowngaragenwfl.com/",
+      "status": 200,
+      "finalUrl": "https://www.hometowngaragenwfl.com/",
+      "title": "Hometown Garage Doors LLC | Crestview, FL | Garage Door Contractor",
+      "placeholder": false
+    },
+    {
+      "url": "https://www.middlebrookscontractors.com/",
+      "status": 200,
+      "finalUrl": "https://www.middlebrookscontractors.com/",
+      "title": "Electrical | Plumbing | Septic System | Contractors Rentals | Land Clearing",
+      "placeholder": false
+    },
+    {
+      "url": "https://www.calsappliancerepair.com/",
+      "status": 200,
+      "finalUrl": "https://www.calsappliancerepair.com/",
+      "title": "Appliance Repairs | Niceville, FL | Cal's Appliance Repair",
+      "placeholder": false
+    },
+    {
+      "url": "https://www.fortwaltonbeachautoandbodyrepair.com/",
+      "status": 200,
+      "finalUrl": "https://www.fortwaltonbeachautoandbodyrepair.com/",
+      "title": "Home | Fort Walton Beach Auto and body repair",
+      "placeholder": false
+    },
+    {
+      "url": "https://fatherandsonlandscape.com/",
+      "status": 200,
+      "finalUrl": "https://fatherandsonlandscape.com/",
+      "title": "Father and Son Pest and Lawn Solutions | Serving the Emerald Coast Since 2003",
+      "placeholder": false
+    },
+    {
+      "url": "https://bluewatergaragedoorservices.com/",
+      "status": 200,
+      "finalUrl": "https://bluewatergaragedoorservices.com/",
+      "title": "Blue Water Garage Door Services | Servicing Florida's Gulf Coast",
+      "placeholder": false
+    },
+    {
+      "url": "https://superiorsepticservices.com/",
+      "status": 403,
+      "finalUrl": "https://superiorsepticservices.com/",
+      "title": "Attention Required! | Cloudflare",
+      "placeholder": false
+    },
+    {
+      "url": "https://legendsautobody.com/",
+      "status": 200,
+      "finalUrl": "https://legendsautobody.com/",
+      "title": "Homepage - Legends",
+      "placeholder": false
+    },
+    {
+      "url": "https://bluepeakgaragedoor.com/garage-door-repair-panama-city-fl/",
+      "status": 200,
+      "finalUrl": "https://bluepeakgaragedoor.com/garage-door-repair-panama-city-fl/",
+      "title": "Garage Door Repair in Panama City, FL | BluePeak",
+      "placeholder": false
+    },
+    {
+      "url": "https://www.hampestcontrol.com/",
+      "status": 200,
+      "finalUrl": "https://www.hampestcontrol.com/",
+      "title": "Pest Control | Ham's Pest Control | Pensacola",
+      "placeholder": false
+    },
+    {
+      "url": "https://30aappliance.wordpress.com/",
+      "status": 200,
+      "finalUrl": "https://30aappliance.wordpress.com/",
+      "title": "30A Appliance Repair LLC – In home appliance repair in Santa Rosa Beach and surrounding areas of Walton County, Florida",
+      "placeholder": false
+    },
+    {
+      "url": "https://www.rustyspest.com/",
+      "status": 200,
+      "finalUrl": "https://www.rustyspest.com/",
+      "title": "Pest Control ::: Termites, Roaches, Ants, Bed Bugs ::: Ft. Walton Beach, Destin, Crestview, Gulf Breeze, Navarre, Pensacola, Milton, Pace",
+      "placeholder": false
+    },
+    {
+      "url": "https://www.duallydoors.com/garage-door-company-pensacola/florida-alabama-service-area/fort-walton-florida-garage-door-company",
+      "status": 200,
+      "finalUrl": "https://www.duallydoors.com/garage-door-company-pensacola/florida-alabama-service-area/fort-walton-florida-garage-door-company",
+      "title": "Residential & Commercial Garage Doors in FL | Dually Doors",
+      "placeholder": false
+    },
+    {
+      "url": "https://emeraldcoastapplianceservice.com/",
+      "status": 200,
+      "finalUrl": "https://emeraldcoastapplianceservice.com/",
+      "title": "Emerald Coast Appliance Service",
+      "placeholder": false
+    },
+    {
+      "url": "https://www.parrishlandmanagement.com/",
+      "status": 200,
+      "finalUrl": "https://www.parrishlandmanagement.com/",
+      "title": "Septic System Service | Panama City, FL",
+      "placeholder": false
+    },
+    {
+      "url": "https://360pestpro.com/contact/",
+      "status": 200,
+      "finalUrl": "https://360pestpro.com/contact/",
+      "title": "Contact Us | 360PestControl",
+      "placeholder": false
+    },
+    {
+      "url": "https://www.zebwattsseptic.com/",
+      "status": 200,
+      "finalUrl": "https://www.zebwattsseptic.com/",
+      "title": "Septic Services in Walton and Okaloosa Counties, FL | Zeb Watts Septic",
+      "placeholder": false
+    },
+    {
+      "url": "https://www.honorsturfandpest.com/",
+      "status": 200,
+      "finalUrl": "https://www.honorsturfandpest.com/",
+      "title": "Professional Lawn Care & Pest Control in Panama City & Tallahassee",
+      "placeholder": false
+    },
+    {
+      "url": "https://www.coneappliance.com/",
+      "status": 200,
+      "finalUrl": "https://www.coneappliance.com/",
+      "title": "Cone Appliance Repair - Cone Appliance Repair",
+      "placeholder": false
+    },
+    {
+      "url": "https://www.ecopestemeraldcoast.com/",
+      "status": 200,
+      "finalUrl": "https://www.ecopestemeraldcoast.com/",
+      "title": "EcoPest Termite and Pest Control, Inc. | Pensacola to Destin, FL",
+      "placeholder": false
+    },
+    {
+      "url": "https://www.atoznwfl.com/",
+      "status": 200,
+      "finalUrl": "https://www.atoznwfl.com/",
+      "title": "Appliance Repair Technicians | Milton, FL | A To Z AR",
+      "placeholder": false
+    },
+    {
+      "url": "https://winwithallsouth.com/service-support/",
+      "status": 200,
+      "finalUrl": "https://winwithallsouth.com/service-support/",
+      "title": "Service & Support - AllSouth Appliance",
+      "placeholder": false
+    },
+    {
+      "url": "https://gopest.net/pest-control-okaloosa-county/",
+      "status": 200,
+      "finalUrl": "https://gopest.net/pest-control-okaloosa-county/",
+      "title": "Okaloosa County | GoPest",
+      "placeholder": false
+    },
+    {
+      "url": "https://coastaloverheaddoor.org/Crestview_Garage_Door.html",
+      "status": 200,
+      "finalUrl": "https://coastaloverheaddoor.org/Crestview_Garage_Door.html",
+      "title": "Coastal Overhead Door of Crestview Florida",
+      "placeholder": false
+    },
+    {
+      "url": "https://economyapplianceheatandair.com/",
+      "status": 403,
+      "finalUrl": "https://economyapplianceheatandair.com/",
+      "title": "Attention Required! | Cloudflare",
+      "placeholder": false
+    },
+    {
+      "url": "https://beach2bayappliance.com/",
+      "status": 200,
+      "finalUrl": "https://beach2bayappliance.com/",
+      "title": "Appliance Repair in Niceville, FL & Destin | Beach 2 Bay Appliance Services",
+      "placeholder": false
+    },
+    {
+      "url": "https://panamacitydentrepair.com/",
+      "status": 200,
+      "finalUrl": "https://panamacitydentrepair.com/",
+      "title": "Panama City Paintless Dent Repair",
+      "placeholder": false
+    },
+    {
+      "url": "https://www.advancedlawncontrol.net/",
+      "status": 200,
+      "finalUrl": "https://www.advancedlawncontrol.net/",
+      "title": "Advanced Lawn Control | Fort Walton Beach, FL | Lawn Maintenance and Pest Control",
+      "placeholder": false
+    }
+  ],
+  "sourceReferences": [
+    "https://www.prnewswire.com/news-releases/guild-garage-group-announces-partnership-with-red-mountain-garage-doors-302629254.html"
+  ]
+}

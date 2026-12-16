@@ -14,6 +14,7 @@ const referralDirectoryDisclosure = /\b(?:this (?:site|website) is|we are|operat
 const homeownerConnectionService = /\b(?:a )?free service for homeowners to get connected with local service providers\b/i;
 const localProviderReferral = /\b(?:assist(?:s|ing)? homeowners in connecting with local service contractors|get connected with an? independent(?:,? licensed and insured)? (?:residential )?(?:painter|contractor|installer|technician)|connect to local gutter pros)\b/i;
 const vagueGeography = /\b(nationwide|all 50 states|throughout florida|the southeast)\b/i;
+const fictionalContact = /\b(?:call|text|phone)\s*[:·]?\s*(?:\+?1[ .-]?)?(?:\(\d{3}\)|\d{3})[ .-]?555[ .-]?01\d{2}\b/i;
 
 export function validateQualifyingCandidate(candidate, { catalog, finalUrl } = {}) {
   const label = candidate.name ?? candidate.website ?? 'candidate';
@@ -45,6 +46,7 @@ export function validateQualifyingCandidate(candidate, { catalog, finalUrl } = {
   assert(!(forwardsCallsToIndependentContractor && contractorQuotesAndPerformsOwnWork), `Independent contractor dispatch disclosure rejected for ${label}`);
   assert(!homeownerConnectionService.test(combined) && !localProviderReferral.test(combined), `Homeowner referral disclosure rejected for ${label}`);
   assert(!directContactReferralDisclosure.test(combined), `Request forwarded to local companies for direct contact needs review for ${label}`);
+  assert(!fictionalContact.test(combined), `Advertised contact uses a reserved fictional number and needs review for ${label}`);
   const sendsRequestToProfessional = /\bshare your request with the local (?:[a-z]+ ){0,4}professional who will perform the (?:estimate or )?work\b/i.test(combined);
   const professionalHoldsAgreement = /\bwork is governed by the written estimate or agreement you accept with the professional performing the work\b/i.test(combined);
   assert(!(sendsRequestToProfessional && professionalHoldsAgreement), `Direct-provider responsibility needs verification for ${label}`);
