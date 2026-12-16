@@ -1,0 +1,69 @@
+{
+  "baselineCommit": "0bd4c72ce1ab97bce035acb3782f6845204a42d5",
+  "priorCoverage": "reports/live-coverage-fill1000gs-2026-12-16.csv",
+  "releases": [
+    {
+      "commit": "544606e7bd572cf5976f30ef3decac14a0c6bed3",
+      "deployment": "dpl_5CV3HCispgzP2ZNg8H4Ntov62pNw",
+      "state": "READY",
+      "url": "https://who-knows-a-b1zhwygcf-gitmark80s-projects.vercel.app",
+      "ci": {
+        "state": "completed",
+        "conclusion": "success",
+        "runId": 49927746564
+      }
+    },
+    {
+      "commit": "20e2e748e73b84c329f28bff9a5ef91049082258",
+      "deployment": "dpl_268HMioRcMYNnQ5ng17eB3eSaVnG",
+      "state": "READY",
+      "url": "https://who-knows-a-4c507tbyc-gitmark80s-projects.vercel.app",
+      "ci": {
+        "state": "completed",
+        "conclusion": "success",
+        "runId": 49928624114
+      }
+    }
+  ],
+  "stats": {
+    "activePages": 1120,
+    "activeCities": 40,
+    "visibleCategories": 28,
+    "hiddenCategories": 12,
+    "newBusinessesLiveVerified": 4,
+    "newBusinessPlacementsLiveVerified": 6,
+    "baselineBusinessPlacementsLiveVerified": 4,
+    "newBusinessShortfall": 996,
+    "committedPlacements": 10,
+    "deployedPlacements": 10,
+    "awaitingDeployment": 0,
+    "awaitingLiveVerification": 0,
+    "researchedCandidateAndRelatedDomains": 269,
+    "researchedCandidateAndRelatedURLs": 484,
+    "historicalPriorityUrlsScreened": 183,
+    "candidatesPending": 35,
+    "nationalPlacementsLiveRemoved": 0,
+    "historicalFlaggedOrRechecked": 33,
+    "freshHistoricalBlockedLinks": 25,
+    "atLeast20Displayed": 324,
+    "below20Displayed": 796,
+    "emptyDisplayed": 0,
+    "displayDeficit": 5387,
+    "verifiedAtLeast20Qualifying": 0,
+    "confirmedBelow20Qualifying": 858,
+    "confirmedEmptyQualifying": 1,
+    "exactQualifyingCountUnknown": 1109,
+    "qualifyingDeficitMinimum": 5813
+  },
+  "liveVerifiedNewBusinessNames": [
+    "American Impact Windows Orlando",
+    "CW Window & Door",
+    "Foxworth & Moore Irrigation",
+    "The Dent Trooper"
+  ],
+  "qualifyingDeficitStatus": "lower_bound_only",
+  "nationalGateCheck": "passed",
+  "approvalAndNonTestGateCheck": "passed",
+  "concurrentFillRunsAtBaseline": 0,
+  "checkedAt": "2026-12-16T23:12:25+00:00"
+}
