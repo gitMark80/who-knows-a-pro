@@ -1,8 +1,8 @@
 # Who Knows a Pro directory checkpoint · December 16, 2026
 
-The fixed run-start commit was `ca758a8d804517e315b4148b981e6876c8088d2c`. Production received directory releases `e3cddcb9386411615793cd9c392b6f05b187e698` and `b43eb933cbbdd7f9633a225519cf240b1e9df3fb`. The placement evidence records each live profile and official link check.
+The fixed run-start commit was `ca758a8d804517e315b4148b981e6876c8088d2c`. Production received all three directory releases and the placement evidence records the release, live profile and official link check for each addition.
 
-**5 distinct new businesses** passed publication and live verification. They accounted for 9 placements. Previously listed businesses gained 2 placements. The shortfall was **995 new businesses**. There are 0 placements awaiting deployment and 0 awaiting live verification.
+**6 distinct new businesses** passed publication and live verification. They accounted for 10 placements. Previously listed businesses gained 2 placements. The shortfall was **994 new businesses**. There are 0 placements awaiting deployment and 0 awaiting live verification.
 
 | Coverage measure | Run start | Current |
 | --- | ---: | ---: |
@@ -10,17 +10,18 @@ The fixed run-start commit was `ca758a8d804517e315b4148b981e6876c8088d2c`. Produ
 | Displaying 20 or more | 324 | 324 |
 | Displaying fewer than 20 | 796 | 796 |
 | Displaying zero | 0 | 0 |
-| Displayed-record deficit | 5,404 | 5,397 |
+| Displayed-record deficit | 5,404 | 5,396 |
 | Verified at 20 or more qualifying businesses | 0 | 0 |
 | Confirmed below 20 qualifying businesses | 862 | 858 |
 | Confirmed zero qualifying businesses | 1 | 1 |
 | Exact qualifying count unknown | 1,109 | 1,109 |
-| Minimum qualifying deficit | 5,835 | 5,824 |
+| Minimum qualifying deficit | 5,835 | 5,823 |
 
 The current catalog has 40 active cities and 28 visible categories. Grayton Beach is active, Pensacola Beach is absent and 12 categories are hidden. Qualifying bounds from the prior run carry forward where the live page totals reconcile. The exact sitewide qualifying deficit is unknown.
 
 | City | Category | New-business placements | Existing-business placements | Minimum qualifying deficit |
 | --- | --- | ---: | ---: | ---: |
+| Auburn, AL | Garage door repair | 1 | 0 | 9 |
 | Clearwater, FL | Generator installation | 1 | 0 | 7 |
 | Daphne, AL | Pool service | 0 | 1 | 10 |
 | Fort Walton Beach, FL | Concrete & driveways | 1 | 0 | 0 |
