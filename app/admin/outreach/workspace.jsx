@@ -1106,12 +1106,72 @@ function Research({ d, run }) {
     </details>
   );
 }
+function FirstDelivery({ campaign, run, ready, paused }) {
+  const [preview, show] = useState(null);
+  const [response, setResponse] = useState(null);
+  const { id, state, pending, recipients, failed } = campaign;
+  const awaiting = state === "draft" && !response;
+  function schedule() {
+    if (confirm("Approve one live introduction to each of these three businesses and unpause this batch for the next daily run?")) {
+      run({ op:"approveFirst", id, digest:preview.digest, confirm:true }, setResponse);
+    }
+  }
+  return (
+    <article className="o-first">
+      <small>LIVE DELIVERY · 3 BUSINESSES</small>
+      <h2>{awaiting ? "Three introductions for your approval" : "First live introductions"}</h2>
+      {awaiting ? <>
+        <p>One introduction per business. No follow-ups. Other batches stay in test mode.</p>
+        <p>Approval schedules this batch for the next daily run at 9 a.m. Central Standard Time or 10 a.m. Central Daylight Time.</p>
+        {!ready ? <p role="alert">Check the Bavimail connection and live delivery settings.</p> :
+          !preview ? <button className="primary" onClick={() => run({op:"previewFirst",id},show)}>
+            Review all 3 emails
+          </button> : <>
+          <p>From <strong>{preview.from}</strong>. Bavimail controls the sender name shown in each inbox.</p>
+          {preview.messages.map((m,i) => (
+            <article key={m.recipient}>
+              <small>{i+1} of 3</small>
+              <h3>{m.name}</h3>
+              <p>{m.recipient}</p>
+              <b>{m.subject}</b>
+              <pre>{m.text}</pre>
+              <details>
+                <summary>HTML preview</summary>
+                <iframe title={"Email to "+m.name} sandbox=""
+                  srcDoc={"<meta http-equiv=\"Content-Security-Policy\" content=\"default-src 'none'\">"+m.html} />
+              </details>
+            </article>
+          ))}
+          <small>Unsubscribe links are inactive in previews.</small>
+          <button className="primary" onClick={schedule}>Approve and schedule 3 emails</button>
+        </>}
+        <button onClick={() => {
+          if (confirm("Cancel this live draft? The test draft and contact reviews will be kept."))
+            run({op:"cancel",id});
+        }}>Cancel live draft</button>
+      </> : <>
+        <p>{response && state === "draft" ? "Approved" : state === "cancelled" ? "Cancelled" :
+          state === "paused" || paused ? "Paused" : pending ? "Approved" : "Processing finished"}
+          {" · "}{pending} pending · {recipients} sent · {failed} failed</p>
+        {pending>0 && (state==="running" || response) && !paused &&
+          <p>Scheduled from {date(response?.due || campaign.start)}.</p>}
+        {["running","paused"].includes(state) &&
+          <button onClick={() => {
+            if (state === "running" || confirm("Resume live delivery for this batch?"))
+              run({op:state==="running"?"pause":"resume",id});
+          }}>
+            {state==="running"?"Pause this batch":"Resume this batch"}
+          </button>}
+      </>}
+    </article>
+  );
+}
 function Reports({ d, run }) {
   return (
     <>
       <h2>Campaign history</h2>
       {!d.reports.length && <p>No campaigns yet.</p>}
-      {d.reports.map((k) => (
+      {d.reports.filter(k=>!k.firstBatch).map((k) => (
         <article key={k.id}>
           <div className="o-row">
             <h3>{k.name}</h3>
@@ -1259,7 +1319,8 @@ export default function Workspace({ openSettings = false, openProspects = false 
           {d && (
             <>
               <b>
-                {d.live ? "Live configured" : "Test mode"} ·{" "}
+                {d.restricted ? (d.releaseReady ? "Live for first batch only" : "Live setup pending") :
+                d.live ? "Live configured" : "Test mode"} ·{" "}
                 {d.cfg.paused ? "Paused" : "Monitor active"}
               </b>
               <button
@@ -1286,6 +1347,8 @@ export default function Workspace({ openSettings = false, openProspects = false 
         {!d && !error && <p>Loading directory…</p>}
         {d && (
           <fieldset disabled={busy}>
+            {[0,2,9].includes(tab) && d.reports.filter(k=>k.firstBatch).map(k=>
+              <FirstDelivery key={k.id} campaign={k} run={run} paused={d.cfg.paused} ready={d.releaseReady} />)}
             {tab === 0 && (
               <>
                 <p>Directory and sales activity · refreshes every minute</p>
