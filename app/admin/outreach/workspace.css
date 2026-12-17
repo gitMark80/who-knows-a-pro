@@ -317,3 +317,20 @@
 @media (max-width: 520px) {
   .outreach .o-prep .primary { width: 100%; }
 }
+.outreach .o-first {
+  border: 2px solid #c26a21;
+  background: #fffaf4;
+}
+.outreach .o-first > small:first-child {
+  font-weight: 800;
+  letter-spacing: 0.07em;
+  color: #87410a;
+}
+.outreach .o-first pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font: inherit;
+}
+.outreach .o-first button {
+  margin: 8px 8px 0 0;
+}

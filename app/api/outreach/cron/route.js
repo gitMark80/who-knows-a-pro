@@ -1,4 +1,5 @@
 import { timingSafeEqual } from "node:crypto";
+import { releaseId } from "@/lib/outreach/server.mjs";
 import { work } from "@/lib/outreach/delivery.mjs";
 export const maxDuration = 60;
 export async function GET(req) {
@@ -15,7 +16,7 @@ export async function GET(req) {
       headers: { "Cache-Control": "no-store" },
     });
   return Response.json(
-    { accepted: await work() },
+    { accepted: releaseId() ? await work() : 0 },
     { headers: { "Cache-Control": "no-store" } },
   );
 }

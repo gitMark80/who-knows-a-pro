@@ -92,15 +92,15 @@ Website checks write a private activity record. Matches appear with a proposed s
 
 Run `node --test scripts/prospect-*.test.mjs` with Node 22.15+ for isolated website, scheduling, confirmation and rollback tests. The fixtures use no external websites or sending accounts.
 
-## Scheduling after approval
+## First live batch
 
-The daily preparation job never runs delivery. The unscheduled delivery worker remains available at `/api/outreach/cron`. Keep scheduling off while outreach is disabled. The second linked Vercel project rejected the 15-minute interval on its Hobby plan.
+The daily preparation job is separate from delivery. The delivery job runs daily at 15:00 UTC, only on production with the worker credential and a specific B2B_PILOT batch. While restricted, the worker can reserve only step zero of that live campaign. New drafts outside the release remain in test mode. Clearing the restriction disables this scheduled route. Revisit scheduling and scope together before a broader launch.
 
-After approval, configure the worker secret and confirm that all projects receiving the configuration support the interval. To run the worker every 15 minutes, append the delivery entry to the existing schedules in `vercel.json` and verify that only the intended production project runs it.
+Use `node scripts/outreach-readiness.mjs` in the production project to check the recent reviewed draft, private test events, sender identity and one-click headers. B2B_PILOT is the SHA-256 of the original campaign ID, a vertical bar and its stored value. It is a selector and grants no access. Keep the blanket pause in place. After an authorized release, set the signed unsubscribe secret and provider, policy, verification and live gates in production only.
 
-```json
-{"crons":[{"path":"/api/outreach/prepare","schedule":"0 12 * * *"},{"path":"/api/outreach/cron","schedule":"*/15 * * * *"}]}
-```
+The one-time command `node --import tsx scripts/prepare-first-live.mjs --draft-only` checks the connection and exact three reviews, then creates a distinct live draft. The original stays intact. Repeating the command never creates additional batches. It runs only when explicitly requested by the operator. No schema changes or sending occur.
+
+In Overview choose **Review all 3 emails**. Review the recipients, wording, mailing address and sender before choosing **Approve and schedule 3 emails**. Confirmation records final approval and unpauses only the restricted release. A stale preview or changed contact requires review again. **Stop all sends** still pauses delivery. If a contact opts out before the scheduled run, the worker skips that address. Check Bavimail for uncertain outcomes before any resend.
 
 ## Operating the workspace
 
