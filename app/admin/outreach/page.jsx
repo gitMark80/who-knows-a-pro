@@ -8,5 +8,6 @@ export const metadata = {
 };
 export default async function Page({ searchParams }) {
   if (!(await currentAdminEmail())) redirect("/admin");
-  return <Workspace openSettings={(await searchParams)?.tab === "settings"} />;
+  const { tab } = await searchParams;
+  return <Workspace openSettings={tab === "settings"} openProspects={tab === "prospecting"} />;
 }
