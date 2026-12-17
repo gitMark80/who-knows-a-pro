@@ -1,0 +1,159 @@
+{
+  "baselineCommit": "228ab8dbdd945d6ed57fd382369306781b5cad05",
+  "priorCoverage": "reports/live-coverage-fill1000gw-2026-12-17.csv",
+  "releases": [
+    {
+      "commit": "de7cc30ede174f6be3674c6ba0bb4f32a4f3e664",
+      "tree": "1e9aadb45305095a74cc7a0ea4785e9b0d228f8f",
+      "deployment": "dpl_i3jLFbfBNfu8pQTX2dJcvKXc9V8P",
+      "url": "https://who-knows-a-cv5qqkvxa-gitmark80s-projects.vercel.app",
+      "state": "READY",
+      "ci": {
+        "state": "completed",
+        "conclusion": "success",
+        "runId": 50179398397
+      }
+    },
+    {
+      "commit": "1841a58fc0f1a54d7c2b84d0686f394f68a62ceb",
+      "tree": "268a77c5e38363d8f4264e3af48ee9a6f08d4b6c",
+      "deployment": "dpl_pSgEgh3CNRF8aN3WQ3YN9Xbynbwa",
+      "url": "https://who-knows-a-e6y2wry76-gitmark80s-projects.vercel.app",
+      "state": "READY",
+      "ci": {
+        "state": "completed",
+        "conclusion": "success",
+        "runId": 50180068738
+      }
+    }
+  ],
+  "stats": {
+    "activeCities": 40,
+    "visibleCategories": 28,
+    "hiddenCategories": 12,
+    "activePages": 1120,
+    "newBusinessesLiveVerified": 5,
+    "newBusinessPlacementsLiveVerified": 7,
+    "baselineBusinessPlacementsLiveVerified": 6,
+    "newBusinessShortfall": 995,
+    "committedPlacements": 13,
+    "deployedPlacements": 13,
+    "awaitingDeployment": 0,
+    "awaitingLiveVerification": 0,
+    "discoveryDomains": 375,
+    "discoveryUrls": 688,
+    "searchBatches": 51,
+    "directlyScreenedCandidateAndRelatedDomains": 165,
+    "candidatesPending": 70,
+    "historicalFlaggedOrRechecked": 54,
+    "focusHistoricalFlags": 7,
+    "historicalPriorityUrlsScreened": 274,
+    "historicalPriorityStatuses": {
+      "200": 246,
+      "406": 6,
+      "403": 14,
+      "301": 1,
+      "000": 4,
+      "502": 1,
+      "503": 2
+    },
+    "historicalPriorityCardsObserved": 544,
+    "nationalPlacementsLiveRemoved": 0,
+    "atLeast20Displayed": 327,
+    "below20Displayed": 793,
+    "emptyDisplayed": 0,
+    "displayDeficit": 5346,
+    "confirmedBelow20Qualifying": 856,
+    "verifiedAtLeast20Qualifying": 0,
+    "confirmedEmptyQualifying": 1,
+    "exactQualifyingCountUnknown": 1109,
+    "qualifyingDeficitMinimum": 5772
+  },
+  "liveVerifiedNewBusinessNames": [
+    "Bonness Enterprises Inc",
+    "Dependable Gutters, LLC",
+    "Glenn Chambers No Worries Flooring LLC",
+    "Quality Aluminum Gutters, Soffits and Fascia",
+    "Teodor Appliance Repair"
+  ],
+  "qualificationDeficitStatus": "lower_bound_only",
+  "nationalPublicVerification": {
+    "s|Retail Fix It": {
+      "status": 200,
+      "url": "https://whoknowsapro.com/api/business-search?q=Retail%20Fix%20It",
+      "results": []
+    },
+    "s|Command7": {
+      "status": 200,
+      "url": "https://whoknowsapro.com/api/business-search?q=Command7",
+      "results": []
+    },
+    "s|Pestmaster": {
+      "status": 200,
+      "url": "https://whoknowsapro.com/api/business-search?q=Pestmaster",
+      "results": []
+    },
+    "s|Gerber Collision": {
+      "status": 200,
+      "url": "https://whoknowsapro.com/api/business-search?q=Gerber%20Collision",
+      "results": []
+    },
+    "s|Caliber Collision": {
+      "status": 200,
+      "url": "https://whoknowsapro.com/api/business-search?q=Caliber%20Collision",
+      "results": []
+    },
+    "s|Terminix": {
+      "status": 200,
+      "url": "https://whoknowsapro.com/api/business-search?q=Terminix",
+      "results": []
+    },
+    "s|Servpro": {
+      "status": 200,
+      "url": "https://whoknowsapro.com/api/business-search?q=Servpro",
+      "results": []
+    },
+    "s|PuroClean": {
+      "status": 200,
+      "url": "https://whoknowsapro.com/api/business-search?q=PuroClean",
+      "results": []
+    },
+    "s|Maaco": {
+      "status": 200,
+      "url": "https://whoknowsapro.com/api/business-search?q=Maaco",
+      "results": []
+    },
+    "s|Arrow Exterminators": {
+      "status": 200,
+      "url": "https://whoknowsapro.com/api/business-search?q=Arrow%20Exterminators",
+      "results": []
+    },
+    "s|Regal & Nautique of Orlando": {
+      "status": 200,
+      "url": "https://whoknowsapro.com/api/business-search?q=Regal%20%26%20Nautique%20of%20Orlando",
+      "results": [
+        {
+          "slug": "regal-nautique-of-orlando-orlando-fl-marine-services",
+          "name": "Regal & Nautique of Orlando",
+          "claimed": false,
+          "places": [
+            "Orlando, FL",
+            "Destin, FL"
+          ],
+          "categories": [
+            "Marine services"
+          ]
+        }
+      ]
+    }
+  },
+  "filterValidation": {
+    "positive": "Quick Fix Septic disclosure held for intermediary review",
+    "control": "A direct provider’s customer referral program remained eligible"
+  },
+  "qualificationNotes": [
+    "Counts carry forward on reconciled live pages. Confirmed exclusions overlap prior exclusions where previously audited.",
+    "Pending records need first-party services, independent local operating identity, or corroborated coverage.",
+    "The 1,000-business goal remains open. Evidence supported five new identities within the run."
+  ]
+}

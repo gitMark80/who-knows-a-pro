@@ -10,7 +10,7 @@ const contractorContractDisclosure = /\byour contract for (?:that|the) work is w
 const homeownerMatchingDisclaimer = /\b(?:assist(?:s|ing)? homeowners in connecting with (?:local|independent) service providers|(?:we|this site) (?:are|is) not (?:a contractor|a service provider)(?=[.!,:;]|$)|(?:an? (?:informational )?resource), not (?:a contractor|a service provider)(?=[.!,:;]|$)|all contractors(?:\/providers)? are independent and [^.!?\n]{0,100}does not warrant or guarantee any work performed)\b/i;
 const thirdPartyConnectionDisclosure = /\bfacilitat(?:e[sd]?|ing) connections? between (?:users|customers|homeowners) and third[- ]party service providers\b/i;
 const directContactReferralDisclosure = /\bpass your request to (?:up to \d+ )?local companies,? who may contact you directly\b/i;
-const referralDirectoryDisclosure = /\b(?:this (?:site|website) is|we are|operates? (?:solely as )?)\s*(?:an? )?(?:free )?(?:referral directory|referral and lead[- ]matching service)\b/i;
+const referralDirectoryDisclosure = /\b(?:this(?: (?:site|website))? is|we are|operates? (?:solely as )?)\s*(?:an? )?(?:free )?(?:referral directory|referral and lead[- ]matching service|referral platform designed to help homeowners connect with local service providers)\b/i;
 const homeownerConnectionService = /\b(?:a )?free service for homeowners to get connected with local service providers\b/i;
 const localProviderReferral = /\b(?:assist(?:s|ing)? homeowners in connecting with local service contractors|get connected with an? independent(?:,? licensed and insured)? (?:residential )?(?:painter|contractor|installer|technician)|connect to local gutter pros)\b/i;
 const vagueGeography = /\b(nationwide|all 50 states|throughout florida|the southeast)\b/i;
