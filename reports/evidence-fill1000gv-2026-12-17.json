@@ -1,0 +1,71 @@
+{
+  "baselineCommit": "19a5ea2528e73f35fd7f1f466e9e8793caf2aa42",
+  "priorCoverage": "reports/live-coverage-fill1000gu-2026-12-16.csv",
+  "releases": [
+    {
+      "commit": "b7c1ddef29c21331887a762a3138a9815fcb4f19",
+      "deployment": "dpl_4DBkU5d41adGw5se2TpZdN4dSLmK",
+      "state": "READY",
+      "url": "https://who-knows-a-m7zkflk4k-gitmark80s-projects.vercel.app",
+      "ci": {
+        "state": "completed",
+        "conclusion": "success",
+        "runId": 50037593725
+      }
+    },
+    {
+      "commit": "2470095cc1f8a3efb287fc5d762a203282f0d819",
+      "deployment": "dpl_8JuF6h8NfQLtDko6hqssghT5G4E6",
+      "state": "READY",
+      "url": "https://who-knows-a-hnv64hpw6-gitmark80s-projects.vercel.app",
+      "ci": {
+        "state": "completed",
+        "conclusion": "success",
+        "runId": 50038689666
+      }
+    }
+  ],
+  "stats": {
+    "activeCities": 40,
+    "visibleCategories": 28,
+    "hiddenCategories": 12,
+    "activePages": 1120,
+    "newBusinessesLiveVerified": 5,
+    "newBusinessPlacementsLiveVerified": 6,
+    "baselineBusinessPlacementsLiveVerified": 4,
+    "newBusinessShortfall": 995,
+    "committedPlacements": 10,
+    "deployedPlacements": 10,
+    "awaitingDeployment": 0,
+    "awaitingLiveVerification": 0,
+    "researchedCandidateAndRelatedDomains": 375,
+    "candidateAndRelatedUrlsScreened": 673,
+    "candidatesPending": 50,
+    "historicalFlaggedOrRechecked": 44,
+    "freshHistoricalBlockedLinks": 30,
+    "historicalPriorityUrlsScreened": 199,
+    "nationalPlacementsLiveRemoved": 0,
+    "atLeast20Displayed": 327,
+    "below20Displayed": 793,
+    "emptyDisplayed": 0,
+    "displayDeficit": 5365,
+    "verifiedAtLeast20Qualifying": 0,
+    "confirmedBelow20Qualifying": 858,
+    "confirmedEmptyQualifying": 1,
+    "exactQualifyingCountUnknown": 1109,
+    "qualifyingDeficitMinimum": 5791
+  },
+  "liveVerifiedNewBusinessNames": [
+    "ACCG INC",
+    "Crayton Concrete Construction",
+    "ML Garage Door Services",
+    "Mershon Pest Management",
+    "TLS Insulation"
+  ],
+  "qualificationDeficitStatus": "lower_bound_only",
+  "nationalGateCheck": "passed",
+  "approvalAndNonTestGateCheck": "passed",
+  "concurrentFillRunsAtBaseline": 0,
+  "qualificationReviewUpdate": "Requests shared with multiple local providers for direct contact require review",
+  "checkedAt": "2026-12-17T11:10:29+00:00"
+}

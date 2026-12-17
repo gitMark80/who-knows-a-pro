@@ -46,6 +46,9 @@ export function validateQualifyingCandidate(candidate, { catalog, finalUrl } = {
   assert(!(forwardsCallsToIndependentContractor && contractorQuotesAndPerformsOwnWork), `Independent contractor dispatch disclosure rejected for ${label}`);
   assert(!homeownerConnectionService.test(combined) && !localProviderReferral.test(combined), `Homeowner referral disclosure rejected for ${label}`);
   assert(!directContactReferralDisclosure.test(combined), `Request forwarded to local companies for direct contact needs review for ${label}`);
+  const sharesInquiryWithProviders = /\bshare (?:it|your (?:request|information)) with one or more local service providers who can provide the service you requested\b/i.test(combined);
+  const permitsProviderContact = /\bconsent to be contacted by us and the service provider(?:s|\(s\))?\s+at the (?:phone number|email)\b/i.test(combined);
+  assert(!(sharesInquiryWithProviders && permitsProviderContact), `Request shared with local providers for direct contact needs review for ${label}`);
   assert(!fictionalContact.test(combined), `Advertised contact uses a reserved fictional number and needs review for ${label}`);
   const sendsRequestToProfessional = /\bshare your request with the local (?:[a-z]+ ){0,4}professional who will perform the (?:estimate or )?work\b/i.test(combined);
   const professionalHoldsAgreement = /\bwork is governed by the written estimate or agreement you accept with the professional performing the work\b/i.test(combined);
