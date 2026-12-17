@@ -1,8 +1,11 @@
 "use client";
+import Preparation from "./preparation";
 import { useEffect, useState, useRef } from "react";
 import Link from "next/link";
 import {
   brand,
+  firstMarket,
+  introductionNote,
   focusCities,
   focusCategories,
   stages,
@@ -393,7 +396,7 @@ function Chart({ series }) {
 }
 function Contact({ c, d, run, close, f }) {
   const [note, setNote] = useState(""),
-    [basis, setBasis] = useState(""),
+    [basis, setBasis] = useState(() => f.type === "prospecting" ? introductionNote(c, match(c, f)) : ""),
     [us, setUS] = useState(false);
 
   const [v, set] = useState(c),
@@ -1169,10 +1172,10 @@ function Reports({ d, run }) {
     </>
   );
 }
-export default function Workspace({ openSettings = false }) {
+export default function Workspace({ openSettings = false, openProspects = false }) {
   const [d, set] = useState(),
-    [tab, go] = useState(openSettings ? pages.indexOf("Settings") : 0),
-    [f, filter] = useState(initial),
+    [tab, go] = useState(openProspects ? 9 : openSettings ? pages.indexOf("Settings") : 0),
+    [f, filter] = useState(openProspects ? firstMarket : initial),
     [page, paginate] = useState(0),
     [selected, select] = useState(""),
     [rev, reload] = useState(0),
@@ -1388,6 +1391,10 @@ export default function Workspace({ openSettings = false }) {
                 </div>
               </article>
             )}
+            {tab === 9 && d.preparation && JSON.stringify(d.preparation.filters) === JSON.stringify(f) && (
+              <Preparation key={JSON.stringify(f)} d={d} f={f} run={run} select={select}
+                openDrafts={() => { go(2); paginate(0); }} />
+            )}
             {list && (
               <>
                 <div className="o-row">
@@ -1569,6 +1576,7 @@ export default function Workspace({ openSettings = false }) {
             )}
             {selected && d.selected?.id === selected && (
               <Contact
+                key={d.selected.id + d.selected.revision}
                 f={f}
                 c={d.selected}
                 d={d}

@@ -82,14 +82,24 @@ Keep every credential server-only. None belongs in NEXT_PUBLIC_ variables. Use s
 3. Require affirmative opt-in for all marketing, including promotional updates. The separate US prospecting review described below never counts as consent. Record evidence, date, applicable jurisdiction, source and verified email. A listing, public address, inquiry or claim alone is insufficient. Never route prospecting through Resend. Review recipient jurisdiction, lawful basis, sender identity, subject accuracy, ad disclosure, mailing address, offer terms, opt-out functionality and privacy notice before approval. Review customized copy manually. The template renderer controls the footer, it cannot verify physical address ownership or legal sufficiency. Retain minimal evidence and protect audit and suppression data. Review retention and privacy obligations before launch.
 4. Use Settings for daily UTC caps and emergency pause. The worker reserves at most 10 messages per invocation with a five-minute lease and a one-day same-address cooldown. It checks prior steps, consent, claims, purchases, recipient changes, suppression and approval. Gateway and EmailPal requests reuse the job UUID as the idempotency key and retry transient failures up to four attempts. Bavimail requires manual reconciliation as described above. Investigate uncertain outcomes after 23 hours manually. Pausing cannot recall a message already handed to the provider. Monitor failed/stopped jobs, delivery events and webhook retries before increasing limits.
 
+## Automatic prospect preparation
+
+Open [Prospecting](https://whoknowsapro.com/admin/outreach?tab=prospecting) for unclaimed Pensacola roofing businesses with no earlier email. The private daily research task checks up to ten websites in that group at 12:00 UTC. The daily screen shows the scheduler state and a pause button. **Check next websites** runs the same checks on demand for your current Florida filters. Fresh matches and exceptions are reused for 14 days. The site check is a match against published pages, not proof of ownership, deliverability or permission.
+
+The scheduler requires the production CRM and a production-only CRON_SECRET with at least 32 characters. Restrict it to the primary project. The GET handler rejects unauthenticated requests and reserves one run per UTC date. Daily research is independent of the delivery pause and can be stopped with **Pause research**. It reads only the listed website over HTTPS, checks robots directives, and tries the home page and one linked contact page. A distinct business name, Florida location and single same-domain address are required. Shared sites, conflicting mailboxes, inaccessible pages and missing evidence require attention. Never assume the absence of a contact restriction is permission.
+
+Website checks write a private activity record. Matches appear with a proposed source and date, a note and a personalized introduction. Review the evidence and deselect any doubtful entries. The confirmation applies to each selected address, with one selection of up to ten. Saving rechecks eligibility and stores the address-specific reviews and one draft atomically. It leaves marketing subscriptions, public listings, approvals and delivery controls unchanged. The draft start defaults to 24 hours after saving. A sandbox draft stays in the sandbox. When delivery is separately authorized, make a fresh live draft from still-valid reviews, preview the saved recipients, then decide whether to approve it.
+
+Run `node --test scripts/prospect-*.test.mjs` with Node 22.15+ for isolated website, scheduling, confirmation and rollback tests. The fixtures use no external websites or sending accounts.
+
 ## Scheduling after approval
 
-This branch leaves Vercel Cron unscheduled. The worker remains available at `/api/outreach/cron`. Keep scheduling off while outreach is disabled. The second linked Vercel project rejected the 15-minute interval on its Hobby plan.
+The daily preparation job never runs delivery. The unscheduled delivery worker remains available at `/api/outreach/cron`. Keep scheduling off while outreach is disabled. The second linked Vercel project rejected the 15-minute interval on its Hobby plan.
 
-After approval, configure the worker secret and confirm that all projects receiving the configuration support the interval. To run the worker every 15 minutes, add this schedule to the root `vercel.json` and verify that only the intended production project runs it.
+After approval, configure the worker secret and confirm that all projects receiving the configuration support the interval. To run the worker every 15 minutes, append the delivery entry to the existing schedules in `vercel.json` and verify that only the intended production project runs it.
 
 ```json
-{"crons":[{"path":"/api/outreach/cron","schedule":"*/15 * * * *"}]}
+{"crons":[{"path":"/api/outreach/prepare","schedule":"0 12 * * *"},{"path":"/api/outreach/cron","schedule":"*/15 * * * *"}]}
 ```
 
 ## Operating the workspace

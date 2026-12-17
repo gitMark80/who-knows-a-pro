@@ -292,3 +292,28 @@
     min-height: 44px;
   }
 }
+.outreach .o-prep label { text-transform: none; }
+.outreach .o-prep a { text-decoration: underline; color: #174e86; }
+.outreach .o-prep summary { font-weight: bold; }
+.outreach .o-prep-counts {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 22px;
+  border-radius: 10px;
+  padding: 14px;
+  margin-bottom: 16px;
+  background: #f2f6fb;
+}
+.outreach .o-prep-counts b { color: #17634c; }
+.outreach .o-prep-line, .outreach .o-prep-daily {
+  padding-top: 10px;
+  border-top: 1px solid var(--line);
+}
+.outreach .o-prep .o-row { margin: 8px 0; }
+.outreach .o-prep input { width: 17px; height: 17px; vertical-align: middle; }
+.outreach .o-prep .o-prep-daily { margin-top: 20px; justify-content: space-between; }
+.outreach .o-prep .primary { min-height: 44px; margin-top: 8px; }
+@media (max-width: 520px) {
+  .outreach .o-prep .primary { width: 100%; }
+}

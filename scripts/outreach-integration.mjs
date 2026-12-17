@@ -24,6 +24,8 @@ try {
       "self-test",
       "delivery",
       "provider",
+      "prospects",
+      "site-check",
       "model",
       "server",
       "schema",

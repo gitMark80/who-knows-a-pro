@@ -13,6 +13,7 @@
     "lint": "eslint . --ignore-pattern dist --ignore-pattern .next",
     "db:generate": "drizzle-kit generate",
     "test:crm": "node --test scripts/outreach-test.mjs && node scripts/outreach-integration.mjs",
+    "test:prospecting": "node --test scripts/prospect-*.test.mjs",
     "test:crm:http": "node scripts/outreach-e2e.mjs"
   },
   "dependencies": {
