@@ -84,7 +84,7 @@ Keep every credential server-only. None belongs in NEXT_PUBLIC_ variables. Use s
 
 ## Automatic Florida introductions
 
-The production scheduler checks public business websites from 6 to 9 a.m. Central on Monday through Saturday. It starts in Pensacola and works through other Florida listings. Only eligible free, unclaimed businesses with a unique public website match qualify for one invitation about their existing listing. No repeat introductions, follow-ups or marketing subscriptions are created. If fewer listings qualify, the remaining slots expire.
+Only the primary directory project registers schedules in `vercel.ts`. The production scheduler checks public business websites from 6 to 9 a.m. Central on Monday through Saturday. It starts in Pensacola and works through other Florida listings. Only eligible free, unclaimed businesses with a unique public website match qualify for one invitation about their existing listing. No repeat introductions, follow-ups or marketing subscriptions are created. If fewer listings qualify, the remaining slots expire.
 
 Automated delivery requires the existing approved Bavimail settings and pilot, the production-only flag `B2B_AUTOMATION=fl-introductions-mon-sat-v1` and a matching policy saved once by `node --import tsx scripts/activate-introductions.mjs --activate` on production main. Ordinary builds never enroll or resume delivery. The release checks the inbox, private test results and approved introduction. Changes to the template, sender or mailing address hold the automation for review.
 

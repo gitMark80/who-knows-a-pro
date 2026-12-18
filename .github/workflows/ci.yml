@@ -32,6 +32,8 @@ jobs:
         run: pnpm exec tsc --noEmit
       - name: Lint
         run: pnpm lint
+      - name: Outreach safeguards and isolated delivery tests
+        run: pnpm test:prospecting && pnpm test:crm
       - name: Public approval regression tests
         run: node --loader ./scripts/ts-data-loader.mjs tests/public-approval.mjs
       - name: National-brand exclusion regression tests

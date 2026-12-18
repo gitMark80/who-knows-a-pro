@@ -1,9 +1,10 @@
 // One explicit production enrollment. No delivery calls or campaign approvals.
 import { database, sqlAll } from "../db/runtime.ts";
 import { activateAutomatic, dashboard, settings, releaseId } from "../lib/outreach/server.mjs";
+import { config as deployment } from "../vercel.ts";
 import { maximum, nextMorning } from "../lib/outreach/schedule.mjs";
 
-if (process.env.VERCEL_ENV !== "production" || process.env.VERCEL_GIT_COMMIT_REF !== "main" ||
+if (deployment.crons.length !== 2 || process.env.VERCEL_ENV !== "production" || process.env.VERCEL_GIT_COMMIT_REF !== "main" ||
     process.argv[2] !== "--activate") throw Error("Explicit production release on main only");
 try {
   const cfg = await settings();
