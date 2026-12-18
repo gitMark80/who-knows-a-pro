@@ -1,0 +1,1131 @@
+{
+  "baselineCommit": "e7b585ecdc8a0ebd0f9b606345e34ae426a10569",
+  "previousLedger": "historical-flags-fill1000gx-2026-12-17.json",
+  "officialRechecks": [
+    "Retail Fix It",
+    "Command7",
+    "Garage Door Guru LLC",
+    "Gulf Coast Insulation",
+    "Prime Tyme Insulation, LLC",
+    "GroundWorks"
+  ],
+  "flags": [
+    {
+      "name": "Retail Fix It",
+      "city": null,
+      "category": null,
+      "domain": "retailfixit.com",
+      "reasons": [
+        "unsupported_residential_service",
+        "incorrect_category",
+        "unsupported_geography",
+        "intermediary_status"
+      ],
+      "note": "The official site markets nationwide retail facilities maintenance and contractor coordination. The known public profile returned 404 and public search found 0 exact matches.",
+      "sourceUrls": [
+        "https://retailfixit.com/",
+        "https://whoknowsapro.com/business/retail-fix-it",
+        "https://whoknowsapro.com/api/business-search?q=Retail%20Fix%20It"
+      ],
+      "officialHttpStatus": 200,
+      "officialTitle": "Retail Fix It | Nationwide Retail Facilities Maintenance & Repair",
+      "directoryHttpStatus": 404,
+      "observedVisible": false,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-17",
+      "publicRecheck": {
+        "profileUrl": "https://whoknowsapro.com/business/retail-fix-it",
+        "profileStatus": 404,
+        "searchUrl": "https://whoknowsapro.com/api/business-search?q=Retail%20Fix%20It",
+        "searchStatus": 200,
+        "matchingPublicSearchResults": []
+      }
+    },
+    {
+      "name": "Command7",
+      "city": null,
+      "category": null,
+      "domain": "command7.com",
+      "reasons": [
+        "unsupported_residential_service",
+        "intermediary_status"
+      ],
+      "note": "The official site markets national facilities maintenance through a service partner network. The known public profile returned 404 and public search found 0 exact matches.",
+      "sourceUrls": [
+        "https://www.command7.com/",
+        "https://whoknowsapro.com/business/command7",
+        "https://whoknowsapro.com/api/business-search?q=Command7"
+      ],
+      "officialHttpStatus": 200,
+      "officialTitle": "National Building Maintenance Facility Services | Command7",
+      "directoryHttpStatus": 404,
+      "observedVisible": false,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-17",
+      "publicRecheck": {
+        "profileUrl": "https://whoknowsapro.com/business/command7",
+        "profileStatus": 404,
+        "searchUrl": "https://whoknowsapro.com/api/business-search?q=Command7",
+        "searchStatus": 200,
+        "matchingPublicSearchResults": []
+      }
+    },
+    {
+      "name": "Garage Door Guru LLC",
+      "city": "fort-walton-beach-fl",
+      "category": "garage-door-repair",
+      "domain": "garagedoorgurullc.com",
+      "reasons": [
+        "website_recheck_blocked"
+      ],
+      "note": "The checked website returned HTTP 503. This check does not establish that the link belongs to a different business or has permanently failed.",
+      "sourceUrls": [
+        "https://garagedoorgurullc.com/",
+        "https://whoknowsapro.com/fort-walton-beach-fl/garage-door-repair"
+      ],
+      "directoryHttpStatus": 200,
+      "officialHttpStatus": 503,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-17",
+      "latestOfficialRecheck": {
+        "date": "2026-12-17",
+        "checks": [
+          {
+            "source": "https://garagedoorgurullc.com/about-us/",
+            "status": 503,
+            "final": "https://garagedoorgurullc.com/about-us/"
+          }
+        ]
+      }
+    },
+    {
+      "name": "A to Z Appliance Repair",
+      "city": "crestview-fl",
+      "category": "appliance-repair",
+      "domain": "appliance-repairs-destin.fl-biz.com",
+      "reasons": [
+        "website_recheck_blocked",
+        "unsupported_geography_for_recheck"
+      ],
+      "note": "The linked site returned 503 and its hostname references Destin. Whether it belongs to the intended business and supports Crestview needs independent confirmation.",
+      "sourceUrls": [
+        "https://appliance-repairs-destin.fl-biz.com/",
+        "https://whoknowsapro.com/crestview-fl/appliance-repair"
+      ],
+      "directoryHttpStatus": 200,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-16",
+      "latestWebsiteCheck": {
+        "status": 503,
+        "checkedAt": "2026-12-17"
+      }
+    },
+    {
+      "name": "Appliance Service Auburn",
+      "city": "auburn-al",
+      "category": "appliance-repair",
+      "domain": "applianceserviceauburn.com",
+      "reasons": [
+        "invalid_official_website_identity",
+        "unsupported_business_identity"
+      ],
+      "note": "Prior audits found the displayed contact was 334-555-0142, which is reserved for fictitious use. The published entry requires independent operating-identity evidence.",
+      "sourceUrls": [
+        "https://applianceserviceauburn.com/contact",
+        "https://whoknowsapro.com/auburn-al/appliance-repair",
+        "https://nanpa.com/numbering/555-line-numbers"
+      ],
+      "directoryHttpStatus": 200,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": true,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "name": "Disaster Appliance Master",
+      "city": "orange-beach-al",
+      "category": "appliance-repair",
+      "domain": "disasterappliancemaster.com",
+      "reasons": [
+        "geographic_boundary_recheck"
+      ],
+      "note": "The official services page supports residential appliance repairs and covers the southern part of Baldwin and Mobile counties. The partial-county boundary or a specific service statement needs confirmation for this city.",
+      "sourceUrls": [
+        "https://disasterappliancemaster.com/services/",
+        "https://whoknowsapro.com/orange-beach-al/appliance-repair"
+      ],
+      "directoryHttpStatus": 200,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "name": "Disaster Appliance Master",
+      "city": "gulf-shores-al",
+      "category": "appliance-repair",
+      "domain": "disasterappliancemaster.com",
+      "reasons": [
+        "geographic_boundary_recheck"
+      ],
+      "note": "The official services page supports residential appliance repairs and covers the southern part of Baldwin and Mobile counties. The partial-county boundary or a specific service statement needs confirmation for this city.",
+      "sourceUrls": [
+        "https://disasterappliancemaster.com/services/",
+        "https://whoknowsapro.com/gulf-shores-al/appliance-repair"
+      ],
+      "directoryHttpStatus": 200,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "name": "Disaster Appliance Master",
+      "city": "foley-al",
+      "category": "appliance-repair",
+      "domain": "disasterappliancemaster.com",
+      "reasons": [
+        "geographic_boundary_recheck"
+      ],
+      "note": "The official services page supports residential appliance repairs and covers the southern part of Baldwin and Mobile counties. The partial-county boundary or a specific service statement needs confirmation for this city.",
+      "sourceUrls": [
+        "https://disasterappliancemaster.com/services/",
+        "https://whoknowsapro.com/foley-al/appliance-repair"
+      ],
+      "directoryHttpStatus": 200,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "name": "GroundWorks",
+      "city": "new-orleans-la",
+      "category": "irrigation-sprinkler-repair",
+      "domain": "groundworksla.com",
+      "reasons": [
+        "residential_category_scope_recheck"
+      ],
+      "note": "The local landscape contractor has general irrigation and homeowner landscaping offerings. The customer list specifically assigns irrigation maintenance to managed properties. Confirm its single-home irrigation scope before treating the current placement as verified.",
+      "sourceUrls": [
+        "https://www.groundworksla.com/services/irrigation-design-installation-maintenance-repair",
+        "https://whoknowsapro.com/new-orleans-la/irrigation-sprinkler-repair",
+        "https://www.groundworksla.com/who-we-work-with"
+      ],
+      "directoryHttpStatus": 200,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "name": "GroundWorks",
+      "city": "baton-rouge-la",
+      "category": "irrigation-sprinkler-repair",
+      "domain": "groundworksla.com",
+      "reasons": [
+        "residential_category_scope_recheck"
+      ],
+      "note": "The local landscape contractor has general irrigation and homeowner landscaping offerings. The customer list specifically assigns irrigation maintenance to managed properties. Confirm its single-home irrigation scope before treating the current placement as verified.",
+      "sourceUrls": [
+        "https://www.groundworksla.com/services/irrigation-design-installation-maintenance-repair",
+        "https://whoknowsapro.com/baton-rouge-la/irrigation-sprinkler-repair",
+        "https://www.groundworksla.com/who-we-work-with"
+      ],
+      "directoryHttpStatus": 200,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "name": "Gross & Son Paint & Body Shop",
+      "city": "destin-fl",
+      "category": "auto-body-collision",
+      "domain": "grossandson.net",
+      "reasons": [
+        "website_recheck_blocked"
+      ],
+      "note": "The checked website returned HTTP 403. This check does not establish that the link belongs to a different business or has permanently failed.",
+      "sourceUrls": [
+        "https://grossandson.net/",
+        "https://whoknowsapro.com/destin-fl/auto-body-collision"
+      ],
+      "directoryHttpStatus": 200,
+      "officialHttpStatus": 403,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "name": "Superior Septic Services",
+      "city": "destin-fl",
+      "category": "septic-services",
+      "domain": "superiorsepticservices.com",
+      "reasons": [
+        "website_recheck_blocked"
+      ],
+      "note": "The checked website returned HTTP 403. This check does not establish that the link belongs to a different business or has permanently failed.",
+      "sourceUrls": [
+        "https://superiorsepticservices.com/",
+        "https://whoknowsapro.com/destin-fl/septic-services"
+      ],
+      "directoryHttpStatus": 200,
+      "officialHttpStatus": 403,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "name": "EnSec Pest & Lawn",
+      "city": "destin-fl",
+      "category": "pest-control",
+      "domain": "ensec.net",
+      "reasons": [
+        "website_recheck_blocked"
+      ],
+      "note": "The checked website returned HTTP 403. This check does not establish that the link belongs to a different business or has permanently failed.",
+      "sourceUrls": [
+        "https://www.ensec.net/about-us/",
+        "https://whoknowsapro.com/destin-fl/pest-control"
+      ],
+      "directoryHttpStatus": 200,
+      "officialHttpStatus": 403,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "name": "Spears Pest Control",
+      "city": "destin-fl",
+      "category": "pest-control",
+      "domain": "spearspestcontrol.com",
+      "reasons": [
+        "website_recheck_blocked"
+      ],
+      "note": "The checked website returned HTTP 406. This check does not establish that the link belongs to a different business or has permanently failed.",
+      "sourceUrls": [
+        "https://spearspestcontrol.com/about-us/",
+        "https://whoknowsapro.com/destin-fl/pest-control"
+      ],
+      "directoryHttpStatus": 200,
+      "officialHttpStatus": 406,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "name": "TruNorth Pest Control",
+      "city": "destin-fl",
+      "category": "pest-control",
+      "domain": "trunorthpest.com",
+      "reasons": [
+        "website_recheck_blocked"
+      ],
+      "note": "The checked website returned HTTP 406. This check does not establish that the link belongs to a different business or has permanently failed.",
+      "sourceUrls": [
+        "https://trunorthpest.com/areas-we-serve/",
+        "https://whoknowsapro.com/destin-fl/pest-control"
+      ],
+      "directoryHttpStatus": 200,
+      "officialHttpStatus": 406,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "name": "Disaster Appliance Master",
+      "city": "destin-fl",
+      "category": "appliance-repair",
+      "domain": "disasterappliancemaster.com",
+      "reasons": [
+        "official_url_recheck_blocked"
+      ],
+      "note": "The listing displayed. The direct website recheck returned HTTP 406. Website identity, local operation and service could not be reconfirmed from that response.",
+      "sourceUrls": [
+        "https://disasterappliancemaster.com/",
+        "https://whoknowsapro.com/business/disaster-appliance-master"
+      ],
+      "officialHttpStatus": 406,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "name": "Economy Appliance Heat & Air",
+      "city": "destin-fl",
+      "category": "appliance-repair",
+      "domain": "economyapplianceheatandair.com",
+      "reasons": [
+        "website_recheck_blocked"
+      ],
+      "note": "The checked website returned HTTP 403. This check does not establish that the link belongs to a different business or has permanently failed.",
+      "sourceUrls": [
+        "https://economyapplianceheatandair.com/",
+        "https://whoknowsapro.com/destin-fl/appliance-repair"
+      ],
+      "directoryHttpStatus": 200,
+      "officialHttpStatus": 403,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "name": "Gross & Son Paint & Body Shop",
+      "city": "fort-walton-beach-fl",
+      "category": "auto-body-collision",
+      "domain": "grossandson.net",
+      "reasons": [
+        "website_recheck_blocked"
+      ],
+      "note": "The checked website returned HTTP 403. This check does not establish that the link belongs to a different business or has permanently failed.",
+      "sourceUrls": [
+        "https://grossandson.net/",
+        "https://whoknowsapro.com/fort-walton-beach-fl/auto-body-collision"
+      ],
+      "directoryHttpStatus": 200,
+      "officialHttpStatus": 403,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "name": "Superior Septic Services",
+      "city": "fort-walton-beach-fl",
+      "category": "septic-services",
+      "domain": "superiorsepticservices.com",
+      "reasons": [
+        "website_recheck_blocked"
+      ],
+      "note": "The checked website returned HTTP 403. This check does not establish that the link belongs to a different business or has permanently failed.",
+      "sourceUrls": [
+        "https://superiorsepticservices.com/",
+        "https://whoknowsapro.com/fort-walton-beach-fl/septic-services"
+      ],
+      "directoryHttpStatus": 200,
+      "officialHttpStatus": 403,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "name": "EnSec Pest & Lawn",
+      "city": "fort-walton-beach-fl",
+      "category": "pest-control",
+      "domain": "ensec.net",
+      "reasons": [
+        "website_recheck_blocked"
+      ],
+      "note": "The checked website returned HTTP 403. This check does not establish that the link belongs to a different business or has permanently failed.",
+      "sourceUrls": [
+        "https://www.ensec.net/about-us/",
+        "https://whoknowsapro.com/fort-walton-beach-fl/pest-control"
+      ],
+      "directoryHttpStatus": 200,
+      "officialHttpStatus": 403,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "name": "SouthWind Pest & Termite",
+      "city": "fort-walton-beach-fl",
+      "category": "pest-control",
+      "domain": "southwindpestandtermite.com",
+      "reasons": [
+        "website_recheck_blocked"
+      ],
+      "note": "The checked website returned HTTP 403. This check does not establish that the link belongs to a different business or has permanently failed.",
+      "sourceUrls": [
+        "https://southwindpestandtermite.com/",
+        "https://whoknowsapro.com/fort-walton-beach-fl/pest-control"
+      ],
+      "directoryHttpStatus": 200,
+      "officialHttpStatus": 403,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "name": "Spears Pest Control",
+      "city": "fort-walton-beach-fl",
+      "category": "pest-control",
+      "domain": "spearspestcontrol.com",
+      "reasons": [
+        "website_recheck_blocked"
+      ],
+      "note": "The checked website returned HTTP 406. This check does not establish that the link belongs to a different business or has permanently failed.",
+      "sourceUrls": [
+        "https://spearspestcontrol.com/about-us/",
+        "https://whoknowsapro.com/fort-walton-beach-fl/pest-control"
+      ],
+      "directoryHttpStatus": 200,
+      "officialHttpStatus": 406,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "name": "C&C Outdoor Service",
+      "city": "fort-walton-beach-fl",
+      "category": "irrigation-sprinkler-repair",
+      "domain": "ccoutdoorservice.com",
+      "reasons": [
+        "website_recheck_blocked"
+      ],
+      "note": "The checked website returned HTTP 403. This check does not establish that the link belongs to a different business or has permanently failed.",
+      "sourceUrls": [
+        "https://www.ccoutdoorservice.com/",
+        "https://whoknowsapro.com/fort-walton-beach-fl/irrigation-sprinkler-repair"
+      ],
+      "directoryHttpStatus": 200,
+      "officialHttpStatus": 403,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "name": "Disaster Appliance Master",
+      "city": "fort-walton-beach-fl",
+      "category": "appliance-repair",
+      "domain": "disasterappliancemaster.com",
+      "reasons": [
+        "official_url_recheck_blocked"
+      ],
+      "note": "The listing displayed. The direct website recheck returned HTTP 406. Website identity, local operation and service could not be reconfirmed from that response.",
+      "sourceUrls": [
+        "https://disasterappliancemaster.com/",
+        "https://whoknowsapro.com/business/disaster-appliance-master"
+      ],
+      "officialHttpStatus": 406,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "name": "Economy Appliance Heat & Air",
+      "city": "fort-walton-beach-fl",
+      "category": "appliance-repair",
+      "domain": "economyapplianceheatandair.com",
+      "reasons": [
+        "website_recheck_blocked"
+      ],
+      "note": "The checked website returned HTTP 403. This check does not establish that the link belongs to a different business or has permanently failed.",
+      "sourceUrls": [
+        "https://economyapplianceheatandair.com/",
+        "https://whoknowsapro.com/fort-walton-beach-fl/appliance-repair"
+      ],
+      "directoryHttpStatus": 200,
+      "officialHttpStatus": 403,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "name": "Superior Septic Services",
+      "city": "crestview-fl",
+      "category": "septic-services",
+      "domain": "superiorsepticservices.com",
+      "reasons": [
+        "website_recheck_blocked"
+      ],
+      "note": "The checked website returned HTTP 403. This check does not establish that the link belongs to a different business or has permanently failed.",
+      "sourceUrls": [
+        "https://superiorsepticservices.com/",
+        "https://whoknowsapro.com/crestview-fl/septic-services"
+      ],
+      "directoryHttpStatus": 200,
+      "officialHttpStatus": 403,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "name": "EnSec Pest & Lawn",
+      "city": "crestview-fl",
+      "category": "pest-control",
+      "domain": "ensec.net",
+      "reasons": [
+        "website_recheck_blocked"
+      ],
+      "note": "The checked website returned HTTP 403. This check does not establish that the link belongs to a different business or has permanently failed.",
+      "sourceUrls": [
+        "https://www.ensec.net/",
+        "https://whoknowsapro.com/crestview-fl/pest-control"
+      ],
+      "directoryHttpStatus": 200,
+      "officialHttpStatus": 403,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "name": "Spears Pest Control",
+      "city": "crestview-fl",
+      "category": "pest-control",
+      "domain": "spearspestcontrol.com",
+      "reasons": [
+        "website_recheck_blocked"
+      ],
+      "note": "The checked website returned HTTP 406. This check does not establish that the link belongs to a different business or has permanently failed.",
+      "sourceUrls": [
+        "https://spearspestcontrol.com/about-us/",
+        "https://whoknowsapro.com/crestview-fl/pest-control"
+      ],
+      "directoryHttpStatus": 200,
+      "officialHttpStatus": 406,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "name": "Disaster Appliance Master",
+      "city": "crestview-fl",
+      "category": "appliance-repair",
+      "domain": "disasterappliancemaster.com",
+      "reasons": [
+        "official_url_recheck_blocked"
+      ],
+      "note": "The listing displayed. The direct website recheck returned HTTP 406. Website identity, local operation and service could not be reconfirmed from that response.",
+      "sourceUrls": [
+        "https://disasterappliancemaster.com/",
+        "https://whoknowsapro.com/business/disaster-appliance-master"
+      ],
+      "officialHttpStatus": 406,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "name": "S&S Appliance",
+      "city": "crestview-fl",
+      "category": "appliance-repair",
+      "domain": "sandsappliance.com",
+      "reasons": [
+        "website_recheck_blocked"
+      ],
+      "note": "The checked website returned HTTP 406. This check does not establish that the link belongs to a different business or has permanently failed.",
+      "sourceUrls": [
+        "https://sandsappliance.com/",
+        "https://whoknowsapro.com/crestview-fl/appliance-repair"
+      ],
+      "directoryHttpStatus": 200,
+      "officialHttpStatus": 406,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "name": "EnSec Pest & Lawn",
+      "city": "panama-city-fl",
+      "category": "pest-control",
+      "domain": "ensec.net",
+      "reasons": [
+        "website_recheck_blocked"
+      ],
+      "note": "The checked website returned HTTP 403. This check does not establish that the link belongs to a different business or has permanently failed.",
+      "sourceUrls": [
+        "https://www.ensec.net/",
+        "https://whoknowsapro.com/panama-city-fl/pest-control"
+      ],
+      "directoryHttpStatus": 200,
+      "officialHttpStatus": 403,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "name": "Affordable Sprinkler & Landscaping",
+      "city": "panama-city-fl",
+      "category": "irrigation-sprinkler-repair",
+      "domain": "affordablesprinkler-landscaping.com",
+      "reasons": [
+        "website_recheck_blocked"
+      ],
+      "note": "The checked website returned HTTP 503. This check does not establish that the link belongs to a different business or has permanently failed.",
+      "sourceUrls": [
+        "https://affordablesprinkler-landscaping.com/",
+        "https://whoknowsapro.com/panama-city-fl/irrigation-sprinkler-repair"
+      ],
+      "directoryHttpStatus": 200,
+      "officialHttpStatus": 503,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "name": "Disaster Appliance Master",
+      "city": "panama-city-fl",
+      "category": "appliance-repair",
+      "domain": "disasterappliancemaster.com",
+      "reasons": [
+        "official_url_recheck_blocked"
+      ],
+      "note": "The listing displayed. The direct website recheck returned HTTP 406. Website identity, local operation and service could not be reconfirmed from that response.",
+      "sourceUrls": [
+        "https://disasterappliancemaster.com/",
+        "https://whoknowsapro.com/business/disaster-appliance-master"
+      ],
+      "officialHttpStatus": 406,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "name": "Family Heating & Air",
+      "city": "crestview-fl",
+      "category": "insulation",
+      "domain": "familyheatingandac.com",
+      "reasons": [
+        "website_recheck_blocked"
+      ],
+      "note": "The listed website returned HTTP 403 during the current link check. Identity, residential scope and geography remain unresolved for this recheck.",
+      "sourceUrls": [
+        "https://familyheatingandac.com/",
+        "https://whoknowsapro.com/crestview-fl/insulation"
+      ],
+      "directoryHttpStatus": 200,
+      "officialHttpStatus": 403,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "name": "Gulf Coast Insulation",
+      "city": "crestview-fl",
+      "category": "insulation",
+      "domain": "gulfcoastinsulation.com",
+      "reasons": [
+        "website_recheck_blocked"
+      ],
+      "note": "The listed website returned HTTP 403 during the current link check. Identity, residential scope and geography remain unresolved for this recheck.",
+      "sourceUrls": [
+        "https://gulfcoastinsulation.com/",
+        "https://whoknowsapro.com/crestview-fl/insulation"
+      ],
+      "directoryHttpStatus": 200,
+      "officialHttpStatus": 403,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-16",
+      "latestOfficialRecheck": {
+        "date": "2026-12-17",
+        "checks": [
+          {
+            "source": "https://gulfcoastinsulation.com/service-areas/",
+            "status": 403,
+            "final": "https://gulfcoastinsulation.com/service-areas/"
+          },
+          {
+            "source": "https://gulfcoastinsulation.com/",
+            "status": 403,
+            "final": "https://gulfcoastinsulation.com/"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Prime Tyme Insulation, LLC",
+      "city": "crestview-fl",
+      "category": "insulation",
+      "domain": "primetymeinsulation.com",
+      "reasons": [
+        "website_recheck_blocked"
+      ],
+      "note": "The listed website returned HTTP 403 during the current link check. Identity, residential scope and geography remain unresolved for this recheck.",
+      "sourceUrls": [
+        "https://www.primetymeinsulation.com/",
+        "https://whoknowsapro.com/crestview-fl/insulation"
+      ],
+      "directoryHttpStatus": 200,
+      "officialHttpStatus": 403,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-16",
+      "latestOfficialRecheck": {
+        "date": "2026-12-17",
+        "checks": [
+          {
+            "source": "https://www.primetymeinsulation.com/",
+            "status": 403,
+            "final": "https://www.primetymeinsulation.com/"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Family Heating & Air",
+      "city": "fort-walton-beach-fl",
+      "category": "insulation",
+      "domain": "familyheatingandac.com",
+      "reasons": [
+        "website_recheck_blocked"
+      ],
+      "note": "The listed website returned HTTP 403 during the current link check. Identity, residential scope and geography remain unresolved for this recheck.",
+      "sourceUrls": [
+        "https://familyheatingandac.com/",
+        "https://whoknowsapro.com/fort-walton-beach-fl/insulation"
+      ],
+      "directoryHttpStatus": 200,
+      "officialHttpStatus": 403,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "name": "EC Ruff Marine",
+      "city": "crestview-fl",
+      "category": "marine-services",
+      "domain": "ecruffmarine.com",
+      "reasons": [
+        "website_recheck_blocked"
+      ],
+      "note": "The checked website returned HTTP 403. This check does not establish that the link belongs to a different business or has permanently failed.",
+      "sourceUrls": [
+        "https://ecruffmarine.com/",
+        "https://whoknowsapro.com/crestview-fl/marine-services"
+      ],
+      "directoryHttpStatus": 200,
+      "officialHttpStatus": 403,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "name": "Salty Waters Marine",
+      "city": "crestview-fl",
+      "category": "marine-services",
+      "domain": "393marinerepair.com",
+      "reasons": [
+        "website_recheck_blocked"
+      ],
+      "note": "The checked website returned HTTP 502. This check does not establish that the link belongs to a different business or has permanently failed.",
+      "sourceUrls": [
+        "https://www.393marinerepair.com/",
+        "https://whoknowsapro.com/crestview-fl/marine-services"
+      ],
+      "directoryHttpStatus": 200,
+      "officialHttpStatus": 502,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "name": "Pace Septic Service",
+      "city": "crestview-fl",
+      "category": "septic-services",
+      "domain": "paceseptic.com",
+      "reasons": [
+        "website_recheck_blocked"
+      ],
+      "note": "The checked website returned no HTTP response. This check does not establish that the link belongs to a different business or has permanently failed.",
+      "sourceUrls": [
+        "https://www.paceseptic.com/",
+        "https://whoknowsapro.com/crestview-fl/septic-services"
+      ],
+      "directoryHttpStatus": 200,
+      "officialHttpStatus": null,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "name": "Pace Septic Service",
+      "city": "destin-fl",
+      "category": "septic-services",
+      "domain": "paceseptic.com",
+      "reasons": [
+        "website_recheck_blocked"
+      ],
+      "note": "The checked website returned no HTTP response. This check does not establish that the link belongs to a different business or has permanently failed.",
+      "sourceUrls": [
+        "https://www.paceseptic.com/",
+        "https://whoknowsapro.com/destin-fl/septic-services"
+      ],
+      "directoryHttpStatus": 200,
+      "officialHttpStatus": null,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "name": "Pace Septic Service",
+      "city": "fort-walton-beach-fl",
+      "category": "septic-services",
+      "domain": "paceseptic.com",
+      "reasons": [
+        "website_recheck_blocked"
+      ],
+      "note": "The checked website returned no HTTP response. This check does not establish that the link belongs to a different business or has permanently failed.",
+      "sourceUrls": [
+        "https://www.paceseptic.com/",
+        "https://whoknowsapro.com/fort-walton-beach-fl/septic-services"
+      ],
+      "directoryHttpStatus": 200,
+      "officialHttpStatus": null,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "name": "American WallZone Supply",
+      "city": "auburn-al",
+      "category": "hurricane-shutters-impact-windows",
+      "domain": "americanwallzone.net",
+      "reasons": [
+        "incorrect_category",
+        "unsupported_residential_service"
+      ],
+      "note": "The current site markets windows and decorative exterior products to contractors and does not document direct storm shutter or impact window installation for Auburn homeowners.",
+      "sourceUrls": [
+        "https://americanwallzone.net/",
+        "https://whoknowsapro.com/auburn-al/hurricane-shutters-impact-windows"
+      ],
+      "directoryHttpStatus": 200,
+      "officialHttpStatus": 200,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": true,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "name": "Direct Source Renovations",
+      "city": "auburn-al",
+      "category": "hurricane-shutters-impact-windows",
+      "domain": "directsourceweb.com",
+      "reasons": [
+        "unsupported_geography"
+      ],
+      "note": "The page offers home hurricane shutters and lists Auburn in a general footer. Its Auburn link points to bathroom remodeling and returned 404. Shutter-specific Auburn coverage was not confirmed.",
+      "sourceUrls": [
+        "https://directsourceweb.com/shutters-direct-source-renovations/",
+        "https://whoknowsapro.com/auburn-al/hurricane-shutters-impact-windows",
+        "https://directsourceweb.com/auburn-al-luxury-bath-of-the-gulf-coast/"
+      ],
+      "directoryHttpStatus": 200,
+      "officialHttpStatus": 200,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": true,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "name": "Seaside Appliance World",
+      "city": "panama-city-fl",
+      "category": "appliance-repair",
+      "domain": "seasideapplianceworld.com",
+      "reasons": [
+        "unsupported_residential_service",
+        "incorrect_category"
+      ],
+      "note": "The official site markets appliance sales, delivery and installation. Its stated repairs concern warranty remedies on appliances sold by the store. The site did not establish a repair service that homeowners can hire for their existing appliances.",
+      "sourceUrls": [
+        "https://seasideapplianceworld.com/",
+        "https://whoknowsapro.com/business/seaside-appliance-world"
+      ],
+      "officialHttpStatus": 200,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": true,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "name": "AllSouth Appliance Group",
+      "city": "destin-fl",
+      "category": "appliance-repair",
+      "domain": "winwithallsouth.com",
+      "reasons": [
+        "direct_residential_repair_unconfirmed"
+      ],
+      "note": "The showroom’s support page names this city and takes service requests. Its instructions also route customers to manufacturers and warranty providers. The division of responsibility for separately hired household repairs needs verification.",
+      "sourceUrls": [
+        "https://winwithallsouth.com/service-support/",
+        "https://whoknowsapro.com/business/allsouth-appliance-group"
+      ],
+      "officialHttpStatus": 200,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "name": "AllSouth Appliance Group",
+      "city": "panama-city-fl",
+      "category": "appliance-repair",
+      "domain": "winwithallsouth.com",
+      "reasons": [
+        "direct_residential_repair_unconfirmed"
+      ],
+      "note": "The showroom’s support page names this city and takes service requests. Its instructions also route customers to manufacturers and warranty providers. The division of responsibility for separately hired household repairs needs verification.",
+      "sourceUrls": [
+        "https://winwithallsouth.com/service-support/",
+        "https://whoknowsapro.com/business/allsouth-appliance-group"
+      ],
+      "officialHttpStatus": 200,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "name": "AJ Concrete Homes",
+      "city": "destin-fl",
+      "category": "flooring",
+      "domain": "ajconcretehomes.com",
+      "reasons": [
+        "unsupported_geography"
+      ],
+      "note": "The provider’s current site offers residential flooring installation and repair but lists Tampa Bay and Sarasota service areas. It does not support this Panhandle placement.",
+      "sourceUrls": [
+        "https://www.ajconcretehomes.com/",
+        "https://whoknowsapro.com/business/aj-concrete-homes"
+      ],
+      "officialHttpStatus": 200,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": true,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "name": "Fusion Cleaning & Restoration",
+      "city": "destin-fl",
+      "category": "flooring",
+      "domain": "emeraldcoastfusion.com",
+      "reasons": [
+        "incorrect_category",
+        "unsupported_residential_service"
+      ],
+      "note": "The first-party service catalog lists carpet, tile and grout cleaning and water mitigation. Residential flooring installation or repair in this city remains unsupported.",
+      "sourceUrls": [
+        "https://www.emeraldcoastfusion.com/",
+        "https://whoknowsapro.com/business/fusion-cleaning-restoration"
+      ],
+      "officialHttpStatus": 200,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": true,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "name": "AJ Concrete Homes",
+      "city": "fort-walton-beach-fl",
+      "category": "flooring",
+      "domain": "ajconcretehomes.com",
+      "reasons": [
+        "unsupported_geography"
+      ],
+      "note": "The provider’s current site offers residential flooring installation and repair but lists Tampa Bay and Sarasota service areas. It does not support this Panhandle placement.",
+      "sourceUrls": [
+        "https://www.ajconcretehomes.com/",
+        "https://whoknowsapro.com/business/aj-concrete-homes"
+      ],
+      "officialHttpStatus": 200,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": true,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "name": "Fusion Cleaning & Restoration",
+      "city": "fort-walton-beach-fl",
+      "category": "flooring",
+      "domain": "emeraldcoastfusion.com",
+      "reasons": [
+        "incorrect_category",
+        "unsupported_residential_service"
+      ],
+      "note": "The first-party service catalog lists carpet, tile and grout cleaning and water mitigation. Residential flooring installation or repair in this city remains unsupported.",
+      "sourceUrls": [
+        "https://www.emeraldcoastfusion.com/",
+        "https://whoknowsapro.com/business/fusion-cleaning-restoration"
+      ],
+      "officialHttpStatus": 200,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": true,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "name": "AJ Concrete Homes",
+      "city": "crestview-fl",
+      "category": "flooring",
+      "domain": "ajconcretehomes.com",
+      "reasons": [
+        "unsupported_geography"
+      ],
+      "note": "The provider’s current site offers residential flooring installation and repair but lists Tampa Bay and Sarasota service areas. It does not support this Panhandle placement.",
+      "sourceUrls": [
+        "https://www.ajconcretehomes.com/",
+        "https://whoknowsapro.com/business/aj-concrete-homes"
+      ],
+      "officialHttpStatus": 200,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": true,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "name": "Fusion Cleaning & Restoration",
+      "city": "crestview-fl",
+      "category": "flooring",
+      "domain": "emeraldcoastfusion.com",
+      "reasons": [
+        "incorrect_category",
+        "unsupported_residential_service"
+      ],
+      "note": "The first-party service catalog lists carpet, tile and grout cleaning and water mitigation. Residential flooring installation or repair in this city remains unsupported.",
+      "sourceUrls": [
+        "https://www.emeraldcoastfusion.com/",
+        "https://whoknowsapro.com/business/fusion-cleaning-restoration"
+      ],
+      "officialHttpStatus": 200,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": true,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "name": "Regal & Nautique of Orlando",
+      "city": "destin-fl",
+      "category": "marine-services",
+      "domain": "orlandoboats.com",
+      "reasons": [
+        "official_url_recheck_blocked",
+        "unsupported_geography"
+      ],
+      "note": "The historical placement still displays. The official site recheck returned HTTP 403, and the surfaced first-party contacts are in the Orlando market. Direct Destin work remains unconfirmed.",
+      "sourceUrls": [
+        "https://www.orlandoboats.com/",
+        "https://www.orlandoboats.com/contact-blank/",
+        "https://whoknowsapro.com/business/regal-nautique-of-orlando"
+      ],
+      "officialHttpStatus": 403,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "name": "GroundWorks",
+      "city": "new-orleans-la",
+      "category": "irrigation-sprinkler-repair",
+      "domain": "groundworksla.com",
+      "reasons": [
+        "direct_residential_service_unconfirmed"
+      ],
+      "note": "The Louisiana company advertises direct irrigation repair and names this market. The checked page describes homeowners associations and managed properties, and leaves repair for an individual household unconfirmed.",
+      "sourceUrls": [
+        "https://www.groundworksla.com/",
+        "https://whoknowsapro.com/new-orleans-la/irrigation-sprinkler-repair"
+      ],
+      "officialHttpStatus": 200,
+      "directoryHttpStatus": 200,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "name": "GroundWorks",
+      "city": "baton-rouge-la",
+      "category": "irrigation-sprinkler-repair",
+      "domain": "groundworksla.com",
+      "reasons": [
+        "direct_residential_service_unconfirmed"
+      ],
+      "note": "The Louisiana company advertises direct irrigation repair and names this market. The checked page describes homeowners associations and managed properties, and leaves repair for an individual household unconfirmed.",
+      "sourceUrls": [
+        "https://www.groundworksla.com/",
+        "https://whoknowsapro.com/baton-rouge-la/irrigation-sprinkler-repair"
+      ],
+      "officialHttpStatus": 200,
+      "directoryHttpStatus": 200,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-17"
+    }
+  ]
+}
