@@ -796,6 +796,7 @@ function Editor({ d, f, run, tab }) {
       {tab === 8 ? (
         <article>
           <h2>Delivery controls</h2>
+          {d.automation && <p>Automatic introductions have a maximum of 20 per day. Changing the introduction or sender puts automation on hold.</p>}
           <Tick
             title="Pause all delivery"
             value={cfg.paused}
@@ -949,8 +950,8 @@ function Campaign({ d, f, run }) {
             on={schedule}
           />
           <p>
-            Each draft needs approval. Delivery requires a scheduled worker and
-            allows up to {Math.min(10, d.cfg.limit)} messages per run.
+            {d.automation ? "Manual drafts stay in test mode. Automatic introductions run separately."
+             : "Each draft needs approval before delivery."}
           </p>
           <Select
             title="Preview recipient"
@@ -1106,6 +1107,28 @@ function Research({ d, run }) {
     </details>
   );
 }
+function AutomaticDelivery({ d }) {
+  const a=d.automation;
+  const paused=d.cfg.paused;
+  const dateLabel=a.next && new Date(a.next).toLocaleDateString("en-US", {
+    timeZone:"America/Chicago",weekday:"long",month:"short",day:"numeric",
+  });
+  return (
+    <article className="o-first">
+      <small>AUTOMATIC INTRODUCTIONS · FLORIDA</small>
+      <h2>{a.sent} of {a.limit} sent today</h2>
+      {!a.ready ? <p role="alert">Delivery is on hold. Check the saved template, sender and automation settings.</p>
+        : paused ? <p role="alert">{a.issue && <strong>{a.issue}. </strong>}
+            Delivery is paused. Review delivery history before resuming in Settings.</p>
+        : <p>{dateLabel ? "Next run on " + dateLabel + " at 9 a.m. Central." : "The 9 a.m. Central delivery window is open."}
+          {" "}Monday through Saturday. Sundays are skipped.</p>}
+      <p>{a.queued} queued · {a.available} additional website matches</p>
+      <p>One free listing invitation per eligible business, starting in Pensacola.
+        No daily approvals or follow-ups. The daily total includes the first batch.</p>
+      {a.lastResearch && <small>Last website check · {date(a.lastResearch)}</small>}
+    </article>
+  );
+}
 function FirstDelivery({ campaign, run, ready, paused }) {
   const [preview, show] = useState(null);
   const [response, setResponse] = useState(null);
@@ -1121,8 +1144,8 @@ function FirstDelivery({ campaign, run, ready, paused }) {
       <small>LIVE DELIVERY · 3 BUSINESSES</small>
       <h2>{awaiting ? "Three introductions for your approval" : "First live introductions"}</h2>
       {awaiting ? <>
-        <p>One introduction per business. No follow-ups. Other batches stay in test mode.</p>
-        <p>Approval schedules this batch for the next daily run at 9 a.m. Central Standard Time or 10 a.m. Central Daylight Time.</p>
+        <p>One introduction per business. No follow-ups.</p>
+        <p>Approval schedules this batch for the next delivery window.</p>
         {!ready ? <p role="alert">Check the Bavimail connection and live delivery settings.</p> :
           !preview ? <button className="primary" onClick={() => run({op:"previewFirst",id},show)}>
             Review all 3 emails
@@ -1319,9 +1342,10 @@ export default function Workspace({ openSettings = false, openProspects = false 
           {d && (
             <>
               <b>
-                {d.restricted ? (d.releaseReady ? "Live for first batch only" : "Live setup pending") :
+                {d.automation ? (d.automation.ready ? "Automatic introductions" : "Automatic delivery on hold") :
+                d.restricted ? (d.releaseReady ? "Live for first batch only" : "Live setup pending") :
                 d.live ? "Live configured" : "Test mode"} ·{" "}
-                {d.cfg.paused ? "Paused" : "Monitor active"}
+                {d.cfg.paused ? "Paused" : d.automation ? (d.automation.ready ? "Enabled" : "Check setup") : "Monitor active"}
               </b>
               <button
                 disabled={d.readOnly}
@@ -1347,6 +1371,7 @@ export default function Workspace({ openSettings = false, openProspects = false 
         {!d && !error && <p>Loading directory…</p>}
         {d && (
           <fieldset disabled={busy}>
+            {d.automation && [0,2,8,9].includes(tab) && <AutomaticDelivery d={d} />}
             {[0,2,9].includes(tab) && d.reports.filter(k=>k.firstBatch).map(k=>
               <FirstDelivery key={k.id} campaign={k} run={run} paused={d.cfg.paused} ready={d.releaseReady} />)}
             {tab === 0 && (
@@ -1389,8 +1414,8 @@ export default function Workspace({ openSettings = false, openProspects = false 
                     "Passed contact checks": d.audience.count,
                     Excluded: d.audience.skipped,
                     Provider: d.providerReady ? d.provider : "Offline",
-                    "Eligible for live delivery":
-                      d.live && !d.cfg.paused ? d.audience.count : 0,
+                    ...(d.automation ? {"Automatic matches · Florida": d.automation.available} :
+                      {"Eligible for live delivery":d.live && !d.cfg.paused ? d.audience.count : 0}),
                   }}
                 />
                 <p>

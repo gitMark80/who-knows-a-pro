@@ -20,6 +20,8 @@ try {
     "data/catalog.ts",
     ...[
       "audit",
+      "automation",
+      "schedule",
       "bavimail",
       "self-test",
       "delivery",

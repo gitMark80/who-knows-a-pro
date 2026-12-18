@@ -9,7 +9,7 @@ export default function Preparation({ d, f, run, select, openDrafts }) {
   return (
     <article className="o-prep">
       <div className="o-row">
-        <h2>Prepare introductions</h2>
+        <h2>{d.automation ? "Manual research" : "Prepare introductions"}</h2>
         <button className="primary" disabled={!a.pending}
           onClick={() => {
             setMessage("");
@@ -21,7 +21,7 @@ export default function Preparation({ d, f, run, select, openDrafts }) {
         </button>
       </div>
       <p>Checks the businesses in your filters. One matching public email per website.
-        Review the matches together. Nothing is sent here.</p>
+        {d.automation ? "Eligible matches enter automatic outreach. Saving a separate sandbox draft reserves its contacts and excludes them from automation." : "Review the matches together. Nothing is sent here."}</p>
       <div className="o-prep-counts">
         <b>{a.ready.length} for review</b>
         <span>{a.pending} unchecked</span>
@@ -59,9 +59,9 @@ export default function Preparation({ d, f, run, select, openDrafts }) {
       )}
       <div className="o-row o-prep-daily">
         <div>
-          <b>Daily research · Pensacola roofing</b>
+          <b>Daily research · {d.automation ? "Florida, starting in Pensacola" : "Pensacola roofing"}</b>
           <small>{!a.scheduled ? "Scheduler unavailable. You can run checks above."
-            : a.enabled ? "Up to 10 websites each morning, even while delivery is paused."
+            : a.enabled ? (d.automation ? "Website checks run from 6 to 9 a.m. Central, Monday through Saturday. Pause research to stop new checks. Use Stop all sends to pause delivery." : "Up to 10 websites each morning, even while delivery is paused.")
               : "Daily checks are paused."}</small>
         </div>
         {a.scheduled && <button onClick={() => run({ op: "dailyPrep", enabled: !a.enabled })}>

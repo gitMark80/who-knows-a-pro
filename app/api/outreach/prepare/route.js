@@ -1,7 +1,7 @@
 import { timingSafeEqual } from "node:crypto";
 import { dailyPreparation } from "@/lib/outreach/server.mjs";
 
-export const maxDuration = 60;
+export const maxDuration = 120;
 export async function GET(req) {
   const secret = process.env.CRON_SECRET || "";
   const expected = Buffer.from("Bearer " + secret);
