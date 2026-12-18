@@ -9,8 +9,11 @@ import { ddl } from "../lib/outreach/schema.mjs";
 import { prospects, siteEvent } from "../lib/outreach/prospects.mjs";
 
 import { createHash, randomUUID } from "node:crypto";
-let db;
+let db, directoryNames;
+const originalNames = ["alpha","beta","gamma"];
 function setup() {
+directoryNames = originalNames;
+for(const k of Object.keys(overrides)) delete overrides[k];
 db = new DatabaseSync(":memory:");
 for (const sql of ddl) db.exec(sql);
 db.exec(`
@@ -28,7 +31,7 @@ export const config = (key) => ({
   OUTREACH_ADDRESS: "Fixture street, FL", B2B_PROVIDER: "bavimail", ...overrides,
 })[key] || "";
 export const stripe = () => assert.fail("Unexpected Stripe call");
-export const outreachDirectory = () => ["alpha", "beta", "gamma"].map((name) => ({
+export const outreachDirectory = () => directoryNames.map((name) => ({
   name, slug: name, website: "https://" + name + ".com", tier: "free",
   region: "pensacola-fl", trade: "roofing", public_email: "",
 }));
@@ -116,15 +119,15 @@ test("background preparation is isolated, scoped, reviewed, atomic and idempoten
   db.close();
 });
 
-test("only the pinned three get a fresh live draft and a distinct administrator release", async t => {
+async function setupPilot(t) {
   setup();
   const {action,dashboard,stageFirstBatch,releaseId,data,log,settings,live} = await import("../lib/outreach/server.mjs");
-  const {work} = await import("../lib/outreach/delivery.mjs");
   const {bavimailSender:sender} = await import("../lib/outreach/bavimail.mjs");
   const actor="admin@example.invalid", f=firstMarket;
   const act=b=>action(b,actor), id=randomUUID(), domain=randomUUID();
   let hook;
   const submitted=[];
+  const options={fail:false};
   Object.assign(overrides,{ADMIN_EMAIL:actor,B2B_FROM:sender,BAVIMAIL_API_KEY:"fake-key"});
   t.mock.method(globalThis,"fetch",async (url,opts)=>{
     const path=new URL(url).pathname;
@@ -141,6 +144,7 @@ test("only the pinned three get a fresh live draft and a distinct administrator 
     if(path==="/outbound-emails"){
       const msg=JSON.parse(opts.body);
       submitted.push(msg.to_emails[0]);
+      if (options.fail) throw Error("Simulated provider timeout");
       assert.ok(msg.body.includes("Fixture street"));
       assert.ok(msg.body.includes(msg.headers["List-Unsubscribe"].slice(1,-1)));
       return Response.json({id:randomUUID(),thread_id:randomUUID(),inbox_id:id,
@@ -175,6 +179,13 @@ test("only the pinned three get a fresh live draft and a distinct administrator 
   assert.deepEqual(sqlOne("SELECT * FROM crm_campaign WHERE id=?",[original.id]),row);
   assert.equal(sqlOne("SELECT count(*) n FROM crm_campaign").n,2);
   assert.equal((await settings()).paused,true);
+  return {act, actor, key, original, submitted, options, action, releaseId, stageFirstBatch};
+}
+
+test("only the pinned three get a fresh live draft and a distinct administrator release", async t => {
+  const {act, key, original, submitted, action} = await setupPilot(t);
+  const {work} = await import("../lib/outreach/delivery.mjs");
+  const {settings}=await import("../lib/outreach/server.mjs");
   assert.equal(await work(),0);
   assert.equal(submitted.length,0);
   const confirm={op:"approveFirst",id:key,confirm:true};
@@ -202,5 +213,122 @@ test("only the pinned three get a fresh live draft and a distinct administrator 
   assert.deepEqual(submitted.sort(),["hello@alpha.com","hello@gamma.com"]);
   assert.equal(await work(),0);
   assert.equal(sqlOne("SELECT sum(attempts) n FROM crm_job WHERE campaign=?",[original.id]).n,0);
+  db.close();
+});
+
+const saturday = Date.parse("2026-12-19T15:00:00Z");
+async function scheduleTest(t,{approved=true,number=27}={}) {
+  let now=saturday-3*3600000;
+  t.mock.method(Date,"now",()=>now);
+  const pilot=await setupPilot(t);
+  const { act,key } = pilot;
+  const server=await import("../lib/outreach/server.mjs");
+  const delivery=await import("../lib/outreach/delivery.mjs");
+  const automation=await import("../lib/outreach/automation.mjs");
+  const {central,automaticPolicy}=await import("../lib/outreach/schedule.mjs");
+  if(approved){
+    const {digest}=await act({op:"previewFirst",id:key});
+    await act({op:"approveFirst",id:key,digest,confirm:true});
+  }
+  overrides.B2B_AUTOMATION=automaticPolicy;
+  directoryNames=[...originalNames,...Array.from({length:number},(_,i)=>"plumber"+String(i).padStart(2,"0"))];
+  if (!approved) {
+    await assert.rejects(server.activateAutomatic(),/paused during activation/);
+    sqlRun("INSERT OR REPLACE INTO crm_config(id,value) VALUES(1,?)",
+      [JSON.stringify({...await server.settings(),paused:false})]);
+  }
+  await server.activateAutomatic();
+  const inspect=async c=>({email:"hello@"+c.id+".com",source:c.website+"/contact"});
+  const scan=async()=>automation.research(await server.data(),server.log,inspect);
+  assert.equal((await scan()).checked,Math.min(20,number));
+  assert.equal((await scan()).checked,0);
+  const set=(time)=>{now=time};
+  return {...pilot,...server,...delivery,...automation,set,scan,central};
+}
+
+test("Pensacola hours follow daylight saving and do not admit Sundays",async()=>{
+  const {central,nextMorning}=await import("../lib/outreach/schedule.mjs");
+  assert.equal(central(saturday).dispatch,true);
+  assert.equal(central(saturday+86400000).dispatch,false);
+  assert.equal(nextMorning(saturday),saturday+2*86400000);
+  assert.equal(central(Date.parse("2027-06-07T14:10:00Z")).dispatch,true);
+  assert.equal(central(Date.parse("2027-06-07T15:10:00Z")).dispatch,false);
+  assert.equal(central(Date.parse("2027-03-14T14:00:00Z")).dispatch,false);
+  assert.equal(central(Date.parse("2027-11-07T15:00:00Z")).dispatch,false);
+});
+
+test("shared daily cap includes pilot, no repeats, Sunday closed, Monday fresh",async t=>{
+  const {work,scan,submitted,set,central,dashboard}=await scheduleTest(t);
+  set(saturday-3600000);
+  assert.equal(await work(),0);
+  set(saturday);
+  await Promise.all([work(),work()]);
+  assert.equal(submitted.length,4);
+  assert.equal(await work(),0);
+  for(let slot=1;slot<6;slot++){
+    set(saturday+slot*600000);
+    await work();
+  }
+  assert.equal(submitted.length,20);
+  assert.equal(new Set(submitted).size,20);
+  assert.deepEqual(submitted.slice(0,3).sort(),originalNames.map(n=>"hello@"+n+".com"));
+  const view=await dashboard({f:firstMarket});
+  assert.equal(view.automation.sent,20);
+  assert.equal(view.automation.ready,true);
+  assert.equal(sqlOne("SELECT count(*) n FROM crm_permission").n,0);
+  assert.equal(sqlOne("SELECT count(*) n FROM crm_b2b").n,3);
+  assert.equal(sqlOne("SELECT count(*) n FROM crm_job WHERE campaign=?",[central().campaign]).n,17);
+  set(saturday+86400000-7200000);
+  assert.equal((await scan()).checked,0);
+  set(saturday+86400000);
+  assert.equal(await work(),0);
+  set(saturday+172800000-7200000);
+  assert.equal((await scan()).checked,7);
+  set(saturday+172800000);
+  for(let i=0;i<6;i++){ set(saturday+172800000+i*600000); await work(); }
+  assert.equal(submitted.length,30);
+  assert.equal(new Set(submitted).size,30);
+  db.close();
+});
+
+test("holds unapproved pilot, rechecks edits, declines and opt-outs and respects emergency stop",async t=>{
+  const {work,submitted,set,act,activateAutomatic}=await scheduleTest(t,{approved:false});
+  set(saturday);
+  assert.equal(await work(),4);
+  assert.ok(submitted.every(email=>email.includes("plumber")));
+  sqlRun("INSERT INTO crm_block VALUES(?,?,?)",["hello@plumber04.com","unsubscribe",Date.now()]);
+  sqlRun("INSERT INTO crm_contact VALUES(?,?)",["plumber05",JSON.stringify({stage:8})]);
+  sqlRun("INSERT INTO crm_contact VALUES(?,?)",["plumber06",JSON.stringify({email:"new@plumber06.com"})]);
+  set(saturday+600000);
+  await work();
+  assert.ok(!submitted.some(email=>/plumber0[456]/.test(email)));
+  await act({op:"stop"});
+  await assert.rejects(activateAutomatic(),/Already configured/);
+  set(saturday+1200000);
+  assert.equal(await work(),0);
+  db.close();
+});
+
+test("no retry after uncertain handoff and automatic pause on complaints or repeated bounces",async t=>{
+  const {work,submitted,set,options,settings,record}=await scheduleTest(t);
+  set(saturday);
+  await work();
+  const jobs=sqlAll("SELECT * FROM crm_job WHERE sent IS NOT NULL");
+  await record(jobs[0],"bounced","bounce1");
+  assert.equal((await settings()).paused,false);
+  await record(jobs[1],"bounced","bounce2");
+  assert.equal((await settings()).paused,true);
+  sqlRun("UPDATE crm_config SET value=json_set(value,'$.paused',json('false')) WHERE id=1");
+  await record(jobs[2],"complained","complaint");
+  assert.equal((await settings()).paused,true);
+  sqlRun("UPDATE crm_config SET value=json_set(value,'$.paused',json('false')) WHERE id=1");
+  options.fail=true;
+  set(saturday+600000);
+  assert.equal(await work(),0);
+  assert.equal((await settings()).paused,true);
+  assert.equal(submitted.length,5);
+  set(saturday+1200000);
+  assert.equal(await work(),0);
+  assert.equal(submitted.length,5);
   db.close();
 });
