@@ -53,6 +53,9 @@ export function validateQualifyingCandidate(candidate, { catalog, finalUrl } = {
   const sendsRequestToProfessional = /\bshare your request with the local (?:[a-z]+ ){0,4}professional who will perform the (?:estimate or )?work\b/i.test(combined);
   const professionalHoldsAgreement = /\bwork is governed by the written estimate or agreement you accept with the professional performing the work\b/i.test(combined);
   assert(!(sendsRequestToProfessional && professionalHoldsAgreement), `Direct-provider responsibility needs verification for ${label}`);
+  const collectsForLocalProfessionals = /\bconnect(?:s|ing)? (?:visitors|customers|homeowners) with local home[- ]service professionals who can (?:actually )?respond[^.!?\n]{0,100}perform the work\b/i.test(combined);
+  const professionalsOperateIndependently = /\b(?:those|these) businesses operate on their own and make their own decisions about how and when to (?:reach out|contact)\b/i.test(combined);
+  assert(!(collectsForLocalProfessionals && professionalsOperateIndependently), `Independent provider matching needs review for ${label}`);
   if (vagueGeography.test(candidate.geographicEvidence)) {
     assert(/\b(city|county|metro|branch|street address|location|service area)\b/i.test(candidate.geographicEvidence), `Broad geography without a specific local connection rejected for ${label}`);
   }
