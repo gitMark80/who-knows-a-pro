@@ -217,8 +217,8 @@ test("only the pinned three get a fresh live draft and a distinct administrator 
 });
 
 const saturday = Date.parse("2026-12-19T15:00:00Z");
-async function scheduleTest(t,{approved=true,number=27}={}) {
-  let now=saturday-3*3600000;
+async function scheduleTest(t,{approved=true,number=27,early=false}={}) {
+  let now=saturday-3*3600000-(early?86400000:0);
   t.mock.method(Date,"now",()=>now);
   const pilot=await setupPilot(t);
   const { act,key } = pilot;
@@ -226,6 +226,7 @@ async function scheduleTest(t,{approved=true,number=27}={}) {
   const delivery=await import("../lib/outreach/delivery.mjs");
   const automation=await import("../lib/outreach/automation.mjs");
   const {central,automaticPolicy}=await import("../lib/outreach/schedule.mjs");
+  if(early) now+=10*3600000;
   if(approved){
     const {digest}=await act({op:"previewFirst",id:key});
     await act({op:"approveFirst",id:key,digest,confirm:true});
@@ -240,6 +241,7 @@ async function scheduleTest(t,{approved=true,number=27}={}) {
   await server.activateAutomatic();
   const inspect=async c=>({email:"hello@"+c.id+".com",source:c.website+"/contact"});
   const scan=async()=>automation.research(await server.data(),server.log,inspect);
+  if(early) now-=10*3600000;
   assert.equal((await scan()).checked,Math.min(20,number));
   assert.equal((await scan()).checked,0);
   const set=(time)=>{now=time};
@@ -330,5 +332,25 @@ test("no retry after uncertain handoff and automatic pause on complaints or repe
   set(saturday+1200000);
   assert.equal(await work(),0);
   assert.equal(submitted.length,5);
+  db.close();
+});
+
+test("early Friday release includes original 3 and 17 fresh, no duplicate on replay or Saturday",async t=>{
+  const {work,submitted,set,scan,startDecember18,key}=await scheduleTest(t,{early:true});
+  t.mock.method(globalThis,"setTimeout",(fn)=>{fn()});
+  const report=async()=>{};
+  set(Date.parse("2026-12-18T22:00:00Z"));
+  assert.equal(sqlOne("SELECT min(due) due FROM crm_job WHERE campaign=?",[key]).due,saturday);
+  assert.equal(await work(),0);
+  assert.equal(await startDecember18(report),20);
+  assert.equal(new Set(submitted).size,20);
+  assert.deepEqual(submitted.slice(0,3).sort(),originalNames.map(n=>"hello@"+n+".com"));
+  await assert.rejects(startDecember18(report),/Already started/);
+  set(saturday-7200000);
+  await assert.rejects(startDecember18(report),/prevent/);
+  assert.equal((await scan()).checked,7);
+  set(saturday);
+  assert.equal(await work(),4);
+  assert.equal(new Set(submitted).size,24);
   db.close();
 });
