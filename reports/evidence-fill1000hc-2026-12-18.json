@@ -1,0 +1,5440 @@
+{
+  "baselineCommit": "8f5bb75621b063cba490699dcc4f73db3a88eac8",
+  "baselineTree": "7f9fae3bab710b7b60312d2eb6b391bed26463c8",
+  "previousCheckpoint": "progress-fill1000hb-2026-12-18.md",
+  "checkedAt": "2026-12-18",
+  "releases": [
+    {
+      "parent": "8f5bb75621b063cba490699dcc4f73db3a88eac8",
+      "tree": "a6c3cf36a94e503d2cf845db9e4fa611398c24e9",
+      "sha": "410aef3262daa6fc6e18fcaae1ff76670c5215f9",
+      "id": "dpl_GmArC8muJtUCYfwxHktJR1sxwZGp",
+      "state": "READY",
+      "url": "who-knows-a-gyaytcujf-gitmark80s-projects.vercel.app",
+      "workflowId": 50445812873,
+      "workflowStatus": "completed",
+      "workflowConclusion": "success",
+      "placementsThrough": 10
+    },
+    {
+      "parent": "410aef3262daa6fc6e18fcaae1ff76670c5215f9",
+      "tree": "9744b15e13179cf68f49f132f4fd18fe152ec066",
+      "sha": "5c50ea6ecc3eb63a652730262494b09cf5dce75a",
+      "id": "dpl_CJyvtZugUjA5Y1YoMXjiBySZBEm7",
+      "state": "READY",
+      "url": "who-knows-a-jymikxoc5-gitmark80s-projects.vercel.app",
+      "workflowId": 50446240662,
+      "workflowStatus": "completed",
+      "workflowConclusion": "success",
+      "placementsThrough": 20
+    },
+    {
+      "parent": "5c50ea6ecc3eb63a652730262494b09cf5dce75a",
+      "tree": "4805d51e181af319380eeb776f8c9d1e299b8f86",
+      "sha": "173930927043d5e4246d4c2e20acddbdb8318752",
+      "id": "dpl_Cm8foFSZptLBVRBv21fnskxkoGn4",
+      "state": "READY",
+      "url": "who-knows-a-qd3c2ko0q-gitmark80s-projects.vercel.app",
+      "workflowId": 50446590812,
+      "workflowStatus": "completed",
+      "workflowConclusion": "success",
+      "placementsThrough": 22
+    }
+  ],
+  "catalog": {
+    "activeCities": 40,
+    "visibleCategories": 28,
+    "hiddenCategories": 12,
+    "graytonBeachActive": true,
+    "pensacolaBeachActive": false
+  },
+  "coverageBaseline": {
+    "pages": 1120,
+    "displayedAt20": 335,
+    "displayedBelow20": 785,
+    "displayedEmpty": 0,
+    "displayedDeficit": 5295,
+    "qualifyingAt20": 0,
+    "qualifyingBelow20": 849,
+    "qualifyingEmpty": 1,
+    "qualifyingUnknown": 1111,
+    "qualifyingDeficitMinimum": 5716
+  },
+  "coverage": {
+    "pages": 1120,
+    "displayedAt20": 335,
+    "displayedBelow20": 785,
+    "displayedEmpty": 0,
+    "displayedDeficit": 5274,
+    "qualifyingAt20": 0,
+    "qualifyingBelow20": 848,
+    "qualifyingEmpty": 1,
+    "qualifyingUnknown": 1111,
+    "qualifyingDeficitMinimum": 5694
+  },
+  "distinctNewBusinessesLiveVerified": 18,
+  "newBusinessPlacementsLiveVerified": 20,
+  "baselineBusinessPlacementsLiveVerified": 2,
+  "placementsCommitted": 22,
+  "placementsDeployed": 22,
+  "placementsLiveVerified": 22,
+  "placementsAwaitingDeployment": 0,
+  "placementsAwaitingLiveVerification": 0,
+  "shortfallAgainst1000": 982,
+  "screenedDomains": 358,
+  "screenedDomainsAbsentFromSeed": 108,
+  "pendingCandidateRecords": 133,
+  "historicalFlagRows": 70,
+  "historicalFlagRowsAdded": 8,
+  "nationalPlacementsRemoved": 0,
+  "spotAudit": {
+    "pages": [
+      {
+        "city": "destin-fl",
+        "category": "auto-body-collision",
+        "pageUrl": "https://whoknowsapro.com/destin-fl/auto-body-collision",
+        "status": "200"
+      },
+      {
+        "city": "destin-fl",
+        "category": "appliance-repair",
+        "pageUrl": "https://whoknowsapro.com/destin-fl/appliance-repair",
+        "status": "200"
+      },
+      {
+        "city": "fort-walton-beach-fl",
+        "category": "auto-body-collision",
+        "pageUrl": "https://whoknowsapro.com/fort-walton-beach-fl/auto-body-collision",
+        "status": "200"
+      },
+      {
+        "city": "fort-walton-beach-fl",
+        "category": "appliance-repair",
+        "pageUrl": "https://whoknowsapro.com/fort-walton-beach-fl/appliance-repair",
+        "status": "200"
+      },
+      {
+        "city": "crestview-fl",
+        "category": "auto-body-collision",
+        "pageUrl": "https://whoknowsapro.com/crestview-fl/auto-body-collision",
+        "status": "200"
+      },
+      {
+        "city": "crestview-fl",
+        "category": "appliance-repair",
+        "pageUrl": "https://whoknowsapro.com/crestview-fl/appliance-repair",
+        "status": "200"
+      },
+      {
+        "city": "crestview-fl",
+        "category": "garage-door-repair",
+        "pageUrl": "https://whoknowsapro.com/crestview-fl/garage-door-repair",
+        "status": "200"
+      },
+      {
+        "city": "panama-city-fl",
+        "category": "auto-body-collision",
+        "pageUrl": "https://whoknowsapro.com/panama-city-fl/auto-body-collision",
+        "status": "200"
+      },
+      {
+        "city": "panama-city-fl",
+        "category": "appliance-repair",
+        "pageUrl": "https://whoknowsapro.com/panama-city-fl/appliance-repair",
+        "status": "200"
+      },
+      {
+        "city": "panama-city-fl",
+        "category": "pest-control",
+        "pageUrl": "https://whoknowsapro.com/panama-city-fl/pest-control",
+        "status": "200"
+      },
+      {
+        "city": "grayton-beach-fl",
+        "category": "auto-body-collision",
+        "pageUrl": "https://whoknowsapro.com/grayton-beach-fl/auto-body-collision",
+        "status": "200"
+      },
+      {
+        "city": "gulfport-ms",
+        "category": "water-damage-mold-remediation",
+        "pageUrl": "https://whoknowsapro.com/gulfport-ms/water-damage-mold-remediation",
+        "status": "200"
+      },
+      {
+        "city": "biloxi-ms",
+        "category": "auto-body-collision",
+        "pageUrl": "https://whoknowsapro.com/biloxi-ms/auto-body-collision",
+        "status": "200"
+      },
+      {
+        "city": "auburn-al",
+        "category": "insulation",
+        "pageUrl": "https://whoknowsapro.com/auburn-al/insulation",
+        "status": "200"
+      }
+    ],
+    "publicProfilesChecked": 120,
+    "sampledBrands": [
+      {
+        "name": "Retail Fix It",
+        "profile": "https://whoknowsapro.com/business/retail-fix-it",
+        "profileStatus": "404",
+        "profileOfficialLinks": [],
+        "search": "https://whoknowsapro.com/api/business-search?q=Retail+Fix+It",
+        "searchStatus": "200",
+        "results": []
+      },
+      {
+        "name": "Command7",
+        "profile": "https://whoknowsapro.com/business/command7",
+        "profileStatus": "404",
+        "profileOfficialLinks": [],
+        "search": "https://whoknowsapro.com/api/business-search?q=Command7",
+        "searchStatus": "200",
+        "results": []
+      },
+      {
+        "name": "Maaco",
+        "profile": "https://whoknowsapro.com/business/maaco",
+        "profileStatus": "404",
+        "profileOfficialLinks": [],
+        "search": "https://whoknowsapro.com/api/business-search?q=Maaco",
+        "searchStatus": "200",
+        "results": []
+      },
+      {
+        "name": "Gerber Collision",
+        "profile": "https://whoknowsapro.com/business/gerber-collision-glass",
+        "profileStatus": "404",
+        "profileOfficialLinks": [],
+        "search": "https://whoknowsapro.com/api/business-search?q=Gerber+Collision",
+        "searchStatus": "200",
+        "results": []
+      },
+      {
+        "name": "Classic Collision",
+        "profile": "https://whoknowsapro.com/business/classic-collision",
+        "profileStatus": "404",
+        "profileOfficialLinks": [],
+        "search": "https://whoknowsapro.com/api/business-search?q=Classic+Collision",
+        "searchStatus": "200",
+        "results": []
+      },
+      {
+        "name": "Caliber Collision",
+        "profile": "https://whoknowsapro.com/business/caliber-collision",
+        "profileStatus": "404",
+        "profileOfficialLinks": [],
+        "search": "https://whoknowsapro.com/api/business-search?q=Caliber+Collision",
+        "searchStatus": "200",
+        "results": []
+      },
+      {
+        "name": "ProLift Garage Doors",
+        "profile": "https://whoknowsapro.com/business/prolift-garage-doors",
+        "profileStatus": "404",
+        "profileOfficialLinks": [],
+        "search": "https://whoknowsapro.com/api/business-search?q=ProLift+Garage+Doors",
+        "searchStatus": "200",
+        "results": []
+      },
+      {
+        "name": "Precision Garage Door",
+        "profile": "https://whoknowsapro.com/business/precision-garage-door-service",
+        "profileStatus": "404",
+        "profileOfficialLinks": [],
+        "search": "https://whoknowsapro.com/api/business-search?q=Precision+Garage+Door",
+        "searchStatus": "200",
+        "results": []
+      },
+      {
+        "name": "Carmedic",
+        "profile": "https://whoknowsapro.com/business/carmedic",
+        "profileStatus": "404",
+        "profileOfficialLinks": [],
+        "search": "https://whoknowsapro.com/api/business-search?q=Carmedic",
+        "searchStatus": "200",
+        "results": []
+      },
+      {
+        "name": "Mr. Appliance",
+        "profile": "https://whoknowsapro.com/business/mr-appliance",
+        "profileStatus": "404",
+        "profileOfficialLinks": [],
+        "search": "https://whoknowsapro.com/api/business-search?q=Mr.+Appliance",
+        "searchStatus": "200",
+        "results": [
+          {
+            "slug": "mr-fixer-appliance-repair-atlanta-ga-appliance-repair",
+            "name": "Mr. Fixer Appliance Repair",
+            "claimed": false,
+            "places": [
+              "Atlanta, GA"
+            ],
+            "categories": [
+              "Appliance repair"
+            ]
+          },
+          {
+            "slug": "mr-shark-appliance-repair-orlando-fl-appliance-repair",
+            "name": "Mr. Shark Appliance Repair",
+            "claimed": false,
+            "places": [
+              "Orlando, FL"
+            ],
+            "categories": [
+              "Appliance repair"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Sears Home Services",
+        "profile": "https://whoknowsapro.com/business/sears-home-services",
+        "profileStatus": "404",
+        "profileOfficialLinks": [],
+        "search": "https://whoknowsapro.com/api/business-search?q=Sears+Home+Services",
+        "searchStatus": "200",
+        "results": []
+      },
+      {
+        "name": "ServiceMaster",
+        "profile": "https://whoknowsapro.com/business/servicemaster-restore",
+        "profileStatus": "404",
+        "profileOfficialLinks": [],
+        "search": "https://whoknowsapro.com/api/business-search?q=ServiceMaster",
+        "searchStatus": "200",
+        "results": []
+      },
+      {
+        "name": "Window World",
+        "profile": "https://whoknowsapro.com/business/window-world",
+        "profileStatus": "404",
+        "profileOfficialLinks": [],
+        "search": "https://whoknowsapro.com/api/business-search?q=Window+World",
+        "searchStatus": "200",
+        "results": []
+      },
+      {
+        "name": "TruTeam",
+        "profile": "https://whoknowsapro.com/business/truteam",
+        "profileStatus": "404",
+        "profileOfficialLinks": [],
+        "search": "https://whoknowsapro.com/api/business-search?q=TruTeam",
+        "searchStatus": "200",
+        "results": []
+      },
+      {
+        "name": "Flooring America",
+        "profile": "https://whoknowsapro.com/business/flooring-america",
+        "profileStatus": "404",
+        "profileOfficialLinks": [],
+        "search": "https://whoknowsapro.com/api/business-search?q=Flooring+America",
+        "searchStatus": "200",
+        "results": [
+          {
+            "slug": "american-flooring-cabinets-granite-foley-al-flooring",
+            "name": "American Flooring, Cabinets & Granite",
+            "claimed": false,
+            "places": [
+              "Foley, AL",
+              "Mobile, AL"
+            ],
+            "categories": [
+              "Flooring",
+              "Kitchen & bath remodeling"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Puddle Pool Services",
+        "profile": "https://whoknowsapro.com/business/puddle-pool-services",
+        "profileStatus": "404",
+        "profileOfficialLinks": [],
+        "search": "https://whoknowsapro.com/api/business-search?q=Puddle+Pool+Services",
+        "searchStatus": "200",
+        "results": []
+      },
+      {
+        "name": "Panhandle Paint & Body",
+        "profile": "https://whoknowsapro.com/business/panhandle-paint-body",
+        "profileStatus": "404",
+        "profileOfficialLinks": [],
+        "search": "https://whoknowsapro.com/api/business-search?q=Panhandle+Paint+%26+Body",
+        "searchStatus": "200",
+        "results": []
+      }
+    ],
+    "additionalGeographyChecks": [
+      {
+        "city": "miami-fl",
+        "category": "garage-door-repair",
+        "name": "Resolve Home Services",
+        "page": "https://whoknowsapro.com/miami-fl/garage-door-repair",
+        "httpStatus": "200",
+        "matches": [
+          {
+            "@type": "Organization",
+            "name": "Resolve Home Services",
+            "url": "https://whoknowsapro.com/business/resolve-home-services"
+          }
+        ]
+      },
+      {
+        "city": "fort-lauderdale-fl",
+        "category": "garage-door-repair",
+        "name": "Resolve Home Services",
+        "page": "https://whoknowsapro.com/fort-lauderdale-fl/garage-door-repair",
+        "httpStatus": "200",
+        "matches": [
+          {
+            "@type": "Organization",
+            "name": "Resolve Home Services",
+            "url": "https://whoknowsapro.com/business/resolve-home-services"
+          }
+        ]
+      },
+      {
+        "city": "west-palm-beach-fl",
+        "category": "garage-door-repair",
+        "name": "Resolve Home Services",
+        "page": "https://whoknowsapro.com/west-palm-beach-fl/garage-door-repair",
+        "httpStatus": "200",
+        "matches": [
+          {
+            "@type": "Organization",
+            "name": "Resolve Home Services",
+            "url": "https://whoknowsapro.com/business/resolve-home-services"
+          }
+        ]
+      },
+      {
+        "city": "naples-fl",
+        "category": "garage-door-repair",
+        "name": "Resolve Home Services",
+        "page": "https://whoknowsapro.com/naples-fl/garage-door-repair",
+        "httpStatus": "200",
+        "matches": [
+          {
+            "@type": "Organization",
+            "name": "Resolve Home Services",
+            "url": "https://whoknowsapro.com/business/resolve-home-services"
+          }
+        ]
+      },
+      {
+        "city": "crestview-fl",
+        "category": "garage-door-repair",
+        "name": "State Upgrades",
+        "page": "https://whoknowsapro.com/crestview-fl/garage-door-repair",
+        "httpStatus": "200",
+        "matches": [
+          {
+            "@type": "Organization",
+            "name": "State Upgrades",
+            "url": "https://whoknowsapro.com/business/state-upgrades"
+          }
+        ]
+      },
+      {
+        "city": "destin-fl",
+        "category": "garage-door-repair",
+        "name": "State Upgrades",
+        "page": "https://whoknowsapro.com/destin-fl/garage-door-repair",
+        "httpStatus": "200",
+        "matches": [
+          {
+            "@type": "Organization",
+            "name": "State Upgrades",
+            "url": "https://whoknowsapro.com/business/state-upgrades"
+          }
+        ]
+      },
+      {
+        "city": "fort-walton-beach-fl",
+        "category": "garage-door-repair",
+        "name": "State Upgrades",
+        "page": "https://whoknowsapro.com/fort-walton-beach-fl/garage-door-repair",
+        "httpStatus": "200",
+        "matches": [
+          {
+            "@type": "Organization",
+            "name": "State Upgrades",
+            "url": "https://whoknowsapro.com/business/state-upgrades"
+          }
+        ]
+      },
+      {
+        "city": "panama-city-fl",
+        "category": "garage-door-repair",
+        "name": "State Upgrades",
+        "page": "https://whoknowsapro.com/panama-city-fl/garage-door-repair",
+        "httpStatus": "200",
+        "matches": [
+          {
+            "@type": "Organization",
+            "name": "State Upgrades",
+            "url": "https://whoknowsapro.com/business/state-upgrades"
+          }
+        ]
+      }
+    ]
+  },
+  "researchNotes": [
+    {
+      "name": "Hometown Garage Doors Co.",
+      "city": "crestview-fl",
+      "category": "garage-door-repair",
+      "sourceUrl": "https://www.hometowngaragedoorsnf.com/contact-us",
+      "status": "resolved_existing",
+      "reason": "This alternate official-looking site matches the existing Hometown Garage Doors operation at 5877 Dogwood Drive E in Crestview. Treat it as the same business.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "name": "Emerald Coast Mobile Marine Service",
+      "city": "destin-fl",
+      "category": "marine-services",
+      "sourceUrl": "https://emeraldcoastmobilemarineservice.com/",
+      "status": "pending",
+      "reason": "The first-party site returned HTTP 503. Provider identity and service details require a fresh official check.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "name": "Ripley’s Appliance Repair",
+      "city": "fort-walton-beach-fl",
+      "category": "appliance-repair",
+      "sourceUrl": null,
+      "status": "pending",
+      "reason": "The searches surfaced the repair company name but no operating official website or joint evidence for Fort Walton Beach.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "name": "Panhandle Paint & Body",
+      "city": "fort-walton-beach-fl",
+      "category": "auto-body-collision",
+      "sourceUrl": null,
+      "status": "pending",
+      "reason": "Candidate surfaced in discovery, but a provider-operated website with explicit personal-vehicle repairs and Fort Walton Beach coverage was unavailable.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "name": "Gulf Coast Paint Works",
+      "city": "crestview-fl",
+      "category": "auto-body-collision",
+      "sourceUrl": "https://www.gulfcoastpaintworks.com/contact-us/",
+      "status": "rejected_unsupported_geography",
+      "reason": "The official contact page advertises Southwest Florida; Crestview coverage is unsupported. The site also responded with HTTP 406.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "name": "Murphy’s Home Services",
+      "city": "fort-walton-beach-fl",
+      "category": "appliance-repair",
+      "sourceUrl": "https://new.murphyshomeservices.com/",
+      "status": "pending",
+      "reason": "The official site returned HTTP 403 and the household appliance offering and Fort Walton Beach coverage could not be checked together.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "name": "The Appliance Center",
+      "city": "panama-city-fl",
+      "category": "appliance-repair",
+      "sourceUrl": "https://www.theappliancecenterpc.com/about-us",
+      "status": "pending_provider_role",
+      "reason": "The official store location is in Panama City. Its sales, warranty and broad service messaging leaves the direct household repair offering uncertain.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "name": "Advanced Garage Door Repair",
+      "city": "destin-fl",
+      "category": "garage-door-repair",
+      "sourceUrl": "https://advancedgaragedoorrepair.com/destin-fl/",
+      "status": "pending",
+      "reason": "Previous verified check found a dead city URL. This run found no replacement official link with exact coverage.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "name": "Gagot Mold Removal",
+      "city": "mobile-al",
+      "category": "water-damage-mold-remediation",
+      "sourceUrl": "https://gagotmold.com/mold-inspection-removal/alabama/mobile/",
+      "status": "pending_provider_role",
+      "reason": "The city marketing page claims a local crew, but the home page serves the entire USA and the local responsible entity and dispatcher relationship are unresolved.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "name": "Rellim Contracting",
+      "city": "mobile-al",
+      "category": "water-damage-mold-remediation",
+      "sourceUrl": "https://rellimcontracting.com/about/",
+      "status": "pending",
+      "reason": "The company is an established Mobile roofer. The brief mention of mold work needs an independently supported residential remediation service page.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "name": "Top Gutter",
+      "city": "dothan-al",
+      "category": "gutters",
+      "sourceUrl": "https://www.topgutterusa.com/about/",
+      "status": "pending_duplicate_identity",
+      "reason": "The official site identifies the Dothan owner. Adding the displayed name to the existing import would change the canonical profile slug of the separately listed Atlanta Top Gutter. Held pending a stable profile identity.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "name": "New Dawn Electric",
+      "city": "sarasota-fl",
+      "category": "generator-installation",
+      "sourceUrl": "https://newdawnelectric.com/service-area/sarasota",
+      "status": "pending",
+      "reason": "The city page supports local home electrical services. The standalone generator URL checked returned 404; the integrated specialty offering is a follow-up source.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "name": "Amberjack Sanitation",
+      "city": "sarasota-fl",
+      "category": "septic-services",
+      "sourceUrl": "https://www.amberjack-inc.net/service-area",
+      "status": "pending",
+      "reason": "Its residential service is verified around Englewood and southern Sarasota County. The current coverage page highlights Venice through North Port, so confirm actual coverage in Sarasota city.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "name": "Potty Pro Rentals",
+      "city": "fort-lauderdale-fl",
+      "category": "septic-services",
+      "sourceUrl": "https://pottyprorentals.com/septic-services",
+      "status": "pending",
+      "reason": "Company offers residential septic work and separately describes its portable rental route to Fort Lauderdale. Explicit coverage for septic service itself needs corroboration.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "name": "State Upgrades",
+      "city": "crestview-fl",
+      "category": "garage-door-repair",
+      "sourceUrl": "https://stateupgrades.com/",
+      "status": "historical_review",
+      "reason": "The contractor describes statewide regions and door installations. An exact Crestview garage repair service area remains unconfirmed.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "name": "Lucky’s Concrete",
+      "city": "tallahassee-fl",
+      "category": "concrete",
+      "sourceUrl": "https://luckysconcretetallahassee.com/concrete-driveway/",
+      "status": "pending_provider_role",
+      "reason": "Official-looking marketing for Tallahassee describes homeowner driveways. Confirm the legal local operator, given the generic multi-location presentation.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "name": "K to Z Blinds",
+      "city": "baton-rouge-la",
+      "category": "hurricane-shutters-impact-windows",
+      "sourceUrl": "https://www.ktozblinds.com/aluminum-shutters/",
+      "status": "pending",
+      "reason": "The local installer offers aluminum treatments. Confirm hurricane impact specifications for the advertised installed product.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "name": "Gulf Coast Shutters",
+      "city": "baton-rouge-la",
+      "category": "hurricane-shutters-impact-windows",
+      "sourceUrl": "https://gcshutterco.com/products/board-and-batten-shutters/",
+      "status": "pending",
+      "reason": "Official site supports storm-rated residential installation in Houma and adjacent parishes. It does not establish Baton Rouge service.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "name": "Smallwood Solutions",
+      "city": "crestview-fl",
+      "category": "septic-services",
+      "sourceUrl": "https://www.sspermits.com/",
+      "status": "rejected_unsupported_residential_scope",
+      "reason": "The business describes residential septic permitting support. On-site septic installation, pumping or repair as a direct provider is unsupported.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "name": "Consolidated Ace Hardware",
+      "city": "dothan-al",
+      "category": "pool-service",
+      "sourceUrl": "https://consolidatedace.com/pool-service",
+      "status": "rejected_national",
+      "reason": "The page advertises service under the national Ace Hardware brand.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "name": "Carol’s Carpet Flooring America",
+      "city": "montgomery-al",
+      "category": "flooring",
+      "sourceUrl": "https://www.carolscarpetmontgomery.com/custom/mf1745/residential-install",
+      "status": "rejected_national",
+      "reason": "The official site advertises the installation under the national Flooring America brand.",
+      "checkedAt": "2026-12-18"
+    },
+    {
+      "name": "Aqua Technics",
+      "city": "pace-fl",
+      "category": "pool-installation",
+      "sourceUrl": "https://www.aquatechnicspools.com/locations/florida",
+      "status": "rejected_intermediary",
+      "reason": "The manufacturer directs inquiries to authorized builders. A named direct local installer is required.",
+      "checkedAt": "2026-12-18"
+    }
+  ],
+  "researchSources": [
+    {
+      "domain": "145cs.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://145cs.com/",
+          "finalUrl": "https://145cs.com/",
+          "httpStatus": "503"
+        }
+      ]
+    },
+    {
+      "domain": "259roof.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://259roof.com/about-progressive-roofing/",
+          "finalUrl": "https://259roof.com/about-progressive-roofing/",
+          "httpStatus": "406"
+        },
+        {
+          "url": "https://259roof.com/",
+          "finalUrl": "https://259roof.com/",
+          "httpStatus": "406"
+        },
+        {
+          "url": "https://259roof.com/about-us/",
+          "finalUrl": "https://259roof.com/about-us/",
+          "httpStatus": "406"
+        }
+      ]
+    },
+    {
+      "domain": "2jsmarine.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://2jsmarine.com/",
+          "finalUrl": "https://2jsmarine.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "393marinerepair.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.393marinerepair.com/mobile-services",
+          "finalUrl": "https://www.393marinerepair.com/mobile-services",
+          "httpStatus": "502"
+        },
+        {
+          "url": "https://www.393marinerepair.com/",
+          "finalUrl": "https://www.393marinerepair.com/",
+          "httpStatus": "502"
+        },
+        {
+          "url": "https://www.393marinerepair.com/minor-major-fiberglass-repair",
+          "finalUrl": "https://www.393marinerepair.com/minor-major-fiberglass-repair",
+          "httpStatus": "502"
+        }
+      ]
+    },
+    {
+      "domain": "3dairserve.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://3dairserve.com/other-services/generator-services/",
+          "finalUrl": "https://3dairserve.com/other-services/generator-services/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://3dairserve.com/about-us/",
+          "finalUrl": "https://3dairserve.com/about-us/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.3dairserve.com/",
+          "finalUrl": "https://3dairserve.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "a31garagegate.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://a31garagegate.com/",
+          "finalUrl": "https://a31garagegate.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "aaapumpingservices.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://aaapumpingservices.com/",
+          "finalUrl": "https://aaapumpingservices.com/",
+          "httpStatus": "404"
+        }
+      ]
+    },
+    {
+      "domain": "aandcconstruction.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.aandcconstruction.com/concrete-services/",
+          "finalUrl": "https://www.aandcconstruction.com/concrete-services/",
+          "httpStatus": "403"
+        }
+      ]
+    },
+    {
+      "domain": "abelelectricinc.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.abelelectricinc.com/faq",
+          "finalUrl": "https://www.abelelectricinc.com/faq",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "abugslifepest.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://abugslifepest.com/",
+          "finalUrl": "https://abugslifepest.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "acadianwindows.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://acadianwindows.com/hurricane-shutters/baton-rouge/",
+          "finalUrl": "https://acadianwindows.com/hurricane-shutters/baton-rouge/",
+          "httpStatus": "403"
+        }
+      ]
+    },
+    {
+      "domain": "acegaragedoorllc.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://acegaragedoorllc.com/locations-served/garage-door-baton-rouge/",
+          "finalUrl": "https://acegaragedoorllc.com/locations-served/garage-door-baton-rouge/",
+          "httpStatus": "406"
+        }
+      ]
+    },
+    {
+      "domain": "aceoverheadgaragedoors.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.aceoverheadgaragedoors.com/about-7",
+          "finalUrl": "https://www.aceoverheadgaragedoors.com/about-7",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "advancedelectricalcompany.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.advancedelectricalcompany.com/generator-installation",
+          "finalUrl": "https://www.advancedelectricalcompany.com/generator-installation",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "advancedlawncontrol.net",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.advancedlawncontrol.net/",
+          "finalUrl": "https://www.advancedlawncontrol.net/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "advancedsprinklers.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://advancedsprinklers.com/",
+          "finalUrl": "https://advancedsprinklers.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "affordableautomotivegulfbreeze.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://affordableautomotivegulfbreeze.com/auto-repair-specials/",
+          "finalUrl": "https://affordableautomotivegulfbreeze.com/auto-repair-specials/",
+          "httpStatus": "403"
+        },
+        {
+          "url": "https://affordableautomotivegulfbreeze.com/",
+          "finalUrl": "https://affordableautomotivegulfbreeze.com/",
+          "httpStatus": "403"
+        }
+      ]
+    },
+    {
+      "domain": "affordablecollision-al.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.affordablecollision-al.com/services/paintless-dent-repair",
+          "finalUrl": "https://www.affordablecollision-al.com/services/paintless-dent-repair",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "affordablegarage.repair",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://affordablegarage.repair/crestview-fl/",
+          "finalUrl": "https://affordablegarage.repair/crestview-fl/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://affordablegarage.repair/terms/",
+          "finalUrl": "https://affordablegarage.repair/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "alexander-electric.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.alexander-electric.com/auburn-al-generator-installation",
+          "finalUrl": "https://www.alexander-electric.com/auburn-al-generator-installation",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "alexcitymarine.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.alexcitymarine.com/service-repair-boats-dealership--service",
+          "finalUrl": "https://www.alexcitymarine.com/service-repair-boats-dealership--service",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "all-aboutgaragedoors.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.all-aboutgaragedoors.com/security-shutters/",
+          "finalUrl": "https://www.all-aboutgaragedoors.com/security-shutters/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "all-americanexteriors.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://all-americanexteriors.com/impact-resistant-window-installation-in-orlando-fl/",
+          "finalUrl": "https://all-americanexteriors.com/impact-resistant-window-installation-in-orlando-fl/",
+          "httpStatus": "406"
+        }
+      ]
+    },
+    {
+      "domain": "allbrandrepairs.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://allbrandrepairs.com/contact/",
+          "finalUrl": "https://allbrandrepairs.com/contact/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "allcityseptic.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.allcityseptic.com/",
+          "finalUrl": "https://www.allcityseptic.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "allenturnerseptic.net",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.allenturnerseptic.net/",
+          "finalUrl": "https://www.allenturnerseptic.net/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "alligatorseptic.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.alligatorseptic.com/septic-tank-cleaning/fort-lauderdale",
+          "finalUrl": "https://www.alligatorseptic.com/septic-tank-cleaning/fort-lauderdale",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.alligatorseptic.com/",
+          "finalUrl": "https://www.alligatorseptic.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "allproheatingair.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.allproheatingair.com/",
+          "finalUrl": "https://www.allproheatingair.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "allpropaintandbody.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://allpropaintandbody.com/",
+          "finalUrl": "https://allpropaintandbody.com/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://allpropaintandbody.com/Accessibility?domain=allpropaintandbody",
+          "finalUrl": "https://allpropaintandbody.com/Accessibility?domain=allpropaintandbody",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "allsetgaragedoorrepair.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://allsetgaragedoorrepair.com/garage-door-repair-gulf-breeze-fl/",
+          "finalUrl": "https://allsetgaragedoorrepair.com/garage-door-repair-gulf-breeze-fl/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "alltrustpestcontrol.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.alltrustpestcontrol.com/about/",
+          "finalUrl": "https://www.alltrustpestcontrol.com/about/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "allweather-insulation.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://allweather-insulation.com/about/",
+          "finalUrl": "https://allweather-insulation.com/about/",
+          "httpStatus": "403"
+        },
+        {
+          "url": "https://allweather-insulation.com/about-us/",
+          "finalUrl": "https://allweather-insulation.com/about-us/",
+          "httpStatus": "403"
+        },
+        {
+          "url": "https://allweather-insulation.com/our-service-area/",
+          "finalUrl": "https://allweather-insulation.com/our-service-area/",
+          "httpStatus": "403"
+        },
+        {
+          "url": "https://allweather-insulation.com/the-history-of-allweather-insulation/",
+          "finalUrl": "https://allweather-insulation.com/the-history-of-allweather-insulation/",
+          "httpStatus": "403"
+        }
+      ]
+    },
+    {
+      "domain": "allwiresarasota.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://allwiresarasota.com/electrical-services/generator-installation/",
+          "finalUrl": "https://allwiresarasota.com/electrical-services/generator-installation/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://allwiresarasota.com/about/",
+          "finalUrl": "https://allwiresarasota.com/about/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "amberjack-inc.net",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://www.amberjack-inc.net/",
+          "finalUrl": "https://www.amberjack-inc.net/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.amberjack-inc.net/service-area",
+          "finalUrl": "https://www.amberjack-inc.net/service-area",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "americanmenroofing.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://www.americanmenroofing.com/about",
+          "finalUrl": "https://www.americanmenroofing.com/about",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.americanmenroofing.com/",
+          "finalUrl": "https://www.americanmenroofing.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "ameriprogaragedoors.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.ameriprogaragedoors.com/residential-garage-door-services",
+          "finalUrl": "https://www.ameriprogaragedoors.com/residential-garage-door-services",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.ameriprogaragedoors.com/",
+          "finalUrl": "https://www.ameriprogaragedoors.com/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.ameriprogaragedoors.com/service-areas",
+          "finalUrl": "https://www.ameriprogaragedoors.com/service-areas",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "amfencedeckllc.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.amfencedeckllc.com/concrete-services",
+          "finalUrl": "https://www.amfencedeckllc.com/concrete-services",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "amj-irrigation.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://www.amj-irrigation.com/",
+          "finalUrl": "https://www.amj-irrigation.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "andersonguttersfl.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://andersonguttersfl.com/about-us/",
+          "finalUrl": "https://andersonguttersfl.com/about-us/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "andersonpowerservices.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://andersonpowerservices.com/about/dothan-local-office/",
+          "finalUrl": "https://andersonpowerservices.com/about/dothan-local-office/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "anthonysapplianceal.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.anthonysapplianceal.com/",
+          "finalUrl": "https://www.anthonysapplianceal.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "appliance.partners",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://appliance.partners/",
+          "finalUrl": "https://appliance.partners/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "appliancedoctorfl.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://appliancedoctorfl.com/appliance-repair",
+          "finalUrl": "https://appliancedoctorfl.com/appliance-repair",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://appliancedoctorfl.com/contact",
+          "finalUrl": "https://appliancedoctorfl.com/contact",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "aquatechnicspools.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://www.aquatechnicspools.com/locations/florida",
+          "finalUrl": "https://www.aquatechnicspools.com/locations/florida",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "arcconcrete.org",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.arcconcrete.org/",
+          "finalUrl": "https://www.arcconcrete.org/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "arrowps.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://arrowps.com/about-us/",
+          "finalUrl": "https://arrowps.com/about-us/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "arttofimpactwindows.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://arttofimpactwindows.com/",
+          "finalUrl": "https://arttofimpactwindows.com/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://arttofimpactwindows.com/about/",
+          "finalUrl": "https://arttofimpactwindows.com/about/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "atoznwfl.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.atoznwfl.com/milton-refrigerator-dishwasher-repair",
+          "finalUrl": "https://www.atoznwfl.com/milton-refrigerator-dishwasher-repair",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.atoznwfl.com/milton-appliance-repair-pros",
+          "finalUrl": "https://www.atoznwfl.com/milton-appliance-repair-pros",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "auxhomeservices.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://auxhomeservices.com/electrical/generators/",
+          "finalUrl": "https://auxhomeservices.com/electrical/generators/",
+          "httpStatus": "403"
+        }
+      ]
+    },
+    {
+      "domain": "babinsgaragedoors.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.babinsgaragedoors.com/about-us",
+          "finalUrl": "https://www.babinsgaragedoors.com/about-us",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "batonrougepatiocovers.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://www.batonrougepatiocovers.com/",
+          "finalUrl": "https://www.batonrougepatiocovers.com/",
+          "httpStatus": "406"
+        }
+      ]
+    },
+    {
+      "domain": "bcrcollisioncenter.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.bcrcollisioncenter.com/",
+          "finalUrl": "https://www.bcrcollisioncenter.com/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.bcrcollisioncenter.com/about-us",
+          "finalUrl": "https://www.bcrcollisioncenter.com/about-us",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "beach2bayappliance.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://beach2bayappliance.com/",
+          "finalUrl": "https://beach2bayappliance.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "beaconirrigation.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://beaconirrigation.com/",
+          "finalUrl": "https://beaconirrigation.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "betancourtmasonry.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://www.betancourtmasonry.com/concrete-contractor",
+          "finalUrl": "https://www.betancourtmasonry.com/concrete-contractor",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "bigbendeubanks.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.bigbendeubanks.com/",
+          "finalUrl": "https://www.bigbendeubanks.com/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.bigbendeubanks.com/about",
+          "finalUrl": "https://www.bigbendeubanks.com/about",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "billyssepticservices.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.billyssepticservices.com/services-offered",
+          "finalUrl": "https://www.billyssepticservices.com/services-offered",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "bluerivergutters.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.bluerivergutters.com/",
+          "finalUrl": "https://bluerivergutters.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "bluewatergaragedoorservices.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://bluewatergaragedoorservices.com/garage-door-repair/",
+          "finalUrl": "https://bluewatergaragedoorservices.com/garage-door-repair/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://bluewatergaragedoorservices.com/garage-door-service-and-repair/",
+          "finalUrl": "https://bluewatergaragedoorservices.com/garage-door-service-and-repair/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://bluewatergaragedoorservices.com/services/",
+          "finalUrl": "https://bluewatergaragedoorservices.com/services/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "boatworldinc.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.boatworldinc.com/services/",
+          "finalUrl": "https://www.boatworldinc.com/services/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "book.proliftdoors.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://book.proliftdoors.com/florida-panhandle/",
+          "finalUrl": "https://book.proliftdoors.com/florida-panhandle/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "branchgaragedoors.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://branchgaragedoors.com/",
+          "finalUrl": "https://branchgaragedoors.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "brennansroofingneworleans.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://www.brennansroofingneworleans.com/about",
+          "finalUrl": "https://www.brennansroofingneworleans.com/about",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.brennansroofingneworleans.com/residential-and-commercial-roofing-services-new-orleans-la",
+          "finalUrl": "https://www.brennansroofingneworleans.com/residential-and-commercial-roofing-services-new-orleans-la",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "brockpest.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://brockpest.com/",
+          "finalUrl": "https://brockpest.com/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://brockpest.com/homepage/",
+          "finalUrl": "https://brockpest.com/homepage/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "bryanpestcontrol.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.bryanpestcontrol.com/",
+          "finalUrl": "https://www.bryanpestcontrol.com/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.bryanpestcontrol.com/our-team",
+          "finalUrl": "https://www.bryanpestcontrol.com/our-team",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "buckkcon.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://buckkcon.com/",
+          "finalUrl": "https://buckkcon.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "cajunoverheaddoor.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.cajunoverheaddoor.com/about-us",
+          "finalUrl": "https://www.cajunoverheaddoor.com/about-us",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "callbrownspainting.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.callbrownspainting.com/",
+          "finalUrl": "https://www.callbrownspainting.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "callchorus.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://callchorus.com/locations/panama-city-pest-control/",
+          "finalUrl": "https://callchorus.com/locations/panama-city-pest-control/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://callchorus.com/about/",
+          "finalUrl": "https://callchorus.com/about/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "callpauls.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://callpauls.com/about/",
+          "finalUrl": "https://callpauls.com/about/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "callsprinklerworks.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://callsprinklerworks.com/palm-beach/",
+          "finalUrl": "https://callsprinklerworks.com/palm-beach/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "calsappliancerepair.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.calsappliancerepair.com/",
+          "finalUrl": "https://www.calsappliancerepair.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "capeimpact.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://www.capeimpact.com/",
+          "finalUrl": "https://www.capeimpact.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "capitalcitypest.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://capitalcitypest.com/about/",
+          "finalUrl": "https://capitalcitypest.com/about/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "carolscarpetmontgomery.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://www.carolscarpetmontgomery.com/custom/mf1745/residential-install",
+          "finalUrl": "https://www.carolscarpetmontgomery.com/custom/mf1745/residential-install",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "ccbdothan.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://ccbdothan.com/",
+          "finalUrl": "https://ccbdothan.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "cciconcrete.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://cciconcrete.com/concrete-driveway-contractors-clearwater/",
+          "finalUrl": "https://cciconcrete.com/concrete-driveway-contractors-clearwater/",
+          "httpStatus": "500"
+        }
+      ]
+    },
+    {
+      "domain": "certifiedpest.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://certifiedpest.com/about/",
+          "finalUrl": "https://certifiedpest.com/about/",
+          "httpStatus": "403"
+        },
+        {
+          "url": "https://certifiedpest.com/services/certified-pest-control-acquires-underwood-pest-control/",
+          "finalUrl": "https://certifiedpest.com/services/certified-pest-control-acquires-underwood-pest-control/",
+          "httpStatus": "403"
+        }
+      ]
+    },
+    {
+      "domain": "chaddeanconstruction.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://chaddeanconstruction.com/services/",
+          "finalUrl": "https://chaddeanconstruction.com/services/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "chaparralboats.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://www.chaparralboats.com/Dealer-360.php?action=boat_search_list&location_id=720&new_used%5B%5D=1",
+          "finalUrl": "https://www.chaparralboats.com/Dealer-360.php?action=boat_search_list&location_id=720&new_used%5B%5D=1",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "checkuppropertyinspectionsal.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://www.checkuppropertyinspectionsal.com/about/",
+          "finalUrl": "https://www.checkuppropertyinspectionsal.com/about/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.checkuppropertyinspectionsal.com/",
+          "finalUrl": "https://www.checkuppropertyinspectionsal.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "chucksqualitypainting.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://chucksqualitypainting.com/",
+          "finalUrl": "https://chucksqualitypainting.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "clarksflooringcompany.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.clarksflooringcompany.com/",
+          "finalUrl": "https://www.clarksflooringcompany.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "classiccollision.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://classiccollision.com/locations/classic-collision-biloxi/",
+          "finalUrl": "https://classiccollision.com/locations/classic-collision-biloxi/",
+          "httpStatus": "403"
+        }
+      ]
+    },
+    {
+      "domain": "cmcsiding.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.cmcsiding.com/aluminumgutters.html",
+          "finalUrl": "https://www.cmcsiding.com/aluminumgutters.html",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "coastalexcellencemobiledentrepair.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.coastalexcellencemobiledentrepair.com/location/fort-walton-beach-fl",
+          "finalUrl": "https://www.coastalexcellencemobiledentrepair.com/location/fort-walton-beach-fl",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "coastallawnsprinkler.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://coastallawnsprinkler.com/",
+          "finalUrl": "https://coastallawnsprinkler.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "colorspaintrepair.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://colorspaintrepair.com/",
+          "finalUrl": "https://colorspaintrepair.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "command7.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://www.command7.com/",
+          "finalUrl": "https://www.command7.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "communityrestorationau.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.communityrestorationau.com/",
+          "finalUrl": "https://www.communityrestorationau.com/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.communityrestorationau.com/water-restoration",
+          "finalUrl": "https://www.communityrestorationau.com/water-restoration",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "concreteservicesunlimitedinc.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.concreteservicesunlimitedinc.com/",
+          "finalUrl": "https://www.concreteservicesunlimitedinc.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "concretetallahassee.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://concretetallahassee.com/",
+          "finalUrl": "https://concretetallahassee.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "consolidatedace.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://consolidatedace.com/pool-service",
+          "finalUrl": "https://consolidatedace.com/pool-service",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "cookspest.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://cookspest.com/branch/panama-city/",
+          "finalUrl": "https://cookspest.com/branch/panama-city/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "corebuiltsolutions.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://corebuiltsolutions.com/residential-concrete-services/concrete-driveways/",
+          "finalUrl": "https://corebuiltsolutions.com/residential-concrete-services/concrete-driveways/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "cosbyheatingcooling.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.cosbyheatingcooling.com/appliance-repair",
+          "finalUrl": "https://www.cosbyheatingcooling.com/appliance-repair",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.cosbyheatingcooling.com/",
+          "finalUrl": "https://www.cosbyheatingcooling.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "craftmastercustompools.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://craftmastercustompools.com/pool-builder-west-palm-beach/",
+          "finalUrl": "https://craftmastercustompools.com/pool-builder-west-palm-beach/",
+          "httpStatus": "403"
+        }
+      ]
+    },
+    {
+      "domain": "crestviewmarine.wixsite.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://crestviewmarine.wixsite.com/crestviewmarine",
+          "finalUrl": "https://crestviewmarine.wixsite.com/crestviewmarine",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "csi-restorationandcleaning.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://csi-restorationandcleaning.com/firewater-damage/water-damage/",
+          "finalUrl": "https://csi-restorationandcleaning.com/firewater-damage/water-damage/",
+          "httpStatus": "403"
+        },
+        {
+          "url": "https://csi-restorationandcleaning.com/",
+          "finalUrl": "https://csi-restorationandcleaning.com/",
+          "httpStatus": "403"
+        }
+      ]
+    },
+    {
+      "domain": "custom-kitchen-cabinets.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://custom-kitchen-cabinets.com/alabama/christophers-cabinets-and-woodworking/",
+          "finalUrl": "https://custom-kitchen-cabinets.com/alabama/christophers-cabinets-and-woodworking/",
+          "httpStatus": "403"
+        }
+      ]
+    },
+    {
+      "domain": "davidsapplianceservice.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://davidsapplianceservice.com/about-us.html",
+          "finalUrl": "https://davidsapplianceservice.com/about-us.html",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://davidsapplianceservice.com/services.html",
+          "finalUrl": "https://davidsapplianceservice.com/services.html",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "davidwademarine.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.davidwademarine.com/",
+          "finalUrl": "https://www.davidwademarine.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "davisappliances.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.davisappliances.com/",
+          "finalUrl": "https://www.davisappliances.com/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.davisappliances.com/about-us/",
+          "finalUrl": "https://www.davisappliances.com/about-us/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "dcmechanicsal.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://dcmechanicsal.com/",
+          "finalUrl": "https://dcmechanicsal.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "decconstruction.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://decconstruction.com/service-areas/auburn-al/",
+          "finalUrl": "https://decconstruction.com/service-areas/auburn-al/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://decconstruction.com/",
+          "finalUrl": "https://decconstruction.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "designergutterco.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.designergutterco.com/about",
+          "finalUrl": "https://www.designergutterco.com/about",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "disasterappliancemaster.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://disasterappliancemaster.com/services/",
+          "finalUrl": "https://disasterappliancemaster.com/services/",
+          "httpStatus": "406"
+        },
+        {
+          "url": "https://disasterappliancemaster.com/about/",
+          "finalUrl": "https://disasterappliancemaster.com/about/",
+          "httpStatus": "406"
+        }
+      ]
+    },
+    {
+      "domain": "dobbsappliance.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://dobbsappliance.com/",
+          "finalUrl": "https://dobbsappliance.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "doneriteinsulation.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.doneriteinsulation.com/",
+          "finalUrl": "https://www.doneriteinsulation.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "dontbugme.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.dontbugme.com/pest-control/crestview-fl",
+          "finalUrl": "https://www.dontbugme.com/pest-control/crestview-fl",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "doorsnmore.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.doorsnmore.com/",
+          "finalUrl": "https://www.doorsnmore.com/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.doorsnmore.com/aboutus",
+          "finalUrl": "https://www.doorsnmore.com/aboutus",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "doortechbr.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.doortechbr.com/about-us/",
+          "finalUrl": "https://www.doortechbr.com/about-us/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.doortechbr.com/service-and-parts/",
+          "finalUrl": "https://www.doortechbr.com/service-and-parts/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.doortechbr.com/",
+          "finalUrl": "https://www.doortechbr.com/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.doortechbr.com/index.html",
+          "finalUrl": "https://www.doortechbr.com/index.html",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.doortechbr.com/residential/",
+          "finalUrl": "https://www.doortechbr.com/residential/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "dothanallstarconcrete.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.dothanallstarconcrete.com/",
+          "finalUrl": "https://www.dothanallstarconcrete.com/",
+          "httpStatus": "502"
+        }
+      ]
+    },
+    {
+      "domain": "dothanawning.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://dothanawning.com/seamless-gutters/",
+          "finalUrl": "https://dothanawning.com/seamless-gutters/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "eagledent.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://eagledent.com/",
+          "finalUrl": "https://eagledent.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "eagleinspectionsauburn.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.eagleinspectionsauburn.com/",
+          "finalUrl": "https://www.eagleinspectionsauburn.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "ecologicalinsulation.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://ecologicalinsulation.com/about-us/",
+          "finalUrl": "https://ecologicalinsulation.com/about-us/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "economyapplianceheatandair.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://economyapplianceheatandair.com/services/appliance-repair",
+          "finalUrl": "https://economyapplianceheatandair.com/services/appliance-repair",
+          "httpStatus": "403"
+        }
+      ]
+    },
+    {
+      "domain": "eddiespaintingservice.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://www.eddiespaintingservice.com/",
+          "finalUrl": "https://www.eddiespaintingservice.com/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.eddiespaintingservice.com/contact-us",
+          "finalUrl": "https://www.eddiespaintingservice.com/contact-us",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "elbrusconsulting.wordpress.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://elbrusconsulting.wordpress.com/",
+          "finalUrl": "https://elbrusconsulting.wordpress.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "elitemobilems.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.elitemobilems.com/aboutmechanic",
+          "finalUrl": "https://www.elitemobilems.com/aboutmechanic",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "elliottsappliancellc.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://elliottsappliancellc.com/",
+          "finalUrl": "https://elliottsappliancellc.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "emeraldcoastapplianceservice.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://emeraldcoastapplianceservice.com/",
+          "finalUrl": "https://emeraldcoastapplianceservice.com/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://emeraldcoastapplianceservice.com/about-us/",
+          "finalUrl": "https://emeraldcoastapplianceservice.com/about-us/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "emeraldcoastcollisionrepair.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://emeraldcoastcollisionrepair.com/services/",
+          "finalUrl": "https://emeraldcoastcollisionrepair.com/services/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "emeraldcoastfiberglasspools.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.emeraldcoastfiberglasspools.com/pace-fl",
+          "finalUrl": "https://www.emeraldcoastfiberglasspools.com/pace-fl",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "emeraldcoastmarine.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://www.emeraldcoastmarine.com/parts-accessories/",
+          "finalUrl": "https://www.emeraldcoastmarine.com/parts-accessories/",
+          "httpStatus": "403"
+        }
+      ]
+    },
+    {
+      "domain": "emeraldcoastmobilemarineservice.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://emeraldcoastmobilemarineservice.com/",
+          "finalUrl": "https://emeraldcoastmobilemarineservice.com/",
+          "httpStatus": "503"
+        }
+      ]
+    },
+    {
+      "domain": "enviroguardpest.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://www.enviroguardpest.com/service-area/crestview-fl",
+          "finalUrl": "https://www.enviroguardpest.com/service-area/crestview-fl",
+          "httpStatus": "403"
+        }
+      ]
+    },
+    {
+      "domain": "enviromess.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://enviromess.com/about-us",
+          "finalUrl": "https://enviromess.com/about-us",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "evergreensprinkler.net",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.evergreensprinkler.net/about/",
+          "finalUrl": "https://www.evergreensprinkler.net/about/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.evergreensprinkler.net/",
+          "finalUrl": "https://www.evergreensprinkler.net/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "excelappliancerepair.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://excelappliancerepair.com/",
+          "finalUrl": "https://excelappliancerepair.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "exodusmarineservices.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.exodusmarineservices.com/",
+          "finalUrl": "https://www.exodusmarineservices.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "fairhopefloor.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://fairhopefloor.com/",
+          "finalUrl": "https://fairhopefloor.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "fatherandsonlandscape.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://fatherandsonlandscape.com/services/pest-control/crestview-fl",
+          "finalUrl": "https://fatherandsonlandscape.com/services/pest-control/crestview-fl",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "fenderblendersinc.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://fenderblendersinc.com/",
+          "finalUrl": "https://fenderblendersinc.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "fergusonandsonshousewashing.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://www.fergusonandsonshousewashing.com/",
+          "finalUrl": "https://www.fergusonandsonshousewashing.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "fielderlandscapes.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://fielderlandscapes.com/concrete-install/",
+          "finalUrl": "https://fielderlandscapes.com/concrete-install/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "floridastoresfirestone.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.floridastoresfirestone.com/",
+          "finalUrl": "https://www.floridastoresfirestone.com/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.floridastoresfirestone.com/about",
+          "finalUrl": "https://www.floridastoresfirestone.com/about",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "flowritegutters.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://flowritegutters.com/go-with-the-flow/",
+          "finalUrl": "https://flowritegutters.com/go-with-the-flow/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://flowritegutters.com/",
+          "finalUrl": "https://flowritegutters.com/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://flowritegutters.com/2023/09/16/about-us/",
+          "finalUrl": "https://flowritegutters.com/2023/09/16/about-us/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "flowriteguttersystems.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://flowriteguttersystems.com/",
+          "finalUrl": "https://flowriteguttersystems.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "flpowersolutions.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://flpowersolutions.com/contact-us/",
+          "finalUrl": "https://flpowersolutions.com/contact-us/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "fortifiedcontractor.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.fortifiedcontractor.com/",
+          "finalUrl": "https://www.fortifiedcontractor.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "front2backboatservice.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.front2backboatservice.com/",
+          "finalUrl": "https://www.front2backboatservice.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "gagotmold.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://gagotmold.com/mold-inspection-removal/alabama/mobile/",
+          "finalUrl": "https://gagotmold.com/mold-inspection-removal/alabama/mobile/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://gagotmold.com/",
+          "finalUrl": "https://gagotmold.com/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://gagotmold.com/privacy-policy/",
+          "finalUrl": "https://gagotmold.com/privacy-policy/",
+          "httpStatus": "404"
+        },
+        {
+          "url": "https://gagotmold.com/terms-and-conditions/",
+          "finalUrl": "https://gagotmold.com/terms-and-conditions/",
+          "httpStatus": "404"
+        }
+      ]
+    },
+    {
+      "domain": "garagedoorexcellent.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://www.garagedoorexcellent.com/about/",
+          "finalUrl": "https://www.garagedoorexcellent.com/about/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.garagedoorexcellent.com/",
+          "finalUrl": "https://www.garagedoorexcellent.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "garagedoorus.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.garagedoorus.com/about-us",
+          "finalUrl": "https://www.garagedoorus.com/about-us",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "gcshadesandblinds.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.gcshadesandblinds.com/",
+          "finalUrl": "https://www.gcshadesandblinds.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "gcshutterco.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://gcshutterco.com/products/board-and-batten-shutters/",
+          "finalUrl": "https://gcshutterco.com/products/board-and-batten-shutters/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "granitelandusa.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.granitelandusa.com/",
+          "finalUrl": "https://www.granitelandusa.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "griffinpaint.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.griffinpaint.com/about-griffin-painting-contractors/",
+          "finalUrl": "https://www.griffinpaint.com/about-griffin-painting-contractors/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "grinerexteriors.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.grinerexteriors.com/",
+          "finalUrl": "https://www.grinerexteriors.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "grossandson.net",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://grossandson.net/",
+          "finalUrl": "https://grossandson.net/",
+          "httpStatus": "403"
+        }
+      ]
+    },
+    {
+      "domain": "guarantysheetmetal.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://www.guarantysheetmetal.com/",
+          "finalUrl": "https://www.guarantysheetmetal.com/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.guarantysheetmetal.com/about.html",
+          "finalUrl": "https://www.guarantysheetmetal.com/about.html",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "guardianhi.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://guardianhi.com/",
+          "finalUrl": "https://guardianhi.com/",
+          "httpStatus": "406"
+        }
+      ]
+    },
+    {
+      "domain": "guardianonceayear.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.guardianonceayear.com/about/company-background.php",
+          "finalUrl": "https://www.guardianonceayear.com/about/company-background.php",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.guardianonceayear.com/",
+          "finalUrl": "https://www.guardianonceayear.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "gulfbreezeautomotive.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://gulfbreezeautomotive.com/about-us/",
+          "finalUrl": "https://gulfbreezeautomotive.com/about-us/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://gulfbreezeautomotive.com/ABOUT-US/",
+          "finalUrl": "https://gulfbreezeautomotive.com/ABOUT-US/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "gulfbreezetire.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.gulfbreezetire.com/about-us",
+          "finalUrl": "https://www.gulfbreezetire.com/about-us",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "gulfcoastappliancefl.net",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://gulfcoastappliancefl.net/",
+          "finalUrl": "https://gulfcoastappliancefl.net/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "gulfcoastpaintworks.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://www.gulfcoastpaintworks.com/",
+          "finalUrl": "https://www.gulfcoastpaintworks.com/",
+          "httpStatus": "406"
+        },
+        {
+          "url": "https://gulfcoastpaintworks.com/",
+          "finalUrl": "https://www.gulfcoastpaintworks.com/",
+          "httpStatus": "406"
+        },
+        {
+          "url": "https://www.gulfcoastpaintworks.com/contact",
+          "finalUrl": "https://www.gulfcoastpaintworks.com/contact-us/",
+          "httpStatus": "406"
+        }
+      ]
+    },
+    {
+      "domain": "gulflinegaragedoorexpert.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://gulflinegaragedoorexpert.com/service-areas/destin-fl/",
+          "finalUrl": "https://gulflinegaragedoorexpert.com/service-areas/destin-fl/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://gulflinegaragedoorexpert.com/privacy-policy/",
+          "finalUrl": "https://gulflinegaragedoorexpert.com/privacy-policy/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "gutterbuddiesalabama.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://gutterbuddiesalabama.com/dothan-alabama-gutters/",
+          "finalUrl": "https://gutterbuddiesalabama.com/dothan-alabama-gutters/",
+          "httpStatus": "403"
+        },
+        {
+          "url": "https://gutterbuddiesalabama.com/",
+          "finalUrl": "https://gutterbuddiesalabama.com/",
+          "httpStatus": "403"
+        }
+      ]
+    },
+    {
+      "domain": "gutterprosolutions.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://gutterprosolutions.com/services/gutter-installation/",
+          "finalUrl": "https://gutterprosolutions.com/services/gutter-installation/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "hallearyhomeinspections.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://www.hallearyhomeinspections.com/contact-us/",
+          "finalUrl": "https://www.hallearyhomeinspections.com/contact-us/",
+          "httpStatus": "503"
+        }
+      ]
+    },
+    {
+      "domain": "hasdestin.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://hasdestin.com/",
+          "finalUrl": "https://hasdestin.com/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://hasdestin.com/home-appliance-repair-services/",
+          "finalUrl": "https://hasdestin.com/home-appliance-repair-services/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://hasdestin.com/contact-us/",
+          "finalUrl": "https://hasdestin.com/contact-us/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://hasdestin.com/about-home-appliance-service/",
+          "finalUrl": "https://hasdestin.com/about-home-appliance-service/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "hatfieldcleaningsolutions.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://www.hatfieldcleaningsolutions.com/",
+          "finalUrl": "https://www.hatfieldcleaningsolutions.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "hathcockonline.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.hathcockonline.com/",
+          "finalUrl": "https://www.hathcockonline.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "hicksgaragedoors.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.hicksgaragedoors.com/",
+          "finalUrl": "https://www.hicksgaragedoors.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "hometowngaragedoorsnf.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://www.hometowngaragedoorsnf.com/",
+          "finalUrl": "https://www.hometowngaragedoorsnf.com/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.hometowngaragedoorsnf.com/products-n-services",
+          "finalUrl": "https://www.hometowngaragedoorsnf.com/products-n-services",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.hometowngaragedoorsnf.com/contact-us",
+          "finalUrl": "https://www.hometowngaragedoorsnf.com/contact-us",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "hometowngaragenwfl.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.hometowngaragenwfl.com/contact-us",
+          "finalUrl": "https://www.hometowngaragenwfl.com/contact-us",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.hometowngaragenwfl.com/",
+          "finalUrl": "https://www.hometowngaragenwfl.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "hotspringsmarina.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://www.hotspringsmarina.com/baton-rouge-la-boat-service-repair/",
+          "finalUrl": "https://hotspringsmarina.com/service/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "hqfloorsinc.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://hqfloorsinc.com/",
+          "finalUrl": "https://hqfloorsinc.com/",
+          "httpStatus": "406"
+        }
+      ]
+    },
+    {
+      "domain": "hydraflowirrigationfl.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.hydraflowirrigationfl.com/",
+          "finalUrl": "https://www.hydraflowirrigationfl.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "idrypro.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://idrypro.com/home",
+          "finalUrl": "https://idrypro.com/home",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "independentappliance.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.independentappliance.com/",
+          "finalUrl": "https://www.independentappliance.com/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.independentappliance.com/appliance-repair.htm",
+          "finalUrl": "https://www.independentappliance.com/appliance-repair.htm",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.independentappliance.com/contact-us.htm",
+          "finalUrl": "https://www.independentappliance.com/contact-us.htm",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.independentappliance.com/?UTM_source=GMB_listing",
+          "finalUrl": "https://www.independentappliance.com/?UTM_source=GMB_listing",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "insectopests.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://insectopests.com/",
+          "finalUrl": "https://insectopests.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "inspectauburn.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.inspectauburn.com/",
+          "finalUrl": "https://www.inspectauburn.com/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.inspectauburn.com/cost-services/",
+          "finalUrl": "https://www.inspectauburn.com/cost-services/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "integrityinspectionsofal.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.integrityinspectionsofal.com/",
+          "finalUrl": "https://www.integrityinspectionsofal.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "interiormotivesflooring.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://www.interiormotivesflooring.com/about-us/",
+          "finalUrl": "https://www.interiormotivesflooring.com/about-us/",
+          "httpStatus": "406"
+        }
+      ]
+    },
+    {
+      "domain": "irrigationspecialistsusa.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://irrigationspecialistsusa.com/about-us/",
+          "finalUrl": "https://irrigationspecialistsusa.com/about-us/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "jcconcreteworks.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://www.jcconcreteworks.com/",
+          "finalUrl": "https://www.jcconcreteworks.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "jcirrigationservice.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://jcirrigationservice.com/",
+          "finalUrl": "https://jcirrigationservice.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "jhmasonryconcrete.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.jhmasonryconcrete.com/",
+          "finalUrl": "https://www.jhmasonryconcrete.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "johnselectricservice.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.johnselectricservice.com/services/residential-generators.html",
+          "finalUrl": "https://www.johnselectricservice.com/services/residential-generators.html",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "johnsonpoolsinc.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.johnsonpoolsinc.com/pace-fl",
+          "finalUrl": "https://www.johnsonpoolsinc.com/pace-fl",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "johnsonsepticandsewer.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.johnsonsepticandsewer.com/serivce-area",
+          "finalUrl": "https://www.johnsonsepticandsewer.com/serivce-area",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "jonesroofinginc.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.jonesroofinginc.com/",
+          "finalUrl": "https://www.jonesroofinginc.com/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.jonesroofinginc.com/about-us",
+          "finalUrl": "https://www.jonesroofinginc.com/about-us",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "jronegutters.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.jronegutters.com/areas/tampa",
+          "finalUrl": "https://www.jronegutters.com/areas/tampa",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "jubileeinsulation.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://jubileeinsulation.com/get-a-quote-1",
+          "finalUrl": "https://jubileeinsulation.com/get-a-quote-1",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "kcnummyconcrete.net",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.kcnummyconcrete.net/",
+          "finalUrl": "https://www.kcnummyconcrete.net/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.kcnummyconcrete.net/residential-concrete",
+          "finalUrl": "https://www.kcnummyconcrete.net/residential-concrete",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "keyautohospital.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://keyautohospital.com/",
+          "finalUrl": "https://keyautohospital.com/",
+          "httpStatus": "403"
+        }
+      ]
+    },
+    {
+      "domain": "keymarinecenter.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.keymarinecenter.com/",
+          "finalUrl": "https://www.keymarinecenter.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "kgmhomeinspections.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.kgmhomeinspections.com/",
+          "finalUrl": "https://www.kgmhomeinspections.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "kingsdothan.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://www.kingsdothan.com/services",
+          "finalUrl": "https://www.kingsdothan.com/services",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "kishpest.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://kishpest.com/",
+          "finalUrl": "https://kishpest.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "ktozblinds.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://www.ktozblinds.com/aluminum-shutters/",
+          "finalUrl": "https://www.ktozblinds.com/aluminum-shutters/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "lakesregionseptic.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://lakesregionseptic.com/service-areas/alabama/auburn/",
+          "finalUrl": "https://lakesregionseptic.com/service-areas/alabama/auburn/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "leogardencare.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://leogardencare.com/services/sprinkler-systems/",
+          "finalUrl": "https://leogardencare.com/services/sprinkler-systems/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://leogardencare.com/services/sprinkler-systems/sprinkler-repair/",
+          "finalUrl": "https://leogardencare.com/services/sprinkler-systems/sprinkler-repair/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "levelupgaragedoorrepair.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://levelupgaragedoorrepair.com/about/",
+          "finalUrl": "https://levelupgaragedoorrepair.com/about/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "lmdesignbuildfurnish.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://lmdesignbuildfurnish.com/about/",
+          "finalUrl": "https://lmdesignbuildfurnish.com/about/",
+          "httpStatus": "403"
+        },
+        {
+          "url": "https://lmdesignbuildfurnish.com/",
+          "finalUrl": "https://lmdesignbuildfurnish.com/",
+          "httpStatus": "403"
+        }
+      ]
+    },
+    {
+      "domain": "locksmithchick.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://locksmithchick.com/emergency-garage-door-repair/grayton-beach/",
+          "finalUrl": "https://locksmithchick.com/emergency-garage-door-repair/grayton-beach/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://locksmithchick.com/emergency-garage-door-repair/crestview/",
+          "finalUrl": "https://locksmithchick.com/emergency-garage-door-repair/crestview/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "lordsappliancerepair.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://lordsappliancerepair.com/refrigerator-repair/",
+          "finalUrl": "https://lordsappliancerepair.com/refrigerator-repair/",
+          "httpStatus": "406"
+        },
+        {
+          "url": "https://lordsappliancerepair.com/dish-washer-repair/",
+          "finalUrl": "https://lordsappliancerepair.com/dish-washer-repair/",
+          "httpStatus": "406"
+        }
+      ]
+    },
+    {
+      "domain": "lucassenpaintandbody.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://lucassenpaintandbody.com/",
+          "finalUrl": "https://lucassenpaintandbody.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "luckysconcretetallahassee.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://luckysconcretetallahassee.com/concrete-driveway/",
+          "finalUrl": "https://luckysconcretetallahassee.com/concrete-driveway/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "luxeinspection.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.luxeinspection.com/",
+          "finalUrl": "https://www.luxeinspection.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "macs-pressure-washing.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://www.macs-pressure-washing.com/",
+          "finalUrl": "https://www.macs-pressure-washing.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "macspressurewashing.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://www.macspressurewashing.com/",
+          "finalUrl": "https://www.macspressurewashing.com/",
+          "httpStatus": "503"
+        }
+      ]
+    },
+    {
+      "domain": "maddensepticservices.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.maddensepticservices.com/septic-services",
+          "finalUrl": "https://www.maddensepticservices.com/septic-services",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.maddensepticservices.com/",
+          "finalUrl": "https://www.maddensepticservices.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "magnolia-painting.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://magnolia-painting.com/",
+          "finalUrl": "https://magnolia-painting.com/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://magnolia-painting.com/professional-painting/",
+          "finalUrl": "https://magnolia-painting.com/professional-painting/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://magnolia-painting.com/privacy-policy/",
+          "finalUrl": "https://magnolia-painting.com/privacy-policy/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "majorselectricalservices.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.majorselectricalservices.com/",
+          "finalUrl": "https://www.majorselectricalservices.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "majorshomeimprovement.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://majorshomeimprovement.com/hurricane-shutters",
+          "finalUrl": "https://majorshomeimprovement.com/hurricane-shutters",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://majorshomeimprovement.com/service-areas/storm-shutters-pensacola",
+          "finalUrl": "https://majorshomeimprovement.com/service-areas/storm-shutters-pensacola",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "marmicfire.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://marmicfire.com/about/locations/gulfport-ms/",
+          "finalUrl": "https://marmicfire.com/about/locations/gulfport-ms/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "masseyservices.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://www.masseyservices.com/crestview/",
+          "finalUrl": "https://www.masseyservices.com/crestview/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "mccoyfire.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://mccoyfire.com/",
+          "finalUrl": "https://www.mccoyfire.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "menditconcreteasphalt.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://www.menditconcreteasphalt.com/",
+          "finalUrl": "https://www.menditconcreteasphalt.com/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.menditconcreteasphalt.com/about",
+          "finalUrl": "https://www.menditconcreteasphalt.com/about",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "middlebrookscontractors.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.middlebrookscontractors.com/septic-tank-services/2716326",
+          "finalUrl": "https://www.middlebrookscontractors.com/septic-tank-services/2716326",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "mikeconroyconsulting.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://mikeconroyconsulting.com/",
+          "finalUrl": "https://mikeconroyconsulting.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "mikesautoglassfl.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://mikesautoglassfl.com/prime-paint-repair/",
+          "finalUrl": "https://mikesautoglassfl.com/prime-paint-repair/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "mileypestcontrol.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.mileypestcontrol.com/",
+          "finalUrl": "https://www.mileypestcontrol.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "milton-auto-repair.weebly.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://milton-auto-repair.weebly.com/",
+          "finalUrl": "https://milton-auto-repair.weebly.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "mlfloridaservices.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://mlfloridaservices.com/",
+          "finalUrl": "https://mlfloridaservices.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "mobilemarinepro.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://mobilemarinepro.com/",
+          "finalUrl": "https://mobilemarinepro.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "molddoctorpros.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://molddoctorpros.com/",
+          "finalUrl": "https://molddoctorpros.com/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://molddoctorpros.com/about-us/",
+          "finalUrl": "https://molddoctorpros.com/about-us/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://molddoctorpros.com/about-us/service-area/",
+          "finalUrl": "https://molddoctorpros.com/about-us/service-area/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://molddoctorpros.com/about-us/service-area/?county=Harrison",
+          "finalUrl": "https://molddoctorpros.com/about-us/service-area/?county=Harrison",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "mrelectric.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://mrelectric.com/birmingham",
+          "finalUrl": "https://mrelectric.com/birmingham",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://mrelectric.com/Birmingham",
+          "finalUrl": "https://mrelectric.com/Birmingham",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "mrgutterinc.net",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.mrgutterinc.net/gutter-company-tampa",
+          "finalUrl": "https://www.mrgutterinc.net/gutter-company-tampa",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "mrpoolal.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://mrpoolal.com/pool-cleaning/",
+          "finalUrl": "https://mrpoolal.com/pool-cleaning/",
+          "httpStatus": "403"
+        },
+        {
+          "url": "https://mrpoolal.com/faqs/",
+          "finalUrl": "https://mrpoolal.com/faqs/",
+          "httpStatus": "403"
+        }
+      ]
+    },
+    {
+      "domain": "mullinsautobody850.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.mullinsautobody850.com/",
+          "finalUrl": "https://www.mullinsautobody850.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "mygulfcoastpool.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.mygulfcoastpool.com/pool-maintenance",
+          "finalUrl": "https://www.mygulfcoastpool.com/pool-maintenance",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "new.murphyshomeservices.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://new.murphyshomeservices.com/",
+          "finalUrl": "https://new.murphyshomeservices.com/",
+          "httpStatus": "403"
+        },
+        {
+          "url": "https://new.murphyshomeservices.com/about-us/",
+          "finalUrl": "https://new.murphyshomeservices.com/about-us/",
+          "httpStatus": "403"
+        }
+      ]
+    },
+    {
+      "domain": "newdawnelectric.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://newdawnelectric.com/",
+          "finalUrl": "https://newdawnelectric.com/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://newdawnelectric.com/services/generator-installation",
+          "finalUrl": "https://newdawnelectric.com/services/generator-installation",
+          "httpStatus": "404"
+        },
+        {
+          "url": "https://newdawnelectric.com/service-area/sarasota",
+          "finalUrl": "https://newdawnelectric.com/service-area/sarasota",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "nosweatautomotive.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.nosweatautomotive.com/locations/perdido-key",
+          "finalUrl": "https://www.nosweatautomotive.com/locations/perdido-key",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.nosweatautomotive.com/services/collision-repair/perdido-key",
+          "finalUrl": "https://www.nosweatautomotive.com/services/collision-repair/perdido-key",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.nosweatautomotive.com/services/bumper-fender-repair/perdido-key",
+          "finalUrl": "https://www.nosweatautomotive.com/services/bumper-fender-repair/perdido-key",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.nosweatautomotive.com/services/auto-painting/perdido-key",
+          "finalUrl": "https://www.nosweatautomotive.com/services/auto-painting/perdido-key",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "nucodeshutters.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://nucodeshutters.com/products/board-batten-shutters",
+          "finalUrl": "https://nucodeshutters.com/products/board-batten-shutters",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "oceansideserviceco.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.oceansideserviceco.com/",
+          "finalUrl": "https://www.oceansideserviceco.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "octopussolutionsllc.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.octopussolutionsllc.com/services/irrigation-repair",
+          "finalUrl": "https://www.octopussolutionsllc.com/services/irrigation-repair",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "onecallcleanup.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://www.onecallcleanup.com/",
+          "finalUrl": "https://www.onecallcleanup.com/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.onecallcleanup.com/about",
+          "finalUrl": "https://www.onecallcleanup.com/about",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.onecallcleanup.com/contact",
+          "finalUrl": "https://www.onecallcleanup.com/contact",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "onmywayseptic.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.onmywayseptic.com/company-facts",
+          "finalUrl": "https://www.onmywayseptic.com/company-facts",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "opulence-services-llc.ueniweb.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://opulence-services-llc.ueniweb.com/",
+          "finalUrl": "https://opulence-services-llc.ueniweb.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "orarepair.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.orarepair.com/services",
+          "finalUrl": "https://www.orarepair.com/services",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.orarepair.com/",
+          "finalUrl": "https://www.orarepair.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "paceseptic.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://paceseptic.com/",
+          "finalUrl": "https://paceseptic.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "paradiserepairpensacola.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.paradiserepairpensacola.com/",
+          "finalUrl": "https://www.paradiserepairpensacola.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "parkersepticpanamacity.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.parkersepticpanamacity.com/septic-service-installation",
+          "finalUrl": "https://www.parkersepticpanamacity.com/septic-service-installation",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.parkersepticpanamacity.com/septic-tank-pumping",
+          "finalUrl": "https://www.parkersepticpanamacity.com/septic-tank-pumping",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "parkerserviceco.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://parkerserviceco.com/services/generators",
+          "finalUrl": "https://parkerserviceco.com/services/generators",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://parkerserviceco.com/",
+          "finalUrl": "https://parkerserviceco.com/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://parkerserviceco.com/services",
+          "finalUrl": "https://parkerserviceco.com/services",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "parrishlandmanagement.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.parrishlandmanagement.com/",
+          "finalUrl": "https://www.parrishlandmanagement.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "pcsolutionllc.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://pcsolutionllc.com/locations/foley-al",
+          "finalUrl": "https://pcsolutionllc.com/locations/foley-al",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "pelicanbayelectrical.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://www.pelicanbayelectrical.com/",
+          "finalUrl": "https://www.pelicanbayelectrical.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "pelicanpaint.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://pelicanpaint.com/pelican-roofing/",
+          "finalUrl": "https://pelicanpaint.com/pelican-roofing/",
+          "httpStatus": "403"
+        }
+      ]
+    },
+    {
+      "domain": "pensacoladentrepair.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://pensacoladentrepair.com/",
+          "finalUrl": "https://pensacoladentrepair.com/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://pensacoladentrepair.com/pensacoladentcontact",
+          "finalUrl": "https://pensacoladentrepair.com/pensacoladentcontact",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "pensacolappliancerepair.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.pensacolappliancerepair.com/miltonpace",
+          "finalUrl": "https://www.pensacolappliancerepair.com/miltonpace",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.pensacolappliancerepair.com/",
+          "finalUrl": "https://www.pensacolappliancerepair.com/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.pensacolappliancerepair.com/contact-us",
+          "finalUrl": "https://www.pensacolappliancerepair.com/contact-us",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.pensacolappliancerepair.com/pensacolaandperdidokey",
+          "finalUrl": "https://www.pensacolappliancerepair.com/pensacolaandperdidokey",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.pensacolappliancerepair.com/our-services",
+          "finalUrl": "https://www.pensacolappliancerepair.com/our-services",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.pensacolappliancerepair.com/what-to-expect",
+          "finalUrl": "https://www.pensacolappliancerepair.com/what-to-expect",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.pensacolappliancerepair.com/gulfbreezeandnavarreappliancerepair",
+          "finalUrl": "https://www.pensacolappliancerepair.com/gulfbreezeandnavarreappliancerepair",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "people1sthomeservices.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://people1sthomeservices.com/services",
+          "finalUrl": "https://people1sthomeservices.com/services",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://people1sthomeservices.com/areas",
+          "finalUrl": "https://people1sthomeservices.com/areas",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://people1sthomeservices.com/",
+          "finalUrl": "https://people1sthomeservices.com/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://people1sthomeservices.com/terms",
+          "finalUrl": "https://people1sthomeservices.com/terms",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "persaclawn.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.persaclawn.com/about",
+          "finalUrl": "https://www.persaclawn.com/about",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "personalizedpestcontrolnaples.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://personalizedpestcontrolnaples.com/",
+          "finalUrl": "https://personalizedpestcontrolnaples.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "pestsolutionsoftallahassee.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.pestsolutionsoftallahassee.com/",
+          "finalUrl": "https://www.pestsolutionsoftallahassee.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "philssprinklers.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://philssprinklers.com/",
+          "finalUrl": "https://philssprinklers.com/",
+          "httpStatus": "503"
+        }
+      ]
+    },
+    {
+      "domain": "phoenixrest.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.phoenixrest.com/",
+          "finalUrl": "https://www.phoenixrest.com/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.phoenixrest.com/our-credentials",
+          "finalUrl": "https://www.phoenixrest.com/our-credentials",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.phoenixrest.com/mobile-alabama-fire-water-mold-restore",
+          "finalUrl": "https://www.phoenixrest.com/mobile-alabama-fire-water-mold-restore",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "pinckardandsongaragedoors.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.pinckardandsongaragedoors.com/",
+          "finalUrl": "https://www.pinckardandsongaragedoors.com/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.pinckardandsongaragedoors.com/services",
+          "finalUrl": "https://www.pinckardandsongaragedoors.com/services",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "pinckardgaragedoors.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.pinckardgaragedoors.com/",
+          "finalUrl": "https://www.pinckardgaragedoors.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "plainsman-pumping.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://plainsman-pumping.com/contact/",
+          "finalUrl": "https://plainsman-pumping.com/contact/",
+          "httpStatus": "403"
+        }
+      ]
+    },
+    {
+      "domain": "pooldepotservices.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.pooldepotservices.com/pool-services",
+          "finalUrl": "https://www.pooldepotservices.com/pool-services",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "pooleasphaltandconcretellc.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.pooleasphaltandconcretellc.com/",
+          "finalUrl": "https://www.pooleasphaltandconcretellc.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "poseidonmarine.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://poseidonmarine.com/boat-repair-destin/",
+          "finalUrl": "https://poseidonmarine.com/boat-repair-destin/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://poseidonmarine.com/mobile-al/",
+          "finalUrl": "https://poseidonmarine.com/mobile-al/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://poseidonmarine.com/new-orleans-boat-repair/",
+          "finalUrl": "https://poseidonmarine.com/new-orleans-boat-repair/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "pottyprorentals.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://pottyprorentals.com/septic-services",
+          "finalUrl": "https://pottyprorentals.com/septic-services",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://pottyprorentals.com/about-us",
+          "finalUrl": "https://pottyprorentals.com/about-us",
+          "httpStatus": "404"
+        },
+        {
+          "url": "https://pottyprorentals.com/",
+          "finalUrl": "https://pottyprorentals.com/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://pottyprorentals.com/locations/fort-lauderdale",
+          "finalUrl": "https://pottyprorentals.com/locations/fort-lauderdale",
+          "httpStatus": "404"
+        }
+      ]
+    },
+    {
+      "domain": "precisionbirmingham.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.precisionbirmingham.com/",
+          "finalUrl": "https://www.precisionbirmingham.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "premierpatioandscreen.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.premierpatioandscreen.com/",
+          "finalUrl": "https://www.premierpatioandscreen.com/",
+          "httpStatus": "503"
+        },
+        {
+          "url": "https://premierpatioandscreen.com/",
+          "finalUrl": "https://premierpatioandscreen.com/",
+          "httpStatus": "406"
+        },
+        {
+          "url": "https://premierpatioandscreen.com/about-us.php",
+          "finalUrl": "https://premierpatioandscreen.com/about-us.php",
+          "httpStatus": "406"
+        }
+      ]
+    },
+    {
+      "domain": "proconcreteclearwater.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://proconcreteclearwater.com/concrete-driveways/",
+          "finalUrl": "https://proconcreteclearwater.com/concrete-driveways/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "puddlepools.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://puddlepools.com/biloxi-residential-pool-services",
+          "finalUrl": "https://puddlepools.com/biloxi-residential-pool-services",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "pulsepointsurfaces.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://www.pulsepointsurfaces.com/flooring-installation",
+          "finalUrl": "https://www.pulsepointsurfaces.com/flooring-installation",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "qualitygaragedoororlando.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.qualitygaragedoororlando.com/",
+          "finalUrl": "https://www.qualitygaragedoororlando.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "quick-gutters.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://quick-gutters.com/our-locations/huntsville-al",
+          "finalUrl": "https://quick-gutters.com/our-locations/huntsville-al",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "raincontrolgutters.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.raincontrolgutters.com/",
+          "finalUrl": "https://www.raincontrolgutters.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "rcs-electricalservices.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.rcs-electricalservices.com/sarasota-electrician.html",
+          "finalUrl": "https://www.rcs-electricalservices.com/sarasota-electrician.html",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.rcs-electricalservices.com/sarasota-generator.html",
+          "finalUrl": "https://www.rcs-electricalservices.com/sarasota-generator.html",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "redclayrenovation.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://redclayrenovation.com/",
+          "finalUrl": "https://redclayrenovation.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "reliefwindows.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://reliefwindows.com/shutters/",
+          "finalUrl": "https://reliefwindows.com/shutters/",
+          "httpStatus": "403"
+        }
+      ]
+    },
+    {
+      "domain": "rellimcontracting.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://rellimcontracting.com/about/",
+          "finalUrl": "https://rellimcontracting.com/about/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://rellimcontracting.com/residential-roofing/",
+          "finalUrl": "https://rellimcontracting.com/residential-roofing/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "resolvepainting.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://resolvepainting.com/",
+          "finalUrl": "https://resolvepainting.com/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://resolvepainting.com/service-areas/",
+          "finalUrl": "https://resolvepainting.com/service-areas/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://resolvepainting.com/service-areas/fort-walton-beach/",
+          "finalUrl": "https://resolvepainting.com/service-areas/fort-walton-beach/",
+          "httpStatus": "404"
+        },
+        {
+          "url": "https://resolvepainting.com/service-areas/crestview/",
+          "finalUrl": "https://resolvepainting.com/service-areas/crestview/",
+          "httpStatus": "404"
+        }
+      ]
+    },
+    {
+      "domain": "retailfixit.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://www.retailfixit.com/",
+          "finalUrl": "https://www.retailfixit.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "rettigcollision.squarespace.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://rettigcollision.squarespace.com/paintless-dent-repair",
+          "finalUrl": "https://rettigcollision.squarespace.com/paintless-dent-repair",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "revolutionsmarinegulfcoast.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://revolutionsmarinegulfcoast.com/mobile-boat-mechanic/",
+          "finalUrl": "https://revolutionsmarinegulfcoast.com/mobile-boat-mechanic/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://revolutionsmarinegulfcoast.com/service-area/",
+          "finalUrl": "https://revolutionsmarinegulfcoast.com/service-area/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://revolutionsmarinegulfcoast.com/",
+          "finalUrl": "https://revolutionsmarinegulfcoast.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "rivercity225.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://rivercity225.com/landscape-irrigation-sprinkler-systems/",
+          "finalUrl": "https://rivercity225.com/landscape-irrigation-sprinkler-systems/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "robertsonroofinginc.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://robertsonroofinginc.com/about/",
+          "finalUrl": "https://robertsonroofinginc.com/about/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "robertspaintingllc.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://robertspaintingllc.com/",
+          "finalUrl": "https://robertspaintingllc.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "rocksolidpest.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.rocksolidpest.com/about-us",
+          "finalUrl": "https://www.rocksolidpest.com/about-us",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.rocksolidpest.com/",
+          "finalUrl": "https://www.rocksolidpest.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "rogansproappliance.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.rogansproappliance.com/panama-city-appliance-repair",
+          "finalUrl": "https://www.rogansproappliance.com/panama-city-appliance-repair",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "rogersgrantseptic.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.rogersgrantseptic.com/contact-us",
+          "finalUrl": "https://www.rogersgrantseptic.com/contact-us",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.rogersgrantseptic.com/about",
+          "finalUrl": "https://www.rogersgrantseptic.com/about",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "ronnieleesauto.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.ronnieleesauto.com/about-us",
+          "finalUrl": "https://www.ronnieleesauto.com/about-us",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "roofnola.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://www.roofnola.com/about-us",
+          "finalUrl": "https://www.roofnola.com/about-us",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.roofnola.com/terms",
+          "finalUrl": "https://www.roofnola.com/terms",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "rtsallamericangaragedoors.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.rtsallamericangaragedoors.com/",
+          "finalUrl": "https://www.rtsallamericangaragedoors.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "sagepoolsandspas.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://www.sagepoolsandspas.com/",
+          "finalUrl": "https://www.sagepoolsandspas.com/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.sagepoolsandspas.com/residential/",
+          "finalUrl": "https://www.sagepoolsandspas.com/residential/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.sagepoolsandspas.com/contact/",
+          "finalUrl": "https://www.sagepoolsandspas.com/contact/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "salshomerepair.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://salshomerepair.com/locations/orange-beach",
+          "finalUrl": "https://salshomerepair.com/locations/orange-beach",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "sandjirrigation.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://www.sandjirrigation.com/",
+          "finalUrl": "https://www.sandjirrigation.com/",
+          "httpStatus": "404"
+        }
+      ]
+    },
+    {
+      "domain": "sandsappliance.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.sandsappliance.com/",
+          "finalUrl": "https://www.sandsappliance.com/",
+          "httpStatus": "406"
+        }
+      ]
+    },
+    {
+      "domain": "sandysoilpestcontrol.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.sandysoilpestcontrol.com/about",
+          "finalUrl": "https://www.sandysoilpestcontrol.com/about",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "scenicgroup.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.scenicgroup.com/septic.html",
+          "finalUrl": "https://www.scenicgroup.com/septic.html",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "scratchwizardfl.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://scratchwizardfl.com/",
+          "finalUrl": "https://scratchwizardfl.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "sealtightfoam.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.sealtightfoam.com/",
+          "finalUrl": "https://sealtightfoam.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "seasideapplianceworld.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://seasideapplianceworld.com/",
+          "finalUrl": "https://seasideapplianceworld.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "selrahcpest.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://selrahcpest.com/",
+          "finalUrl": "https://selrahcpest.com/",
+          "httpStatus": "406"
+        }
+      ]
+    },
+    {
+      "domain": "shuttersolutionsla.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://www.shuttersolutionsla.com/",
+          "finalUrl": "https://www.shuttersolutionsla.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "simplemarineservices.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.simplemarineservices.com/outboard-service",
+          "finalUrl": "https://www.simplemarineservices.com/outboard-service",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "skpumping.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.skpumping.com/",
+          "finalUrl": "https://www.skpumping.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "skywaygutters.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://skywaygutters.com/locations/tampa-fl",
+          "finalUrl": "https://skywaygutters.com/locations/tampa-fl",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "smartshieldhomes.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.smartshieldhomes.com/standbygenerators/generatorservices",
+          "finalUrl": "https://www.smartshieldhomes.com/standbygenerators/generatorservices",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "smithlandscapingsolutions.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://smithlandscapingsolutions.com/irrigation-systems/",
+          "finalUrl": "https://smithlandscapingsolutions.com/irrigation-systems/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "soberalservices.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://soberalservices.com/about/",
+          "finalUrl": "https://soberalservices.com/about/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "sonnenbergconstructionllc.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.sonnenbergconstructionllc.com/services",
+          "finalUrl": "https://www.sonnenbergconstructionllc.com/services",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "sosseptic.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.sosseptic.com/residential",
+          "finalUrl": "https://www.sosseptic.com/residential",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "soundsidemobilemarine.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://soundsidemobilemarine.com/",
+          "finalUrl": "https://soundsidemobilemarine.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "southernbathandkitchen.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://southernbathandkitchen.com/location/montgomery/",
+          "finalUrl": "https://southernbathandkitchen.com/location/montgomery/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "southerngenerator.net",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://www.southerngenerator.net/",
+          "finalUrl": "https://www.southerngenerator.net/",
+          "httpStatus": "503"
+        }
+      ]
+    },
+    {
+      "domain": "southerntidepools.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.southerntidepools.com/contact-us",
+          "finalUrl": "https://www.southerntidepools.com/request-a-service",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.southerntidepools.com/communities-and-map/crestview",
+          "finalUrl": "https://www.southerntidepools.com/communities-and-map/florida-services-areas/crestview",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.southerntidepools.com/",
+          "finalUrl": "https://www.southerntidepools.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "southscapesllc.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://southscapesllc.com/areas-of-service/orange-beach-sprinkler-system-repair/",
+          "finalUrl": "https://www.southscapesllc.com/areas-of-service/orange-beach-sprinkler-system-repair",
+          "httpStatus": "404"
+        }
+      ]
+    },
+    {
+      "domain": "southviewpest.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.southviewpest.com/",
+          "finalUrl": "https://www.southviewpest.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "southwindpestandtermite.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://southwindpestandtermite.com/about-us/",
+          "finalUrl": "https://southwindpestandtermite.com/about-us/",
+          "httpStatus": "403"
+        }
+      ]
+    },
+    {
+      "domain": "sspermits.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://www.sspermits.com/",
+          "finalUrl": "https://www.sspermits.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "stateupgrades.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://stateupgrades.com/",
+          "finalUrl": "https://stateupgrades.com/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://stateupgrades.com/about",
+          "finalUrl": "https://stateupgrades.com/about/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://stateupgrades.com/legal/terms",
+          "finalUrl": "https://stateupgrades.com/legal/terms/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://stateupgrades.com/legal/privacy",
+          "finalUrl": "https://stateupgrades.com/legal/privacy/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "stormforcehurricaneshutters.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://stormforcehurricaneshutters.com/faqs",
+          "finalUrl": "https://stormforcehurricaneshutters.com/faqs",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://stormforcehurricaneshutters.com/pensacola",
+          "finalUrl": "https://stormforcehurricaneshutters.com/pensacola",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "stormprosolution.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://www.stormprosolution.com/services",
+          "finalUrl": "https://www.stormprosolution.com/services",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.stormprosolution.com/contact",
+          "finalUrl": "https://www.stormprosolution.com/contact",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.stormprosolution.com/",
+          "finalUrl": "https://www.stormprosolution.com/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.stormprosolution.com/pace-roofing",
+          "finalUrl": "https://www.stormprosolution.com/pace-roofing",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.stormprosolution.com/about",
+          "finalUrl": "https://www.stormprosolution.com/about",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.stormprosolution.com/faq",
+          "finalUrl": "https://www.stormprosolution.com/faq",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "stormtechinc.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://stormtechinc.com/",
+          "finalUrl": "https://stormtechinc.com/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://stormtechinc.com/colonial-shutters/",
+          "finalUrl": "https://stormtechinc.com/colonial-shutters/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "sunshinestategutters.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://sunshinestategutters.com/about/",
+          "finalUrl": "https://sunshinestategutters.com/about/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "superiorscapesgulfcoast.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://superiorscapesgulfcoast.com/irrigation-sprinkler-repair",
+          "finalUrl": "https://superiorscapesgulfcoast.com/irrigation-sprinkler-repair",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "superiorsepticsewer.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.superiorsepticsewer.com/septic-tank-repair-maintenance",
+          "finalUrl": "https://www.superiorsepticsewer.com/septic-tank-repair-maintenance",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "superiorservice247.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.superiorservice247.com/residential-services/generators",
+          "finalUrl": "https://www.superiorservice247.com/residential-services/generators",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "superiorspray.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.superiorspray.com/locations/okaloosa-county/crestview",
+          "finalUrl": "https://www.superiorspray.com/locations/okaloosa-county/crestview",
+          "httpStatus": "404"
+        }
+      ]
+    },
+    {
+      "domain": "superiorsprinkler.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://superiorsprinkler.com/",
+          "finalUrl": "https://superiorsprinkler.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "tampabayguttersinc.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://tampabayguttersinc.com/contact-us/",
+          "finalUrl": "https://tampabayguttersinc.com/contact-us/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://tampabayguttersinc.com/",
+          "finalUrl": "https://tampabayguttersinc.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "tampadriveway.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://tampadriveway.com/service-areas/clearwater-driveway-repair/",
+          "finalUrl": "https://tampadriveway.com/service-areas/clearwater-driveway-repair/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "tandaamericancarcare.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://tandaamericancarcare.com/",
+          "finalUrl": "https://tandaamericancarcare.com/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://tandaamericancarcare.com/about-us/",
+          "finalUrl": "https://tandaamericancarcare.com/about-us/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "teddybearservices.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.teddybearservices.com/water-and-flood-damage",
+          "finalUrl": "https://www.teddybearservices.com/water-and-flood-damage",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.teddybearservices.com/flooring-services",
+          "finalUrl": "https://www.teddybearservices.com/flooring-services",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.teddybearservices.com/about",
+          "finalUrl": "https://www.teddybearservices.com/about",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.teddybearservices.com/contact",
+          "finalUrl": "https://www.teddybearservices.com/contact",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.teddybearservices.com/",
+          "finalUrl": "https://www.teddybearservices.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "tempcopestcontrol.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://tempcopestcontrol.com/",
+          "finalUrl": "https://tempcopestcontrol.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "thatgaragedoorguyllc.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://www.thatgaragedoorguyllc.com/",
+          "finalUrl": "https://www.thatgaragedoorguyllc.com/",
+          "httpStatus": "404"
+        }
+      ]
+    },
+    {
+      "domain": "theamericanseptic.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://theamericanseptic.com/",
+          "finalUrl": "https://theamericanseptic.com/",
+          "httpStatus": "403"
+        }
+      ]
+    },
+    {
+      "domain": "theappliancecenterpc.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://www.theappliancecenterpc.com/locations",
+          "finalUrl": "https://www.theappliancecenterpc.com/locations",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.theappliancecenterpc.com/about-us",
+          "finalUrl": "https://www.theappliancecenterpc.com/about-us",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.theappliancecenterpc.com/locations/the-appliance-center",
+          "finalUrl": "https://www.theappliancecenterpc.com/locations/the-appliance-center",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.theappliancecenterpc.com/",
+          "finalUrl": "https://www.theappliancecenterpc.com/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.theappliancecenterpc.com/contact-us",
+          "finalUrl": "https://www.theappliancecenterpc.com/contact-us",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "theappliancesolution.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.theappliancesolution.com/",
+          "finalUrl": "https://www.theappliancesolution.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "thegaragedoorauthorityflorida.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://thegaragedoorauthorityflorida.com/contact/",
+          "finalUrl": "https://thegaragedoorauthorityflorida.com/contact/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "tidaltouchpaint.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://tidaltouchpaint.com/get-quote/",
+          "finalUrl": "https://tidaltouchpaint.com/get-quote/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://tidaltouchpaint.com/coastal-exterior-painting/",
+          "finalUrl": "https://tidaltouchpaint.com/coastal-exterior-painting/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "tiresetcllc.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://www.tiresetcllc.com/",
+          "finalUrl": "https://www.tiresetcllc.com/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.tiresetcllc.com/About",
+          "finalUrl": "https://www.tiresetcllc.com/About",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.tiresetcllc.com/Contact/Find-Us",
+          "finalUrl": "https://www.tiresetcllc.com/Contact/Find-Us",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "tolesbuilders.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://www.tolesbuilders.com/service/1/painting",
+          "finalUrl": "https://www.tolesbuilders.com/service/1/painting",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.tolesbuilders.com/about",
+          "finalUrl": "https://www.tolesbuilders.com/about",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "tolesremodeling.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://tolesremodeling.com/",
+          "finalUrl": "https://tolesremodeling.com/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://tolesremodeling.com/contact-us/",
+          "finalUrl": "https://tolesremodeling.com/contact-us/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "topgutterusa.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://www.topgutterusa.com/about/",
+          "finalUrl": "https://www.topgutterusa.com/about/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "totalseptic.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.totalseptic.com/about-us/",
+          "finalUrl": "https://www.totalseptic.com/about-us/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "tristateappliancerepair.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://www.tristateappliancerepair.com/",
+          "finalUrl": "https://www.tristateappliancerepair.com/",
+          "httpStatus": "404"
+        }
+      ]
+    },
+    {
+      "domain": "tropicalsunpools.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.tropicalsunpools.com/pools-pace-fl",
+          "finalUrl": "https://www.tropicalsunpools.com/pools-pace-fl",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "trotmanbrothersroofing.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.trotmanbrothersroofing.com/services/kitchen-bathroom-remodeling/",
+          "finalUrl": "https://www.trotmanbrothersroofing.com/services/kitchen-bathroom-remodeling/",
+          "httpStatus": "403"
+        }
+      ]
+    },
+    {
+      "domain": "turnkeyroofer.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://www.turnkeyroofer.com/about/",
+          "finalUrl": "https://www.turnkeyroofer.com/about/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "twostepauto.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.twostepauto.com/",
+          "finalUrl": "https://www.twostepauto.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "uniquecollisioncenter.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://uniquecollisioncenter.com/",
+          "finalUrl": "https://uniquecollisioncenter.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "valentineautomotive.net",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://valentineautomotive.net/",
+          "finalUrl": "https://valentineautomotive.net/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://valentineautomotive.net/services/",
+          "finalUrl": "https://valentineautomotive.net/services/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "voltech-electric.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://www.voltech-electric.com/",
+          "finalUrl": "https://www.voltech-electric.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "walkerstripling.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://walkerstripling.com/painting/",
+          "finalUrl": "https://walkerstripling.com/painting/",
+          "httpStatus": "406"
+        }
+      ]
+    },
+    {
+      "domain": "washworksdothan.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://www.washworksdothan.com/",
+          "finalUrl": "https://www.washworksdothan.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "wheelhousedesignco.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://wheelhousedesignco.com/",
+          "finalUrl": "https://wheelhousedesignco.com/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.wheelhousedesignco.com/services/tile-flooring",
+          "finalUrl": "https://www.wheelhousedesignco.com/services/tile-flooring",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "whyubugginpestcontrol.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.whyubugginpestcontrol.com/",
+          "finalUrl": "https://www.whyubugginpestcontrol.com/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.wubpc.com/",
+          "finalUrl": "https://www.whyubugginpestcontrol.com/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "windowsourcegulfcoast.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://windowsourcegulfcoast.com/impact-windows/",
+          "finalUrl": "https://windowsourcegulfcoast.com/impact-windows/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "windowworld.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://www.windowworld.com/stores/mississippi/gulfport-5",
+          "finalUrl": "https://www.windowworld.com/stores/mississippi/gulfport-5",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "windowworldsouthernms.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://windowworldsouthernms.com/locations/gulfport-ms/",
+          "finalUrl": "https://windowworldsouthernms.com/locations/gulfport-ms/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "winwithallsouth.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://winwithallsouth.com/service-support/",
+          "finalUrl": "https://winwithallsouth.com/service-support/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://winwithallsouth.com/about-us/",
+          "finalUrl": "https://winwithallsouth.com/about-us/",
+          "httpStatus": "404"
+        }
+      ]
+    },
+    {
+      "domain": "wiseenviro.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://www.wiseenviro.com/services/septic/",
+          "finalUrl": "https://www.wiseenviro.com/services/septic/",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.wiseenviro.com/about-us/",
+          "finalUrl": "https://www.wiseenviro.com/about-us/",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "wrenvironmental.com",
+      "baselineDomain": false,
+      "checks": [
+        {
+          "url": "https://www.wrenvironmental.com/blog/2025/march/wind-river-environmental-acquires-aa-cut-rate-se/",
+          "finalUrl": "https://www.wrenvironmental.com/blog/2025/march/wind-river-environmental-acquires-aa-cut-rate-se/",
+          "httpStatus": "403"
+        }
+      ]
+    },
+    {
+      "domain": "xtremefl.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.xtremefl.com/septic-tanks",
+          "finalUrl": "https://www.xtremefl.com/septic-tanks",
+          "httpStatus": "200"
+        }
+      ]
+    },
+    {
+      "domain": "zebwattsseptic.com",
+      "baselineDomain": true,
+      "checks": [
+        {
+          "url": "https://www.zebwattsseptic.com/septic-system-installation",
+          "finalUrl": "https://www.zebwattsseptic.com/septic-tank-installation",
+          "httpStatus": "200"
+        },
+        {
+          "url": "https://www.zebwattsseptic.com/septic-system-specialists",
+          "finalUrl": "https://www.zebwattsseptic.com/septic-services",
+          "httpStatus": "200"
+        }
+      ]
+    }
+  ]
+}
