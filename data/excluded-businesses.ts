@@ -543,6 +543,8 @@ export const excludedWebsiteDomains = [
   'universalcollision.com',
   'ibpmiami.com',
   'ibppanhandle.com',
+  // Installed Building Products acquired this brand in 2020.
+  'nationwidegutter.com',
   'ibptampa.com',
   'ibpwestpalm.com',
   'koalainsulation.com',
