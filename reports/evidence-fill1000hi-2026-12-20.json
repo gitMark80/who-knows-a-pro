@@ -1,0 +1,2694 @@
+{
+  "baselineCommit": "f8e6993d0646dc7342d15ffcd442f4b87d211e6e",
+  "baselineTree": "e14b4626d6c9dd0676d5efb28c51da730365dd24",
+  "previousCheckpoint": "progress-fill1000hh-2026-12-20.md",
+  "date": "2026-12-20",
+  "activeCities": 40,
+  "visibleCategories": 28,
+  "hiddenCategories": 12,
+  "productionReleases": [
+    {
+      "parent": "f8e6993d0646dc7342d15ffcd442f4b87d211e6e",
+      "tree": "b205713606143fcd22bf282c73ba3f3d14b62677",
+      "sha": "8e42074f2ebe1f3dac554acab238b0b5593f5c2d",
+      "placementsThrough": 11,
+      "vercel": {
+        "id": "dpl_7vcvhkc32QJeh5wUWqMiW7kgRaDU",
+        "state": "READY",
+        "inspectorUrl": "https://vercel.com/restless-faith-media/who-knows-a-pro/7vcvhkc32QJeh5wUWqMiW7kgRaDU"
+      },
+      "ci": {
+        "id": 50653985586,
+        "status": "completed",
+        "conclusion": "cancelled"
+      }
+    },
+    {
+      "parent": "8e42074f2ebe1f3dac554acab238b0b5593f5c2d",
+      "tree": "93da2f092548110859f853bbedaf6b8dcc54107b",
+      "sha": "826a5d46f8ce68d5cae36e5e131f407eb89db4b0",
+      "placementsThrough": 11,
+      "vercel": {
+        "id": "dpl_XL67YDjyv27rzBm83wVjJTA6Cxo2",
+        "state": "READY",
+        "inspectorUrl": "https://vercel.com/restless-faith-media/who-knows-a-pro/XL67YDjyv27rzBm83wVjJTA6Cxo2"
+      },
+      "ci": {
+        "id": 50654148161,
+        "status": "completed",
+        "conclusion": "success"
+      }
+    },
+    {
+      "parent": "826a5d46f8ce68d5cae36e5e131f407eb89db4b0",
+      "tree": "260b5a9fba20adb857f1e908922c998118557594",
+      "sha": "30414703e029f18185e3fec2a0198f6a16023081",
+      "placementsThrough": 15,
+      "vercel": {
+        "id": "dpl_AHCSEoDetdsLDfsTZXk2tsXm2eVf",
+        "state": "READY",
+        "inspectorUrl": "https://vercel.com/restless-faith-media/who-knows-a-pro/AHCSEoDetdsLDfsTZXk2tsXm2eVf"
+      },
+      "ci": {
+        "id": 50654791495,
+        "status": "in_progress",
+        "conclusion": null
+      }
+    }
+  ],
+  "coverage": {
+    "publicPages": 1120,
+    "displayedAtLeast20": 346,
+    "displayedBelow20": 774,
+    "displayedEmpty": 0,
+    "displayedDeficit": 5164,
+    "verifiedAtLeast20": 0,
+    "confirmedBelow20": 843,
+    "confirmedQualifyingEmpty": 1,
+    "qualifyingCountUnknown": 1111,
+    "minimumQualifyingDeficit": 5625,
+    "exactQualifyingDeficit": null
+  },
+  "liveVerifiedNewBusinesses": 8,
+  "liveVerifiedNewBusinessPlacements": 9,
+  "liveVerifiedExistingBusinessPlacements": 5,
+  "shortfallTo1000": 992,
+  "qualifyingPlacementsCommitted": 14,
+  "qualifyingPlacementsDeployed": 14,
+  "placementsLiveVerified": 14,
+  "placementsAwaitingDeployment": 0,
+  "placementsAwaitingLiveVerification": 0,
+  "withdrawnNationalPlacements": 1,
+  "withdrawalAwaitingLiveVerification": 0,
+  "baselineNationalPlacementsSuppressed": 1,
+  "nationalBrandCorrection": {
+    "rules": [
+      {
+        "domain": "gulfcoastinsulation.com",
+        "name": "Gulf Coast Insulation",
+        "ownershipSources": [
+          "https://investors.installedbuildingproducts.com/node/9656",
+          "https://gulfcoastinsulation.com/privacy-policy/",
+          "https://gulfcoastinsulation.com/insulation/fiberglass/"
+        ],
+        "baselinePlacements": [
+          {
+            "city": "crestview-fl",
+            "category": "insulation"
+          }
+        ],
+        "withdrawnRunPlacements": [
+          {
+            "city": "fort-walton-beach-fl",
+            "category": "insulation"
+          }
+        ]
+      }
+    ],
+    "publicEvidence": {
+      "baselinePlacementAbsent": true,
+      "withdrawnPlacementAbsent": true,
+      "pages": [
+        {
+          "status": 200,
+          "url": "https://whoknowsapro.com/crestview-fl/insulation",
+          "count": 20,
+          "present": false
+        },
+        {
+          "status": 200,
+          "url": "https://whoknowsapro.com/fort-walton-beach-fl/insulation",
+          "count": 20,
+          "present": false
+        }
+      ],
+      "search": {
+        "name": "Gulf Coast Insulation",
+        "status": 200,
+        "url": "https://whoknowsapro.com/api/business-search?q=Gulf+Coast+Insulation",
+        "results": [
+          {
+            "slug": "superior-insulation-of-the-gulf-coast-biloxi-ms-insulation",
+            "name": "Superior Insulation of the Gulf Coast",
+            "claimed": false,
+            "places": [
+              "Biloxi, MS",
+              "Mobile, AL",
+              "Gulfport, MS"
+            ],
+            "categories": [
+              "Insulation"
+            ]
+          }
+        ]
+      },
+      "profile": [
+        404,
+        "https://whoknowsapro.com/business/gulf-coast-insulation"
+      ]
+    }
+  },
+  "researchDomainsScreened": 287,
+  "researchDecisions": 31,
+  "pendingCandidateRecords": 188,
+  "researchPendingThisRun": 15,
+  "historicalFlagsAdded": 57,
+  "historicalFlags": 425,
+  "historicalEntriesReviewed": 60,
+  "reconciliationExceptions": [],
+  "verificationScope": "Fixed generated baseline plus the public directory, which cannot enumerate private submissions.",
+  "verificationChecks": {
+    "qualification": "passed",
+    "catalog": "passed",
+    "approvalAndNonTest": "passed",
+    "claimsAndBillingRegression": "passed"
+  },
+  "researchUrlChecks": [
+    {
+      "url": "https://www.850garagedoors.com/crestview/garage-door-installation/",
+      "status": 200,
+      "final": "https://www.850garagedoors.com/crestview/garage-door-installation/",
+      "title": "Garage Door Installation Crestview, FL"
+    },
+    {
+      "url": "https://gulfcoastshutter.com/locations/crestview/",
+      "status": 200,
+      "final": "https://gulfcoastshutter.com/locations/crestview/",
+      "title": "Crestview, FL Location - Gulf Coast Shutter"
+    },
+    {
+      "url": "https://www.hometowngaragenwfl.com/contact-us",
+      "status": 200,
+      "final": "https://www.hometowngaragenwfl.com/contact-us",
+      "title": "Contact Us | Hometown Garage Doors LLC | Crestview, FL"
+    },
+    {
+      "url": "https://www.hometowngaragedoorsnf.com/",
+      "status": 200,
+      "final": "https://www.hometowngaragedoorsnf.com/",
+      "title": "Residential Garage Doors - Crestview, FL - HOMETOWN GARAGE DOORS, Co."
+    },
+    {
+      "url": "https://www.hometowngaragenwfl.com/",
+      "status": 200,
+      "final": "https://www.hometowngaragenwfl.com/",
+      "title": "Hometown Garage Doors LLC | Crestview, FL | Garage Door Contractor"
+    },
+    {
+      "url": "https://disasterappliancemaster.com/services/",
+      "status": 200,
+      "final": "https://disasterappliancemaster.com/services/",
+      "title": "Services - Disaster Appliance Master"
+    },
+    {
+      "url": "https://purvisappliancerepair.com/",
+      "status": 200,
+      "final": "https://purvisappliancerepair.com/",
+      "title": ""
+    },
+    {
+      "url": "https://hasdestin.com/",
+      "status": 200,
+      "final": "https://hasdestin.com/",
+      "title": "Home Appliance Services of Destin"
+    },
+    {
+      "url": "https://emeraldcoastapplianceservice.com/about-us/",
+      "status": 200,
+      "final": "https://emeraldcoastapplianceservice.com/about-us/",
+      "title": "Emerald Coast Appliance Service"
+    },
+    {
+      "url": "https://emeraldcoastapplianceservice.com/",
+      "status": 200,
+      "final": "https://emeraldcoastapplianceservice.com/",
+      "title": "Emerald Coast Appliance Service"
+    },
+    {
+      "url": "https://gulfcoastappliancefl.net/",
+      "status": 200,
+      "final": "https://gulfcoastappliancefl.net/",
+      "title": "Gulf Coast Appliance | 5-Star Rated Appliance Repair"
+    },
+    {
+      "url": "https://hasdestin.com/about-home-appliance-service/",
+      "status": 200,
+      "final": "https://hasdestin.com/about-home-appliance-service/",
+      "title": "About Home Appliance Service - Home Appliance Services of Destin"
+    },
+    {
+      "url": "https://hasdestin.com/home-appliance-repair-services/",
+      "status": 200,
+      "final": "https://hasdestin.com/home-appliance-repair-services/",
+      "title": "Home Appliance Repair Services - Home Appliance Services of Destin"
+    },
+    {
+      "url": "https://www.southerngaragedoorsllc.com/",
+      "status": 200,
+      "final": "https://www.southerngaragedoorsllc.com/",
+      "title": "Southern Garage Doors LLC / Same Day Garage Door Repair / Serving NW Florida"
+    },
+    {
+      "url": "https://www.southerngaragedoorsllc.com/about-us",
+      "status": 200,
+      "final": "https://www.southerngaragedoorsllc.com/about-us",
+      "title": "Southern Garage Doors LLC / All Garage Door Services"
+    },
+    {
+      "url": "https://www.southerngaragedoorsllc.com/contact-us",
+      "status": 200,
+      "final": "https://www.southerngaragedoorsllc.com/contact-us",
+      "title": "Southern Garage Doors LLC / FREE Estimates"
+    },
+    {
+      "url": "https://affordablegarage.repair/repairs/",
+      "status": 200,
+      "final": "https://affordablegarage.repair/repairs/",
+      "title": "Garage Door Repair | Affordable Garage Door Repair"
+    },
+    {
+      "url": "https://affordablegarage.repair/",
+      "status": 200,
+      "final": "https://affordablegarage.repair/",
+      "title": "Garage Door Company | Affordable Garage Door Repair"
+    },
+    {
+      "url": "https://gulflinegaragedoorexpert.com/service-areas/",
+      "status": 200,
+      "final": "https://gulflinegaragedoorexpert.com/service-areas/",
+      "title": "Garage Door Service Areas Around Mary Esther | Gulf Line"
+    },
+    {
+      "url": "https://www.johnsonpoolsinc.com/",
+      "status": 200,
+      "final": "https://www.johnsonpoolsinc.com/",
+      "title": "Johnson Pools Inc. | Pensacola, FL | Foley, AL | Pool Company"
+    },
+    {
+      "url": "https://www.johnsonpoolsinc.com/about",
+      "status": 200,
+      "final": "https://www.johnsonpoolsinc.com/about",
+      "title": "About Johnson Pools Inc. | Milton & Gulf Breeze, FL | Foley, AL"
+    },
+    {
+      "url": "https://www.aquapoolandpatio.com/services",
+      "status": 200,
+      "final": "https://www.aquapoolandpatio.com/services",
+      "title": "Swimming Pool Renovations | Aqua Pool & Patio | Fort Walton Beach, FL & Pensacola, FL"
+    },
+    {
+      "url": "https://www.aquapoolandpatio.com/new-in-ground-pool",
+      "status": 200,
+      "final": "https://www.aquapoolandpatio.com/new-in-ground-pool",
+      "title": "Pool & Patio Services - Aqua Pool & Patio |-Fort Walton Beach, FL & Pensacola, FL"
+    },
+    {
+      "url": "https://fnfpools.com/",
+      "status": 503,
+      "final": "https://fnfpools.com/",
+      "title": ""
+    },
+    {
+      "url": "https://phoenixservicellc.com/about-us/",
+      "status": 200,
+      "final": "https://phoenixservicellc.com/about-us/",
+      "title": "About Phoenix Pool Services | Crestview Pool Services"
+    },
+    {
+      "url": "https://southlandpoolandlawn.com/about-us/",
+      "status": 200,
+      "final": "https://southlandpoolandlawn.com/about-us/",
+      "title": "About us - Southland Pool & Lawn LLC"
+    },
+    {
+      "url": "https://whittonworks.com/",
+      "status": 200,
+      "final": "https://whittonworks.com/",
+      "title": "Pool Service & Repair in Crestview, FL | Whitton Works"
+    },
+    {
+      "url": "https://whittonworks.com/pool-cleaning/",
+      "status": 200,
+      "final": "https://whittonworks.com/pool-cleaning/",
+      "title": "Pool Service & Cleaning in Crestview, FL | Whitton Works"
+    },
+    {
+      "url": "https://whittonworks.com/meet-the-family/",
+      "status": 200,
+      "final": "https://whittonworks.com/meet-the-family/",
+      "title": "Meet the Whitton Family | Whitton Works"
+    },
+    {
+      "url": "https://www.southerntidepools.com/communities-and-map/florida-services-areas/crestview",
+      "status": 200,
+      "final": "https://www.southerntidepools.com/communities-and-map/florida-services-areas/crestview",
+      "title": "Crestview | Southern Tide Pools"
+    },
+    {
+      "url": "https://www.southerntidepools.com/about",
+      "status": 200,
+      "final": "https://www.southerntidepools.com/about",
+      "title": "About | Southern Tide Pools"
+    },
+    {
+      "url": "https://davesgaragedoors.net/",
+      "status": 200,
+      "final": "https://davesgaragedoors.net/",
+      "title": "Garage Door Services in Panama City, FL, Bay County"
+    },
+    {
+      "url": "https://sunshinegaragedoorrepair.com/panama-city-garage-door/",
+      "status": 200,
+      "final": "https://sunshinegaragedoorrepair.com/panama-city-garage-door-repair/",
+      "title": "Panama City Garage Door Repair — Same-Day Service"
+    },
+    {
+      "url": "https://bluepeakgaragedoor.com/",
+      "status": 200,
+      "final": "https://bluepeakgaragedoor.com/",
+      "title": "BluePeak Garage Door's Supply | Panama City, FL"
+    },
+    {
+      "url": "https://850-garage-doors.yolasite.com/",
+      "status": 403,
+      "final": "https://850-garage-doors.yolasite.com/",
+      "title": "Just a moment..."
+    },
+    {
+      "url": "https://icdatpestcontrol.com/about-us/",
+      "status": 200,
+      "final": "https://icdatpestcontrol.com/about-us/",
+      "title": "About Us – I Can do All Things Pest Control"
+    },
+    {
+      "url": "https://members.pcbeach.org/directory/Details/arrow-pest-service-1654906",
+      "status": 403,
+      "final": "https://members.pcbeach.org/directory/Details/arrow-pest-service-1654906",
+      "title": "Just a moment..."
+    },
+    {
+      "url": "https://elbrusconsulting.wordpress.com/",
+      "status": 200,
+      "final": "https://elbrusconsulting.wordpress.com/",
+      "title": "Florida Septic and Sewer | Septic Tank work serving Destin, Fort Walton Beach, Okaloosa and Walton Counties"
+    },
+    {
+      "url": "https://paceseptic.com/",
+      "status": 200,
+      "final": "https://paceseptic.com/",
+      "title": "Pace Septic | Pensacola Septic Services"
+    },
+    {
+      "url": "https://arnettseptic.com/",
+      "status": 200,
+      "final": "https://arnettseptic.com/",
+      "title": "arnettseptic.com"
+    },
+    {
+      "url": "https://www.zebwattsseptic.com/aboutus",
+      "status": 200,
+      "final": "https://www.zebwattsseptic.com/aboutus",
+      "title": "About Us | Zeb Watts Septic"
+    },
+    {
+      "url": "https://www.ocpeadensepticservice.com/",
+      "status": 200,
+      "final": "https://www.ocpeadensepticservice.com/",
+      "title": "Septic Tanks Pensacola, Milton & Gulf Breeze, FL | Septic Tank Pumping"
+    },
+    {
+      "url": "https://appliancedoctorfl.com/property-managers-and-trade-partners",
+      "status": 200,
+      "final": "https://appliancedoctorfl.com/property-managers-and-trade-partners",
+      "title": "Appliance Service for Property Managers | Appliance Doctor"
+    },
+    {
+      "url": "https://seasideapplianceworld.com/book-appointment/",
+      "status": 200,
+      "final": "https://seasideapplianceworld.com/book-appointment/",
+      "title": "Book an Appointment - Seaside Appliance World"
+    },
+    {
+      "url": "https://www.theappliancecenterpc.com/locations/the-appliance-center",
+      "status": 200,
+      "final": "https://www.theappliancecenterpc.com/locations/the-appliance-center",
+      "title": "The Appliance Center in Panama City, FL | The Appliance Cent..."
+    },
+    {
+      "url": "https://elliottsappliancellc.com/",
+      "status": 200,
+      "final": "https://elliottsappliancellc.com/",
+      "title": "Elliott's Appliance: Your Trusted Appliance Store"
+    },
+    {
+      "url": "https://appliancedoctorfl.com/appliance-repair",
+      "status": 200,
+      "final": "https://appliancedoctorfl.com/appliance-repair",
+      "title": "Appliance Repair Services, Bay County FL | Appliance Doctor"
+    },
+    {
+      "url": "https://appliancedoctorfl.com/",
+      "status": 200,
+      "final": "https://appliancedoctorfl.com/",
+      "title": "Appliance Repair & Gas Services in Panama City, FL"
+    },
+    {
+      "url": "https://innovativeelectric.com/30a-destin/backup-generators/",
+      "status": 403,
+      "final": "https://innovativeelectric.com/30a-destin/backup-generators/",
+      "title": "Just a moment..."
+    },
+    {
+      "url": "https://advantagehpe.com/grayton-beach-fl/",
+      "status": 200,
+      "final": "https://advantagehpe.com/grayton-beach-fl/",
+      "title": "HVAC, Plumbing & Electrical Services in Grayton Beach, FL | Advantage"
+    },
+    {
+      "url": "https://waltonelectricians.com/generator-installation/",
+      "status": 200,
+      "final": "https://waltonelectricians.com/generator-installation/",
+      "title": "Portable and Whole Home Generator Installation Santa Rosa Beach FL – Walton Electric"
+    },
+    {
+      "url": "https://advantagehpe.com/generator-installation/",
+      "status": 200,
+      "final": "https://advantagehpe.com/generator-installation/",
+      "title": "Generator Installation"
+    },
+    {
+      "url": "https://www.jefcoac.com/areas-we-serve",
+      "status": 200,
+      "final": "https://www.jefcoac.com/areas-we-serve",
+      "title": "Areas We Serve | JefCo Air Conditioning & Plumbing"
+    },
+    {
+      "url": "https://www.pensacolappliancerepair.com/contact-us",
+      "status": 200,
+      "final": "https://www.pensacolappliancerepair.com/contact-us",
+      "title": "Contact Emerald Coast Appliance Repair | Trusted Service"
+    },
+    {
+      "url": "https://www.pensacolappliancerepair.com/",
+      "status": 200,
+      "final": "https://www.pensacolappliancerepair.com/",
+      "title": "Emerald Coast Appliance Repair | APPLIANCE REPAIR pensacola | 18 E Garden St, Pensacola, FL, United States"
+    },
+    {
+      "url": "https://www.pensacolappliancerepair.com/pensacolaandperdidokey",
+      "status": 200,
+      "final": "https://www.pensacolappliancerepair.com/pensacolaandperdidokey",
+      "title": "Emerald Coast Appliance Repair - Pensacola, FL and Perdido Key, FL Appliance Repair"
+    },
+    {
+      "url": "https://www.paradiserepairpensacola.com/",
+      "status": 200,
+      "final": "https://www.paradiserepairpensacola.com/",
+      "title": "Paradise Appliance Repair | Pensacola FL | Refrigerator Repair"
+    },
+    {
+      "url": "https://www.pensacolappliancerepair.com/our-services",
+      "status": 200,
+      "final": "https://www.pensacolappliancerepair.com/our-services",
+      "title": "Emerald Coast Appliance Repair Services"
+    },
+    {
+      "url": "https://economyapplianceheatandair.com/services/appliance-repair",
+      "status": 200,
+      "final": "https://economyapplianceheatandair.com/services/appliance-repair",
+      "title": "Appliance Repair | Pensacola, FL | Economy Appliance Heat & Air"
+    },
+    {
+      "url": "https://icdatpestcontrol.com/",
+      "status": 200,
+      "final": "https://icdatpestcontrol.com/",
+      "title": "I Can do All Things Pest Control – Work Hard, Control Harder, LET US SPRAY!"
+    },
+    {
+      "url": "https://www.850garagedoors.com/",
+      "status": 200,
+      "final": "https://www.850garagedoors.com/",
+      "title": "Garage Door Repair Panama City FL | 850 Garage Doors"
+    },
+    {
+      "url": "https://southerngarageservices.com/",
+      "status": 200,
+      "final": "https://southerngarageservices.com/",
+      "title": "We're your #1 Garage Door Repair Experts - Southern Garage Door Service"
+    },
+    {
+      "url": "https://nationalgaragedooratlanta.com/atlanta-garage-door-repair/",
+      "status": 200,
+      "final": "https://nationalgaragedooratlanta.com/atlanta-garage-door-repair/",
+      "title": "Garage Door Repair in Atlanta, GA | Free Estimates"
+    },
+    {
+      "url": "https://xecutivegaragedoors.com/about",
+      "status": 200,
+      "final": "https://xecutivegaragedoors.com/about",
+      "title": "About Xecutive Garage Door | Metro Atlanta's Trusted Local Garage Door Team"
+    },
+    {
+      "url": "https://www.hawkgaragedoors.com/about",
+      "status": 200,
+      "final": "https://www.hawkgaragedoors.com/about",
+      "title": "About Hawk Garage Doors | Atlanta, GA"
+    },
+    {
+      "url": "https://www.all4seasonsgarages.com/about-us/",
+      "status": 200,
+      "final": "https://www.all4seasonsgarages.com/about-us/",
+      "title": "About Us - All Four Seasons Garage Doors"
+    },
+    {
+      "url": "https://colorsonparade.com/locations/new-orleans/new-orleans-la-paintless-dent-repair/",
+      "status": 200,
+      "final": "https://colorsonparade.com/locations/new-orleans/new-orleans-la-paintless-dent-repair/",
+      "title": "New Orleans, LA Paintless Dent Repair - Colors On Parade | A Body Shop Alternative"
+    },
+    {
+      "url": "https://www.gerbercollision.com/locations/new-orleans-edwards-ave-la",
+      "status": 200,
+      "final": "https://www.gerbercollision.com/locations/new-orleans-edwards-ave-la",
+      "title": "New Orleans / Edwards Ave LA Auto Body Repair"
+    },
+    {
+      "url": "https://www.gerbercollision.com/locations/new-orleans-carrollton-ave-la",
+      "status": 200,
+      "final": "https://www.gerbercollision.com/locations/new-orleans-carrollton-ave-la",
+      "title": "New Orleans / Carrollton Ave LA Auto Body Repair"
+    },
+    {
+      "url": "https://overheaddoorbatonrouge.com/",
+      "status": 200,
+      "final": "https://overheaddoorbatonrouge.com/",
+      "title": "Overhead Door™ Garage Doors & Repairs In Baton Rouge Area"
+    },
+    {
+      "url": "https://www.doortechbr.com/service-and-parts/",
+      "status": 200,
+      "final": "https://www.doortechbr.com/service-and-parts/",
+      "title": "Garage Door & Opener Repair in Baton Rouge | DOORTECH"
+    },
+    {
+      "url": "https://www.babinsgaragedoors.com/about-us",
+      "status": 200,
+      "final": "https://www.babinsgaragedoors.com/about-us",
+      "title": "A black and white icon of a man with stars coming out of his head."
+    },
+    {
+      "url": "https://www.wfgdoors.com/services/garage-door-repair",
+      "status": 200,
+      "final": "https://www.wfgdoors.com/services/garage-door-repair",
+      "title": "Residential Garage Door Repair in Louisiana | We Fix Garage Doors"
+    },
+    {
+      "url": "https://www.seohd.com/",
+      "status": 200,
+      "final": "https://www.seohd.com/",
+      "title": "Garage Door Company Baton Rouge | Overhead Door Service"
+    },
+    {
+      "url": "https://www.mattyoderconcrete.com/concrete-services",
+      "status": 200,
+      "final": "https://www.mattyoderconcrete.com/concrete-services",
+      "title": "Sarasota Concrete Services – MATT YODER CONCRETE – Concrete Driveways Slabs Sidewalks and Repair"
+    },
+    {
+      "url": "https://preferredpaversandconcrete.com/",
+      "status": 200,
+      "final": "https://preferredpaversandconcrete.com/",
+      "title": "Preferred Pavers & Concrete -"
+    },
+    {
+      "url": "https://abcocg.com/residential/",
+      "status": 200,
+      "final": "https://abcocg.com/residential/",
+      "title": "Residential Concrete Services - ABCO Construction Group"
+    },
+    {
+      "url": "https://armbuilderssarasota.com/services/concrete-foundations/",
+      "status": 502,
+      "final": "https://armbuilderssarasota.com/services/concrete-foundations/",
+      "title": ""
+    },
+    {
+      "url": "https://princeconcretecompany.com/contact/",
+      "status": 200,
+      "final": "https://princeconcretecompany.com/contact/",
+      "title": "Contact - Prince Concrete Company"
+    },
+    {
+      "url": "https://naplespaintandbodyshop.com/",
+      "status": 200,
+      "final": "https://naplespaintandbodyshop.com/",
+      "title": "Doug Brann Paint and Body Repair | Naples Auto Body Shop Since 1995"
+    },
+    {
+      "url": "https://naplesdentaway.com/",
+      "status": 200,
+      "final": "https://naplesdentaway.com/",
+      "title": "Mobile Paintless Dent Repair (PDR) - Naples Dent Away LLC"
+    },
+    {
+      "url": "https://www.craigslist.org/view/d/fort-myers-autobodymobiledent/af666cxa8dRvgMa4kawCPY",
+      "status": 200,
+      "final": "https://www.craigslist.org/view/d/fort-myers-autobodymobiledent/af666cxa8dRvgMa4kawCPY",
+      "title": "🔳 AUTO*BODY*MOBILE*DENT🔳 - automotive services - craigslist"
+    },
+    {
+      "url": "https://3gmt.com/electrical/",
+      "status": 200,
+      "final": "https://3gmt.com/electrical/",
+      "title": "Electrician Clearwater FL | Residential & Emergency"
+    },
+    {
+      "url": "https://www.reliantacguys.com/electrical/generators",
+      "status": 200,
+      "final": "https://www.reliantacguys.com/electrical/generators",
+      "title": "Generator Services in Clearwater | Reliant Electrical Expert"
+    },
+    {
+      "url": "https://www.climatedesign.com/electrical/generator/",
+      "status": 200,
+      "final": "https://www.climatedesign.com/electrical/generator/",
+      "title": "Whole-Home Generators in Central West Coast, FL | Climate Design"
+    },
+    {
+      "url": "https://www.climatedesign.com/electrical/",
+      "status": 200,
+      "final": "https://www.climatedesign.com/electrical/",
+      "title": "Electrical Services, Installation, and Repairs - Climate Design"
+    },
+    {
+      "url": "https://3gmt.com/electrical/services/generators/",
+      "status": 200,
+      "final": "https://3gmt.com/electrical/services/generators/",
+      "title": "Generator Installation Clearwater FL | 3GMT"
+    },
+    {
+      "url": "https://www.exoduselectric.com/service-area/electrician-st-petersburg-fl/",
+      "status": 200,
+      "final": "https://www.exoduselectric.com/service-area/electrician-st-petersburg-fl/",
+      "title": "Electricians St. Petersburg, FL | Generator Installation & Panel Upgrades"
+    },
+    {
+      "url": "https://www.sandd.io/",
+      "status": 200,
+      "final": "https://www.sandd.io/",
+      "title": "Tampa Electrician | Clearwater & St. Pete | SANDD Electric"
+    },
+    {
+      "url": "https://members.tbba.net/list/member/suncoast-power-solutions-8880",
+      "status": 403,
+      "final": "https://members.tbba.net/list/member/suncoast-power-solutions-8880",
+      "title": "Just a moment..."
+    },
+    {
+      "url": "https://pinellaselectric.com/about-us/",
+      "status": 200,
+      "final": "https://pinellaselectric.com/about-us/",
+      "title": "About Us – Pinellas Generator & Electric"
+    },
+    {
+      "url": "https://brockselectricllc.com/generator-installation-service/",
+      "status": 403,
+      "final": "https://brockselectricllc.com/generator-installation-service/",
+      "title": ""
+    },
+    {
+      "url": "https://advancedsprinklers.com/",
+      "status": 200,
+      "final": "https://advancedsprinklers.com/",
+      "title": "Advanced Sprinklers | Broward County Irrigation Experts"
+    },
+    {
+      "url": "https://superiorsprinkler.com/",
+      "status": 200,
+      "final": "https://superiorsprinkler.com/",
+      "title": "Superior Sprinkler Systems"
+    },
+    {
+      "url": "https://www.amj-irrigation.com/",
+      "status": 200,
+      "final": "https://www.amj-irrigation.com/",
+      "title": "Sprinkler & Irrigation Services in Royal Palm Beach, FL | AMJ Irrigation"
+    },
+    {
+      "url": "https://www.evergreensprinkler.net/",
+      "status": 200,
+      "final": "https://www.evergreensprinkler.net/",
+      "title": "Irrigation & Landscaping in & Around West Palm Beach, Palm Beach & Wellington, FL | Evergreen Sprinkler & Landscaping"
+    },
+    {
+      "url": "https://www.newleafirr.com/",
+      "status": 200,
+      "final": "https://www.newleafirr.com/",
+      "title": "Home | New Leaf Irrigation LLC"
+    },
+    {
+      "url": "https://insulateitfl.com/",
+      "status": 200,
+      "final": "https://insulateitfl.com/",
+      "title": ""
+    },
+    {
+      "url": "https://allianceairandheat.com/blown-in-insulation/",
+      "status": 200,
+      "final": "https://allianceairandheat.com/blown-in-insulation/",
+      "title": "Blown-In Insulation | Alliance Air & Heat"
+    },
+    {
+      "url": "https://southernfoaminsulation.com/locations/",
+      "status": 502,
+      "final": "https://southernfoaminsulation.com/locations/",
+      "title": ""
+    },
+    {
+      "url": "https://www.atticenergyexperts.com/about",
+      "status": 200,
+      "final": "https://www.atticenergyexperts.com/about",
+      "title": "About | Enhance Energy Efficiency Today — AtticEnergyExperts"
+    },
+    {
+      "url": "https://energysavingssystems.com/",
+      "status": 200,
+      "final": "https://energysavingssystems.com/",
+      "title": "Energy Savings systems"
+    },
+    {
+      "url": "https://bvdsepticjax.com/about",
+      "status": 200,
+      "final": "https://bvdsepticjax.com/about",
+      "title": ""
+    },
+    {
+      "url": "https://septicspecialistsllc.com/septic-system-installation",
+      "status": 200,
+      "final": "https://septicspecialistsllc.com/septic-system-installation",
+      "title": "Septic System Installation & Replacement in Jacksonville & Northeast Florida | Septic Specialists"
+    },
+    {
+      "url": "https://a1septicservicejax.com/",
+      "status": 200,
+      "final": "https://a1septicservicejax.com/",
+      "title": "A1 Septic Service"
+    },
+    {
+      "url": "https://www.jlsmithseptic.com/",
+      "status": 200,
+      "final": "https://www.jlsmithseptic.com/",
+      "title": "Septic Tank Contractor - Jacksonville, FL - JL Smith Septic Tank Services"
+    },
+    {
+      "url": "https://qualitysepticsystems.com/",
+      "status": 200,
+      "final": "https://qualitysepticsystems.com/",
+      "title": "Quality Septic Systems"
+    },
+    {
+      "url": "https://ironmanmetalsystem.com/",
+      "status": 200,
+      "final": "https://ironmanmetalsystem.com/",
+      "title": "Ironman Metal Systems | Gutters Mobile & Baldwin County AL"
+    },
+    {
+      "url": "https://www.southerngutterguys.com/about-us",
+      "status": 200,
+      "final": "https://www.southerngutterguys.com/about-us",
+      "title": "Gutters Daphne AL | Seamless Installation, Cleaning & Repair | Southern Gutters LLC"
+    },
+    {
+      "url": "https://www.doorandgutterpro.com/about-us/",
+      "status": 200,
+      "final": "https://www.doorandgutterpro.com/about-us/",
+      "title": "About Us - Door and Gutter Pro"
+    },
+    {
+      "url": "https://www.gulfbendgutters.com/",
+      "status": 200,
+      "final": "https://www.gulfbendgutters.com/",
+      "title": "Seamless Gutters Mobile, AL | Gulfbend Gutters"
+    },
+    {
+      "url": "https://quick-gutters.com/our-locations/mobile-al",
+      "status": 200,
+      "final": "https://quick-gutters.com/our-locations/mobile-al",
+      "title": "Mobile, AL Gutter Services | Gutters Quick"
+    },
+    {
+      "url": "https://www.expertinsulationgulfcoast.com/residential.htm",
+      "status": 200,
+      "final": "https://www.expertinsulationgulfcoast.com/residential.htm",
+      "title": "residential"
+    },
+    {
+      "url": "https://www.luasinsulation.com/gulfport",
+      "status": 200,
+      "final": "https://www.luasinsulation.com/gulfport",
+      "title": "Gulfport | Luas Insulation and Energy Consultants"
+    },
+    {
+      "url": "https://www.qualityinsulation.net/",
+      "status": 200,
+      "final": "https://www.qualityinsulation.net/",
+      "title": "Quality Insulating | Gulfport, MS | Quality Insulation"
+    },
+    {
+      "url": "https://www.expertinsulationgulfcoast.com/contact.htm",
+      "status": 200,
+      "final": "https://www.expertinsulationgulfcoast.com/contact.htm",
+      "title": "contact"
+    },
+    {
+      "url": "https://www.qualityinsulation.net/spray-foam-insulation",
+      "status": 200,
+      "final": "https://www.qualityinsulation.net/spray-foam-insulation",
+      "title": "Spray Foam Insulating | Gulfport, MS | Quality Insulation"
+    },
+    {
+      "url": "https://www.bmroofings.com/",
+      "status": 200,
+      "final": "https://www.bmroofings.com/",
+      "title": "Roofing Company in Florida | BM ROOFING LLC"
+    },
+    {
+      "url": "https://cdindmaint.com/",
+      "status": 200,
+      "final": "https://cdindmaint.com/",
+      "title": "Client Challenge"
+    },
+    {
+      "url": "https://www.ensec.net/where-we-service/",
+      "status": 403,
+      "final": "https://www.ensec.net/where-we-service/",
+      "title": "Just a moment..."
+    },
+    {
+      "url": "https://www.revolutionsmarinegulfcoast.com/",
+      "status": 502,
+      "final": "https://www.revolutionsmarinegulfcoast.com/",
+      "title": ""
+    },
+    {
+      "url": "https://restoritllc.com/pensacola-fl/",
+      "status": 200,
+      "final": "https://restoritllc.com/pensacola-fl/",
+      "title": "Pensacola, FL - Restoritllc.com"
+    },
+    {
+      "url": "https://www.bmroofings.com/services/",
+      "status": 404,
+      "final": "https://www.bmroofings.com/services/",
+      "title": "404 Not Found"
+    },
+    {
+      "url": "https://www.powercorestoration.com/",
+      "status": 200,
+      "final": "https://www.powercorestoration.com/",
+      "title": "Powerco Restoration - Water Damage Restoration - Mold Removal, Florida"
+    },
+    {
+      "url": "https://www.statewidegaragedoors.com/about",
+      "status": 200,
+      "final": "https://www.statewidegaragedoors.com/about",
+      "title": "About | Statewide Garage Doors"
+    },
+    {
+      "url": "https://www.hrgflorida.com/",
+      "status": 200,
+      "final": "https://www.hrgflorida.com/",
+      "title": "Hampton Restoration Group"
+    },
+    {
+      "url": "https://www.suncorsolar.com/",
+      "status": 200,
+      "final": "https://www.suncorsolar.com/",
+      "title": "Suncor Solar | Solar, Roofing & Restoration in Florida"
+    },
+    {
+      "url": "https://bioresponsecorp.com/",
+      "status": 200,
+      "final": "https://bioresponsecorp.com/",
+      "title": "BioResponse Restoration | Water, Fire & Mold Cleanup"
+    },
+    {
+      "url": "https://azurerestoration.com/",
+      "status": 200,
+      "final": "https://azurerestoration.com/cgi-sys/suspendedpage.cgi",
+      "title": "Expired Hosting"
+    },
+    {
+      "url": "https://revolutionsmarinegulfcoast.com/",
+      "status": 502,
+      "final": "https://revolutionsmarinegulfcoast.com/",
+      "title": ""
+    },
+    {
+      "url": "https://www.alabamatrollingmotors.com/all-services/",
+      "status": 200,
+      "final": "https://www.alabamatrollingmotors.com/cgi-sys/suspendedpage.cgi",
+      "title": "Account Suspended"
+    },
+    {
+      "url": "https://a-applianceservice.com/foley-al/",
+      "status": 502,
+      "final": "https://a-applianceservice.com/foley-al/",
+      "title": ""
+    },
+    {
+      "url": "https://appliance.partners/",
+      "status": 502,
+      "final": "https://appliance.partners/",
+      "title": ""
+    },
+    {
+      "url": "https://www.ensec.net/",
+      "status": 403,
+      "final": "https://www.ensec.net/",
+      "title": "Just a moment..."
+    },
+    {
+      "url": "https://www.wfgdoors.com/about",
+      "status": 200,
+      "final": "https://www.wfgdoors.com/about",
+      "title": "About We Fix Garage Doors | Louisiana Family Business"
+    },
+    {
+      "url": "https://www.wfgdoors.com/locations/baton-rouge-la",
+      "status": 200,
+      "final": "https://www.wfgdoors.com/locations/baton-rouge-la",
+      "title": "Baton Rouge Residential Garage Door Services | We Fix Garage Doors"
+    },
+    {
+      "url": "https://southerngarageservices.com/contact/",
+      "status": 200,
+      "final": "https://southerngarageservices.com/contact/",
+      "title": "Contact Us - Southern Garage Door Service"
+    },
+    {
+      "url": "https://septicspecialistsllc.com/about",
+      "status": 200,
+      "final": "https://septicspecialistsllc.com/about",
+      "title": "About Septic Specialists | Septic Services in Duval & St. Johns County"
+    },
+    {
+      "url": "https://septicspecialistsllc.com/contact",
+      "status": 200,
+      "final": "https://septicspecialistsllc.com/contact",
+      "title": "Contact Septic Specialists | Jacksonville FL Septic Services"
+    },
+    {
+      "url": "https://pinellaselectric.com/generators/",
+      "status": 404,
+      "final": "https://pinellaselectric.com/generators/",
+      "title": "Page not found – Pinellas Generator & Electric"
+    },
+    {
+      "url": "https://pinellaselectric.com/contact/",
+      "status": 200,
+      "final": "https://pinellaselectric.com/contact/",
+      "title": "Contact – Pinellas Generator & Electric"
+    },
+    {
+      "url": "https://brockselectricllc.com/",
+      "status": 403,
+      "final": "https://brockselectricllc.com/",
+      "title": ""
+    },
+    {
+      "url": "https://nelsonpoolsinc.com/privacy-policy/",
+      "status": 200,
+      "final": "https://nelsonpoolsinc.com/privacy-policy/",
+      "title": "Privacy Policy - Nelson Pools"
+    },
+    {
+      "url": "https://gulfcoastinsulation.com/privacy-policy/",
+      "status": 200,
+      "final": "https://gulfcoastinsulation.com/privacy-policy/",
+      "title": "Privacy Policy - Gulf Coast Insulation"
+    },
+    {
+      "url": "https://www.fortwaltonbeachinsulation.com/terms-of-service",
+      "status": 404,
+      "final": "https://www.fortwaltonbeachinsulation.com/terms-of-service",
+      "title": "Page Not Found"
+    },
+    {
+      "url": "https://www.fortwaltonbeachinsulation.com/privacy-policy",
+      "status": 200,
+      "final": "https://www.fortwaltonbeachinsulation.com/privacy-policy",
+      "title": "Privacy Policy | Fort Walton Beach Insulation"
+    },
+    {
+      "url": "https://pinellaselectric.com/generator-installation-maintenance/",
+      "status": 200,
+      "final": "https://pinellaselectric.com/generator-installation-maintenance/",
+      "title": "Generator Installation & Maintenance – Pinellas Generator & Electric"
+    },
+    {
+      "url": "https://www.wfgdoors.com/contact",
+      "status": 200,
+      "final": "https://www.wfgdoors.com/contact",
+      "title": "Contact We Fix Garage Doors | Baton Rouge & Lafayette"
+    },
+    {
+      "url": "https://www.wfgdoors.com/",
+      "status": 200,
+      "final": "https://www.wfgdoors.com/",
+      "title": "Garage Door Repair in Baton Rouge, LA | We Fix Garage Doors"
+    },
+    {
+      "url": "https://www.prestigeflooringstores.com/",
+      "status": 200,
+      "final": "https://www.prestigeflooringstores.com/",
+      "title": "Black badge with a white checkmark icon"
+    },
+    {
+      "url": "https://www.prestigeflooringstores.com/ronald-ronnie-cantrelle",
+      "status": 200,
+      "final": "https://www.prestigeflooringstores.com/ronald-ronnie-cantrelle",
+      "title": "Ronald \\\"Ronnie\\\" Cantrelle | Prestige Flooring"
+    },
+    {
+      "url": "https://www.suncorsolar.com/service-areas",
+      "status": 200,
+      "final": "https://www.suncorsolar.com/service-areas",
+      "title": "Service Areas: All of Florida | Suncor Solar"
+    },
+    {
+      "url": "https://www.statewidegaragedoors.com/serving-area",
+      "status": 200,
+      "final": "https://www.statewidegaragedoors.com/serving-area",
+      "title": "Garage Door Services Near You in Florida"
+    },
+    {
+      "url": "https://revolutionsmarinegulfcoast.com/service-area/",
+      "status": 502,
+      "final": "https://revolutionsmarinegulfcoast.com/service-area/",
+      "title": ""
+    },
+    {
+      "url": "https://www.anthonysapplianceal.com/",
+      "status": 200,
+      "final": "https://www.anthonysapplianceal.com/",
+      "title": "Home | Anthonys Appliance Service Inc"
+    },
+    {
+      "url": "https://a-applianceservice.com/",
+      "status": 502,
+      "final": "https://a-applianceservice.com/",
+      "title": ""
+    },
+    {
+      "url": "https://pelicanappliancerepair.com/about-us",
+      "status": 200,
+      "final": "https://pelicanappliancerepair.com/about-us",
+      "title": "Pelican Appliance Repair: Expert Appliance Repair Services"
+    },
+    {
+      "url": "https://www.coastalrepairsolutions.com/about/",
+      "status": 200,
+      "final": "https://www.coastalrepairsolutions.com/about/",
+      "title": "About - Coastal Repair Solutions"
+    },
+    {
+      "url": "https://atozmaintenance.jimdofree.com/",
+      "status": 200,
+      "final": "https://atozmaintenance.jimdofree.com/",
+      "title": "REFRIGERATORS,Washers, Dryers and MORE - atozmaintenance"
+    },
+    {
+      "url": "https://www.tvandappliancetechofmobile.com/",
+      "status": 200,
+      "final": "https://www.tvandappliancetechofmobile.com/",
+      "title": "Appliance Repair Service | Appliancetech Of Mobile | Mobile"
+    },
+    {
+      "url": "https://nelsonpoolsinc.com/",
+      "status": 200,
+      "final": "https://nelsonpoolsinc.com/",
+      "title": "Gunite and Fiberglass Pool Builders | Fairhope, AL | Nelson Pools"
+    },
+    {
+      "url": "https://www.bamapoolsinc.com/",
+      "status": 200,
+      "final": "https://www.bamapoolsinc.com/",
+      "title": "Pool Construction – Theodore, AL – Bama Pools Inc."
+    },
+    {
+      "url": "https://www.poolmasterservicesinc.com/construction",
+      "status": 200,
+      "final": "https://www.poolmasterservicesinc.com/construction",
+      "title": "Construction | Transform Your Backyard Now — Poolmaster Services, Inc."
+    },
+    {
+      "url": "https://www.buildzoom.com/contractor/marinho-s-pools-and-spas",
+      "status": 200,
+      "final": "https://www.buildzoom.com/contractor/marinho-s-pools-and-spas",
+      "title": "Marinho’s Pools and Spas | AL | Read Reviews + Get a Bid | BuildZoom"
+    },
+    {
+      "url": "https://www.guttersbydesign.com/",
+      "status": 200,
+      "final": "https://www.guttersbydesign.com/",
+      "title": "Seamless Gutter Installation | Gutters By Design"
+    },
+    {
+      "url": "https://www.customfitraingutters.com/gutter-installation-perdido-key-fl/",
+      "status": 200,
+      "final": "https://www.customfitraingutters.com/gutter-installation-perdido-key-fl",
+      "title": "Gutter Installation | Perdido Key, FL"
+    },
+    {
+      "url": "https://www.premierguttersllc.com/",
+      "status": 200,
+      "final": "https://www.premierguttersllc.com/",
+      "title": "Premier Gutters | Navarre, Milton & Pace, FL | Gutter Company"
+    },
+    {
+      "url": "https://www.premierguttersllc.com/perdido-key-fl",
+      "status": 200,
+      "final": "https://www.premierguttersllc.com/perdido-key-fl",
+      "title": "Perdido Key, FL | Gutter Installation & Repair Company | Premier Gutters"
+    },
+    {
+      "url": "https://duncancustomgutter.com/service-area/",
+      "status": 200,
+      "final": "https://duncancustomgutter.com/service-area/",
+      "title": "Service Area - Duncan Custom Gutter"
+    },
+    {
+      "url": "https://www.premierguttersllc.com/contact-us",
+      "status": 200,
+      "final": "https://www.premierguttersllc.com/contact-us",
+      "title": "Contact Us | Premier Gutters | Pensacola, Navarre & Gulf Breeze, FL"
+    },
+    {
+      "url": "https://30aappliance.wordpress.com/",
+      "status": 200,
+      "final": "https://30aappliance.wordpress.com/",
+      "title": "30A Appliance Repair LLC – In home appliance repair in Santa Rosa Beach and surrounding areas of Walton County, Florida"
+    },
+    {
+      "url": "https://www.davisappliances.com/",
+      "status": 200,
+      "final": "https://www.davisappliances.com/",
+      "title": "Davis Appliance | Household appliance service, parts, installation, and repair"
+    },
+    {
+      "url": "https://www.davisappliances.com/areas/",
+      "status": 200,
+      "final": "https://www.davisappliances.com/areas/",
+      "title": "Areas We Service | Davis Appliance"
+    },
+    {
+      "url": "https://www.davisappliances.com/contact-us/",
+      "status": 200,
+      "final": "https://www.davisappliances.com/contact-us/",
+      "title": "Contact Us Today | Davis Appliance"
+    },
+    {
+      "url": "https://www.calsappliancerepair.com/",
+      "status": 200,
+      "final": "https://www.calsappliancerepair.com/",
+      "title": "Appliance Repairs | Niceville, FL | Cal's Appliance Repair"
+    },
+    {
+      "url": "https://overheadgaragedoorpensacola.com/navarre/",
+      "status": 200,
+      "final": "https://overheadgaragedoorpensacola.com/navarre/",
+      "title": "Navarre - OGD™ Overhead Garage Door"
+    },
+    {
+      "url": "https://www.doorrepairnavarre.com/door-expert/",
+      "status": 200,
+      "final": "https://www.doorrepairnavarre.com/door-expert/",
+      "title": "Door Expert Navarre 🥇 - Commercial & Residential Door Experts"
+    },
+    {
+      "url": "https://poolready.com/locations/alabama/baldwin-county",
+      "status": 200,
+      "final": "https://poolready.com/locations/alabama/baldwin-county",
+      "title": "Pool Services in Baldwin County, Alabama"
+    },
+    {
+      "url": "https://www.islandpoolllc.com/",
+      "status": 200,
+      "final": "https://www.islandpoolllc.com/",
+      "title": "Island Pools - Pool Cleaning & Maintenance in Gulf Shores, Orange Beach & Fort Morgan"
+    },
+    {
+      "url": "https://www.southerntidepools.com/communities-and-map/alabama-services-areas/foley",
+      "status": 200,
+      "final": "https://www.southerntidepools.com/communities-and-map/alabama-services-areas/foley",
+      "title": "Pool Cleaning in Foley, AL | Southern Tide Pools"
+    },
+    {
+      "url": "https://www.alabamapoolworks.com/contact-us",
+      "status": 200,
+      "final": "https://www.alabamapoolworks.com/contact-us",
+      "title": "Contact Us | Alabama Poolworks – Serving Foley & Fairhope, AL"
+    },
+    {
+      "url": "https://www.ronniespaintbody.com/",
+      "status": 200,
+      "final": "https://www.ronniespaintbody.com/",
+      "title": "24 Hour Wrecker Service.  Ronnie's Paint and Body Shop"
+    },
+    {
+      "url": "https://brianstireandauto.com/",
+      "status": 200,
+      "final": "https://brianstireandauto.com/",
+      "title": "Brian's Tire & Auto | Tires & Auto Repair in Dothan, AL"
+    },
+    {
+      "url": "https://www.southerntreadllc.com/",
+      "status": 200,
+      "final": "https://www.southerntreadllc.com/",
+      "title": "Auto Repair & Tires in Dothan, AL | Southern Tread"
+    },
+    {
+      "url": "https://dothantire.com/",
+      "status": 200,
+      "final": "https://dothantire.com/",
+      "title": "Reliable Auto Repair & Tires in Dothan, AL | Dothan Auto and Tire"
+    },
+    {
+      "url": "https://www.jnjcollision.com/",
+      "status": 200,
+      "final": "https://www.jnjcollision.com/",
+      "title": "J & J Collision LLC  (Johnson Paint & Body Shop)"
+    },
+    {
+      "url": "https://www.davisbodyshop.co/",
+      "status": 200,
+      "final": "https://davisbodyshop.co/",
+      "title": "Davis Body Shop | Auto Collision Repair in Dothan, AL"
+    },
+    {
+      "url": "https://kennedytreeservicems.com/about_us/",
+      "status": 200,
+      "final": "https://kennedytreeservicems.com/about_us/",
+      "title": "Kennedy Tree Service | Tree Removal Company | Biloxi, MS"
+    },
+    {
+      "url": "https://www.mcclainstreeexperts.com/about-us",
+      "status": 200,
+      "final": "https://www.mcclainstreeexperts.com/about-us",
+      "title": "About | McClain’s Tree Experts | Ocean Springs, Mississippi"
+    },
+    {
+      "url": "https://stognertreeandlandimprovement.com/",
+      "status": 200,
+      "final": "https://stognertreeandlandimprovement.com/",
+      "title": "stognertreeandlandimprovement"
+    },
+    {
+      "url": "https://taylortreeco.com/contact",
+      "status": 200,
+      "final": "https://taylortreeco.com/contact",
+      "title": "Contact | Biloxi, MS | Taylor Tree Co."
+    },
+    {
+      "url": "https://www.wrightstreeserviceinc.com/",
+      "status": 200,
+      "final": "https://www.wrightstreeserviceinc.com/",
+      "title": "Tree Service | Biloxi, MS | Wright's Tree Service Inc."
+    },
+    {
+      "url": "https://harrisoncountyms.com/listing/jrg-landscaping-irrigation/",
+      "status": 200,
+      "final": "https://harrisoncountyms.com/listing/jrg-landscaping-irrigation/",
+      "title": "JRG Landscaping & Irrigation — Harrison County MS"
+    },
+    {
+      "url": "https://jrglandscapingandirrigation.com/Accessibility?domain=jrglandscapingandirrigation",
+      "status": 200,
+      "final": "https://jrglandscapingandirrigation.com/Accessibility?domain=jrglandscapingandirrigation",
+      "title": "JRG Landscaping & Irrigation - Gulfport, MS"
+    },
+    {
+      "url": "https://bizstanding.com/p/t%2Bj%27s%2Blawn%2B%2Bgarden%2Bservice-186732478",
+      "status": 403,
+      "final": "https://bizstanding.com/p/t%2Bj%27s%2Blawn%2B%2Bgarden%2Bservice-186732478",
+      "title": "Just a moment..."
+    },
+    {
+      "url": "https://www.betterviewlawn.com/",
+      "status": 503,
+      "final": "https://www.betterviewlawn.com/",
+      "title": ""
+    },
+    {
+      "url": "https://garagedoorrepairtallahassee.net/about-us/",
+      "status": 503,
+      "final": "https://garagedoorrepairtallahassee.net/about-us/",
+      "title": ""
+    },
+    {
+      "url": "https://garagedoorsrepairtallahassee.com/about-us/",
+      "status": 503,
+      "final": "https://garagedoorsrepairtallahassee.com/about-us/",
+      "title": ""
+    },
+    {
+      "url": "https://www.vortexdoorstallahassee.com/our-story/",
+      "status": 200,
+      "final": "https://www.vortexdoorstallahassee.com/our-story/",
+      "title": "About Vortex Doors of Tallahassee | Garage Door Company"
+    },
+    {
+      "url": "https://www.vortexdoorstallahassee.com/location/",
+      "status": 200,
+      "final": "https://www.vortexdoorstallahassee.com/location/",
+      "title": "Service Areas | Vortex Doors of Tallahassee"
+    },
+    {
+      "url": "https://www.vortexdoorstallahassee.com/",
+      "status": 200,
+      "final": "https://www.vortexdoorstallahassee.com/",
+      "title": "Vortex Doors of Tallahassee | Garage & Commercial Doors"
+    },
+    {
+      "url": "https://www.accessdoorcompany.com/tallahassee-fl/services/garage-door-installation/",
+      "status": 403,
+      "final": "https://www.accessdoorcompany.com/tallahassee-fl/services/garage-door-installation/",
+      "title": "Just a moment..."
+    },
+    {
+      "url": "https://rivercity225.com/landscape-irrigation-sprinkler-systems/",
+      "status": 200,
+      "final": "https://rivercity225.com/landscape-irrigation-sprinkler-systems/",
+      "title": "Landscape Irrigation, Sprinklers & Drip Systems | Baton Rouge, Livingston, Ascension"
+    },
+    {
+      "url": "https://groundcontrolbr.com/irrigation/",
+      "status": 502,
+      "final": "https://groundcontrolbr.com/irrigation/",
+      "title": ""
+    },
+    {
+      "url": "https://www.greenseasons.us/irrigation.html",
+      "status": 200,
+      "final": "https://www.greenseasons.us/irrigation.html",
+      "title": "Irrigation Repair & Installation | Baton Rouge & New Orleans"
+    },
+    {
+      "url": "https://www.persaclawn.com/drainage-and-irrigation",
+      "status": 200,
+      "final": "https://www.persaclawn.com/drainage-and-irrigation",
+      "title": "Drainage and Irrigation — Persac Lawn and Landscape"
+    },
+    {
+      "url": "https://www.whenappearancematters.com/irrigation-automation-lafayette",
+      "status": 200,
+      "final": "https://www.whenappearancematters.com/irrigation-automation-lafayette",
+      "title": "Sprinkler Automation"
+    },
+    {
+      "url": "https://www.whenappearancematters.com/sprinkler-services-lafayette",
+      "status": 200,
+      "final": "https://www.whenappearancematters.com/sprinkler-services-lafayette",
+      "title": "Oliviers Professional Sprinkler Services"
+    },
+    {
+      "url": "https://www.coastalrepairsolutions.com/",
+      "status": 200,
+      "final": "https://www.coastalrepairsolutions.com/",
+      "title": "Home - Coastal Repair Solutions"
+    },
+    {
+      "url": "https://www.birminghameliteconcrete.com/about",
+      "status": 503,
+      "final": "https://www.birminghameliteconcrete.com/about",
+      "title": ""
+    },
+    {
+      "url": "https://qualityconcretebirmingham.com/",
+      "status": 200,
+      "final": "https://qualityconcretebirmingham.com/",
+      "title": "Quality Concrete Birmingham | Concrete Contractor Birmingham, AL"
+    },
+    {
+      "url": "https://naffconcreteandconstruction.com/",
+      "status": 200,
+      "final": "https://naffconcreteandconstruction.com/",
+      "title": "Naff Concrete & Construction | Concrete Contractor in Birmingham"
+    },
+    {
+      "url": "https://www.sanchezremodelingandroofing.com/concrete-services/",
+      "status": 200,
+      "final": "https://www.sanchezremodelingandroofing.com/concrete-services/",
+      "title": "Concrete Services | Birmingham, AL | Sanchez Construction, Remodeling & Services"
+    },
+    {
+      "url": "https://vanguardconcretebirmingham.com/",
+      "status": 200,
+      "final": "https://vanguardconcretebirmingham.com/",
+      "title": "Vanguard Concrete Birmingham | Concrete Contractors | Birmingham, AL"
+    },
+    {
+      "url": "https://acecontractorsinc.generacdealers.com/",
+      "status": 403,
+      "final": "https://acecontractorsinc.generacdealers.com/",
+      "title": "Site Unavailable"
+    },
+    {
+      "url": "https://www.agelectricllc.com/",
+      "status": 200,
+      "final": "https://www.agelectricllc.com/",
+      "title": "home | AG Electric, LLC | Biloxi Electrician | Gulfport electrician"
+    },
+    {
+      "url": "https://sealelectrical.com/",
+      "status": 200,
+      "final": "https://sealelectrical.com/",
+      "title": "Seal Electrical Inc - Gulfport, Biloxi and Long Beach Mississippi Electric Wiring Installation and Service"
+    },
+    {
+      "url": "https://ruscoelectric.com/",
+      "status": 200,
+      "final": "https://ruscoelectric.com/",
+      "title": "Electrical Installation Service in Biloxi, MS | Rusco Electric"
+    },
+    {
+      "url": "https://guiceelectric.com/generators/",
+      "status": 200,
+      "final": "https://guiceelectric.com/generators/",
+      "title": "Backup Power Generators | Ocean Springs, Vancleave, Pascagoula, Gulf Hills, MS | Guice Electric LLC"
+    },
+    {
+      "url": "https://mrelectric.com/gulfport/home-generators",
+      "status": 200,
+      "final": "https://mrelectric.com/gulfport/home-generators",
+      "title": "Home Backup Generator Installation Service in Gulfport | Mr. Electric"
+    },
+    {
+      "url": "https://www.sealtightfoam.com/",
+      "status": 200,
+      "final": "https://sealtightfoam.com/",
+      "title": "Home Page - Seal Tight Foam"
+    },
+    {
+      "url": "https://www.energycontrolinsulation.com/about-us",
+      "status": 200,
+      "final": "https://www.energycontrolinsulation.com/about-us",
+      "title": "A black and white icon of a medal with a star on it."
+    },
+    {
+      "url": "https://sealtightfoam.com/",
+      "status": 200,
+      "final": "https://sealtightfoam.com/",
+      "title": "Home Page - Seal Tight Foam"
+    },
+    {
+      "url": "https://southerninsulationco.com/contact/",
+      "status": 502,
+      "final": "https://southerninsulationco.com/contact/",
+      "title": ""
+    },
+    {
+      "url": "https://happyhomeinsulation.com/insulation-company-mobile-al/",
+      "status": 200,
+      "final": "https://happyhomeinsulation.com/insulation-company-mobile-al/",
+      "title": "Insulation Company in Mobile, AL | Happy Home Insulation"
+    },
+    {
+      "url": "https://cacdllc.com/",
+      "status": 200,
+      "final": "https://cacdllc.com/",
+      "title": "Coastal Alabama Construction – Best Local Contractor & Renovations"
+    },
+    {
+      "url": "https://concretebyprocon.com/",
+      "status": 200,
+      "final": "https://concretebyprocon.com/",
+      "title": "Best Concrete Contractor Baldwin County AL - Pro Con Decorative Concrete Company Foley AL"
+    },
+    {
+      "url": "https://easypourconcrete.com/concrete-driveways.html",
+      "status": 200,
+      "final": "https://easypourconcrete.com/concrete-driveways.html",
+      "title": "Concrete Driveways in Baldwin & Mobile Counties, AL | Easy Pour Concrete"
+    },
+    {
+      "url": "https://calldixie.com/residential/electric/generators/",
+      "status": 200,
+      "final": "https://calldixie.com/residential/electric/generators/",
+      "title": "Residential Backup Generators | Call Dixie Electric, Plumbing & Air"
+    },
+    {
+      "url": "https://ecopoweron.com/residential-electrician-montgomery/generators/",
+      "status": 200,
+      "final": "https://www.ecopoweron.com/",
+      "title": "Black house icon with a white window and roofline silhouette"
+    },
+    {
+      "url": "https://calldixie.com/montgomerygeneratorservices/",
+      "status": 200,
+      "final": "https://calldixie.com/montgomerygeneratorservices/",
+      "title": "Generator Services - Montgomery AL | Call Dixie"
+    },
+    {
+      "url": "https://www.airnowhvac.com/electrical-services/generators/",
+      "status": 403,
+      "final": "https://www.airnowhvac.com/electrical-services/generators/",
+      "title": "Just a moment..."
+    },
+    {
+      "url": "https://wardelectricllc.com/",
+      "status": 200,
+      "final": "https://wardelectricllc.com/",
+      "title": "Ward Electric - Montgomery Alabama"
+    },
+    {
+      "url": "https://www.abelelectricinc.com/faq",
+      "status": 200,
+      "final": "https://www.abelelectricinc.com/faq",
+      "title": "Electrician FAQ | Abel Electric | Phenix City & Columbus"
+    },
+    {
+      "url": "https://www.mrapplianceofauburn.com/",
+      "status": 200,
+      "final": "https://www.mrapplianceofauburn.com/",
+      "title": "Mr. Appliance of Auburn | Appliance Repair Services"
+    },
+    {
+      "url": "https://www.mrappliance.com/locations/alabama/auburn/",
+      "status": 200,
+      "final": "https://www.mrappliance.com/locations/alabama/auburn/",
+      "title": "Local Appliance Repair in Auburn, AL | Mr. Appliance®"
+    },
+    {
+      "url": "https://www.mrappliance.com/locations/alabama/auburn-university/",
+      "status": 200,
+      "final": "https://www.mrappliance.com/locations/alabama/auburn-university/",
+      "title": "Local Appliance Repair in Auburn University, AL | Mr. Appliance®"
+    },
+    {
+      "url": "https://www.mrappliance.com/locations/alabama/opelika/washing-machine-repair/",
+      "status": 200,
+      "final": "https://www.mrappliance.com/locations/alabama/opelika/washing-machine-repair/",
+      "title": "Washing Machine Repair in Opelika, AL | Mr. Appliance®"
+    },
+    {
+      "url": "https://applianceserviceauburn.com/contact",
+      "status": 200,
+      "final": "https://applianceserviceauburn.com/contact",
+      "title": "Contact — Appliance Service Auburn"
+    },
+    {
+      "url": "https://www.theauburnappliance.com/locations",
+      "status": 200,
+      "final": "https://www.theauburnappliance.com/locations",
+      "title": "Auburn Appliance | Appliance and Electronics Store in Auburn..."
+    },
+    {
+      "url": "https://www.andersonsflooringandblinds.net/",
+      "status": 200,
+      "final": "https://www.andersonsflooringandblinds.net/",
+      "title": "Anderson Flooring and Blinds | Blinds Plantation Shutters shades | Alabama"
+    },
+    {
+      "url": "https://www.jemisonwindowanddoor.com/about/",
+      "status": 200,
+      "final": "https://jemisonwindowanddoor.com/about/",
+      "title": "About Us - Jemison Window & Door"
+    },
+    {
+      "url": "https://www.hathcockonline.com/",
+      "status": 200,
+      "final": "https://www.hathcockonline.com/",
+      "title": "Windows, Gutters, Sunrooms & More | Hathcock Home Services"
+    },
+    {
+      "url": "https://restoration411.com/listing/hathcock-home-services/",
+      "status": 520,
+      "final": "https://restoration411.com/listing/hathcock-home-services/",
+      "title": "restoration411.com | 520: Web server is returning an unknown error"
+    },
+    {
+      "url": "https://www.windowworlddothan.com/about-us",
+      "status": 200,
+      "final": "https://www.windowworlddothan.com/about-us",
+      "title": "About Us | Window World of Dothan"
+    },
+    {
+      "url": "https://salvopools.com/",
+      "status": 200,
+      "final": "https://salvopools.com/",
+      "title": "Pool Builder in Tallahassee FL | Custom Pools by Salvo Pools"
+    },
+    {
+      "url": "https://salvopools.com/about/",
+      "status": 200,
+      "final": "https://salvopools.com/about/",
+      "title": "About Salvo Pools | Pool Builder in Tallahassee FL"
+    },
+    {
+      "url": "https://allaboutthesunshinestate.com/listing/salvo-pool-spa/",
+      "status": 200,
+      "final": "https://allaboutthesunshinestate.com/listing/salvo-pool-spa/",
+      "title": "Salvo Pool & Spa Tallahassee, FL - All About the Sunshine State"
+    },
+    {
+      "url": "https://peddiepoolsinc.com/",
+      "status": 200,
+      "final": "https://peddiepoolsinc.com/",
+      "title": "Swimming Pool Installation, Swimming Pool, Swimming Pool Builders - Peddie Pools Inc - Tallahassee, Florida"
+    },
+    {
+      "url": "https://floormastersofneworleans.com/about-us/",
+      "status": 200,
+      "final": "https://floormastersofneworleans.com/about-us/",
+      "title": "Hardwood Flooring - FLOOR MASTERS of NEW ORLEANS"
+    },
+    {
+      "url": "https://floordelis.com/",
+      "status": 200,
+      "final": "https://floordelis.com/",
+      "title": "Home - Floor de Lis Flooring New Orleans, LA"
+    },
+    {
+      "url": "https://tocaflooring.com/",
+      "status": 502,
+      "final": "https://tocaflooring.com/",
+      "title": ""
+    },
+    {
+      "url": "https://www.thrrs.com/home",
+      "status": 200,
+      "final": "https://www.thrrs.com/home",
+      "title": "HOME"
+    },
+    {
+      "url": "https://www.manta.com/c/mrs8bfv/floormasters-of-new-orleans",
+      "status": 403,
+      "final": "https://www.manta.com/c/mrs8bfv/floormasters-of-new-orleans",
+      "title": "Just a moment..."
+    },
+    {
+      "url": "https://superiorsouthms.com/",
+      "status": 200,
+      "final": "https://superiorsouthms.com/",
+      "title": "Superior South — Gutters & Lawn Care on the Mississippi Gulf Coast"
+    },
+    {
+      "url": "https://www.gulfcoastguttersllc.net/about",
+      "status": 200,
+      "final": "https://www.gulfcoastguttersllc.net/about",
+      "title": "About Us | Gulf Coast Gutters | Biloxi, MS"
+    },
+    {
+      "url": "https://superiorsouthms.com/gutters/residential",
+      "status": 200,
+      "final": "https://superiorsouthms.com/gutters/residential",
+      "title": "Residential Gutter Installation & Repair | Superior South Gutters | Superior South"
+    },
+    {
+      "url": "https://quick-gutters.com/our-locations/biloxi-ms",
+      "status": 200,
+      "final": "https://quick-gutters.com/our-locations/biloxi-ms",
+      "title": "Biloxi, MS Gutter Services | Gutters Quick"
+    },
+    {
+      "url": "https://www.gulfcoastguttersllc.net/",
+      "status": 200,
+      "final": "https://www.gulfcoastguttersllc.net/",
+      "title": "A black and white icon of a gutter on a white background."
+    },
+    {
+      "url": "https://superiorsouthms.com/gutters/seamless-gutter-installation",
+      "status": 200,
+      "final": "https://superiorsouthms.com/gutters/seamless-gutter-installation",
+      "title": "Seamless Gutter Installation | Superior South Gutters | Superior South"
+    },
+    {
+      "url": "https://www.superpages.com/baton-rouge-la/bpp/front-to-back-boat-service-451089938",
+      "status": 403,
+      "final": "https://www.superpages.com/baton-rouge-la/bpp/front-to-back-boat-service-451089938",
+      "title": "Attention Required! | Cloudflare"
+    },
+    {
+      "url": "https://www.front2backboatservice.com/",
+      "status": 200,
+      "final": "https://www.front2backboatservice.com/",
+      "title": "Black shield with a white circle and a checkmark."
+    },
+    {
+      "url": "https://www.brmes.com/",
+      "status": 200,
+      "final": "https://www.brmes.com/",
+      "title": "Welcome to Baton Rouge Marine Electrical Service, Inc. Home Page"
+    },
+    {
+      "url": "https://www.superpages.com/baton-rouge-la/bpp/front-to-back-boat-service-451089938?lid=451089938",
+      "status": 403,
+      "final": "https://www.superpages.com/baton-rouge-la/bpp/front-to-back-boat-service-451089938?lid=451089938",
+      "title": "Attention Required! | Cloudflare"
+    },
+    {
+      "url": "https://www.davidwademarine.com/",
+      "status": 200,
+      "final": "https://www.davidwademarine.com/",
+      "title": "David Wade Marine - Baton Rouge, Louisiana"
+    },
+    {
+      "url": "https://www.mcneesesepticexcavation.com/",
+      "status": 200,
+      "final": "https://www.mcneesesepticexcavation.com/",
+      "title": "Septic & Excavation Solutions | Huntsville, Alabama | Mcneese Septic & Excavation"
+    },
+    {
+      "url": "https://www.baileyssepticservice.com/",
+      "status": 200,
+      "final": "https://www.baileyssepticservice.com/",
+      "title": "A black and white icon of a stopwatch on a white background."
+    },
+    {
+      "url": "https://huntsvillesepticpumping.com/about/",
+      "status": 200,
+      "final": "https://huntsvillesepticpumping.com/about/",
+      "title": "About | Cora Environmental, Huntsville AL"
+    },
+    {
+      "url": "https://www.jhenryplumbing.com/septic-systems",
+      "status": 200,
+      "final": "https://www.jhenryplumbing.com/septic-systems",
+      "title": "Styled Button"
+    },
+    {
+      "url": "https://precisionsiteandseptic.com/",
+      "status": 200,
+      "final": "https://precisionsiteandseptic.com/",
+      "title": ""
+    },
+    {
+      "url": "https://aroundtheclockplumbinghsv.com/services/",
+      "status": 200,
+      "final": "https://aroundtheclockplumbinghsv.com/services/",
+      "title": "Our Services | Around the Clock Plumbing & Septic"
+    },
+    {
+      "url": "https://www.wrightstreeserviceinc.com/tree-service-estimate",
+      "status": 200,
+      "final": "https://www.wrightstreeserviceinc.com/tree-service-estimate",
+      "title": "Tree Service Estimates | Biloxi, MS | Wright's Tree"
+    },
+    {
+      "url": "https://www.theauburnappliance.com/",
+      "status": 200,
+      "final": "https://www.theauburnappliance.com/",
+      "title": "Auburn Appliance | Appliance and Electronics Store in Auburn..."
+    },
+    {
+      "url": "https://www.theappliancecenterpc.com/about-us",
+      "status": 200,
+      "final": "https://www.theappliancecenterpc.com/about-us",
+      "title": "About Us | The Appliance Center"
+    },
+    {
+      "url": "https://www.theappliancecenterpc.com/",
+      "status": 200,
+      "final": "https://www.theappliancecenterpc.com/",
+      "title": "The Appliance Center | Home Appliances in Panama City, FL"
+    },
+    {
+      "url": "https://nelsonpoolsinc.com/about/",
+      "status": 200,
+      "final": "https://nelsonpoolsinc.com/about/",
+      "title": "Swimming Pool Construction Companies | Nelson Pools | Fairhope, AL"
+    },
+    {
+      "url": "https://nelsonpoolsinc.com/services/",
+      "status": 200,
+      "final": "https://nelsonpoolsinc.com/services/",
+      "title": "Swimming Pools Companies | Gulf Shores, AL | Nelson Pools"
+    },
+    {
+      "url": "https://sunshinegaragedoorrepair.com/about-us/",
+      "status": 200,
+      "final": "https://sunshinegaragedoorrepair.com/about-us/",
+      "title": "About us - Sunshine State Garage Door Repair"
+    },
+    {
+      "url": "https://sunshinegaragedoorrepair.com/service-areas/",
+      "status": 200,
+      "final": "https://sunshinegaragedoorrepair.com/service-areas/",
+      "title": "Service Areas - Sunshine State Garage Door Repair"
+    },
+    {
+      "url": "https://sunshinegaragedoorrepair.com/",
+      "status": 200,
+      "final": "https://sunshinegaragedoorrepair.com/",
+      "title": "Garage Door Repair Florida | Sunshine State Garage Door Repair"
+    },
+    {
+      "url": "https://www.wrightstreeserviceinc.com/tree-removal",
+      "status": 404,
+      "final": "https://www.wrightstreeserviceinc.com/tree-removal",
+      "title": "Tree Service | Biloxi, MS | Wright's Tree Service Inc."
+    },
+    {
+      "url": "https://www.wrightstreeserviceinc.com/contact",
+      "status": 404,
+      "final": "https://www.wrightstreeserviceinc.com/contact",
+      "title": "Tree Service | Biloxi, MS | Wright's Tree Service Inc."
+    },
+    {
+      "url": "https://www.retailfixit.com/services/national-locksmith",
+      "status": 200,
+      "final": "https://www.retailfixit.com/services/national-locksmith",
+      "title": "National Commercial Locksmith Services | Retail Fix It"
+    },
+    {
+      "url": "https://www.command7.com/",
+      "status": 200,
+      "final": "https://www.command7.com/",
+      "title": "National Building Maintenance Facility Services | Command7"
+    },
+    {
+      "url": "https://gulflinegaragedoorexpert.com/about/",
+      "status": 200,
+      "final": "https://gulflinegaragedoorexpert.com/about/",
+      "title": "About Gulf Line Garage Door Expert in Mary Esther, FL"
+    },
+    {
+      "url": "https://midcoastlawn.com/sprinkler-repair/",
+      "status": 200,
+      "final": "https://midcoastlawn.com/sprinkler-repair/",
+      "title": "Sprinkler Repair - Mid-Coast Lawn Management"
+    },
+    {
+      "url": "https://www.cwsbuilds.com/sprinkler-irrigation-services-fort-walton-beach-destin",
+      "status": 200,
+      "final": "https://www.cwsbuilds.com/sprinkler-irrigation-services-fort-walton-beach-destin",
+      "title": "Sprinkler Irrigation Services Fort Walton Beach, FL Curtis Williams Services"
+    },
+    {
+      "url": "https://www.terryslandscapinginc.com/irrigation-systems",
+      "status": 200,
+      "final": "https://www.terryslandscapinginc.com/irrigation-systems",
+      "title": "Water Sprinkler — Destin, FL — Terry’s Landscape, Inc."
+    },
+    {
+      "url": "https://crestviewmarine.wixsite.com/crestviewmarine",
+      "status": 200,
+      "final": "https://crestviewmarine.wixsite.com/crestviewmarine",
+      "title": "Crestview Marine, LLC"
+    },
+    {
+      "url": "https://www.boatplanet.com/pro/crestview-marine-llc",
+      "status": 200,
+      "final": "https://www.boatplanet.com/pro/crestview-marine-llc",
+      "title": "Crestview Marine LLC | Crestview, FL"
+    },
+    {
+      "url": "https://progardentips.com/directory/lawn-mower-repair/florida/crestview/crestview-marine-repair-llc",
+      "status": 200,
+      "final": "https://progardentips.com/directory/lawn-mower-repair/florida/crestview/2558-crestview-marine-repair-llc",
+      "title": "Crestview Marine Repair LLC, Crestview FL: lawn mower repair - ProGardenTips"
+    },
+    {
+      "url": "https://boatwork.co/pro/crestview-marine/",
+      "status": 200,
+      "final": "https://boatwork.co/pro/crestview-marine/",
+      "title": "Crestview Marine – 4.7★ (19 reviews) in Crestview, FL"
+    },
+    {
+      "url": "https://arrowps.com/about-us/",
+      "status": 200,
+      "final": "https://arrowps.com/about-us/",
+      "title": "Pest Control Experts in Panama, FL | Arrow Pest Service"
+    },
+    {
+      "url": "https://cookspest.com/branch/panama-city/",
+      "status": 200,
+      "final": "https://cookspest.com/branch/panama-city/",
+      "title": "Panama City - Cook's Pest Control"
+    },
+    {
+      "url": "https://www.orkin.com/locations/branch-230",
+      "status": 200,
+      "final": "https://www.orkin.com/locations/branch-230",
+      "title": "Pest Control Services & Exterminators Near Panama City, FL: #230 | Orkin"
+    },
+    {
+      "url": "https://www.starkexterminators.com/florida/panama-city-service-center",
+      "status": 200,
+      "final": "https://www.starkexterminators.com/florida/panama-city-service-center",
+      "title": "Panama City, FL Pest Control: Stark Exterminators"
+    },
+    {
+      "url": "https://bizstanding.com/p/andrews%2Bcooling%2B%2Bheating%2Binc-158276869",
+      "status": 403,
+      "final": "https://bizstanding.com/p/andrews%2Bcooling%2B%2Bheating%2Binc-158276869",
+      "title": "Just a moment..."
+    },
+    {
+      "url": "https://bizstanding.com/p/distributor%2Bappliance%2Bparts%2Binc-159964574",
+      "status": 403,
+      "final": "https://bizstanding.com/p/distributor%2Bappliance%2Bparts%2Binc-159964574",
+      "title": "Just a moment..."
+    },
+    {
+      "url": "https://www.colsonselectric.com/",
+      "status": 200,
+      "final": "https://www.colsonselectric.com/",
+      "title": "Electrician in Crestview, FL | Colson's Electrical Services"
+    },
+    {
+      "url": "https://generac.colsonselectric.com/",
+      "status": 200,
+      "final": "https://generac.colsonselectric.com/",
+      "title": "Colson's Electrical Services LLC | Crestview, FL | Generac Power Systems"
+    },
+    {
+      "url": "https://www.colsonselectric.com/electrician-crestview",
+      "status": 200,
+      "final": "https://www.colsonselectric.com/electrician-crestview",
+      "title": "Electrician in Crestview, FL — Colson's Electric"
+    },
+    {
+      "url": "https://generac.colsonselectric.com/home-standby-generators",
+      "status": 200,
+      "final": "https://generac.colsonselectric.com/home-standby-generators",
+      "title": "Home Standby Generators | Colson's Electrical Services LLC | Crestview, FL | Generac Power Systems"
+    },
+    {
+      "url": "https://pro.porch.com/crestview-fl/electricians/insight-electrical-159891436/pp",
+      "status": 200,
+      "final": "https://pro.porch.com/how-it-works",
+      "title": "How it Works - What is Porch?"
+    },
+    {
+      "url": "https://cockrellsbodyshop.com/about-us/",
+      "status": 200,
+      "final": "https://cockrellsbodyshop.com/about-us/",
+      "title": "About Us - Cockrell's Auto Body"
+    },
+    {
+      "url": "https://rettigcollision.com/about",
+      "status": 200,
+      "final": "https://rettigcollision.com/about",
+      "title": "About | Trusted Auto Repair - Book Your Service — Rettig Collision Pros"
+    },
+    {
+      "url": "https://rettigcollision.com/",
+      "status": 200,
+      "final": "https://rettigcollision.com/",
+      "title": "Rettig Collision Pros | Get Your Vehicle Repaired Today"
+    },
+    {
+      "url": "https://www.crashchampions.com/locations/daphne",
+      "status": 200,
+      "final": "https://www.crashchampions.com/locations/daphne",
+      "title": "Collision Repair in Daphne, AL | DAPHNE | Crash Champions Store"
+    },
+    {
+      "url": "https://crashchampions.autos/locations/daphne",
+      "status": 200,
+      "final": "https://crashchampions.autos/locations/daphne",
+      "title": "Collision Repair in Daphne, AL | DAPHNE | Crash Champions Store"
+    },
+    {
+      "url": "https://www.gerbercollision.com/locations/daphne-al",
+      "status": 200,
+      "final": "https://www.gerbercollision.com/locations/daphne-al",
+      "title": "Daphne AL Auto Body Repair"
+    },
+    {
+      "url": "https://restoritllc.com/foley-al/",
+      "status": 200,
+      "final": "https://restoritllc.com/foley-al/",
+      "title": "Foley, AL  - Restoritllc.com"
+    },
+    {
+      "url": "https://www.priorityresponseusa.com/foley-al",
+      "status": 200,
+      "final": "https://www.priorityresponseusa.com/foley-al",
+      "title": "Water Damage & Restoration Foley AL | Priority Response & Restoration — Priority Response and Restoration"
+    },
+    {
+      "url": "https://stocktonconstructionllc.com/",
+      "status": 200,
+      "final": "https://stocktonconstructionllc.com/",
+      "title": "General Contractor in Baldwin County | Stockton Construction"
+    },
+    {
+      "url": "https://fairhopebuildingcompany.com/about/",
+      "status": 200,
+      "final": "https://fairhopebuildingcompany.com/about/",
+      "title": "About Fairhope Building Company - Fairhope, Alabama"
+    },
+    {
+      "url": "https://hometowncontractorsinc.com/fairhope/",
+      "status": 200,
+      "final": "https://hometowncontractorsinc.com/fairhope/",
+      "title": "Home Remodeling Company In Fairhope, AL | Local Remodelers"
+    },
+    {
+      "url": "https://sloancobuilders.com/",
+      "status": 200,
+      "final": "https://sloancobuilders.com/",
+      "title": "Sloan Construction | Fairhope, Alabama Builder"
+    },
+    {
+      "url": "https://www.suzannewinston.com/",
+      "status": 200,
+      "final": "https://www.suzannewinston.com/",
+      "title": "Interior Designer & Remodeler Fairhope & Mobile AL - SUZANNE WINSTON & ASSOCIATES"
+    },
+    {
+      "url": "https://mhroof.com/roofing/roof-replacement/",
+      "status": 200,
+      "final": "https://mhroof.com/roofing/roof-replacement/",
+      "title": "Roof Replacement - Moza Hebert"
+    },
+    {
+      "url": "https://bmfixmyroof.com/",
+      "status": 200,
+      "final": "https://bmfixmyroof.com/",
+      "title": "Roofing Contractor in Gulfport, MS - B & M Roofing"
+    },
+    {
+      "url": "https://mhroof.com/",
+      "status": 200,
+      "final": "https://mhroof.com/",
+      "title": "Moza Hebert Roofing In Biloxi, MS"
+    },
+    {
+      "url": "https://www.ambroseconstructionllc.com/roof-installation-services",
+      "status": 403,
+      "final": "https://www.ambroseconstructionllc.com/roof-installation-services",
+      "title": "403 Forbidden"
+    },
+    {
+      "url": "https://bizstanding.com/p/r%2Bs%2Bpainting-66082702",
+      "status": 403,
+      "final": "https://bizstanding.com/p/r%2Bs%2Bpainting-66082702",
+      "title": "Just a moment..."
+    },
+    {
+      "url": "https://bizstanding.com/p/fresh%2Bcoat%2Bpainting%2Bllc-115210916",
+      "status": 403,
+      "final": "https://bizstanding.com/p/fresh%2Bcoat%2Bpainting%2Bllc-115210916",
+      "title": "Just a moment..."
+    },
+    {
+      "url": "https://www.mendenhallcontracting.com/house-painting",
+      "status": 200,
+      "final": "https://www.mendenhallcontracting.com/house-painting",
+      "title": "House Painting — Mendenhall Contracting"
+    },
+    {
+      "url": "https://www.teddybearservices.com/paint-services",
+      "status": 200,
+      "final": "https://www.teddybearservices.com/paint-services",
+      "title": "hibu-tm"
+    },
+    {
+      "url": "https://larrygerardinc.com/",
+      "status": 200,
+      "final": "https://larrygerardinc.com/",
+      "title": "Home Repair Contractor | Larry Gerard Inc"
+    },
+    {
+      "url": "https://www.southernsepticsolutions.com/",
+      "status": 200,
+      "final": "https://www.southernsepticsolutions.com/",
+      "title": "Southern Septic Solutions — Septic Pumping, Repair & Installation in Tallahassee, FL"
+    },
+    {
+      "url": "https://www.capitalcityseptic.com/about",
+      "status": 200,
+      "final": "https://www.capitalcityseptic.com/about",
+      "title": "About | Capital City Septic"
+    },
+    {
+      "url": "https://southernsepticsolutions.com/",
+      "status": 200,
+      "final": "https://southernsepticsolutions.com/",
+      "title": "Southern Septic Solutions — Septic Pumping, Repair & Installation in Tallahassee, FL"
+    },
+    {
+      "url": "https://brianseptic.com/about.html",
+      "status": 200,
+      "final": "https://brianseptic.com/about.html",
+      "title": "Brian's Septic Service | About Us"
+    },
+    {
+      "url": "https://www.apalacheeseptic.com/contact-us/",
+      "status": 200,
+      "final": "https://www.apalacheeseptic.com/contact-us/",
+      "title": "Contact Us – Apalachee Septic"
+    },
+    {
+      "url": "https://www.alabamatrollingmotors.com/contact-us/",
+      "status": 200,
+      "final": "https://www.alabamatrollingmotors.com/cgi-sys/suspendedpage.cgi",
+      "title": "Account Suspended"
+    },
+    {
+      "url": "https://www.rambomarine.com/locations/rambo-marine-birmingham",
+      "status": 200,
+      "final": "https://www.rambomarine.com/locations/rambo-marine-birmingham",
+      "title": "Rambo Marine | Boat For Sale in Westover, AL"
+    },
+    {
+      "url": "https://boatplanet.com/al/birmingham/outboard-service",
+      "status": 200,
+      "final": "https://boatplanet.com/al/birmingham/outboard-service",
+      "title": "Top 10 Outboard Service Companies in Birmingham"
+    },
+    {
+      "url": "https://boatwork.co/pro/gaf-marine/",
+      "status": 200,
+      "final": "https://boatwork.co/pro/gaf-marine/",
+      "title": "GAF Marine – 4.2★ (45 reviews) in Hanceville, AL"
+    },
+    {
+      "url": "https://boatwork.co/pro/advanced-watercraft/",
+      "status": 200,
+      "final": "https://boatwork.co/pro/advanced-watercraft/",
+      "title": "Advanced Watercraft – 4.7★ (34 reviews) in Cropwell, AL"
+    },
+    {
+      "url": "https://www.wilkinspoolcare.com/about",
+      "status": 200,
+      "final": "https://www.wilkinspoolcare.com/about",
+      "title": "Trusted Family-Owned Pool Service in Fort Myers — Wilkins Pool Care"
+    },
+    {
+      "url": "https://www.wilkinspoolcare.com/",
+      "status": 200,
+      "final": "https://www.wilkinspoolcare.com/",
+      "title": "Pool Service in Fort Myers & Cape Coral | Wilkins Pool Care"
+    },
+    {
+      "url": "https://www.swimtechswfl.com/",
+      "status": 503,
+      "final": "https://www.swimtechswfl.com/",
+      "title": ""
+    },
+    {
+      "url": "https://www.poolheroswfl.com/book-now",
+      "status": 200,
+      "final": "https://www.poolheroswfl.com/book-now",
+      "title": "Packages | Pool Hero"
+    },
+    {
+      "url": "https://www.raeraespoolsllc.com/",
+      "status": 404,
+      "final": "https://www.raeraespoolsllc.com/",
+      "title": "Squarespace - Website Expired"
+    },
+    {
+      "url": "https://coastalpandp.com/",
+      "status": 200,
+      "final": "https://coastalpandp.com/",
+      "title": "Licensed pool and property service in southwest florida - Coastal Pool & Property"
+    },
+    {
+      "url": "https://www.northeastfloridawiringsolutions.com/residential/",
+      "status": 200,
+      "final": "https://www.northeastfloridawiringsolutions.com/residential/",
+      "title": "Residential Electrical Services Jacksonville - Northeast Florida Wiring Solutions"
+    },
+    {
+      "url": "https://gotpurepower.com/",
+      "status": 200,
+      "final": "https://gotpurepower.com/",
+      "title": "Electrician Jacksonville FL | Pure Power Electrical"
+    },
+    {
+      "url": "https://gotpurepower.com/about",
+      "status": 200,
+      "final": "https://gotpurepower.com/about",
+      "title": "About Pure Power Electrical | Jacksonville, FL"
+    },
+    {
+      "url": "https://oakleafelectrician.com/",
+      "status": 403,
+      "final": "https://oakleafelectrician.com/",
+      "title": "Just a moment..."
+    },
+    {
+      "url": "https://www.premierpowersystems.com/",
+      "status": 200,
+      "final": "https://www.premierpowersystems.com/",
+      "title": "Generator Sales and Service, Jacksonville, Amelia Island, Ponte Vedra, St Augustine"
+    },
+    {
+      "url": "https://puzzleelectric.com/services/generator-installation",
+      "status": 200,
+      "final": "https://puzzleelectric.com/services/generator-installation",
+      "title": "Generator Installation in Jacksonville, FL | Puzzle Electric"
+    },
+    {
+      "url": "https://www.cwsbuilds.com/",
+      "status": 200,
+      "final": "https://www.cwsbuilds.com/",
+      "title": "Residential Fencing, Deck Construction, Excavator Rentals, Land Clearing & Stump Grinding Services Fort Walton Beach FL"
+    },
+    {
+      "url": "https://www.colsonselectric.com/services",
+      "status": 200,
+      "final": "https://www.colsonselectric.com/generators",
+      "title": "Generac Standby Generators in Crestview, FL — Colson's Electric"
+    },
+    {
+      "url": "https://restoritllc.com/",
+      "status": 200,
+      "final": "https://restoritllc.com/",
+      "title": "Homepage - Restoritllc.com"
+    },
+    {
+      "url": "https://www.priorityresponseusa.com/",
+      "status": 200,
+      "final": "https://www.priorityresponseusa.com/",
+      "title": "Water Damage & Restoration | Gulf Coast Alabama | Priority Response & Restoration"
+    },
+    {
+      "url": "https://www.teddybearservices.com/",
+      "status": 200,
+      "final": "https://www.teddybearservices.com/",
+      "title": ""
+    },
+    {
+      "url": "https://www.agelectricllc.com/about",
+      "status": 200,
+      "final": "https://www.agelectricllc.com/about",
+      "title": "about | AG Electric, LLC | Biloxi, MS ELECTRICIAN, Gulfport"
+    },
+    {
+      "url": "https://www.agelectricllc.com/our-services",
+      "status": 200,
+      "final": "https://www.agelectricllc.com/our-services",
+      "title": "services | AG Electric ,LLC | Biloxi, MS ELECTRICIAN, Gulfport"
+    },
+    {
+      "url": "https://www.thrrs.com/our-services",
+      "status": 200,
+      "final": "https://www.thrrs.com/our-services",
+      "title": "OUR SERVICES"
+    },
+    {
+      "url": "https://www.thrrs.com/contact-us",
+      "status": 200,
+      "final": "https://www.thrrs.com/contact-us",
+      "title": "CONTACT US"
+    },
+    {
+      "url": "https://www.jefcoac.com/areas-we-serve/grayton-beach",
+      "status": 200,
+      "final": "https://www.jefcoac.com/areas-we-serve/grayton-beach",
+      "title": "Grayton Beach | JefCo Air Conditioning & Plumbing"
+    },
+    {
+      "url": "https://nelsonpoolsfl.com/",
+      "status": 502,
+      "final": "https://nelsonpoolsfl.com/",
+      "title": ""
+    },
+    {
+      "url": "https://www.theauburnappliance.com/services",
+      "status": 200,
+      "final": "https://www.theauburnappliance.com/services",
+      "title": "Appliance Repair, Delivery & Installation Services in Auburn..."
+    },
+    {
+      "url": "https://www.theappliancecenterpc.com/terms-of-use",
+      "status": 200,
+      "final": "https://www.theappliancecenterpc.com/terms-of-use",
+      "title": "Terms of Use Agreement"
+    },
+    {
+      "url": "https://powercorestoration.com/",
+      "status": 200,
+      "final": "https://www.powercorestoration.com/",
+      "title": "Powerco Restoration - Water Damage Restoration - Mold Removal, Florida"
+    },
+    {
+      "url": "https://restorefirstservices.com/",
+      "status": 503,
+      "final": "https://restorefirstservices.com/",
+      "title": ""
+    },
+    {
+      "url": "https://statewidegaragedoors.com/",
+      "status": 200,
+      "final": "https://www.statewidegaragedoors.com/",
+      "title": "Black line icon of a barn or shed with a circular window above double doors"
+    },
+    {
+      "url": "https://www.quick-gutters.com/",
+      "status": 200,
+      "final": "https://www.quick-gutters.com/",
+      "title": "Gutters Quick"
+    },
+    {
+      "url": "https://www.bryanpestcontrol.com/",
+      "status": 200,
+      "final": "https://www.bryanpestcontrol.com/",
+      "title": "Pest Control, Termite Treatment, and Lawn Care in Northwest Florida"
+    },
+    {
+      "url": "https://www.guardianonceayear.com/about/company-background.php",
+      "status": 200,
+      "final": "https://www.guardianonceayear.com/about/company-background.php",
+      "title": "Guardian Pest Control | Destin, Crestview FL | Termite Control"
+    },
+    {
+      "url": "https://www.beebespest.com/locations/pest-control-destin-fl",
+      "status": 200,
+      "final": "https://www.beebespest.com/locations/pest-control-destin-fl",
+      "title": "Pest Control in Destin, FL | Beebe's Pest & Termite Control | Exterminator Services: Rodent Control, Mosquito Control, Termite Control, Bed Bug Exterminator | Pest Control Near Me"
+    },
+    {
+      "url": "https://www.ecopestemeraldcoast.com/",
+      "status": 200,
+      "final": "https://www.ecopestemeraldcoast.com/",
+      "title": "EcoPest Termite and Pest Control, Inc. | Pensacola to Destin, FL"
+    },
+    {
+      "url": "https://www.ensec.net/destin-fl-pest-control/",
+      "status": 403,
+      "final": "https://www.ensec.net/destin-fl-pest-control/",
+      "title": "Just a moment..."
+    },
+    {
+      "url": "https://members.biaow.org/list/Details/coastal-insulation-3828762",
+      "status": 403,
+      "final": "https://members.biaow.org/list/Details/coastal-insulation-3828762",
+      "title": "Just a moment..."
+    },
+    {
+      "url": "https://www.fortwaltonbeachinsulation.com/",
+      "status": 200,
+      "final": "https://www.fortwaltonbeachinsulation.com/",
+      "title": "Expert Insulation Contractor Fort Walton Beach FL | Fort Walton Beach Insulation"
+    },
+    {
+      "url": "https://www.panamacitypools.com/",
+      "status": 200,
+      "final": "https://www.panamacitypools.com/",
+      "title": ""
+    },
+    {
+      "url": "https://southernpoolscapes.com/locations/panama-city/",
+      "status": 200,
+      "final": "https://southernpoolscapes.com/locations/panama-city/",
+      "title": "Pool Builders Panama City FL | Southern Poolscapes"
+    },
+    {
+      "url": "https://www.asppoolco.com/panama-city/services/pool-installation/",
+      "status": 403,
+      "final": "https://www.asppoolco.com/panama-city/services/pool-installation/",
+      "title": "Just a moment..."
+    },
+    {
+      "url": "https://www.merchantcircle.com/johnston-johnston-better-pools2-crestview-fl",
+      "status": 200,
+      "final": "https://www.merchantcircle.com/johnston-johnston-better-pools2-crestview-fl",
+      "title": "Map and Directions to Johnston & Johnston Better Pools, Inc. in Crestview, FL 32536"
+    },
+    {
+      "url": "https://www.clearswim.net/services",
+      "status": 200,
+      "final": "https://www.clearswim.net/services",
+      "title": "SERVICES | Clear Swim Pool Care"
+    },
+    {
+      "url": "https://summitoutdoorsirrigation.com/",
+      "status": 200,
+      "final": "https://summitoutdoorsirrigation.com/",
+      "title": "Best Irrigation Pump Installation Services In Okaloosa, Fl"
+    },
+    {
+      "url": "https://emeraldcoastvisitorsguide.com/places/five-star-irrigation-llc/",
+      "status": 404,
+      "final": "https://emeraldcoastvisitorsguide.com/places/five-star-irrigation-llc/",
+      "title": "Page not found | Emerald Coast Visitors Guide"
+    },
+    {
+      "url": "https://lgmlandscapeandirrigation.com/irrigation-pump-repair",
+      "status": 200,
+      "final": "https://lgmlandscapeandirrigation.com/irrigation-pump-repair",
+      "title": "Irrigation System Service: Crestview, Fort Walton Beach & Niceville, FL: LGM Landscape and Irrigation, LLC"
+    },
+    {
+      "url": "https://members.sprayfoam.org/members/Details/coastal-insulation-truteam-062-3487185",
+      "status": 403,
+      "final": "https://members.sprayfoam.org/members/Details/coastal-insulation-truteam-062-3487185",
+      "title": "Just a moment..."
+    },
+    {
+      "url": "https://gulfcoastinsulation.com/",
+      "status": 200,
+      "final": "https://gulfcoastinsulation.com/",
+      "title": "Top-Rated Insulation Company in Freeport, FL | Schedule Now"
+    },
+    {
+      "url": "https://gulfcoastinsulation.com/residential-insulation/",
+      "status": 200,
+      "final": "https://gulfcoastinsulation.com/residential-insulation/",
+      "title": "Niceville, FL Residential Insulation Service | Get A Quote"
+    },
+    {
+      "url": "https://primeplumbingservicesfl.com/destin-septic-tank-pumping/",
+      "status": 200,
+      "final": "https://primeplumbingservicesfl.com/destin-septic-tank-pumping/",
+      "title": "Destin Septic Tank Repair & Pumping | Prime Plumbing Services (850) 201-1808"
+    },
+    {
+      "url": "https://primeplumbingseptic.com/septic-tank-pumping-destin/",
+      "status": 200,
+      "final": "https://primeplumbingseptic.com/septic-tank-pumping-destin/",
+      "title": "Septic Tank Pumping Destin, FL | Prime Plumbing & Septic"
+    },
+    {
+      "url": "https://superiorsepticservices.com/",
+      "status": 200,
+      "final": "https://superiorsepticservices.com/",
+      "title": "Home"
+    },
+    {
+      "url": "https://maddensepticservices.com/",
+      "status": 200,
+      "final": "https://maddensepticservices.com/",
+      "title": "Septic System Expert | Crestview, FL | Madden Septic Service"
+    },
+    {
+      "url": "https://www.yoderseptic.com/",
+      "status": 200,
+      "final": "https://www.yoderseptic.com/",
+      "title": "Yoder Septic Service, Inc. - Yoder Septic Service"
+    },
+    {
+      "url": "https://crottyservicesinc.com/septic-services/",
+      "status": 200,
+      "final": "https://crottyservicesinc.com/septic-services/",
+      "title": "Palm Bay Septic Services, Grant Valkaria Septic"
+    },
+    {
+      "url": "https://www.palmbayfl.gov/government/city-departments-a-to-e/customer-service/septic-system-information",
+      "status": 403,
+      "final": "https://www.palmbayfl.gov/government/city-departments-a-to-e/customer-service/septic-system-information",
+      "title": "Access Denied"
+    },
+    {
+      "url": "https://www.manta.com/c/m1h9pct/veteran-septic-site-construction",
+      "status": 403,
+      "final": "https://www.manta.com/c/m1h9pct/veteran-septic-site-construction",
+      "title": "Just a moment..."
+    },
+    {
+      "url": "https://precisiondoorpensacola.com/about",
+      "status": 200,
+      "final": "https://precisiondoorpensacola.com/about",
+      "title": "About Precision Garage Door Service Pensacola | Repair, Openers & New Garage Doors"
+    },
+    {
+      "url": "https://www.aceoverheadgaragedoors.com/",
+      "status": 200,
+      "final": "https://www.aceoverheadgaragedoors.com/",
+      "title": "Ace Overhead Garage Door: Reliable Repair & Installation Services"
+    },
+    {
+      "url": "https://a2zgaragedoorfl.com/",
+      "status": 200,
+      "final": "https://a2zgaragedoorfl.com/",
+      "title": "A2Z Garage Doors"
+    },
+    {
+      "url": "https://locallistingurus.com/trader/charlie-s-garage-doors/",
+      "status": 200,
+      "final": "https://locallistingurus.com/trader/charlie-s-garage-doors/",
+      "title": "Charlie's Garage Doors, Pensacola, FL | Local Listing Gurus"
+    },
+    {
+      "url": "https://caseylocaldirectory.com/shop/charlie-s-garage-doors/",
+      "status": 200,
+      "final": "https://caseylocaldirectory.com/shop/charlie-s-garage-doors/",
+      "title": "Charlie's Garage Doors, Pensacola, FL | Casey Local Directory"
+    },
+    {
+      "url": "https://www.provenexpert.com/en-us/perdido-garage-door-repairs/",
+      "status": 200,
+      "final": "https://www.provenexpert.com/en-us/perdido-garage-door-repairs/",
+      "title": "Perdido Garage Door Repairs Reviews & Experiences"
+    },
+    {
+      "url": "https://thegaragedoorauthorityflorida.com/contact/",
+      "status": 200,
+      "final": "https://thegaragedoorauthorityflorida.com/contact/",
+      "title": "Contact - The Garage Door Authority Florida"
+    },
+    {
+      "url": "https://www.pinckardgaragedoors.com/",
+      "status": 200,
+      "final": "https://www.pinckardgaragedoors.com/",
+      "title": "Pinckard Garage Doors | Sales, Install & Repair Since 1969"
+    },
+    {
+      "url": "https://www.garagedoorus.com/about-us",
+      "status": 200,
+      "final": "https://www.garagedoorus.com/about-us",
+      "title": "About American Garage Door | Garage Door Company"
+    },
+    {
+      "url": "https://www.find-us-here.com/businesses/Perdido-Garage-Door-Repairs-Pensacola-Florida-USA/34392691/",
+      "status": 200,
+      "final": "https://www.find-us-here.com/businesses/Perdido-Garage-Door-Repairs-Pensacola-Florida-USA/34392691/",
+      "title": "Perdido Garage Door Repairs - Garage Door business in  Pensacola FL"
+    },
+    {
+      "url": "https://www.clearswim.net/",
+      "status": 200,
+      "final": "https://www.clearswim.net/",
+      "title": "Clear Swim | Pool Cleaning Service | Birmingham, AL"
+    },
+    {
+      "url": "https://www.ens-ec.com/",
+      "status": 503,
+      "final": "https://www.ens-ec.com/",
+      "title": ""
+    },
+    {
+      "url": "https://www.poolheroswfl.com/",
+      "status": 200,
+      "final": "https://www.poolheroswfl.com/",
+      "title": "Pool Service | Pool Hero | United States"
+    },
+    {
+      "url": "https://www.poolheroswfl.com/service-area",
+      "status": 404,
+      "final": "https://www.poolheroswfl.com/service-area",
+      "title": "404 Error: Page Not Found"
+    },
+    {
+      "url": "https://www.poolheroswfl.com/about",
+      "status": 404,
+      "final": "https://www.poolheroswfl.com/about",
+      "title": "404 Error: Page Not Found"
+    },
+    {
+      "url": "https://www.mendenhallcontracting.com/contact",
+      "status": 200,
+      "final": "https://www.mendenhallcontracting.com/contact",
+      "title": "Schedule an Estimate — Mendenhall Contracting"
+    },
+    {
+      "url": "https://bmfixmyroof.com/contact-us",
+      "status": 200,
+      "final": "https://bmfixmyroof.com/contact-us",
+      "title": "Contact B&M Roofing - Get In Touch Now - B & M Roofing"
+    },
+    {
+      "url": "https://www.premierpowersystems.com/about",
+      "status": 404,
+      "final": "https://www.premierpowersystems.com/about",
+      "title": ""
+    },
+    {
+      "url": "https://www.premierpowersystems.com/home-backup-generators",
+      "status": 404,
+      "final": "https://www.premierpowersystems.com/home-backup-generators",
+      "title": ""
+    },
+    {
+      "url": "https://www.northeastfloridawiringsolutions.com/about/",
+      "status": 200,
+      "final": "https://www.northeastfloridawiringsolutions.com/about/",
+      "title": "About Us - Northeast Florida Wiring Solutions"
+    },
+    {
+      "url": "https://www.teddybearservices.com/contact",
+      "status": 200,
+      "final": "https://www.teddybearservices.com/contact",
+      "title": "Contact Teddy Bear Services | Gulfport, MS | 228-896-8446"
+    },
+    {
+      "url": "https://www.teddybearservices.com/about",
+      "status": 200,
+      "final": "https://www.teddybearservices.com/about",
+      "title": "About Teddy Bear Services | Gulfport, MS Contractors"
+    },
+    {
+      "url": "https://www.sunshinegaragedoorrepair.com/contact/",
+      "status": 200,
+      "final": "https://sunshinegaragedoorrepair.com/contact/",
+      "title": "Contact - Sunshine State Garage Door Repair"
+    },
+    {
+      "url": "https://www.jefcoac.com/plumbing",
+      "status": 200,
+      "final": "https://www.jefcoac.com/plumbing",
+      "title": "Plumbing | JefCo Air Conditioning & Plumbing"
+    },
+    {
+      "url": "https://gulfcoastinsulation.com/service-area/destin-fl/",
+      "status": 200,
+      "final": "https://gulfcoastinsulation.com/service-area/destin-fl/",
+      "title": "Insulation Contractor in Destin, FL | Schedule Today"
+    },
+    {
+      "url": "https://gulfcoastinsulation.com/service-area/fort-walton-beach-fl/",
+      "status": 404,
+      "final": "https://gulfcoastinsulation.com/service-area/fort-walton-beach-fl/",
+      "title": "Page Not Found - Gulf Coast Insulation"
+    },
+    {
+      "url": "https://gulfcoastinsulation.com/service-area/panama-city-beach-fl/",
+      "status": 404,
+      "final": "https://gulfcoastinsulation.com/service-area/panama-city-beach-fl/",
+      "title": "Page Not Found - Gulf Coast Insulation"
+    },
+    {
+      "url": "https://gulfcoastinsulation.com/about/",
+      "status": 200,
+      "final": "https://gulfcoastinsulation.com/about/",
+      "title": "Top-Rated Insulation Services in Freeport, FL | About Us"
+    },
+    {
+      "url": "https://gulfcoastinsulation.com/contact-us/",
+      "status": 200,
+      "final": "https://gulfcoastinsulation.com/contact-us/",
+      "title": "Insulation Services in Santa Rosa Beach | Contact Us Now"
+    },
+    {
+      "url": "https://thegaragedoorauthorityflorida.com/",
+      "status": 200,
+      "final": "https://thegaragedoorauthorityflorida.com/",
+      "title": "Home - The Garage Door Authority Florida"
+    },
+    {
+      "url": "https://thegaragedoorauthorityflorida.com/about/",
+      "status": 200,
+      "final": "https://thegaragedoorauthorityflorida.com/about/",
+      "title": "About - The Garage Door Authority Florida"
+    }
+  ]
+}
