@@ -13,6 +13,9 @@ export const excludedWebsiteDomains = [
   // Insulation Commandos sells franchises under one national brand.
   'insulationcommandos.com',
 
+  // 76 Fence operates nationally under a shared franchise brand.
+  '76fence.com',
+
   // SI Yachts and its Germain alias operate within the multi-region Germain dealer group.
   'siyachts.com',
   'germainyachts.com',
