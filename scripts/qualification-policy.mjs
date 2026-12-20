@@ -36,6 +36,9 @@ export function validateQualifyingCandidate(candidate, { catalog, finalUrl } = {
     candidate.officialServiceExcerpt,
     candidate.officialPolicyExcerpt,
   ].join(' ');
+  const disclaimsContractorRole = /\b(?:we do not hold a contractor licen[cs]e|(?:we|this site|this website) (?:are|is) not (?:a|an) (?:licensed )?(?:[a-z]+ ){0,3}contractor)\b/i.test(combined);
+  const assignsAllProjectsToUnaffiliatedContractors = /\ball (?:projects|jobs|work) (?:are|is) (?:performed|carried out) by independent,? third[- ]party contractors\b/i.test(combined);
+  assert(!(disclaimsContractorRole && assignsAllProjectsToUnaffiliatedContractors), `Site disclaims contractor role and sends all projects to independent third parties for ${label}`);
   const refersQuotationsToPartners = /\bpartner companies to fulfill some or all of the services\b/i.test(combined);
   const forwardsCallsToIndependentContractor = /\bcalls? (?:may|can|will) be forwarded to an independent (?:electrical |plumbing |service )?contractor\b/i.test(combined);
   const contractorQuotesAndPerformsOwnWork = /\bquotes and performs (?:its|their) own work\b/i.test(combined);
