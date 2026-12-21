@@ -38,7 +38,7 @@ export default async function PricingPage({ searchParams }: { searchParams: Prom
     <section className="border-b border-slate-200 bg-[#eef3f8]">
       <div className="mx-auto max-w-5xl px-5 py-14 text-center sm:px-8 sm:py-20">
         <p className="eyebrow">For local businesses</p>
-        <h1 className="mt-3 text-4xl font-black tracking-[-.05em] text-[#142c4c] sm:text-6xl">Start free. Upgrade only if it helps.</h1>
+        <h1 className="mt-3 text-4xl font-black tracking-[-.05em] text-[#142c4c] sm:text-6xl">Upgrade for maximum visibility</h1>
         <p className="mx-auto mt-5 max-w-2xl text-lg leading-8 text-slate-600">Claim your listing at no cost to keep your details accurate. Enhanced and Featured add visibility on the city and category pages where customers compare local pros. Monthly, no contract, cancel anytime.</p>
         {region && trade ? <div className="mx-auto mt-5 max-w-2xl rounded-xl border border-[#bed0df] bg-white px-4 py-3 text-sm text-[#142c4c]"><p className="font-bold">Selected page: {trade.name} in {region.name}</p><p className="mt-1 text-slate-600">{featuredUnavailable ? 'The Featured spot on this page is taken. Enhanced is available.' : 'The Featured spot on this page is open.'}{pageLeads !== null && pageLeads > 0 ? ` ${pageLeads} quote ${pageLeads === 1 ? 'request was' : 'requests were'} submitted on this page in the last 30 days.` : ''}</p></div> : null}
       </div>
