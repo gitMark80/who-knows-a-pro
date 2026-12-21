@@ -47,6 +47,6 @@ The exact qualifying deficit is unknown. Lower bounds reflect previous evidence,
 
 Research screened 231 candidate and supporting domains, with 38 decisions covering 31 names. The candidate ledger has 197 pending records, including 15 researched or rechecked here. The most common blockers were missing first-party destinations, duplicate identities, and insufficient direct-service and city evidence.
 
-Rechecked 361 historical official URLs and added 137 flags. The historical ledger records Retail Fix It and Command7 checks. This run removed 1 confirmed national-brand placements from public display. Historical flags retain the associated records.
+Rechecked 361 historical official URLs and added 137 flags. The historical ledger records Retail Fix It and Command7 checks. This run removed one confirmed national-brand placement from public display. Historical flags retain the associated records.
 
 [All page additions and deficits](live-coverage-fill1000hk-2026-12-20.csv) · [Placement evidence](placement-evidence-fill1000hk-2026-12-20.json) · [Pending candidates](pending-candidates-fill1000hk-2026-12-20.json) · [Historical flags](historical-flags-fill1000hk-2026-12-20.json) · [Release evidence](evidence-fill1000hk-2026-12-20.json)
