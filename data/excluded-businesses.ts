@@ -228,6 +228,8 @@ export const excludedWebsiteDomains = [
   'flgaragedoor.com',
   // Red Mountain was acquired by the nationwide Guild Garage Group.
   'redmountaingaragedoors.com',
+  // All Four Seasons is owned by the same nationwide garage-door group.
+  'all4seasonsgarages.com',
   'overheadgaragedoorpensacola.com',
 
   // Confirmed national service brands and their local consumer-facing sites.
