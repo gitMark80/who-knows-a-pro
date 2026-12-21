@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   alternates: { canonical: '/privacy' },
 };
 
-const updated = 'December 14, 2026';
+const updated = 'December 21, 2026';
 
 export default function PrivacyPage() {
   return <><Header/><main className="bg-[#f5f7fa]">
@@ -35,6 +35,7 @@ export default function PrivacyPage() {
 
         <h2 className="text-xl font-black text-[#142c4c]">Analytics and cookies</h2>
         <p>We use privacy-conscious analytics to understand how the site is used, and we count profile views and outbound website clicks so businesses can see results. Business owners who sign in use a session cookie to stay signed in.</p>
+        <p>Our optional business growth questionnaire uses your selected business priorities and budget range to recommend a listing or consultation. We record fixed-choice answers, recommendations and link clicks for aggregate improvement. The questionnaire does not request your name, contact information or payment information, and completing it does not subscribe you to marketing.</p>
 
         <h2 className="text-xl font-black text-[#142c4c]">How we use information</h2>
         <p>We use information to operate the directory, route quote requests, process claims and payments, prevent abuse and spam, send service emails, and improve the site.</p>
