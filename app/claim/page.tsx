@@ -32,7 +32,7 @@ export default async function ClaimPage({ searchParams }: { searchParams: Promis
     [BadgeCheck, 'Free, verified listing', 'A “Claimed business” badge shows customers the details come from you. No card required.'],
     [PencilLine, 'Fix and complete your details', 'Add your phone, service area, hours, specialties, license number, and a short description.'],
     [Image, 'See real activity', 'Your dashboard shows profile views and website and phone clicks measured on this site.'],
-    [CreditCard, 'Upgrade only if it helps', 'Enhanced ($29/mo) and Featured ($99/mo) are optional and cancel anytime.'],
+    [CreditCard, 'Upgrade for maximum visibility', null],
   ] as const;
   const errorMessage = verificationError === 'claimed'
     ? 'That listing is already managed by another verified owner. Submit a request below and we will review it.'
@@ -51,7 +51,7 @@ export default async function ClaimPage({ searchParams }: { searchParams: Promis
     </ol>
     <p className="mt-5 text-sm font-semibold text-[#27715c]">Every claim includes a copy-and-paste “Find us on Who Knows a Pro” website badge.</p>
     {errorMessage ? <p role="alert" className="mt-5 rounded-xl border border-red-200 bg-red-50 p-4 text-sm font-semibold text-red-700">{errorMessage}</p> : null}
-    <div className="mt-8 space-y-5">{benefits.map(([Icon, title, copy]) => <div key={title} className="flex gap-3"><span className="grid size-10 shrink-0 place-items-center rounded-xl bg-[#e6edf4]"><Icon className="size-4 text-[#142c4c]"/></span><div><h2 className="font-extrabold">{title}</h2><p className="mt-1 text-sm leading-6 text-slate-600">{copy}</p></div></div>)}</div>
+    <div className="mt-8 space-y-5">{benefits.map(([Icon, title, copy]) => <div key={title} className="flex gap-3"><span className="grid size-10 shrink-0 place-items-center rounded-xl bg-[#e6edf4]"><Icon className="size-4 text-[#142c4c]"/></span><div className="self-center"><h2 className="font-extrabold">{title}</h2>{copy && <p className="mt-1 text-sm leading-6 text-slate-600">{copy}</p>}</div></div>)}</div>
     <Link href="/pricing" className="mt-7 inline-flex font-extrabold text-[#d96c20] underline underline-offset-4">Compare free and paid plans</Link>
   </div><div className="space-y-6">{!business ? <BusinessFinder/> : null}{!business ? <p className="px-1 text-xs font-black uppercase tracking-wider text-[#35516d]">Not listed yet? Add your business</p> : null}{business?.owner_email && !business.is_test ? <p className="rounded-xl border border-[#bed0df] bg-[#eef3f8] p-4 text-sm font-semibold text-[#142c4c]">This listing is already claimed. If you manage it, submit the form with the owner email address to get a new sign-in link.</p> : null}{business?.is_test ? <p className="mb-5 rounded-xl border border-amber-300 bg-amber-50 p-4 font-semibold">WKAP Test Business is a private billing fixture, not a real service provider. Claim only with hello@whoknowsapro.com. It will never appear in public listings or the sitemap.</p> : null}{process.env.CRM_ENABLED === 'true' && <p className="text-sm text-slate-600">Marketing is optional. You can choose whether to receive membership offers when you confirm your email.</p>}<ClaimForm
     initialBusiness={business ? { id: business.id, name: business.name, website: business.website, location: business.location, region: business.region, trade: business.trade } : null}
