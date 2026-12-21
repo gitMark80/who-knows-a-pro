@@ -3,7 +3,10 @@ import { activeRegions, visibleTrades as trades } from '@/data/catalog';
 import { clientEvents, cleanPath, cleanToken, optedOut, recordEvent } from '@/lib/analytics';
 import { clientIp, HOUR, isAutomatedUserAgent, overLimit, requestCountry, sameOrigin } from '@/lib/security';
 
+import { answerDetails, results } from '@/app/business-growth/model';
+
 const allowed = new Set<string>(clientEvents);
+const growthResults = new Set<string>(results);
 
 /** Page-level funnel beacons. Server-confirmed conversions are recorded by their own routes. */
 export async function POST(request: Request) {
@@ -21,14 +24,19 @@ export async function POST(request: Request) {
   const region = activeRegions.some((item) => item.slug === input.region) ? String(input.region) : null;
   const trade = trades.some((item) => item.slug === input.trade) ? String(input.trade) : null;
   const plan = input.plan === 'enhanced' || input.plan === 'featured' ? input.plan : null;
+  const growth = event.startsWith('business_growth_');
+  if (growth && input.path !== '/business-growth') return NextResponse.json({ ok: false }, { status: 400 });
+  const detail = typeof input.detail === 'string' ? input.detail : '';
+  if (event === 'business_growth_answer' && !answerDetails.has(detail)) return NextResponse.json({ ok: false }, { status: 400 });
+  if ((event === 'business_growth_result' || event === 'business_growth_cta') && !growthResults.has(detail)) return NextResponse.json({ ok: false }, { status: 400 });
   await recordEvent(event as (typeof clientEvents)[number], {
     path: cleanPath(input.path),
     region,
     trade,
     plan,
-    businessSlug: cleanToken(input.business, 220),
+    businessSlug: growth ? null : cleanToken(input.business, 220),
     // site_visit only: whether this browser has visited before ('new' or 'returning').
-    detail: event === 'site_visit' && (input.visit === 'new' || input.visit === 'returning') ? input.visit : null,
+    detail: growth ? (event === 'business_growth_started' ? null : detail) : event === 'site_visit' && (input.visit === 'new' || input.visit === 'returning') ? input.visit : null,
     country: requestCountry(request),
     automation: input.wd === true,
   });
