@@ -230,6 +230,9 @@ export const excludedWebsiteDomains = [
   'redmountaingaragedoors.com',
   // All Four Seasons is owned by the same nationwide garage-door group.
   'all4seasonsgarages.com',
+  // Rocket Group acquired TLS Air Conditioning & Insulation, including its legacy site.
+  'tlsenergysavers.com',
+  'tlsinsulation.com',
   'overheadgaragedoorpensacola.com',
 
   // Confirmed national service brands and their local consumer-facing sites.
