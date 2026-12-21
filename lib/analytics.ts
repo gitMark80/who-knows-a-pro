@@ -17,7 +17,7 @@ export const serverEvents = [
   'subscription_canceled',
   'form_blocked',
 ] as const;
-export const clientEvents = ['pricing_viewed', 'claim_page_viewed', 'claim_started', 'site_visit'] as const;
+export const clientEvents = ['pricing_viewed', 'claim_page_viewed', 'claim_started', 'site_visit', 'business_growth_started', 'business_growth_answer', 'business_growth_result', 'business_growth_cta'] as const;
 export type AnalyticsEvent = (typeof serverEvents)[number] | (typeof clientEvents)[number];
 
 export type Attribution = { source: string | null; medium: string | null; campaign: string | null; referrerHost: string | null };
