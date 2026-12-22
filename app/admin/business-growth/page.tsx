@@ -10,6 +10,8 @@ import { questions, results, offers } from '@/app/business-growth/model';
 export const dynamic = 'force-dynamic';
 export const metadata: Metadata = { title: 'Business growth quiz analytics', robots: { index: false, follow: false } };
 type Row = { event: string; detail: string | null; count: number };
+function growthRangeStart() { return Date.now() - 30 * 86400000; }
+
 export default async function GrowthAnalytics() {
   if (!await currentAdminEmail()) redirect('/admin');
   let rows: Row[] = [];
@@ -17,7 +19,7 @@ export default async function GrowthAnalytics() {
   try {
     rows = await sqlAll<Row>(`SELECT event, detail, COUNT(*) AS count FROM analytics_events
       WHERE event IN ('business_growth_started','business_growth_answer','business_growth_result','business_growth_cta')
-        AND automation = 0 AND created_at >= ? GROUP BY event, detail`, [Date.now() - 30 * 86400000]);
+        AND automation = 0 AND created_at >= ? GROUP BY event, detail`, [growthRangeStart()]);
   } catch { failed = true; }
   const count = (event: string, detail?: string) => rows.filter(row => row.event === event && (detail === undefined || row.detail === detail)).reduce((sum, row) => sum + Number(row.count), 0);
   const summary = [
