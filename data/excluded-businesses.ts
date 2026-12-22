@@ -7,6 +7,9 @@
  * and billing are preserved. Do not add local-branch exceptions for nationals.
  */
 export const excludedWebsiteDomains = [
+  // Caliber acquired Collision Works' Louisiana shops in December 2026.
+  'collisionworksla.com',
+
   // Gulf Coast Insulation operates as an Installed Building Products branch.
   'gulfcoastinsulation.com',
 
