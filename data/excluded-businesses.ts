@@ -7,6 +7,9 @@
  * and billing are preserved. Do not add local-branch exceptions for nationals.
  */
 export const excludedWebsiteDomains = [
+  // EC Ruff Marine operates under one nationwide marine service brand.
+  'ecruffmarine.com',
+
   // NewSouth Window Solutions operates as part of Window Nation.
   'newsouthwindow.com',
 
