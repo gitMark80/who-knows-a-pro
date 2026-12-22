@@ -7,6 +7,15 @@
  * and billing are preserved. Do not add local-branch exceptions for nationals.
  */
 export const excludedWebsiteDomains = [
+  // NewSouth Window Solutions operates as part of Window Nation.
+  'newsouthwindow.com',
+
+  // The Northern Alabama American Overhead Door operator is a DH Pace company.
+  'americanoverheaddoorinc.com',
+
+  // Tree Guardians acquired Orlando's A Budget Tree Service.
+  'abudgettreeservice.com',
+
   // Caliber acquired Collision Works' Louisiana shops in December 2026.
   'collisionworksla.com',
 
