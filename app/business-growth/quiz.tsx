@@ -1,4 +1,5 @@
 'use client';
+/* eslint-disable @next/next/no-html-link-for-pages -- Native anchors preserve navigation and click beacons. */
 
 import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
@@ -6,9 +7,9 @@ import { ArrowLeft, ArrowRight, CheckCircle2 } from 'lucide-react';
 import { goalQuestion, budgetQuestion, branchQuestions, offers, recommend, type Goal, type Budget, type Result } from './model';
 
 type Props = { signedIn: boolean; business?: string; region?: string; trade?: string; featuredUnavailable: boolean };
-type Event = 'business_growth_started' | 'business_growth_answer' | 'business_growth_result' | 'business_growth_cta';
+type GrowthEvent = 'business_growth_started' | 'business_growth_answer' | 'business_growth_result' | 'business_growth_cta';
 
-function log(event: Event, detail?: string, context?: { region?: string; trade?: string }) {
+function log(event: GrowthEvent, detail?: string, context?: { region?: string; trade?: string }) {
   try {
     void fetch('/api/events', { method: 'POST', headers: { 'content-type': 'application/json' }, keepalive: true,
       body: JSON.stringify({ event, detail, path: '/business-growth', region: context?.region, trade: context?.trade, wd: navigator.webdriver === true }),
