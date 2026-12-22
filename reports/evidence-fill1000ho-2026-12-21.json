@@ -23,8 +23,162 @@
         "final": "https://www.caliber.com/newsroom/press-releases/caliber-acquires-collision-works-south-louisiana",
         "title": "Caliber Acquires Collision Works, Expanding in South Louisiana",
         "checkedAt": "2026-12-22T04:54:20.127506+00:00"
-      }
+      },
+      "releaseCommit": "11504b127d193297b8512cf05e6862db854e1f61",
+      "productionVerification": {
+        "page": {
+          "url": "https://whoknowsapro.com/baton-rouge-la/auto-body-collision",
+          "status": 200,
+          "final": "https://whoknowsapro.com/baton-rouge-la/auto-body-collision",
+          "title": "Auto body & collision in Baton Rouge, LA | Who Knows a Pro?",
+          "checkedAt": "2026-12-22T05:13:54.089188+00:00"
+        },
+        "profile": {
+          "url": "https://whoknowsapro.com/business/collision-works-of-baton-rouge",
+          "status": 404,
+          "final": "https://whoknowsapro.com/business/collision-works-of-baton-rouge",
+          "checkedAt": "2026-12-22T05:13:54.089698+00:00",
+          "error": "HTTP Error 404: Not Found"
+        },
+        "search": {
+          "url": "https://whoknowsapro.com/api/business-search?q=Collision+Works",
+          "status": 200,
+          "final": "https://whoknowsapro.com/api/business-search?q=Collision+Works",
+          "checkedAt": "2026-12-22T05:13:54.090284+00:00"
+        },
+        "searchNames": [
+          "Crash Works Collision",
+          "Paternostro Collision Works LLC"
+        ],
+        "unrelated": {
+          "url": "https://whoknowsapro.com/business/paternostro-collision-works-llc",
+          "status": 200,
+          "final": "https://whoknowsapro.com/business/paternostro-collision-works-llc",
+          "title": "Paternostro Collision Works LLC – Business profile | Who Knows a Pro?",
+          "checkedAt": "2026-12-22T05:13:54.090923+00:00"
+        },
+        "liveRemoved": true
+      },
+      "publicationStatus": "live_verified_removed"
     }
   ],
-  "publicationStatus": "validated_source"
+  "publicationStatus": "live_verified",
+  "releaseAudit": [
+    {
+      "sha": "11504b127d193297b8512cf05e6862db854e1f61",
+      "state": "READY",
+      "inspector": "https://vercel.com/restless-faith-media/who-knows-a-pro/6tzG5VEUgdao7Mo74MjLR7snjGh3",
+      "ci": "success",
+      "ciUrl": "https://github.com/gitMark80/who-knows-a-pro/actions/runs/50976543427",
+      "cumulativePlacements": 10
+    },
+    {
+      "sha": "b5d321d795fb5bbb70824d812133f5fee8117770",
+      "state": "READY",
+      "inspector": "https://vercel.com/restless-faith-media/who-knows-a-pro/2eqcZyFqEuV7ujwL2Sx9YXmLj9Kk",
+      "ci": "success",
+      "ciUrl": "https://github.com/gitMark80/who-knows-a-pro/actions/runs/50977410480",
+      "cumulativePlacements": 15
+    },
+    {
+      "sha": "82a27866c77c22874baa88435f39c1c0a66a331f",
+      "state": "READY",
+      "inspector": "https://vercel.com/restless-faith-media/who-knows-a-pro/J54pYKqYb2a517eFD9L1XohzMmvk",
+      "ci": "success",
+      "ciUrl": "https://github.com/gitMark80/who-knows-a-pro/actions/runs/50978400675",
+      "cumulativePlacements": 20
+    },
+    {
+      "sha": "28ef392becee79afb1908d16a227342877ad770f",
+      "state": "READY",
+      "inspector": "https://vercel.com/restless-faith-media/who-knows-a-pro/66B2CegWhVbXvHTzK9fs3vJUtyMP",
+      "ci": "success",
+      "ciUrl": "https://github.com/gitMark80/who-knows-a-pro/actions/runs/50978741496",
+      "cumulativePlacements": 23
+    }
+  ],
+  "runStartTree": "378f3cdc8bd63a56a5e7c5bdbc8b7fe214ee6357",
+  "fixedBaseline": {
+    "displayedPageCount": 1120,
+    "generatedDirectoryRows": 19298,
+    "activeCities": 40,
+    "visibleCategories": 28,
+    "priorCheckpoint": "progress-fill1000hn-2026-12-21.md"
+  },
+  "counts": {
+    "newBusinessesLiveVerified": 10,
+    "shortfall": 990,
+    "newBusinessPlacementsLiveVerified": 12,
+    "existingBusinessPlacementsLiveVerified": 11,
+    "confirmedNationalPlacementsRemoved": 1,
+    "committedPlacements": 23,
+    "awaitingDeployment": 0,
+    "awaitingLiveVerification": 0,
+    "historicalFlagsNew": 15,
+    "historicalFlagsRechecked": 2,
+    "runCandidatePlacementDecisions": 74,
+    "runNamesWithCandidateDecisions": 67,
+    "newOrRecheckedPending": 20,
+    "pendingCount": 218
+  },
+  "coverageSummary": {
+    "Public pages": {
+      "baseline": 1120,
+      "current": 1120
+    },
+    "Displaying 20+ records": {
+      "baseline": 350,
+      "current": 350
+    },
+    "Displaying fewer than 20 records": {
+      "baseline": 770,
+      "current": 770
+    },
+    "Displaying zero records": {
+      "baseline": 0,
+      "current": 0
+    },
+    "Displayed-record deficit": {
+      "baseline": 5106,
+      "current": 5087
+    },
+    "Verified at 20+ qualifying businesses": {
+      "baseline": 0,
+      "current": 0
+    },
+    "Confirmed below 20 qualifying businesses": {
+      "baseline": 825,
+      "current": 823
+    },
+    "Confirmed zero qualifying businesses": {
+      "baseline": 1,
+      "current": 1
+    },
+    "Pages with unknown exact qualifying counts": {
+      "baseline": 1112,
+      "current": 1112
+    },
+    "Minimum qualifying placement deficit": {
+      "baseline": 5544,
+      "current": 5524
+    }
+  },
+  "validation": {
+    "publicApproval": "pass",
+    "nationalBrandCleanup": "pass",
+    "fixedBaselineDiff": "pass",
+    "displayedCoverageDeltaMismatches": [],
+    "placementSpecificQualification": "pass",
+    "normalizedIdentity": "pass",
+    "catalog": "unchanged"
+  },
+  "historicalReviewReasons": {
+    "unsupported_residential_service": 2,
+    "intermediary_status": 2,
+    "duplicate_identity": 4,
+    "duplicate_identity_review": 2,
+    "ownership_review": 8,
+    "national_brand_acquisition": 1,
+    "invalid_official_website": 1
+  }
 }
