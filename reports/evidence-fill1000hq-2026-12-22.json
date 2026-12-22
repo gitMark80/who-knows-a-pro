@@ -1,5 +1,62 @@
 {
   "baselineCommit": "6462174c4699c1687e2cebb9b6f421b4ec26c538",
+  "runStartTree": "bd5fe3c68ba0d02eefd20a64ec6b40aa58fe0deb",
+  "previousCheckpoint": "progress-fill1000hp-2026-12-22.md",
+  "fixedBaseline": {
+    "activeCities": 40,
+    "visibleCategories": 28,
+    "hiddenCategories": 12,
+    "cityCategoryPages": 1120,
+    "generatedRows": 19328
+  },
+  "publicationStatus": "live_verified",
+  "counts": {
+    "distinctNewLiveVerified": 11,
+    "newBusinessPlacements": 13,
+    "baselineBusinessPlacements": 0,
+    "placementRowsCommitted": 13,
+    "placementRowsDeployed": 13,
+    "placementRowsLiveVerified": 13,
+    "awaitingDeployment": 0,
+    "awaitingLiveVerification": 0,
+    "nationalPlacementsRemoved": 37,
+    "shortfallAgainst1000": 989,
+    "newFlags": 7,
+    "recheckedHistoricalFlags": 81,
+    "directProviderDomainChecks": 306,
+    "runCandidatePlacementDecisions": 73,
+    "runNamesWithCandidateDecisions": 71,
+    "newOrRecheckedPending": 13,
+    "pendingCount": 249
+  },
+  "coverageSummary": {
+    "start": {
+      "publicPages": 1120,
+      "displayAt20": 347,
+      "displayBelow20": 773,
+      "displayEmpty": 0,
+      "displayDeficit": 5077,
+      "qualifyingAt20": 0,
+      "qualifyingBelow20": 828,
+      "qualifyingEmpty": 1,
+      "qualifyingExactUnknown": 1112,
+      "qualifyingDeficitMinimum": 5523
+    },
+    "current": {
+      "publicPages": 1120,
+      "displayAt20": 345,
+      "displayBelow20": 775,
+      "displayEmpty": 0,
+      "displayDeficit": 5090,
+      "qualifyingAt20": 0,
+      "qualifyingBelow20": 827,
+      "qualifyingEmpty": 1,
+      "qualifyingExactUnknown": 1112,
+      "qualifyingDeficitMinimum": 5513
+    },
+    "qualifyingDeficitExact": null,
+    "unexpectedDisplayedChanges": []
+  },
   "nationalExclusion": {
     "name": "EC Ruff Marine",
     "domain": "ecruffmarine.com",
@@ -26,7 +83,22 @@
           "title": "Marine services in Crestview, FL | Who Knows a Pro?",
           "checkedAt": "2026-12-22T17:05:50.020331+00:00"
         },
-        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine"
+        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine",
+        "afterPage": {
+          "url": "https://whoknowsapro.com/crestview-fl/marine-services",
+          "final": "https://whoknowsapro.com/crestview-fl/marine-services",
+          "status": 200,
+          "title": "Marine services in Crestview, FL | Who Knows a Pro?",
+          "checkedAt": "2026-12-22T17:10:58.686319+00:00"
+        },
+        "afterProfile": {
+          "url": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "final": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "status": 404,
+          "checkedAt": "2026-12-22T17:11:08.761576+00:00",
+          "error": "HTTP Error 404: Not Found"
+        },
+        "removed": true
       },
       {
         "id": "verified-v1-panama-city-fl-marine-services-ecruffmarine-com",
@@ -42,7 +114,22 @@
           "title": "Marine services in Panama City, FL | Who Knows a Pro?",
           "checkedAt": "2026-12-22T17:05:50.021384+00:00"
         },
-        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine"
+        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine",
+        "afterPage": {
+          "url": "https://whoknowsapro.com/panama-city-fl/marine-services",
+          "final": "https://whoknowsapro.com/panama-city-fl/marine-services",
+          "status": 200,
+          "title": "Marine services in Panama City, FL | Who Knows a Pro?",
+          "checkedAt": "2026-12-22T17:10:58.687255+00:00"
+        },
+        "afterProfile": {
+          "url": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "final": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "status": 404,
+          "checkedAt": "2026-12-22T17:11:08.761576+00:00",
+          "error": "HTTP Error 404: Not Found"
+        },
+        "removed": true
       },
       {
         "id": "verified-v1-fort-walton-beach-fl-marine-services-ecruffmarine-com",
@@ -58,7 +145,22 @@
           "title": "Marine services in Fort Walton Beach, FL | Who Knows a Pro?",
           "checkedAt": "2026-12-22T17:05:50.022831+00:00"
         },
-        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine"
+        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine",
+        "afterPage": {
+          "url": "https://whoknowsapro.com/fort-walton-beach-fl/marine-services",
+          "final": "https://whoknowsapro.com/fort-walton-beach-fl/marine-services",
+          "status": 200,
+          "title": "Marine services in Fort Walton Beach, FL | Who Knows a Pro?",
+          "checkedAt": "2026-12-22T17:10:58.687997+00:00"
+        },
+        "afterProfile": {
+          "url": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "final": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "status": 404,
+          "checkedAt": "2026-12-22T17:11:08.761576+00:00",
+          "error": "HTTP Error 404: Not Found"
+        },
+        "removed": true
       },
       {
         "id": "verified-v1-destin-fl-marine-services-ecruffmarine-com",
@@ -74,7 +176,22 @@
           "title": "Marine services in Destin, FL | Who Knows a Pro?",
           "checkedAt": "2026-12-22T17:05:50.028107+00:00"
         },
-        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine"
+        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine",
+        "afterPage": {
+          "url": "https://whoknowsapro.com/destin-fl/marine-services",
+          "final": "https://whoknowsapro.com/destin-fl/marine-services",
+          "status": 200,
+          "title": "Marine services in Destin, FL | Who Knows a Pro?",
+          "checkedAt": "2026-12-22T17:10:58.689452+00:00"
+        },
+        "afterProfile": {
+          "url": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "final": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "status": 404,
+          "checkedAt": "2026-12-22T17:11:08.761576+00:00",
+          "error": "HTTP Error 404: Not Found"
+        },
+        "removed": true
       },
       {
         "id": "verified-v1-gulf-breeze-fl-marine-services-ecruffmarine-com",
@@ -90,7 +207,22 @@
           "title": "Marine services in Gulf Breeze, FL | Who Knows a Pro?",
           "checkedAt": "2026-12-22T17:05:50.031620+00:00"
         },
-        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine"
+        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine",
+        "afterPage": {
+          "url": "https://whoknowsapro.com/gulf-breeze-fl/marine-services",
+          "final": "https://whoknowsapro.com/gulf-breeze-fl/marine-services",
+          "status": 200,
+          "title": "Marine services in Gulf Breeze, FL | Who Knows a Pro?",
+          "checkedAt": "2026-12-22T17:10:58.692638+00:00"
+        },
+        "afterProfile": {
+          "url": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "final": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "status": 404,
+          "checkedAt": "2026-12-22T17:11:08.761576+00:00",
+          "error": "HTTP Error 404: Not Found"
+        },
+        "removed": true
       },
       {
         "id": "verified-v1-pace-fl-marine-services-ecruffmarine-com",
@@ -106,7 +238,22 @@
           "title": "Marine services in Pace, FL | Who Knows a Pro?",
           "checkedAt": "2026-12-22T17:05:50.033623+00:00"
         },
-        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine"
+        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine",
+        "afterPage": {
+          "url": "https://whoknowsapro.com/pace-fl/marine-services",
+          "final": "https://whoknowsapro.com/pace-fl/marine-services",
+          "status": 200,
+          "title": "Marine services in Pace, FL | Who Knows a Pro?",
+          "checkedAt": "2026-12-22T17:10:58.695142+00:00"
+        },
+        "afterProfile": {
+          "url": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "final": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "status": 404,
+          "checkedAt": "2026-12-22T17:11:08.761576+00:00",
+          "error": "HTTP Error 404: Not Found"
+        },
+        "removed": true
       },
       {
         "id": "verified-v1-perdido-key-fl-marine-services-ecruffmarine-com",
@@ -122,7 +269,22 @@
           "title": "Marine services in Perdido Key, FL | Who Knows a Pro?",
           "checkedAt": "2026-12-22T17:05:50.040117+00:00"
         },
-        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine"
+        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine",
+        "afterPage": {
+          "url": "https://whoknowsapro.com/perdido-key-fl/marine-services",
+          "final": "https://whoknowsapro.com/perdido-key-fl/marine-services",
+          "status": 200,
+          "title": "Marine services in Perdido Key, FL | Who Knows a Pro?",
+          "checkedAt": "2026-12-22T17:10:58.697170+00:00"
+        },
+        "afterProfile": {
+          "url": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "final": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "status": 404,
+          "checkedAt": "2026-12-22T17:11:08.761576+00:00",
+          "error": "HTTP Error 404: Not Found"
+        },
+        "removed": true
       },
       {
         "id": "verified-v1-milton-fl-marine-services-ecruffmarine-com",
@@ -138,7 +300,22 @@
           "title": "Marine services in Milton, FL | Who Knows a Pro?",
           "checkedAt": "2026-12-22T17:05:50.040905+00:00"
         },
-        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine"
+        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine",
+        "afterPage": {
+          "url": "https://whoknowsapro.com/milton-fl/marine-services",
+          "final": "https://whoknowsapro.com/milton-fl/marine-services",
+          "status": 200,
+          "title": "Marine services in Milton, FL | Who Knows a Pro?",
+          "checkedAt": "2026-12-22T17:10:58.698266+00:00"
+        },
+        "afterProfile": {
+          "url": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "final": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "status": 404,
+          "checkedAt": "2026-12-22T17:11:08.761576+00:00",
+          "error": "HTTP Error 404: Not Found"
+        },
+        "removed": true
       },
       {
         "id": "verified-v1-orange-beach-al-marine-services-ecruffmarine-com",
@@ -154,7 +331,22 @@
           "title": "Marine services in Orange Beach, AL | Who Knows a Pro?",
           "checkedAt": "2026-12-22T17:05:50.043987+00:00"
         },
-        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine"
+        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine",
+        "afterPage": {
+          "url": "https://whoknowsapro.com/orange-beach-al/marine-services",
+          "final": "https://whoknowsapro.com/orange-beach-al/marine-services",
+          "status": 200,
+          "title": "Marine services in Orange Beach, AL | Who Knows a Pro?",
+          "checkedAt": "2026-12-22T17:10:58.699148+00:00"
+        },
+        "afterProfile": {
+          "url": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "final": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "status": 404,
+          "checkedAt": "2026-12-22T17:11:08.761576+00:00",
+          "error": "HTTP Error 404: Not Found"
+        },
+        "removed": true
       },
       {
         "id": "verified-v1-gulf-shores-al-marine-services-ecruffmarine-com",
@@ -170,7 +362,22 @@
           "title": "Marine services in Gulf Shores, AL | Who Knows a Pro?",
           "checkedAt": "2026-12-22T17:05:50.047162+00:00"
         },
-        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine"
+        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine",
+        "afterPage": {
+          "url": "https://whoknowsapro.com/gulf-shores-al/marine-services",
+          "final": "https://whoknowsapro.com/gulf-shores-al/marine-services",
+          "status": 200,
+          "title": "Marine services in Gulf Shores, AL | Who Knows a Pro?",
+          "checkedAt": "2026-12-22T17:10:58.702246+00:00"
+        },
+        "afterProfile": {
+          "url": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "final": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "status": 404,
+          "checkedAt": "2026-12-22T17:11:08.761576+00:00",
+          "error": "HTTP Error 404: Not Found"
+        },
+        "removed": true
       },
       {
         "id": "verified-v1-foley-al-marine-services-ecruffmarine-com",
@@ -186,7 +393,22 @@
           "title": "Marine services in Foley, AL | Who Knows a Pro?",
           "checkedAt": "2026-12-22T17:05:50.049895+00:00"
         },
-        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine"
+        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine",
+        "afterPage": {
+          "url": "https://whoknowsapro.com/foley-al/marine-services",
+          "final": "https://whoknowsapro.com/foley-al/marine-services",
+          "status": 200,
+          "title": "Marine services in Foley, AL | Who Knows a Pro?",
+          "checkedAt": "2026-12-22T17:10:58.705223+00:00"
+        },
+        "afterProfile": {
+          "url": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "final": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "status": 404,
+          "checkedAt": "2026-12-22T17:11:08.761576+00:00",
+          "error": "HTTP Error 404: Not Found"
+        },
+        "removed": true
       },
       {
         "id": "verified-v1-fairhope-al-marine-services-ecruffmarine-com",
@@ -202,7 +424,22 @@
           "title": "Marine services in Fairhope, AL | Who Knows a Pro?",
           "checkedAt": "2026-12-22T17:05:50.052767+00:00"
         },
-        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine"
+        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine",
+        "afterPage": {
+          "url": "https://whoknowsapro.com/fairhope-al/marine-services",
+          "final": "https://whoknowsapro.com/fairhope-al/marine-services",
+          "status": 200,
+          "title": "Marine services in Fairhope, AL | Who Knows a Pro?",
+          "checkedAt": "2026-12-22T17:10:58.713464+00:00"
+        },
+        "afterProfile": {
+          "url": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "final": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "status": 404,
+          "checkedAt": "2026-12-22T17:11:08.761576+00:00",
+          "error": "HTTP Error 404: Not Found"
+        },
+        "removed": true
       },
       {
         "id": "verified-v1-daphne-al-marine-services-ecruffmarine-com",
@@ -218,7 +455,22 @@
           "title": "Marine services in Daphne, AL | Who Knows a Pro?",
           "checkedAt": "2026-12-22T17:05:50.065851+00:00"
         },
-        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine"
+        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine",
+        "afterPage": {
+          "url": "https://whoknowsapro.com/daphne-al/marine-services",
+          "final": "https://whoknowsapro.com/daphne-al/marine-services",
+          "status": 200,
+          "title": "Marine services in Daphne, AL | Who Knows a Pro?",
+          "checkedAt": "2026-12-22T17:10:58.718163+00:00"
+        },
+        "afterProfile": {
+          "url": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "final": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "status": 404,
+          "checkedAt": "2026-12-22T17:11:08.761576+00:00",
+          "error": "HTTP Error 404: Not Found"
+        },
+        "removed": true
       },
       {
         "id": "verified-v1-grayton-beach-fl-marine-services-ecruffmarine-com",
@@ -234,7 +486,22 @@
           "title": "Marine services in Grayton Beach, FL | Who Knows a Pro?",
           "checkedAt": "2026-12-22T17:05:50.067404+00:00"
         },
-        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine"
+        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine",
+        "afterPage": {
+          "url": "https://whoknowsapro.com/grayton-beach-fl/marine-services",
+          "final": "https://whoknowsapro.com/grayton-beach-fl/marine-services",
+          "status": 200,
+          "title": "Marine services in Grayton Beach, FL | Who Knows a Pro?",
+          "checkedAt": "2026-12-22T17:10:58.720024+00:00"
+        },
+        "afterProfile": {
+          "url": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "final": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "status": 404,
+          "checkedAt": "2026-12-22T17:11:08.761576+00:00",
+          "error": "HTTP Error 404: Not Found"
+        },
+        "removed": true
       },
       {
         "id": "verified-v1-mobile-al-marine-services-ecruffmarine-com",
@@ -250,7 +517,22 @@
           "title": "Marine services in Mobile, AL | Who Knows a Pro?",
           "checkedAt": "2026-12-22T17:05:52.809072+00:00"
         },
-        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine"
+        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine",
+        "afterPage": {
+          "url": "https://whoknowsapro.com/mobile-al/marine-services",
+          "final": "https://whoknowsapro.com/mobile-al/marine-services",
+          "status": 200,
+          "title": "Marine services in Mobile, AL | Who Knows a Pro?",
+          "checkedAt": "2026-12-22T17:11:02.889990+00:00"
+        },
+        "afterProfile": {
+          "url": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "final": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "status": 404,
+          "checkedAt": "2026-12-22T17:11:08.761576+00:00",
+          "error": "HTTP Error 404: Not Found"
+        },
+        "removed": true
       },
       {
         "id": "verified-v1-panama-city-beach-fl-marine-services-ecruffmarine-com",
@@ -266,7 +548,22 @@
           "title": "Marine services in Panama City Beach, FL | Who Knows a Pro?",
           "checkedAt": "2026-12-22T17:05:52.824264+00:00"
         },
-        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine"
+        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine",
+        "afterPage": {
+          "url": "https://whoknowsapro.com/panama-city-beach-fl/marine-services",
+          "final": "https://whoknowsapro.com/panama-city-beach-fl/marine-services",
+          "status": 200,
+          "title": "Marine services in Panama City Beach, FL | Who Knows a Pro?",
+          "checkedAt": "2026-12-22T17:11:02.929979+00:00"
+        },
+        "afterProfile": {
+          "url": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "final": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "status": 404,
+          "checkedAt": "2026-12-22T17:11:08.761576+00:00",
+          "error": "HTTP Error 404: Not Found"
+        },
+        "removed": true
       },
       {
         "id": "verified-v1-biloxi-ms-marine-services-ecruffmarine-com",
@@ -282,7 +579,22 @@
           "title": "Marine services in Biloxi, MS | Who Knows a Pro?",
           "checkedAt": "2026-12-22T17:05:52.888634+00:00"
         },
-        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine"
+        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine",
+        "afterPage": {
+          "url": "https://whoknowsapro.com/biloxi-ms/marine-services",
+          "final": "https://whoknowsapro.com/biloxi-ms/marine-services",
+          "status": 200,
+          "title": "Marine services in Biloxi, MS | Who Knows a Pro?",
+          "checkedAt": "2026-12-22T17:11:05.394332+00:00"
+        },
+        "afterProfile": {
+          "url": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "final": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "status": 404,
+          "checkedAt": "2026-12-22T17:11:08.761576+00:00",
+          "error": "HTTP Error 404: Not Found"
+        },
+        "removed": true
       },
       {
         "id": "verified-v1-gulfport-ms-marine-services-ecruffmarine-com",
@@ -298,7 +610,22 @@
           "title": "Marine services in Gulfport, MS | Who Knows a Pro?",
           "checkedAt": "2026-12-22T17:05:52.900782+00:00"
         },
-        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine"
+        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine",
+        "afterPage": {
+          "url": "https://whoknowsapro.com/gulfport-ms/marine-services",
+          "final": "https://whoknowsapro.com/gulfport-ms/marine-services",
+          "status": 200,
+          "title": "Marine services in Gulfport, MS | Who Knows a Pro?",
+          "checkedAt": "2026-12-22T17:11:05.503925+00:00"
+        },
+        "afterProfile": {
+          "url": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "final": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "status": 404,
+          "checkedAt": "2026-12-22T17:11:08.761576+00:00",
+          "error": "HTTP Error 404: Not Found"
+        },
+        "removed": true
       },
       {
         "id": "verified-v1-dothan-al-marine-services-ecruffmarine-com",
@@ -314,7 +641,22 @@
           "title": "Marine services in Dothan, AL | Who Knows a Pro?",
           "checkedAt": "2026-12-22T17:05:52.924556+00:00"
         },
-        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine"
+        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine",
+        "afterPage": {
+          "url": "https://whoknowsapro.com/dothan-al/marine-services",
+          "final": "https://whoknowsapro.com/dothan-al/marine-services",
+          "status": 200,
+          "title": "Marine services in Dothan, AL | Who Knows a Pro?",
+          "checkedAt": "2026-12-22T17:11:05.728324+00:00"
+        },
+        "afterProfile": {
+          "url": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "final": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "status": 404,
+          "checkedAt": "2026-12-22T17:11:08.761576+00:00",
+          "error": "HTTP Error 404: Not Found"
+        },
+        "removed": true
       },
       {
         "id": "verified-v1-montgomery-al-marine-services-ecruffmarine-com",
@@ -330,7 +672,22 @@
           "title": "Marine services in Montgomery, AL | Who Knows a Pro?",
           "checkedAt": "2026-12-22T17:05:52.967234+00:00"
         },
-        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine"
+        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine",
+        "afterPage": {
+          "url": "https://whoknowsapro.com/montgomery-al/marine-services",
+          "final": "https://whoknowsapro.com/montgomery-al/marine-services",
+          "status": 200,
+          "title": "Marine services in Montgomery, AL | Who Knows a Pro?",
+          "checkedAt": "2026-12-22T17:11:05.729365+00:00"
+        },
+        "afterProfile": {
+          "url": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "final": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "status": 404,
+          "checkedAt": "2026-12-22T17:11:08.761576+00:00",
+          "error": "HTTP Error 404: Not Found"
+        },
+        "removed": true
       },
       {
         "id": "verified-v1-tallahassee-fl-marine-services-ecruffmarine-com",
@@ -346,7 +703,22 @@
           "title": "Marine services in Tallahassee, FL | Who Knows a Pro?",
           "checkedAt": "2026-12-22T17:05:52.991592+00:00"
         },
-        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine"
+        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine",
+        "afterPage": {
+          "url": "https://whoknowsapro.com/tallahassee-fl/marine-services",
+          "final": "https://whoknowsapro.com/tallahassee-fl/marine-services",
+          "status": 200,
+          "title": "Marine services in Tallahassee, FL | Who Knows a Pro?",
+          "checkedAt": "2026-12-22T17:11:05.790262+00:00"
+        },
+        "afterProfile": {
+          "url": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "final": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "status": 404,
+          "checkedAt": "2026-12-22T17:11:08.761576+00:00",
+          "error": "HTTP Error 404: Not Found"
+        },
+        "removed": true
       },
       {
         "id": "verified-v1-auburn-al-marine-services-ecruffmarine-com",
@@ -362,7 +734,22 @@
           "title": "Marine services in Auburn, AL | Who Knows a Pro?",
           "checkedAt": "2026-12-22T17:05:54.428866+00:00"
         },
-        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine"
+        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine",
+        "afterPage": {
+          "url": "https://whoknowsapro.com/auburn-al/marine-services",
+          "final": "https://whoknowsapro.com/auburn-al/marine-services",
+          "status": 200,
+          "title": "Marine services in Auburn, AL | Who Knows a Pro?",
+          "checkedAt": "2026-12-22T17:11:05.815940+00:00"
+        },
+        "afterProfile": {
+          "url": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "final": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "status": 404,
+          "checkedAt": "2026-12-22T17:11:08.761576+00:00",
+          "error": "HTTP Error 404: Not Found"
+        },
+        "removed": true
       },
       {
         "id": "verified-v1-new-orleans-la-marine-services-ecruffmarine-com",
@@ -378,7 +765,22 @@
           "title": "Marine services in New Orleans, LA | Who Knows a Pro?",
           "checkedAt": "2026-12-22T17:05:54.676063+00:00"
         },
-        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine"
+        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine",
+        "afterPage": {
+          "url": "https://whoknowsapro.com/new-orleans-la/marine-services",
+          "final": "https://whoknowsapro.com/new-orleans-la/marine-services",
+          "status": 200,
+          "title": "Marine services in New Orleans, LA | Who Knows a Pro?",
+          "checkedAt": "2026-12-22T17:11:05.956559+00:00"
+        },
+        "afterProfile": {
+          "url": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "final": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "status": 404,
+          "checkedAt": "2026-12-22T17:11:08.761576+00:00",
+          "error": "HTTP Error 404: Not Found"
+        },
+        "removed": true
       },
       {
         "id": "verified-v1-baton-rouge-la-marine-services-ecruffmarine-com",
@@ -394,7 +796,22 @@
           "title": "Marine services in Baton Rouge, LA | Who Knows a Pro?",
           "checkedAt": "2026-12-22T17:05:54.980676+00:00"
         },
-        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine"
+        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine",
+        "afterPage": {
+          "url": "https://whoknowsapro.com/baton-rouge-la/marine-services",
+          "final": "https://whoknowsapro.com/baton-rouge-la/marine-services",
+          "status": 200,
+          "title": "Marine services in Baton Rouge, LA | Who Knows a Pro?",
+          "checkedAt": "2026-12-22T17:11:06.011782+00:00"
+        },
+        "afterProfile": {
+          "url": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "final": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "status": 404,
+          "checkedAt": "2026-12-22T17:11:08.761576+00:00",
+          "error": "HTTP Error 404: Not Found"
+        },
+        "removed": true
       },
       {
         "id": "verified-v1-birmingham-al-marine-services-ecruffmarine-com",
@@ -410,7 +827,22 @@
           "title": "Marine services in Birmingham, AL | Who Knows a Pro?",
           "checkedAt": "2026-12-22T17:05:55.059520+00:00"
         },
-        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine"
+        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine",
+        "afterPage": {
+          "url": "https://whoknowsapro.com/birmingham-al/marine-services",
+          "final": "https://whoknowsapro.com/birmingham-al/marine-services",
+          "status": 200,
+          "title": "Marine services in Birmingham, AL | Who Knows a Pro?",
+          "checkedAt": "2026-12-22T17:11:06.023837+00:00"
+        },
+        "afterProfile": {
+          "url": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "final": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "status": 404,
+          "checkedAt": "2026-12-22T17:11:08.761576+00:00",
+          "error": "HTTP Error 404: Not Found"
+        },
+        "removed": true
       },
       {
         "id": "verified-v1-huntsville-al-marine-services-ecruffmarine-com",
@@ -426,7 +858,22 @@
           "title": "Marine services in Huntsville, AL | Who Knows a Pro?",
           "checkedAt": "2026-12-22T17:05:55.088037+00:00"
         },
-        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine"
+        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine",
+        "afterPage": {
+          "url": "https://whoknowsapro.com/huntsville-al/marine-services",
+          "final": "https://whoknowsapro.com/huntsville-al/marine-services",
+          "status": 200,
+          "title": "Marine services in Huntsville, AL | Who Knows a Pro?",
+          "checkedAt": "2026-12-22T17:11:06.046931+00:00"
+        },
+        "afterProfile": {
+          "url": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "final": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "status": 404,
+          "checkedAt": "2026-12-22T17:11:08.761576+00:00",
+          "error": "HTTP Error 404: Not Found"
+        },
+        "removed": true
       },
       {
         "id": "verified-v1-atlanta-ga-marine-services-ecruffmarine-com",
@@ -442,7 +889,22 @@
           "title": "Marine services in Atlanta, GA | Who Knows a Pro?",
           "checkedAt": "2026-12-22T17:05:55.111254+00:00"
         },
-        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine"
+        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine",
+        "afterPage": {
+          "url": "https://whoknowsapro.com/atlanta-ga/marine-services",
+          "final": "https://whoknowsapro.com/atlanta-ga/marine-services",
+          "status": 200,
+          "title": "Marine services in Atlanta, GA | Who Knows a Pro?",
+          "checkedAt": "2026-12-22T17:11:06.087798+00:00"
+        },
+        "afterProfile": {
+          "url": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "final": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "status": 404,
+          "checkedAt": "2026-12-22T17:11:08.761576+00:00",
+          "error": "HTTP Error 404: Not Found"
+        },
+        "removed": true
       },
       {
         "id": "verified-v1-jacksonville-fl-marine-services-ecruffmarine-com",
@@ -458,7 +920,22 @@
           "title": "Marine services in Jacksonville, FL | Who Knows a Pro?",
           "checkedAt": "2026-12-22T17:05:55.193633+00:00"
         },
-        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine"
+        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine",
+        "afterPage": {
+          "url": "https://whoknowsapro.com/jacksonville-fl/marine-services",
+          "final": "https://whoknowsapro.com/jacksonville-fl/marine-services",
+          "status": 200,
+          "title": "Marine services in Jacksonville, FL | Who Knows a Pro?",
+          "checkedAt": "2026-12-22T17:11:06.088368+00:00"
+        },
+        "afterProfile": {
+          "url": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "final": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "status": 404,
+          "checkedAt": "2026-12-22T17:11:08.761576+00:00",
+          "error": "HTTP Error 404: Not Found"
+        },
+        "removed": true
       },
       {
         "id": "verified-v1-clearwater-fl-marine-services-ecruffmarine-com",
@@ -474,7 +951,22 @@
           "title": "Marine services in Clearwater, FL | Who Knows a Pro?",
           "checkedAt": "2026-12-22T17:05:55.215578+00:00"
         },
-        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine"
+        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine",
+        "afterPage": {
+          "url": "https://whoknowsapro.com/clearwater-fl/marine-services",
+          "final": "https://whoknowsapro.com/clearwater-fl/marine-services",
+          "status": 200,
+          "title": "Marine services in Clearwater, FL | Who Knows a Pro?",
+          "checkedAt": "2026-12-22T17:11:06.096526+00:00"
+        },
+        "afterProfile": {
+          "url": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "final": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "status": 404,
+          "checkedAt": "2026-12-22T17:11:08.761576+00:00",
+          "error": "HTTP Error 404: Not Found"
+        },
+        "removed": true
       },
       {
         "id": "verified-v1-st-petersburg-fl-marine-services-ecruffmarine-com",
@@ -490,7 +982,22 @@
           "title": "Marine services in St. Petersburg, FL | Who Knows a Pro?",
           "checkedAt": "2026-12-22T17:05:55.226680+00:00"
         },
-        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine"
+        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine",
+        "afterPage": {
+          "url": "https://whoknowsapro.com/st-petersburg-fl/marine-services",
+          "final": "https://whoknowsapro.com/st-petersburg-fl/marine-services",
+          "status": 200,
+          "title": "Marine services in St. Petersburg, FL | Who Knows a Pro?",
+          "checkedAt": "2026-12-22T17:11:06.249266+00:00"
+        },
+        "afterProfile": {
+          "url": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "final": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "status": 404,
+          "checkedAt": "2026-12-22T17:11:08.761576+00:00",
+          "error": "HTTP Error 404: Not Found"
+        },
+        "removed": true
       },
       {
         "id": "verified-v1-orlando-fl-marine-services-ecruffmarine-com",
@@ -506,7 +1013,22 @@
           "title": "Marine services in Orlando, FL | Who Knows a Pro?",
           "checkedAt": "2026-12-22T17:05:55.247811+00:00"
         },
-        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine"
+        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine",
+        "afterPage": {
+          "url": "https://whoknowsapro.com/orlando-fl/marine-services",
+          "final": "https://whoknowsapro.com/orlando-fl/marine-services",
+          "status": 200,
+          "title": "Marine services in Orlando, FL | Who Knows a Pro?",
+          "checkedAt": "2026-12-22T17:11:06.320312+00:00"
+        },
+        "afterProfile": {
+          "url": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "final": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "status": 404,
+          "checkedAt": "2026-12-22T17:11:08.761576+00:00",
+          "error": "HTTP Error 404: Not Found"
+        },
+        "removed": true
       },
       {
         "id": "verified-v1-sarasota-fl-marine-services-ecruffmarine-com",
@@ -522,7 +1044,22 @@
           "title": "Marine services in Sarasota, FL | Who Knows a Pro?",
           "checkedAt": "2026-12-22T17:05:55.255548+00:00"
         },
-        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine"
+        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine",
+        "afterPage": {
+          "url": "https://whoknowsapro.com/sarasota-fl/marine-services",
+          "final": "https://whoknowsapro.com/sarasota-fl/marine-services",
+          "status": 200,
+          "title": "Marine services in Sarasota, FL | Who Knows a Pro?",
+          "checkedAt": "2026-12-22T17:11:06.437420+00:00"
+        },
+        "afterProfile": {
+          "url": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "final": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "status": 404,
+          "checkedAt": "2026-12-22T17:11:08.761576+00:00",
+          "error": "HTTP Error 404: Not Found"
+        },
+        "removed": true
       },
       {
         "id": "verified-v1-fort-myers-fl-marine-services-ecruffmarine-com",
@@ -538,7 +1075,22 @@
           "title": "Marine services in Fort Myers, FL | Who Knows a Pro?",
           "checkedAt": "2026-12-22T17:05:55.270702+00:00"
         },
-        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine"
+        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine",
+        "afterPage": {
+          "url": "https://whoknowsapro.com/fort-myers-fl/marine-services",
+          "final": "https://whoknowsapro.com/fort-myers-fl/marine-services",
+          "status": 200,
+          "title": "Marine services in Fort Myers, FL | Who Knows a Pro?",
+          "checkedAt": "2026-12-22T17:11:06.440070+00:00"
+        },
+        "afterProfile": {
+          "url": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "final": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "status": 404,
+          "checkedAt": "2026-12-22T17:11:08.761576+00:00",
+          "error": "HTTP Error 404: Not Found"
+        },
+        "removed": true
       },
       {
         "id": "verified-v1-naples-fl-marine-services-ecruffmarine-com",
@@ -554,7 +1106,22 @@
           "title": "Marine services in Naples, FL | Who Knows a Pro?",
           "checkedAt": "2026-12-22T17:05:55.288856+00:00"
         },
-        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine"
+        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine",
+        "afterPage": {
+          "url": "https://whoknowsapro.com/naples-fl/marine-services",
+          "final": "https://whoknowsapro.com/naples-fl/marine-services",
+          "status": 200,
+          "title": "Marine services in Naples, FL | Who Knows a Pro?",
+          "checkedAt": "2026-12-22T17:11:08.377890+00:00"
+        },
+        "afterProfile": {
+          "url": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "final": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "status": 404,
+          "checkedAt": "2026-12-22T17:11:08.761576+00:00",
+          "error": "HTTP Error 404: Not Found"
+        },
+        "removed": true
       },
       {
         "id": "verified-v1-west-palm-beach-fl-marine-services-ecruffmarine-com",
@@ -570,7 +1137,22 @@
           "title": "Marine services in West Palm Beach, FL | Who Knows a Pro?",
           "checkedAt": "2026-12-22T17:05:55.297860+00:00"
         },
-        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine"
+        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine",
+        "afterPage": {
+          "url": "https://whoknowsapro.com/west-palm-beach-fl/marine-services",
+          "final": "https://whoknowsapro.com/west-palm-beach-fl/marine-services",
+          "status": 200,
+          "title": "Marine services in West Palm Beach, FL | Who Knows a Pro?",
+          "checkedAt": "2026-12-22T17:11:08.461351+00:00"
+        },
+        "afterProfile": {
+          "url": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "final": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "status": 404,
+          "checkedAt": "2026-12-22T17:11:08.761576+00:00",
+          "error": "HTTP Error 404: Not Found"
+        },
+        "removed": true
       },
       {
         "id": "verified-v1-fort-lauderdale-fl-marine-services-ecruffmarine-com",
@@ -586,7 +1168,22 @@
           "title": "Marine services in Fort Lauderdale, FL | Who Knows a Pro?",
           "checkedAt": "2026-12-22T17:05:55.307852+00:00"
         },
-        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine"
+        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine",
+        "afterPage": {
+          "url": "https://whoknowsapro.com/fort-lauderdale-fl/marine-services",
+          "final": "https://whoknowsapro.com/fort-lauderdale-fl/marine-services",
+          "status": 200,
+          "title": "Marine services in Fort Lauderdale, FL | Who Knows a Pro?",
+          "checkedAt": "2026-12-22T17:11:08.471412+00:00"
+        },
+        "afterProfile": {
+          "url": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "final": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "status": 404,
+          "checkedAt": "2026-12-22T17:11:08.761576+00:00",
+          "error": "HTTP Error 404: Not Found"
+        },
+        "removed": true
       },
       {
         "id": "verified-v1-miami-fl-marine-services-ecruffmarine-com",
@@ -602,7 +1199,22 @@
           "title": "Marine services in Miami, FL | Who Knows a Pro?",
           "checkedAt": "2026-12-22T17:05:55.354054+00:00"
         },
-        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine"
+        "profileUrl": "https://whoknowsapro.com/business/ec-ruff-marine",
+        "afterPage": {
+          "url": "https://whoknowsapro.com/miami-fl/marine-services",
+          "final": "https://whoknowsapro.com/miami-fl/marine-services",
+          "status": 200,
+          "title": "Marine services in Miami, FL | Who Knows a Pro?",
+          "checkedAt": "2026-12-22T17:11:08.644293+00:00"
+        },
+        "afterProfile": {
+          "url": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "final": "https://whoknowsapro.com/business/ec-ruff-marine",
+          "status": 404,
+          "checkedAt": "2026-12-22T17:11:08.761576+00:00",
+          "error": "HTTP Error 404: Not Found"
+        },
+        "removed": true
       }
     ],
     "beforeSearch": {
@@ -610,7 +1222,54 @@
       "final": "https://whoknowsapro.com/api/business-search?q=EC+Ruff+Marine",
       "status": 200,
       "checkedAt": "2026-12-22T17:05:50.019043+00:00"
+    },
+    "afterSearch": {
+      "url": "https://whoknowsapro.com/api/business-search?q=EC+Ruff+Marine",
+      "final": "https://whoknowsapro.com/api/business-search?q=EC+Ruff+Marine",
+      "status": 200,
+      "checkedAt": "2026-12-22T17:10:58.684650+00:00"
     }
   },
-  "publicationStatus": "pending_live_verification"
+  "releaseAudit": [
+    {
+      "sha": "c62bdaf6924cc231e8dba65cc39a812b8ddaf3fb",
+      "id": "dpl_C4wcwSA8U6REnuPGVpLaWP2uA4Uy",
+      "state": "READY",
+      "inspectorUrl": "https://vercel.com/restless-faith-media/who-knows-a-pro/C4wcwSA8U6REnuPGVpLaWP2uA4Uy",
+      "ci": {
+        "id": 51116485633,
+        "status": "completed",
+        "conclusion": "success"
+      }
+    },
+    {
+      "sha": "aa847184499e55b062a0562bc718f21507a35180",
+      "id": "dpl_6SLTTduAfSJhwECEWKMSaNRajeDH",
+      "state": "READY",
+      "inspectorUrl": "https://vercel.com/restless-faith-media/who-knows-a-pro/6SLTTduAfSJhwECEWKMSaNRajeDH",
+      "ci": {
+        "id": 51117200977,
+        "status": "completed",
+        "conclusion": "success"
+      }
+    },
+    {
+      "sha": "ef1a3a3d3514718e3c8d5289cc28fc44bbbb5f6b",
+      "id": "dpl_GFQDuik8MKin8jRggDTvpDKx6oHR",
+      "state": "READY",
+      "inspectorUrl": "https://vercel.com/restless-faith-media/who-knows-a-pro/GFQDuik8MKin8jRggDTvpDKx6oHR",
+      "ci": {
+        "id": 51118916126,
+        "status": "completed",
+        "conclusion": "success"
+      }
+    }
+  ],
+  "validation": [
+    "Used an expected-head update on main for each release.",
+    "Validated source JSON, active city and visible category slugs, coverage ceilings, business identity, and official evidence.",
+    "Compared all nonsuppressed baseline generated rows byte for byte and retained approval and non-test gates.",
+    "Verified publication with public category pages, profile links and official destinations.",
+    "Rechecked policy and discovery import and found no five-record threshold that limits verified placements."
+  ]
 }
