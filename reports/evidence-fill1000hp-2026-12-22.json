@@ -1,244 +1,546 @@
 {
   "baselineCommit": "226b3b8964f2cea7ba6a58290d25159135666a7a",
-  "nationalExclusions": {
-    "brands": {
-      "newsouthwindow.com": {
-        "name": "NewSouth Window Solutions",
-        "sources": [
-          "https://newsouthwindow.com/about/",
-          "https://www.miterbrands.com/news/miter-brands-announces-sale-newsouth"
-        ],
-        "note": "NewSouth’s official About page says it joined Window Nation in 2025 and now operates as its NewSouth impact-window series. Seller MITER explicitly confirmed its sale to the national replacement-window company.",
-        "beforeSearch": {
-          "url": "https://whoknowsapro.com/api/business-search?q=NewSouth+Window+Solutions",
-          "final": "https://whoknowsapro.com/api/business-search?q=NewSouth+Window+Solutions",
-          "status": 200,
-          "checkedAt": "2026-12-22T11:03:11.463345+00:00"
+  "runStartTree": "513c679f5a9c32f1155801a88bfcf0abca49bcc5",
+  "previousCheckpoint": "progress-fill1000ho-2026-12-21.md",
+  "fixedBaseline": {
+    "activeCities": 40,
+    "visibleCategories": 28,
+    "hiddenCategories": 12,
+    "cityCategoryPages": 1120,
+    "generatedRows": 19320
+  },
+  "nationalExclusions": [
+    {
+      "domain": "newsouthwindow.com",
+      "name": "NewSouth Window Solutions",
+      "sources": [
+        "https://newsouthwindow.com/about/",
+        "https://www.miterbrands.com/news/miter-brands-announces-sale-newsouth"
+      ],
+      "note": "NewSouth’s official About page says it joined Window Nation in 2025 and now operates as its NewSouth impact-window series. Seller MITER explicitly confirmed its sale to the national replacement-window company.",
+      "beforeSearch": {
+        "url": "https://whoknowsapro.com/api/business-search?q=NewSouth+Window+Solutions",
+        "final": "https://whoknowsapro.com/api/business-search?q=NewSouth+Window+Solutions",
+        "status": 200,
+        "checkedAt": "2026-12-22T11:03:11.463345+00:00"
+      },
+      "sourceVerifiedAt": "2026-12-22",
+      "afterSearch": {
+        "url": "https://whoknowsapro.com/api/business-search?q=NewSouth+Window+Solutions",
+        "final": "https://whoknowsapro.com/api/business-search?q=NewSouth+Window+Solutions",
+        "status": 200,
+        "checkedAt": "2026-12-22T11:11:23.368945+00:00"
+      },
+      "exactSearchMatches": [],
+      "searchRemoved": true,
+      "placements": [
+        {
+          "domain": "newsouthwindow.com",
+          "name": "NewSouth Window Solutions",
+          "city": "pensacola-fl",
+          "category": "hurricane-shutters-impact-windows",
+          "website": "https://newsouthwindow.com/locations/pensacola/",
+          "baselineGeneratedId": "seed-v1-pensacola-fl-hurricane-shutters-impact-windows-site-newsouthwindow-com-locations-pensacola",
+          "beforePage": {
+            "url": "https://whoknowsapro.com/pensacola-fl/hurricane-shutters-impact-windows",
+            "final": "https://whoknowsapro.com/pensacola-fl/hurricane-shutters-impact-windows",
+            "status": 200,
+            "title": "Hurricane shutters & impact windows in Pensacola, FL | Who Knows a Pro?",
+            "checkedAt": "2026-12-22T11:03:04.780020+00:00"
+          },
+          "profileUrl": "https://whoknowsapro.com/business/newsouth-window-solutions",
+          "beforeVisibility": "public",
+          "afterPage": {
+            "url": "https://whoknowsapro.com/pensacola-fl/hurricane-shutters-impact-windows",
+            "final": "https://whoknowsapro.com/pensacola-fl/hurricane-shutters-impact-windows",
+            "status": 200,
+            "title": "Hurricane shutters & impact windows in Pensacola, FL | Who Knows a Pro?",
+            "checkedAt": "2026-12-22T11:11:15.420136+00:00"
+          },
+          "afterProfile": {
+            "url": "https://whoknowsapro.com/business/newsouth-window-solutions",
+            "final": "https://whoknowsapro.com/business/newsouth-window-solutions",
+            "status": 404,
+            "checkedAt": "2026-12-22T11:11:15.420939+00:00",
+            "error": "HTTP Error 404: Not Found"
+          },
+          "removed": true
         },
-        "sourceVerifiedAt": "2026-12-22"
-      },
-      "americanoverheaddoorinc.com": {
-        "name": "American Overhead Door",
-        "sources": [
-          "https://www.dhpace.com/states/alabama/",
-          "https://www.dhpace.com/dh-pace-announces-expansion-in-alabama/",
-          "https://commercial.americanoverheaddoorinc.com/",
-          "https://www.dhpace.com/about-us/"
-        ],
-        "note": "The Madison operator’s own official commercial site identifies DH Pace as its parent. DH Pace lists the Alabama branch and describes itself as a national business. This exclusion is specific to the Madison operator domain.",
-        "beforeSearch": {
-          "url": "https://whoknowsapro.com/api/business-search?q=American+Overhead+Door",
-          "final": "https://whoknowsapro.com/api/business-search?q=American+Overhead+Door",
-          "status": 200,
-          "checkedAt": "2026-12-22T11:03:11.491564+00:00"
+        {
+          "domain": "newsouthwindow.com",
+          "name": "NewSouth Window Solutions",
+          "city": "gulf-breeze-fl",
+          "category": "hurricane-shutters-impact-windows",
+          "website": "https://newsouthwindow.com/locations/pensacola/",
+          "baselineGeneratedId": "seed-v1-gulf-breeze-fl-hurricane-shutters-impact-windows-site-newsouthwindow-com-locations-pensacola",
+          "beforePage": {
+            "url": "https://whoknowsapro.com/gulf-breeze-fl/hurricane-shutters-impact-windows",
+            "final": "https://whoknowsapro.com/gulf-breeze-fl/hurricane-shutters-impact-windows",
+            "status": 200,
+            "title": "Hurricane shutters & impact windows in Gulf Breeze, FL | Who Knows a Pro?",
+            "checkedAt": "2026-12-22T11:03:04.781066+00:00"
+          },
+          "profileUrl": "https://whoknowsapro.com/business/newsouth-window-solutions",
+          "beforeVisibility": "public",
+          "afterPage": {
+            "url": "https://whoknowsapro.com/gulf-breeze-fl/hurricane-shutters-impact-windows",
+            "final": "https://whoknowsapro.com/gulf-breeze-fl/hurricane-shutters-impact-windows",
+            "status": 200,
+            "title": "Hurricane shutters & impact windows in Gulf Breeze, FL | Who Knows a Pro?",
+            "checkedAt": "2026-12-22T11:11:15.421923+00:00"
+          },
+          "afterProfile": {
+            "url": "https://whoknowsapro.com/business/newsouth-window-solutions",
+            "final": "https://whoknowsapro.com/business/newsouth-window-solutions",
+            "status": 404,
+            "checkedAt": "2026-12-22T11:11:15.420939+00:00",
+            "error": "HTTP Error 404: Not Found"
+          },
+          "removed": true
+        },
+        {
+          "domain": "newsouthwindow.com",
+          "name": "NewSouth Window Solutions",
+          "city": "navarre-fl",
+          "category": "hurricane-shutters-impact-windows",
+          "website": "https://newsouthwindow.com/locations/pensacola/",
+          "baselineGeneratedId": "seed-v1-navarre-fl-hurricane-shutters-impact-windows-site-newsouthwindow-com-locations-pensacola",
+          "beforePage": {
+            "url": "https://whoknowsapro.com/navarre-fl/hurricane-shutters-impact-windows",
+            "final": "https://whoknowsapro.com/navarre-fl/hurricane-shutters-impact-windows",
+            "status": 200,
+            "title": "Hurricane shutters & impact windows in Navarre, FL | Who Knows a Pro?",
+            "checkedAt": "2026-12-22T11:03:04.781608+00:00"
+          },
+          "profileUrl": "https://whoknowsapro.com/business/newsouth-window-solutions",
+          "beforeVisibility": "public",
+          "afterPage": {
+            "url": "https://whoknowsapro.com/navarre-fl/hurricane-shutters-impact-windows",
+            "final": "https://whoknowsapro.com/navarre-fl/hurricane-shutters-impact-windows",
+            "status": 200,
+            "title": "Hurricane shutters & impact windows in Navarre, FL | Who Knows a Pro?",
+            "checkedAt": "2026-12-22T11:11:15.422369+00:00"
+          },
+          "afterProfile": {
+            "url": "https://whoknowsapro.com/business/newsouth-window-solutions",
+            "final": "https://whoknowsapro.com/business/newsouth-window-solutions",
+            "status": 404,
+            "checkedAt": "2026-12-22T11:11:15.420939+00:00",
+            "error": "HTTP Error 404: Not Found"
+          },
+          "removed": true
+        },
+        {
+          "domain": "newsouthwindow.com",
+          "name": "NewSouth Window Solutions",
+          "city": "perdido-key-fl",
+          "category": "hurricane-shutters-impact-windows",
+          "website": "https://newsouthwindow.com/locations/pensacola/",
+          "baselineGeneratedId": "seed-v1-perdido-key-fl-hurricane-shutters-impact-windows-site-newsouthwindow-com-locations-pensacola",
+          "beforePage": {
+            "url": "https://whoknowsapro.com/perdido-key-fl/hurricane-shutters-impact-windows",
+            "final": "https://whoknowsapro.com/perdido-key-fl/hurricane-shutters-impact-windows",
+            "status": 200,
+            "title": "Hurricane shutters & impact windows in Perdido Key, FL | Who Knows a Pro?",
+            "checkedAt": "2026-12-22T11:03:04.782639+00:00"
+          },
+          "profileUrl": "https://whoknowsapro.com/business/newsouth-window-solutions",
+          "beforeVisibility": "public",
+          "afterPage": {
+            "url": "https://whoknowsapro.com/perdido-key-fl/hurricane-shutters-impact-windows",
+            "final": "https://whoknowsapro.com/perdido-key-fl/hurricane-shutters-impact-windows",
+            "status": 200,
+            "title": "Hurricane shutters & impact windows in Perdido Key, FL | Who Knows a Pro?",
+            "checkedAt": "2026-12-22T11:11:15.422928+00:00"
+          },
+          "afterProfile": {
+            "url": "https://whoknowsapro.com/business/newsouth-window-solutions",
+            "final": "https://whoknowsapro.com/business/newsouth-window-solutions",
+            "status": 404,
+            "checkedAt": "2026-12-22T11:11:15.420939+00:00",
+            "error": "HTTP Error 404: Not Found"
+          },
+          "removed": true
+        },
+        {
+          "domain": "newsouthwindow.com",
+          "name": "NewSouth Window Solutions",
+          "city": "orlando-fl",
+          "category": "hurricane-shutters-impact-windows",
+          "website": "https://newsouthwindow.com/locations/orlando/",
+          "baselineGeneratedId": "verified-v1-orlando-fl-hurricane-shutters-impact-windows-newsouthwindow-com-locations-orlando",
+          "beforePage": {
+            "url": "https://whoknowsapro.com/orlando-fl/hurricane-shutters-impact-windows",
+            "final": "https://whoknowsapro.com/orlando-fl/hurricane-shutters-impact-windows",
+            "status": 200,
+            "title": "Hurricane shutters & impact windows in Orlando, FL | Who Knows a Pro?",
+            "checkedAt": "2026-12-22T11:03:04.789248+00:00"
+          },
+          "profileUrl": "https://whoknowsapro.com/business/newsouth-window-solutions",
+          "beforeVisibility": "public",
+          "afterPage": {
+            "url": "https://whoknowsapro.com/orlando-fl/hurricane-shutters-impact-windows",
+            "final": "https://whoknowsapro.com/orlando-fl/hurricane-shutters-impact-windows",
+            "status": 200,
+            "title": "Hurricane shutters & impact windows in Orlando, FL | Who Knows a Pro?",
+            "checkedAt": "2026-12-22T11:11:15.426484+00:00"
+          },
+          "afterProfile": {
+            "url": "https://whoknowsapro.com/business/newsouth-window-solutions",
+            "final": "https://whoknowsapro.com/business/newsouth-window-solutions",
+            "status": 404,
+            "checkedAt": "2026-12-22T11:11:15.420939+00:00",
+            "error": "HTTP Error 404: Not Found"
+          },
+          "removed": true
+        },
+        {
+          "domain": "newsouthwindow.com",
+          "name": "NewSouth Window Solutions",
+          "city": "sarasota-fl",
+          "category": "hurricane-shutters-impact-windows",
+          "website": "https://newsouthwindow.com/locations/sarasota/",
+          "baselineGeneratedId": "verified-v1-sarasota-fl-hurricane-shutters-impact-windows-newsouthwindow-com-locations-sarasota",
+          "beforePage": {
+            "url": "https://whoknowsapro.com/sarasota-fl/hurricane-shutters-impact-windows",
+            "final": "https://whoknowsapro.com/sarasota-fl/hurricane-shutters-impact-windows",
+            "status": 200,
+            "title": "Hurricane shutters & impact windows in Sarasota, FL | Who Knows a Pro?",
+            "checkedAt": "2026-12-22T11:03:04.794339+00:00"
+          },
+          "profileUrl": "https://whoknowsapro.com/business/newsouth-window-solutions",
+          "beforeVisibility": "public",
+          "afterPage": {
+            "url": "https://whoknowsapro.com/sarasota-fl/hurricane-shutters-impact-windows",
+            "final": "https://whoknowsapro.com/sarasota-fl/hurricane-shutters-impact-windows",
+            "status": 200,
+            "title": "Hurricane shutters & impact windows in Sarasota, FL | Who Knows a Pro?",
+            "checkedAt": "2026-12-22T11:11:15.428734+00:00"
+          },
+          "afterProfile": {
+            "url": "https://whoknowsapro.com/business/newsouth-window-solutions",
+            "final": "https://whoknowsapro.com/business/newsouth-window-solutions",
+            "status": 404,
+            "checkedAt": "2026-12-22T11:11:15.420939+00:00",
+            "error": "HTTP Error 404: Not Found"
+          },
+          "removed": true
+        },
+        {
+          "domain": "newsouthwindow.com",
+          "name": "NewSouth Window Solutions",
+          "city": "naples-fl",
+          "category": "hurricane-shutters-impact-windows",
+          "website": "https://newsouthwindow.com/locations/bonita-springs/",
+          "baselineGeneratedId": "verified-v1-naples-fl-hurricane-shutters-impact-windows-newsouthwindow-com-locations-bonita-springs",
+          "beforePage": {
+            "url": "https://whoknowsapro.com/naples-fl/hurricane-shutters-impact-windows",
+            "final": "https://whoknowsapro.com/naples-fl/hurricane-shutters-impact-windows",
+            "status": 200,
+            "title": "Hurricane shutters & impact windows in Naples, FL | Who Knows a Pro?",
+            "checkedAt": "2026-12-22T11:03:04.795276+00:00"
+          },
+          "profileUrl": "https://whoknowsapro.com/business/newsouth-window-solutions",
+          "beforeVisibility": "public",
+          "afterPage": {
+            "url": "https://whoknowsapro.com/naples-fl/hurricane-shutters-impact-windows",
+            "final": "https://whoknowsapro.com/naples-fl/hurricane-shutters-impact-windows",
+            "status": 200,
+            "title": "Hurricane shutters & impact windows in Naples, FL | Who Knows a Pro?",
+            "checkedAt": "2026-12-22T11:11:15.430054+00:00"
+          },
+          "afterProfile": {
+            "url": "https://whoknowsapro.com/business/newsouth-window-solutions",
+            "final": "https://whoknowsapro.com/business/newsouth-window-solutions",
+            "status": 404,
+            "checkedAt": "2026-12-22T11:11:15.420939+00:00",
+            "error": "HTTP Error 404: Not Found"
+          },
+          "removed": true
+        },
+        {
+          "domain": "newsouthwindow.com",
+          "name": "NewSouth Window Solutions",
+          "city": "west-palm-beach-fl",
+          "category": "hurricane-shutters-impact-windows",
+          "website": "https://newsouthwindow.com/locations/west-palm-beach/",
+          "baselineGeneratedId": "verified-v1-west-palm-beach-fl-hurricane-shutters-impact-windows-newsouthwindow-com-locations-west-palm-beach",
+          "beforePage": {
+            "url": "https://whoknowsapro.com/west-palm-beach-fl/hurricane-shutters-impact-windows",
+            "final": "https://whoknowsapro.com/west-palm-beach-fl/hurricane-shutters-impact-windows",
+            "status": 200,
+            "title": "Hurricane shutters & impact windows in West Palm Beach, FL | Who Knows a Pro?",
+            "checkedAt": "2026-12-22T11:03:04.796612+00:00"
+          },
+          "profileUrl": "https://whoknowsapro.com/business/newsouth-window-solutions",
+          "beforeVisibility": "public",
+          "afterPage": {
+            "url": "https://whoknowsapro.com/west-palm-beach-fl/hurricane-shutters-impact-windows",
+            "final": "https://whoknowsapro.com/west-palm-beach-fl/hurricane-shutters-impact-windows",
+            "status": 200,
+            "title": "Hurricane shutters & impact windows in West Palm Beach, FL | Who Knows a Pro?",
+            "checkedAt": "2026-12-22T11:11:20.887874+00:00"
+          },
+          "afterProfile": {
+            "url": "https://whoknowsapro.com/business/newsouth-window-solutions",
+            "final": "https://whoknowsapro.com/business/newsouth-window-solutions",
+            "status": 404,
+            "checkedAt": "2026-12-22T11:11:15.420939+00:00",
+            "error": "HTTP Error 404: Not Found"
+          },
+          "removed": true
+        },
+        {
+          "domain": "newsouthwindow.com",
+          "name": "NewSouth Window Solutions",
+          "city": "fort-lauderdale-fl",
+          "category": "hurricane-shutters-impact-windows",
+          "website": "https://newsouthwindow.com/locations/ft-lauderdale/",
+          "baselineGeneratedId": "verified-v1-fort-lauderdale-fl-hurricane-shutters-impact-windows-newsouthwindow-com-locations-ft-lauderdale",
+          "beforePage": {
+            "url": "https://whoknowsapro.com/fort-lauderdale-fl/hurricane-shutters-impact-windows",
+            "final": "https://whoknowsapro.com/fort-lauderdale-fl/hurricane-shutters-impact-windows",
+            "status": 200,
+            "title": "Hurricane shutters & impact windows in Fort Lauderdale, FL | Who Knows a Pro?",
+            "checkedAt": "2026-12-22T11:03:04.799415+00:00"
+          },
+          "profileUrl": "https://whoknowsapro.com/business/newsouth-window-solutions",
+          "beforeVisibility": "public",
+          "afterPage": {
+            "url": "https://whoknowsapro.com/fort-lauderdale-fl/hurricane-shutters-impact-windows",
+            "final": "https://whoknowsapro.com/fort-lauderdale-fl/hurricane-shutters-impact-windows",
+            "status": 200,
+            "title": "Hurricane shutters & impact windows in Fort Lauderdale, FL | Who Knows a Pro?",
+            "checkedAt": "2026-12-22T11:11:23.229238+00:00"
+          },
+          "afterProfile": {
+            "url": "https://whoknowsapro.com/business/newsouth-window-solutions",
+            "final": "https://whoknowsapro.com/business/newsouth-window-solutions",
+            "status": 404,
+            "checkedAt": "2026-12-22T11:11:15.420939+00:00",
+            "error": "HTTP Error 404: Not Found"
+          },
+          "removed": true
         }
+      ]
+    },
+    {
+      "domain": "americanoverheaddoorinc.com",
+      "name": "American Overhead Door",
+      "sources": [
+        "https://www.dhpace.com/states/alabama/",
+        "https://www.dhpace.com/dh-pace-announces-expansion-in-alabama/",
+        "https://commercial.americanoverheaddoorinc.com/",
+        "https://www.dhpace.com/about-us/"
+      ],
+      "note": "The Madison operator’s own official commercial site identifies DH Pace as its parent. DH Pace lists the Alabama branch and describes itself as a national business. This exclusion is specific to the Madison operator domain.",
+      "beforeSearch": {
+        "url": "https://whoknowsapro.com/api/business-search?q=American+Overhead+Door",
+        "final": "https://whoknowsapro.com/api/business-search?q=American+Overhead+Door",
+        "status": 200,
+        "checkedAt": "2026-12-22T11:03:11.491564+00:00"
       },
-      "abudgettreeservice.com": {
-        "name": "A Budget Tree Service",
-        "sources": [
-          "https://www.treeguardians.com/tree-guardians-expands-into-florida-with-acquisition-of-a-budget-tree-service/",
-          "https://www.treeguardians.com/tree-guardians-acquires-hoppe-tree-service-expanding-across-wisconsin/",
-          "https://www.treeguardians.com/good-guys-tree-service/",
-          "https://www.treeguardians.com/arborist-enterprises/"
-        ],
-        "note": "Tree Guardians confirms its acquisition of the listed Orlando-area company and directly links its sole reviewed directory domain. Independent official releases show the acquiring company operates across Florida, Texas, Wisconsin and Pennsylvania.",
-        "beforeSearch": {
-          "url": "https://whoknowsapro.com/api/business-search?q=A+Budget+Tree+Service",
-          "final": "https://whoknowsapro.com/api/business-search?q=A+Budget+Tree+Service",
-          "status": 200,
-          "checkedAt": "2026-12-22T11:03:11.550014+00:00"
+      "afterSearch": {
+        "url": "https://whoknowsapro.com/api/business-search?q=American+Overhead+Door",
+        "final": "https://whoknowsapro.com/api/business-search?q=American+Overhead+Door",
+        "status": 200,
+        "checkedAt": "2026-12-22T11:11:23.375013+00:00"
+      },
+      "exactSearchMatches": [],
+      "searchRemoved": true,
+      "placements": [
+        {
+          "domain": "americanoverheaddoorinc.com",
+          "name": "American Overhead Door",
+          "city": "huntsville-al",
+          "category": "garage-door-repair",
+          "website": "https://americanoverheaddoorinc.com/",
+          "baselineGeneratedId": "verified-v1-huntsville-al-garage-door-repair-americanoverheaddoorinc-com",
+          "beforePage": {
+            "url": "https://whoknowsapro.com/huntsville-al/garage-door-repair",
+            "final": "https://whoknowsapro.com/huntsville-al/garage-door-repair",
+            "status": 200,
+            "title": "Garage door repair in Huntsville, AL | Who Knows a Pro?",
+            "checkedAt": "2026-12-22T11:03:09.091011+00:00"
+          },
+          "profileUrl": "https://whoknowsapro.com/business/american-overhead-door",
+          "beforeVisibility": "public",
+          "afterPage": {
+            "url": "https://whoknowsapro.com/huntsville-al/garage-door-repair",
+            "final": "https://whoknowsapro.com/huntsville-al/garage-door-repair",
+            "status": 200,
+            "title": "Garage door repair in Huntsville, AL | Who Knows a Pro?",
+            "checkedAt": "2026-12-22T11:11:23.229870+00:00"
+          },
+          "afterProfile": {
+            "url": "https://whoknowsapro.com/business/american-overhead-door",
+            "final": "https://whoknowsapro.com/business/american-overhead-door",
+            "status": 404,
+            "checkedAt": "2026-12-22T11:11:23.311227+00:00",
+            "error": "HTTP Error 404: Not Found"
+          },
+          "removed": true
         }
+      ]
+    },
+    {
+      "domain": "abudgettreeservice.com",
+      "name": "A Budget Tree Service",
+      "sources": [
+        "https://www.treeguardians.com/tree-guardians-expands-into-florida-with-acquisition-of-a-budget-tree-service/",
+        "https://www.treeguardians.com/tree-guardians-acquires-hoppe-tree-service-expanding-across-wisconsin/",
+        "https://www.treeguardians.com/good-guys-tree-service/",
+        "https://www.treeguardians.com/arborist-enterprises/"
+      ],
+      "note": "Tree Guardians confirms its acquisition of the listed Orlando-area company and directly links its sole reviewed directory domain. Independent official releases show the acquiring company operates across Florida, Texas, Wisconsin and Pennsylvania.",
+      "beforeSearch": {
+        "url": "https://whoknowsapro.com/api/business-search?q=A+Budget+Tree+Service",
+        "final": "https://whoknowsapro.com/api/business-search?q=A+Budget+Tree+Service",
+        "status": 200,
+        "checkedAt": "2026-12-22T11:03:11.550014+00:00"
+      },
+      "afterSearch": {
+        "url": "https://whoknowsapro.com/api/business-search?q=A+Budget+Tree+Service",
+        "final": "https://whoknowsapro.com/api/business-search?q=A+Budget+Tree+Service",
+        "status": 200,
+        "checkedAt": "2026-12-22T11:11:23.377325+00:00"
+      },
+      "exactSearchMatches": [],
+      "searchRemoved": true,
+      "placements": [
+        {
+          "domain": "abudgettreeservice.com",
+          "name": "A Budget Tree Service",
+          "city": "orlando-fl",
+          "category": "tree-service",
+          "website": "https://www.abudgettreeservice.com/",
+          "baselineGeneratedId": "verified-v1-orlando-fl-tree-service-abudgettreeservice-com",
+          "beforePage": {
+            "url": "https://whoknowsapro.com/orlando-fl/tree-service",
+            "final": "https://whoknowsapro.com/orlando-fl/tree-service",
+            "status": 200,
+            "title": "Tree service in Orlando, FL | Who Knows a Pro?",
+            "checkedAt": "2026-12-22T11:03:04.783467+00:00"
+          },
+          "profileUrl": "https://whoknowsapro.com/business/a-budget-tree-service",
+          "beforeVisibility": "public",
+          "afterPage": {
+            "url": "https://whoknowsapro.com/orlando-fl/tree-service",
+            "final": "https://whoknowsapro.com/orlando-fl/tree-service",
+            "status": 200,
+            "title": "Tree service in Orlando, FL | Who Knows a Pro?",
+            "checkedAt": "2026-12-22T11:11:15.423516+00:00"
+          },
+          "afterProfile": {
+            "url": "https://whoknowsapro.com/business/a-budget-tree-service",
+            "final": "https://whoknowsapro.com/business/a-budget-tree-service",
+            "status": 404,
+            "checkedAt": "2026-12-22T11:11:15.425314+00:00",
+            "error": "HTTP Error 404: Not Found"
+          },
+          "removed": true
+        }
+      ]
+    }
+  ],
+  "releaseAudit": [
+    {
+      "sha": "9d0f9b296629bd84d8f51c81e58a78920da3bcc8",
+      "id": "dpl_2MbYPUEkz5ry4Sx1vw4Y2a4WpRpo",
+      "state": "READY",
+      "inspectorUrl": "https://vercel.com/restless-faith-media/who-knows-a-pro/2MbYPUEkz5ry4Sx1vw4Y2a4WpRpo",
+      "ci": {
+        "id": 51039760317,
+        "status": "completed",
+        "conclusion": "success"
       }
     },
-    "placements": [
-      {
-        "domain": "newsouthwindow.com",
-        "name": "NewSouth Window Solutions",
-        "city": "pensacola-fl",
-        "category": "hurricane-shutters-impact-windows",
-        "website": "https://newsouthwindow.com/locations/pensacola/",
-        "baselineGeneratedId": "seed-v1-pensacola-fl-hurricane-shutters-impact-windows-site-newsouthwindow-com-locations-pensacola",
-        "beforePage": {
-          "url": "https://whoknowsapro.com/pensacola-fl/hurricane-shutters-impact-windows",
-          "final": "https://whoknowsapro.com/pensacola-fl/hurricane-shutters-impact-windows",
-          "status": 200,
-          "title": "Hurricane shutters & impact windows in Pensacola, FL | Who Knows a Pro?",
-          "checkedAt": "2026-12-22T11:03:04.780020+00:00"
-        },
-        "profileUrl": "https://whoknowsapro.com/business/newsouth-window-solutions",
-        "beforeVisibility": "public"
-      },
-      {
-        "domain": "newsouthwindow.com",
-        "name": "NewSouth Window Solutions",
-        "city": "gulf-breeze-fl",
-        "category": "hurricane-shutters-impact-windows",
-        "website": "https://newsouthwindow.com/locations/pensacola/",
-        "baselineGeneratedId": "seed-v1-gulf-breeze-fl-hurricane-shutters-impact-windows-site-newsouthwindow-com-locations-pensacola",
-        "beforePage": {
-          "url": "https://whoknowsapro.com/gulf-breeze-fl/hurricane-shutters-impact-windows",
-          "final": "https://whoknowsapro.com/gulf-breeze-fl/hurricane-shutters-impact-windows",
-          "status": 200,
-          "title": "Hurricane shutters & impact windows in Gulf Breeze, FL | Who Knows a Pro?",
-          "checkedAt": "2026-12-22T11:03:04.781066+00:00"
-        },
-        "profileUrl": "https://whoknowsapro.com/business/newsouth-window-solutions",
-        "beforeVisibility": "public"
-      },
-      {
-        "domain": "newsouthwindow.com",
-        "name": "NewSouth Window Solutions",
-        "city": "navarre-fl",
-        "category": "hurricane-shutters-impact-windows",
-        "website": "https://newsouthwindow.com/locations/pensacola/",
-        "baselineGeneratedId": "seed-v1-navarre-fl-hurricane-shutters-impact-windows-site-newsouthwindow-com-locations-pensacola",
-        "beforePage": {
-          "url": "https://whoknowsapro.com/navarre-fl/hurricane-shutters-impact-windows",
-          "final": "https://whoknowsapro.com/navarre-fl/hurricane-shutters-impact-windows",
-          "status": 200,
-          "title": "Hurricane shutters & impact windows in Navarre, FL | Who Knows a Pro?",
-          "checkedAt": "2026-12-22T11:03:04.781608+00:00"
-        },
-        "profileUrl": "https://whoknowsapro.com/business/newsouth-window-solutions",
-        "beforeVisibility": "public"
-      },
-      {
-        "domain": "newsouthwindow.com",
-        "name": "NewSouth Window Solutions",
-        "city": "perdido-key-fl",
-        "category": "hurricane-shutters-impact-windows",
-        "website": "https://newsouthwindow.com/locations/pensacola/",
-        "baselineGeneratedId": "seed-v1-perdido-key-fl-hurricane-shutters-impact-windows-site-newsouthwindow-com-locations-pensacola",
-        "beforePage": {
-          "url": "https://whoknowsapro.com/perdido-key-fl/hurricane-shutters-impact-windows",
-          "final": "https://whoknowsapro.com/perdido-key-fl/hurricane-shutters-impact-windows",
-          "status": 200,
-          "title": "Hurricane shutters & impact windows in Perdido Key, FL | Who Knows a Pro?",
-          "checkedAt": "2026-12-22T11:03:04.782639+00:00"
-        },
-        "profileUrl": "https://whoknowsapro.com/business/newsouth-window-solutions",
-        "beforeVisibility": "public"
-      },
-      {
-        "domain": "abudgettreeservice.com",
-        "name": "A Budget Tree Service",
-        "city": "orlando-fl",
-        "category": "tree-service",
-        "website": "https://www.abudgettreeservice.com/",
-        "baselineGeneratedId": "verified-v1-orlando-fl-tree-service-abudgettreeservice-com",
-        "beforePage": {
-          "url": "https://whoknowsapro.com/orlando-fl/tree-service",
-          "final": "https://whoknowsapro.com/orlando-fl/tree-service",
-          "status": 200,
-          "title": "Tree service in Orlando, FL | Who Knows a Pro?",
-          "checkedAt": "2026-12-22T11:03:04.783467+00:00"
-        },
-        "profileUrl": "https://whoknowsapro.com/business/a-budget-tree-service",
-        "beforeVisibility": "public"
-      },
-      {
-        "domain": "newsouthwindow.com",
-        "name": "NewSouth Window Solutions",
-        "city": "orlando-fl",
-        "category": "hurricane-shutters-impact-windows",
-        "website": "https://newsouthwindow.com/locations/orlando/",
-        "baselineGeneratedId": "verified-v1-orlando-fl-hurricane-shutters-impact-windows-newsouthwindow-com-locations-orlando",
-        "beforePage": {
-          "url": "https://whoknowsapro.com/orlando-fl/hurricane-shutters-impact-windows",
-          "final": "https://whoknowsapro.com/orlando-fl/hurricane-shutters-impact-windows",
-          "status": 200,
-          "title": "Hurricane shutters & impact windows in Orlando, FL | Who Knows a Pro?",
-          "checkedAt": "2026-12-22T11:03:04.789248+00:00"
-        },
-        "profileUrl": "https://whoknowsapro.com/business/newsouth-window-solutions",
-        "beforeVisibility": "public"
-      },
-      {
-        "domain": "newsouthwindow.com",
-        "name": "NewSouth Window Solutions",
-        "city": "sarasota-fl",
-        "category": "hurricane-shutters-impact-windows",
-        "website": "https://newsouthwindow.com/locations/sarasota/",
-        "baselineGeneratedId": "verified-v1-sarasota-fl-hurricane-shutters-impact-windows-newsouthwindow-com-locations-sarasota",
-        "beforePage": {
-          "url": "https://whoknowsapro.com/sarasota-fl/hurricane-shutters-impact-windows",
-          "final": "https://whoknowsapro.com/sarasota-fl/hurricane-shutters-impact-windows",
-          "status": 200,
-          "title": "Hurricane shutters & impact windows in Sarasota, FL | Who Knows a Pro?",
-          "checkedAt": "2026-12-22T11:03:04.794339+00:00"
-        },
-        "profileUrl": "https://whoknowsapro.com/business/newsouth-window-solutions",
-        "beforeVisibility": "public"
-      },
-      {
-        "domain": "newsouthwindow.com",
-        "name": "NewSouth Window Solutions",
-        "city": "naples-fl",
-        "category": "hurricane-shutters-impact-windows",
-        "website": "https://newsouthwindow.com/locations/bonita-springs/",
-        "baselineGeneratedId": "verified-v1-naples-fl-hurricane-shutters-impact-windows-newsouthwindow-com-locations-bonita-springs",
-        "beforePage": {
-          "url": "https://whoknowsapro.com/naples-fl/hurricane-shutters-impact-windows",
-          "final": "https://whoknowsapro.com/naples-fl/hurricane-shutters-impact-windows",
-          "status": 200,
-          "title": "Hurricane shutters & impact windows in Naples, FL | Who Knows a Pro?",
-          "checkedAt": "2026-12-22T11:03:04.795276+00:00"
-        },
-        "profileUrl": "https://whoknowsapro.com/business/newsouth-window-solutions",
-        "beforeVisibility": "public"
-      },
-      {
-        "domain": "newsouthwindow.com",
-        "name": "NewSouth Window Solutions",
-        "city": "west-palm-beach-fl",
-        "category": "hurricane-shutters-impact-windows",
-        "website": "https://newsouthwindow.com/locations/west-palm-beach/",
-        "baselineGeneratedId": "verified-v1-west-palm-beach-fl-hurricane-shutters-impact-windows-newsouthwindow-com-locations-west-palm-beach",
-        "beforePage": {
-          "url": "https://whoknowsapro.com/west-palm-beach-fl/hurricane-shutters-impact-windows",
-          "final": "https://whoknowsapro.com/west-palm-beach-fl/hurricane-shutters-impact-windows",
-          "status": 200,
-          "title": "Hurricane shutters & impact windows in West Palm Beach, FL | Who Knows a Pro?",
-          "checkedAt": "2026-12-22T11:03:04.796612+00:00"
-        },
-        "profileUrl": "https://whoknowsapro.com/business/newsouth-window-solutions",
-        "beforeVisibility": "public"
-      },
-      {
-        "domain": "newsouthwindow.com",
-        "name": "NewSouth Window Solutions",
-        "city": "fort-lauderdale-fl",
-        "category": "hurricane-shutters-impact-windows",
-        "website": "https://newsouthwindow.com/locations/ft-lauderdale/",
-        "baselineGeneratedId": "verified-v1-fort-lauderdale-fl-hurricane-shutters-impact-windows-newsouthwindow-com-locations-ft-lauderdale",
-        "beforePage": {
-          "url": "https://whoknowsapro.com/fort-lauderdale-fl/hurricane-shutters-impact-windows",
-          "final": "https://whoknowsapro.com/fort-lauderdale-fl/hurricane-shutters-impact-windows",
-          "status": 200,
-          "title": "Hurricane shutters & impact windows in Fort Lauderdale, FL | Who Knows a Pro?",
-          "checkedAt": "2026-12-22T11:03:04.799415+00:00"
-        },
-        "profileUrl": "https://whoknowsapro.com/business/newsouth-window-solutions",
-        "beforeVisibility": "public"
-      },
-      {
-        "domain": "americanoverheaddoorinc.com",
-        "name": "American Overhead Door",
-        "city": "huntsville-al",
-        "category": "garage-door-repair",
-        "website": "https://americanoverheaddoorinc.com/",
-        "baselineGeneratedId": "verified-v1-huntsville-al-garage-door-repair-americanoverheaddoorinc-com",
-        "beforePage": {
-          "url": "https://whoknowsapro.com/huntsville-al/garage-door-repair",
-          "final": "https://whoknowsapro.com/huntsville-al/garage-door-repair",
-          "status": 200,
-          "title": "Garage door repair in Huntsville, AL | Who Knows a Pro?",
-          "checkedAt": "2026-12-22T11:03:09.091011+00:00"
-        },
-        "profileUrl": "https://whoknowsapro.com/business/american-overhead-door",
-        "beforeVisibility": "public"
+    {
+      "sha": "d4f2c8378396935a32e9c87323b6263c0e73a4df",
+      "id": "dpl_E3tC47y22ytjVbZeutwGgTEzRW6f",
+      "state": "READY",
+      "inspectorUrl": "https://vercel.com/restless-faith-media/who-knows-a-pro/E3tC47y22ytjVbZeutwGgTEzRW6f",
+      "ci": {
+        "id": 51040605951,
+        "status": "completed",
+        "conclusion": "success"
       }
-    ]
+    },
+    {
+      "sha": "a1414c162ca209060bf8093665e970ac98f76387",
+      "id": "dpl_5BmoH2eSaDF2U8aLoe64SKCnq3Pu",
+      "state": "READY",
+      "inspectorUrl": "https://vercel.com/restless-faith-media/who-knows-a-pro/5BmoH2eSaDF2U8aLoe64SKCnq3Pu",
+      "ci": {
+        "id": 51041144884,
+        "status": "completed",
+        "conclusion": "success"
+      }
+    },
+    {
+      "sha": "a25dedd0db5421b45287aef6a5b32b7759f237a0",
+      "id": "dpl_21mT9PSruykojQc1mGcpwnz1mKBF",
+      "state": "READY",
+      "inspectorUrl": "https://vercel.com/restless-faith-media/who-knows-a-pro/21mT9PSruykojQc1mGcpwnz1mKBF",
+      "ci": {
+        "id": 51042182375,
+        "status": "completed",
+        "conclusion": "success"
+      }
+    }
+  ],
+  "counts": {
+    "distinctNewLiveVerified": 15,
+    "newBusinessPlacements": 16,
+    "baselineBusinessPlacements": 3,
+    "placementRowsCommitted": 19,
+    "placementRowsDeployed": 19,
+    "placementRowsLiveVerified": 19,
+    "awaitingDeployment": 0,
+    "awaitingLiveVerification": 0,
+    "nationalPlacementsRemoved": 11,
+    "shortfallAgainst1000": 985,
+    "newFlags": 26,
+    "recheckedHistoricalFlags": 7,
+    "directProviderDomainChecks": 362,
+    "runCandidatePlacementDecisions": 66,
+    "runNamesWithCandidateDecisions": 65,
+    "newOrRecheckedPending": 22,
+    "pendingCount": 239
   },
-  "publicationStatus": "validated_source"
+  "coverageSummary": {
+    "start": {
+      "publicPages": 1120,
+      "displayAt20": 350,
+      "displayBelow20": 770,
+      "displayEmpty": 0,
+      "displayDeficit": 5087,
+      "qualifyingAt20": 0,
+      "qualifyingBelow20": 823,
+      "qualifyingEmpty": 1,
+      "qualifyingExactUnknown": 1112,
+      "qualifyingDeficitMinimum": 5524
+    },
+    "current": {
+      "publicPages": 1120,
+      "displayAt20": 347,
+      "displayBelow20": 773,
+      "displayEmpty": 0,
+      "displayDeficit": 5077,
+      "qualifyingAt20": 0,
+      "qualifyingBelow20": 828,
+      "qualifyingEmpty": 1,
+      "qualifyingExactUnknown": 1112,
+      "qualifyingDeficitMinimum": 5523
+    },
+    "qualifyingDeficitExact": null,
+    "unexpectedDisplayedChanges": []
+  },
+  "publicationStatus": "live_verified",
+  "validation": [
+    "Published by GitHub expected-head update on main.",
+    "Local generated data checks parsed source JSON, validated placement evidence and slugs, matched 19,309 nonsuppressed baseline rows, and preserved approval and non-test gates.",
+    "Public preflight checked city/category visibility, business name and normalized website duplicates.",
+    "Live verification reviewed each category list, linked profile and intended official website destination."
+  ]
 }
