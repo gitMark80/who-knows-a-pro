@@ -1,5 +1,4 @@
 'use client';
-/* eslint-disable @next/next/no-html-link-for-pages -- Native anchors preserve navigation and click beacons. */
 
 import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
@@ -91,7 +90,7 @@ export function GrowthQuiz(props: Props) {
           <p className="text-sm font-bold text-slate-600">{offer.name}</p><p className="mt-1 text-3xl font-black text-[#142c4c]">{offer.price}</p>
           <ul className="mt-5 space-y-3 text-sm text-slate-700">{offer.benefits.map(item => <li className="flex gap-2" key={item}><CheckCircle2 className="size-5 shrink-0 text-[#27715c]"/>{item}</li>)}</ul>
         </div>
-        {props.featuredUnavailable && result === 'enhanced' && <p className="mt-4 text-sm text-slate-600">The selected page's Featured position is currently unavailable. Enhanced is a possible alternative.</p>}
+        {props.featuredUnavailable && result === 'enhanced' && <p className="mt-4 text-sm text-slate-600">The selected page&apos;s Featured position is currently unavailable. Enhanced is a possible alternative.</p>}
         <a onClick={() => log('business_growth_cta', result, context)} href={destination(result)} className="mt-6 flex min-h-12 items-center justify-center gap-2 rounded-xl bg-[#142c4c] px-4 py-3 text-center font-extrabold text-white">{props.signedIn && result === 'free' ? 'Open your dashboard' : offer.action}<ArrowRight className="size-4"/></a>
         <div className="mt-4 flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm font-bold text-[#142c4c]">
           {result !== 'free' && <a href={destination('free')} onClick={() => log('business_growth_cta', 'free', context)} className="underline">{props.signedIn ? 'Open dashboard' : 'Start free instead'}</a>}
