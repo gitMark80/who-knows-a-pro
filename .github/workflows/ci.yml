@@ -34,6 +34,8 @@ jobs:
         run: pnpm lint
       - name: Outreach safeguards and isolated delivery tests
         run: pnpm test:prospecting && pnpm test:crm
+      - name: Website Studio tests
+        run: node --test scripts/website-studio.test.mjs
       - name: Public approval regression tests
         run: node --loader ./scripts/ts-data-loader.mjs tests/public-approval.mjs
       - name: National-brand exclusion regression tests
