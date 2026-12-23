@@ -602,6 +602,8 @@ export const excludedWebsiteDomains = [
   'servpro.com',
   'stanleysteemer.com',
   'tintworld.com',
+  // LINE-X markets its Auburn shop under its North American franchise brand.
+  'linex.com',
   'twomenandatruck.com',
   'walmart.com',
   'emco-restore.com',
