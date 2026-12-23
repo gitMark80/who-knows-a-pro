@@ -28,3 +28,9 @@ test("opaque 256-bit tokens, distinct hashes, local scheduling across DST and Su
  assert.equal(centralDay(Date.parse("2026-12-27T14:00:00Z")).allowed,false);
  assert.equal(centralDay(Date.parse("2026-12-23T13:00:00Z")).allowed,false);
 });
+
+test("service cards use plain integers without leading zeros",()=>{
+ const snapshot=makeSnapshot(c("id","Pensacola"));
+ const html=renderPreview({...snapshot,categories:["Roofing","Repairs","Inspections"]});
+ assert.deepEqual([...html.matchAll(/<span class="number">(\d+)<\/span>/g)].map(m=>m[1]),["1","2","3"]);
+});
