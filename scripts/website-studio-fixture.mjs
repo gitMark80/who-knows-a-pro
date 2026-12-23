@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { sqlAll, sqlOne, sqlRun, sqlBatch } from "./db/runtime.ts";
 import { ddl } from "./lib/outreach/schema.mjs";
-import { enabled, readStudio, generate, issue, revoke, sharedDraft, adminDraft, daily, setAutomatic } from "./lib/website-studio/server.mjs";
+import { enabled, readStudio, generate, issue, revoke, sharedDraft, adminDraft, daily, setAutomatic, redesign } from "./lib/website-studio/server.mjs";
 import { digest, lifetime, renderPreview } from "./lib/website-studio/core.mjs";
 
 await sqlBatch(ddl.map(sql=>({sql})));
@@ -25,6 +25,22 @@ assert.equal((await sqlOne("SELECT token_hash FROM studio_draft WHERE business='
 assert.equal(await sharedDraft("0".repeat(64)),null);
 assert.equal((await sharedDraft(token)).name,snap.name);
 assert.equal((await sqlOne("SELECT views FROM studio_draft WHERE business='fixture'")).views,1);
+// Existing active links keep their hash and expiration; redesign requires confirmation.
+let meta=(await readStudio({})).drafts.find(x=>x.id==="fixture");
+assert.equal(meta.designFamily,"industrial");
+await assert.rejects(redesign("admin","fixture","minimal",false,meta.revision,false));
+assert.equal((await sharedDraft(token)).design.family,"industrial");
+const oldShare=await sqlOne("SELECT token_hash,expires,views FROM studio_draft WHERE business='fixture'");
+const changed=await redesign("admin","fixture","minimal",false,meta.revision,true);
+assert.equal(changed.designFamily,"minimal");
+assert.deepEqual(await sqlOne("SELECT token_hash,expires,views FROM studio_draft WHERE business='fixture'"),oldShare);
+assert.equal((await sharedDraft(token)).design.family,"minimal");
+await assert.rejects(redesign("admin","fixture","auto",true,meta.revision,true));
+meta=(await readStudio({})).drafts.find(x=>x.id==="fixture");
+const variant=meta.design.variant;
+await redesign("admin","fixture","auto",true,meta.revision,true);
+assert.equal((await adminDraft("fixture")).design.variant,(variant+1)%24);
+assert.equal((await sharedDraft(token)).design.family,"minimal");
 const second=(await issue("admin","fixture")).path.split("/").at(-1);
 assert.notEqual(first.path,"/preview/"+second);
 assert.equal(await sharedDraft(token),null);

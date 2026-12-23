@@ -1,5 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
+import { recommendedFamily, chooseDesign, designOptions, variationCount, designInfo } from "../lib/website-studio/designs.mjs";
 import { candidates, makeSnapshot, renderPreview, eligible, newToken, digest, tokenPattern, centralDay, privateHeaders } from "../lib/website-studio/core.mjs";
 const c = (id, city="Pensacola", extra={})=>({id,name:"Test "+id,places:[{city,state:"FL",category:"Roofing"}],score:50,auto:["No website listed"],...extra});
 test("rank local opportunities, exclude opt-outs and duplicates, search other businesses",()=>{
@@ -33,4 +34,51 @@ test("service cards use plain integers without leading zeros",()=>{
  const snapshot=makeSnapshot(c("id","Pensacola"));
  const html=renderPreview({...snapshot,categories:["Roofing","Repairs","Inspections"]});
  assert.deepEqual([...html.matchAll(/<span class="number">(\d+)<\/span>/g)].map(m=>m[1]),["1","2","3"]);
+});
+
+test("six families choose appropriate trade layouts and use deterministic variations",()=>{
+ const trades=[["Roofing","industrial"],["HVAC","professional"],["Kitchen & bath remodeling","elegant"],["Landscaping","organic"],["Fence builders","minimal"],["Pool installation","premium"]];
+ const renders=new Set();
+ for(const [category,family] of trades){
+   assert.equal(recommendedFamily(category),family);
+   const contact=c("test-"+family,"Pensacola",{places:[{city:"Pensacola",state:"FL",category}]});
+   const snapshot=makeSnapshot(contact);
+   assert.equal(snapshot.version,2);
+   assert.equal(snapshot.design.family,family);
+   assert.deepEqual(makeSnapshot(contact),snapshot);
+   assert.equal(designInfo(snapshot).designFamily,family);
+   const h=renderPreview(snapshot);
+   assert(h.includes('<body class="'+family));
+   assert(h.includes("<svg")&&h.includes("Original illustration")&&h.includes("Unofficial concept"));
+   assert(!h.includes("<script")&&!h.includes("<form")&&!h.includes("https://"));
+   assert.deepEqual([...h.matchAll(/<span class="number">(\d+)<\/span>/g)].map(m=>m[1]),["1","2","3"]);
+   renders.add(h);
+   const versions=new Set();
+   for(let v=0;v<variationCount;v++)versions.add(renderPreview({...snapshot,design:{family,variant:v}}));
+   assert.equal(versions.size,variationCount);
+   const next=chooseDesign(snapshot,contact.id,"auto",true);
+   assert.equal(next.family,family);
+   assert.equal(next.variant,(snapshot.design.variant+1)%variationCount);
+ }
+ assert.equal(renders.size,6);
+ assert.equal(designOptions.length,6);
+ assert.throws(()=>chooseDesign({category:"Roofing"},"x","__proto__"));
+ assert.equal(recommendedFamily("Screen enclosures & pool cages"),"premium");
+ assert.equal(recommendedFamily("Hurricane shutters & impact windows"),"industrial");
+});
+test("legacy drafts retain their original renderer and can be upgraded",()=>{
+ const legacy={version:1,name:"Example Co",city:"Pensacola",state:"FL",category:"Roofing",categories:["Roofing","Repairs","Inspections"],theme:0};
+ assert.equal(designInfo(legacy).designLabel,"Original design");
+ const h=renderPreview(legacy);
+ assert(h.includes("A fresh online presence for"));
+ assert.deepEqual([...h.matchAll(/<span class="number">(\d+)<\/span>/g)].map(m=>m[1]),["1","2","3"]);
+ assert.equal(chooseDesign(legacy,"example").family,"industrial");
+});
+test("malicious fields never become executable in any modern design",()=>{
+ const snapshot={version:2,name:'<script>alert("name")</script>',city:'<img src=x onerror=x>',state:"FL",category:'<script>bad()</script>',categories:['<svg onload="alert(1)">']};
+ for(const {id:family} of designOptions){
+  const h=renderPreview({...snapshot,design:{family,variant:0}});
+  assert(!h.includes("<script")&&!h.includes("<img")&&!h.includes('<svg onload'));
+  assert(h.includes("&lt;script&gt;")&&h.includes("&lt;svg onload="));
+ }
 });

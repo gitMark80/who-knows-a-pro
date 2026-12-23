@@ -1,6 +1,6 @@
 import { currentAdminEmail } from "@/db/auth";
 import { sameOrigin } from "@/lib/security";
-import { readStudio, generate, issue, revoke, setAutomatic } from "@/lib/website-studio/server.mjs";
+import { readStudio, generate, issue, revoke, setAutomatic, redesign } from "@/lib/website-studio/server.mjs";
 export const maxDuration = 60;
 const headers = { "Cache-Control":"private, no-store", "X-Robots-Tag":"noindex, nofollow" };
 export async function POST(req) {
@@ -16,6 +16,7 @@ export async function POST(req) {
     if (b.op === "read") value = await readStudio(b);
     else if (b.op === "generate" && id) value = await generate(actor,id);
     else if (b.op === "batch") value = await generate(actor,null,b.q);
+    else if (b.op === "redesign" && id && typeof b.family === "string") value = await redesign(actor,id,b.family,b.next,b.revision,b.confirm);
     else if (b.op === "share" && id && b.confirm === true) value = await issue(actor,id);
     else if (b.op === "revoke" && id) value = await revoke(actor,id);
     else if (b.op === "automatic" && typeof b.enabled === "boolean") value = await setAutomatic(b.enabled);
