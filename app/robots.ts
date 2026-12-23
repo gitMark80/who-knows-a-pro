@@ -3,7 +3,7 @@ import type { MetadataRoute } from 'next';
 // Share the same exclusions across all crawlers: a specific user-agent group
 // does not reliably inherit rules from the wildcard group.
 // Query-string variants of /claim and /pricing are per-listing calls to action.
-const disallow = ['/admin', '/dashboard', '/api/', '/reel', '/claim?', '/claim/verify', '/pricing?'];
+const disallow = ['/admin', '/dashboard', '/api/', '/preview/', '/reel', '/claim?', '/claim/verify', '/pricing?'];
 
 export default function robots(): MetadataRoute.Robots {
   return {

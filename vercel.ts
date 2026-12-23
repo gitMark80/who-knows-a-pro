@@ -9,6 +9,7 @@ export const config = {
   crons: primary ? [
     { path: "/api/outreach/prepare", schedule: "*/10 11-14 * * 1-6" },
     { path: "/api/outreach/cron", schedule: "*/10 14,15 * * 1-6" },
+    { path: "/api/website-studio/cron", schedule: "0 13,14 * * 1-6" },
   ] : [],
 };
 console.log("Outreach schedules registered for this configuration", config.crons.length);
