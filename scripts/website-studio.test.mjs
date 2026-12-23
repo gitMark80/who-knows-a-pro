@@ -1,5 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
+import { heroPrompt, heroMarkup, validHero, imagePeriod, requestHero, imageModel, ImageFailure } from "../lib/website-studio/images.mjs";
 import { recommendedFamily, chooseDesign, designOptions, variationCount, designInfo } from "../lib/website-studio/designs.mjs";
 import { candidates, makeSnapshot, renderPreview, eligible, newToken, digest, tokenPattern, centralDay, privateHeaders } from "../lib/website-studio/core.mjs";
 const c = (id, city="Pensacola", extra={})=>({id,name:"Test "+id,places:[{city,state:"FL",category:"Roofing"}],score:50,auto:["No website listed"],...extra});
@@ -81,4 +82,31 @@ test("malicious fields never become executable in any modern design",()=>{
   assert(!h.includes("<script")&&!h.includes("<img")&&!h.includes('<svg onload'));
   assert(h.includes("&lt;script&gt;")&&h.includes("&lt;svg onload="));
  }
+});
+
+test("OpenAI image request is single, bounded, private and uses the configured project key",async()=>{
+ const s=makeSnapshot(c("id","Pensacola",{name:"PRIVATE COMPANY",email:"private@example.invalid"}));
+ const fake=Buffer.concat([Buffer.from([255,216,255]),Buffer.alloc(64),Buffer.from([255,217])]).toString("base64");
+ assert(validHero(fake));
+ assert(!validHero("javascript:alert(1)"));
+ assert(!validHero(Buffer.from("<svg onload=x>").toString("base64")));
+ assert(!heroPrompt(s).includes("PRIVATE COMPANY"));
+ assert(!heroPrompt(s).includes("private@example.invalid"));
+ const got=await requestHero(s,"test-key",async(url,opts)=>{
+  assert.equal(url,"https://api.openai.com/v1/images/generations");
+  assert.equal(opts.headers.Authorization,"Bearer test-key");
+  assert.equal(opts.redirect,"error");
+  const b=JSON.parse(opts.body);
+  assert.equal(b.model,imageModel);assert.equal(b.n,1);assert.equal(b.output_format,"jpeg");assert.equal(b.quality,"medium");
+  return Response.json({data:[{b64_json:fake}],usage:{input_tokens:30,output_tokens:100}});
+ });
+ assert.equal(got.b64,fake);assert.equal(got.outputTokens,100);
+ const h=renderPreview(s,fake);
+ assert(h.includes("data:image/jpeg;base64,")&&h.includes("AI-generated concept image"));
+ assert(!h.includes("https://")&&!h.includes("<script"));
+ assert.equal(heroMarkup("bad"),"");
+ await assert.rejects(requestHero(s,"test",async()=>new Response("",{status:429})),ImageFailure);
+ await assert.rejects(requestHero(s,"test",async()=>{throw Error("secret");}),e=>e.uncertain&&!e.message.includes("secret"));
+ assert.equal(imagePeriod(Date.parse("2026-12-23T14:00:00Z")).automatic,true);
+ assert.equal(imagePeriod(Date.parse("2026-12-27T14:00:00Z")).automatic,false);
 });

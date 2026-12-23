@@ -5,8 +5,8 @@ export async function GET(_req,{params}) {
   try {
     const { token } = await params;
     if (!tokenPattern.test(token)) return unavailable();
-    const snapshot = await sharedDraft(token);
-    return snapshot ? new Response(renderPreview(snapshot),{headers:privateHeaders}) : unavailable();
+    const snapshot = await sharedDraft(token,true);
+    return snapshot ? new Response(renderPreview(snapshot,snapshot.heroImage),{headers:privateHeaders}) : unavailable();
   } catch { return unavailable(); }
 }
 // A mail scanner's HEAD request should not count as a visit or reveal existence.

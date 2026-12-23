@@ -186,6 +186,13 @@ export const schemaStatements = [
   )`,
   `CREATE TABLE IF NOT EXISTS studio_setting (id INTEGER PRIMARY KEY,enabled INTEGER NOT NULL DEFAULT 0)`,
   `CREATE TABLE IF NOT EXISTS studio_run (day TEXT PRIMARY KEY,at INTEGER NOT NULL,generated INTEGER NOT NULL)`,
+  // Images are private database assets, not public blob URLs or contact data.
+  `CREATE TABLE IF NOT EXISTS studio_hero (business TEXT PRIMARY KEY NOT NULL,b64 TEXT NOT NULL,attempt TEXT NOT NULL,created INTEGER NOT NULL,model TEXT NOT NULL,quality TEXT NOT NULL)`,
+  `CREATE TABLE IF NOT EXISTS studio_image_setting (id INTEGER PRIMARY KEY,enabled INTEGER NOT NULL DEFAULT 0)`,
+  `CREATE TABLE IF NOT EXISTS studio_image_attempt (id TEXT PRIMARY KEY NOT NULL,business TEXT NOT NULL,day TEXT NOT NULL,month TEXT NOT NULL,started INTEGER NOT NULL,actor TEXT NOT NULL,state TEXT NOT NULL,input_tokens INTEGER,output_tokens INTEGER)`,
+  `CREATE INDEX IF NOT EXISTS studio_image_period ON studio_image_attempt(month,day)`,
+  `CREATE INDEX IF NOT EXISTS studio_image_business ON studio_image_attempt(business,started)`,
+  `CREATE UNIQUE INDEX IF NOT EXISTS studio_image_running ON studio_image_attempt(business) WHERE state='running'`,
 ] as const;
 
 export const additiveColumns = {
