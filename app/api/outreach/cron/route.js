@@ -1,6 +1,7 @@
 import { timingSafeEqual } from "node:crypto";
 import { central } from "@/lib/outreach/schedule.mjs";
-import { releaseId } from "@/lib/outreach/server.mjs";
+import { releaseId, log } from "@/lib/outreach/server.mjs";
+import { sqlBatch } from "@/db/runtime";
 import { work } from "@/lib/outreach/delivery.mjs";
 export const maxDuration = 120;
 export async function GET(req) {
@@ -16,8 +17,14 @@ export async function GET(req) {
       status: 401,
       headers: { "Cache-Control": "no-store" },
     });
+  const clock = central();
+  const release = releaseId();
+  if (clock.dispatch && !release && process.env.CRM_ENABLED === "true" &&
+      process.env.VERCEL_ENV === "production") {
+    await sqlBatch([log("scheduler","Delivery gate blocked","","Live release selector is missing","","","fl-gate-"+clock.date+"-selector")]);
+  }
   return Response.json(
-    { accepted: central().dispatch && releaseId() ? await work() : 0 },
+    { accepted: clock.dispatch && release ? await work() : 0 },
     { headers: { "Cache-Control": "no-store" } },
   );
 }
