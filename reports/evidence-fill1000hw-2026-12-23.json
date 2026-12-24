@@ -1,0 +1,185 @@
+{
+  "baselineCommit": "8d44f36106765a807ebe7ad1a10ff1cac481b348",
+  "baselineTree": "f71742745f1a12ac09f6bcb21d31e817142f85b3",
+  "previousCheckpoint": "reports/progress-fill1000hv-2026-12-23.md",
+  "runDate": "2026-12-23",
+  "publicationStatus": "live_verified",
+  "catalog": {
+    "cities": 40,
+    "visibleCategories": 28,
+    "hiddenCategories": 12
+  },
+  "baselineSeedRows": 19354,
+  "summary": {
+    "newBusinessesLiveVerified": 2,
+    "newBusinessPlacements": 2,
+    "existingBusinessPlacements": 1,
+    "shortfall": 998,
+    "committedPlacements": 3,
+    "deployedPlacements": 3,
+    "liveVerifiedPlacements": 3,
+    "awaitingDeployment": 0,
+    "awaitingLiveVerification": 0,
+    "nationalRemovals": 0,
+    "researchedCandidateIdentities": 51,
+    "candidatePlacementDecisions": 54,
+    "pendingThisRun": 25,
+    "pendingQueue": 352,
+    "checkedDomains": 85,
+    "newHistoricalFlags": 1,
+    "recheckedHistoricalFlags": 8,
+    "newlyExcludedDuplicatePlacements": 4
+  },
+  "coverage": {
+    "start": {
+      "publicPages": 1120,
+      "displayAt20": 348,
+      "displayBelow": 772,
+      "displayEmpty": 0,
+      "displayDeficit": 5042,
+      "qualifyingAt20": 0,
+      "qualifyingBelow": 826,
+      "qualifyingEmpty": 1,
+      "unknownExact": 1112,
+      "qualifyingMinimumDeficit": 5474
+    },
+    "current": {
+      "publicPages": 1120,
+      "displayAt20": 348,
+      "displayBelow": 772,
+      "displayEmpty": 0,
+      "displayDeficit": 5041,
+      "qualifyingAt20": 0,
+      "qualifyingBelow": 825,
+      "qualifyingEmpty": 1,
+      "unknownExact": 1112,
+      "qualifyingMinimumDeficit": 5475
+    },
+    "exactQualifyingDeficit": null,
+    "unattributedDisplayChanges": []
+  },
+  "releaseAudit": {
+    "commit": "1a8a911be8248b1d9a5b3c0ba1df9b0fc3a38c7b",
+    "deploymentId": "dpl_FyTh1CujVHf5ohpC8cYG6eg7xj9d",
+    "deploymentStatus": "READY",
+    "ciId": 51514087118,
+    "ciStatus": "success"
+  },
+  "nationalChecks": {
+    "Retail Fix It": {
+      "profile": {
+        "url": "https://whoknowsapro.com/business/retail-fix-it",
+        "checkedAt": "2026-12-24T04:56:53.204363+00:00",
+        "status": 404,
+        "final": "https://whoknowsapro.com/business/retail-fix-it",
+        "error": "HTTP Error 404: Not Found"
+      },
+      "search": {
+        "url": "https://whoknowsapro.com/api/business-search?q=Retail+Fix+It",
+        "checkedAt": "2026-12-24T04:56:55.734660+00:00",
+        "status": 200,
+        "final": "https://whoknowsapro.com/api/business-search?q=Retail+Fix+It"
+      },
+      "official": {
+        "url": "https://www.retailfixit.com/services/national-locksmith",
+        "checkedAt": "2026-12-24T04:56:53.156582+00:00",
+        "status": 200,
+        "final": "https://www.retailfixit.com/services/national-locksmith",
+        "title": "National Commercial Locksmith Services | Retail Fix It"
+      }
+    },
+    "Command7": {
+      "profile": {
+        "url": "https://whoknowsapro.com/business/command7",
+        "checkedAt": "2026-12-24T04:56:55.338466+00:00",
+        "status": 404,
+        "final": "https://whoknowsapro.com/business/command7",
+        "error": "HTTP Error 404: Not Found"
+      },
+      "search": {
+        "url": "https://whoknowsapro.com/api/business-search?q=Command7",
+        "checkedAt": "2026-12-24T04:56:55.736197+00:00",
+        "status": 200,
+        "final": "https://whoknowsapro.com/api/business-search?q=Command7"
+      },
+      "official": {
+        "url": "https://www.command7.com/",
+        "checkedAt": "2026-12-24T04:56:53.159805+00:00",
+        "status": 200,
+        "final": "https://www.command7.com/",
+        "title": "National Building Maintenance Facility Services | Command7"
+      }
+    },
+    "Classic Collision": {
+      "search": {
+        "url": "https://whoknowsapro.com/api/business-search?q=Classic+Collision",
+        "checkedAt": "2026-12-24T04:56:56.176431+00:00",
+        "status": 200,
+        "final": "https://whoknowsapro.com/api/business-search?q=Classic+Collision"
+      }
+    },
+    "Gerber Collision": {
+      "search": {
+        "url": "https://whoknowsapro.com/api/business-search?q=Gerber+Collision",
+        "checkedAt": "2026-12-24T04:56:56.237176+00:00",
+        "status": 200,
+        "final": "https://whoknowsapro.com/api/business-search?q=Gerber+Collision"
+      }
+    },
+    "Caliber Collision": {
+      "search": {
+        "url": "https://whoknowsapro.com/api/business-search?q=Caliber+Collision",
+        "checkedAt": "2026-12-24T04:56:56.240656+00:00",
+        "status": 200,
+        "final": "https://whoknowsapro.com/api/business-search?q=Caliber+Collision"
+      }
+    },
+    "Window World": {
+      "search": {
+        "url": "https://whoknowsapro.com/api/business-search?q=Window+World",
+        "checkedAt": "2026-12-24T04:59:58.770846+00:00",
+        "status": 200,
+        "final": "https://whoknowsapro.com/api/business-search?q=Window+World"
+      }
+    },
+    "Guaranteed Appliance": {
+      "search": {
+        "url": "https://whoknowsapro.com/api/business-search?q=Guaranteed+Appliance",
+        "checkedAt": "2026-12-24T04:59:58.763054+00:00",
+        "status": 200,
+        "final": "https://whoknowsapro.com/api/business-search?q=Guaranteed+Appliance"
+      }
+    },
+    "Insight Pest Solutions": {
+      "search": {
+        "url": "https://whoknowsapro.com/api/business-search?q=Insight+Pest+Solutions",
+        "checkedAt": "2026-12-24T05:02:50.357469+00:00",
+        "status": 200,
+        "final": "https://whoknowsapro.com/api/business-search?q=Insight+Pest+Solutions"
+      }
+    },
+    "Anchor Pest Control": {
+      "search": {
+        "url": "https://whoknowsapro.com/api/business-search?q=Anchor+Pest+Control",
+        "checkedAt": "2026-12-24T05:02:50.359412+00:00",
+        "status": 200,
+        "final": "https://whoknowsapro.com/api/business-search?q=Anchor+Pest+Control"
+      }
+    },
+    "Davis Exterminators": {
+      "search": {
+        "url": "https://whoknowsapro.com/api/business-search?q=Davis+Exterminators",
+        "checkedAt": "2026-12-24T05:02:50.360142+00:00",
+        "status": 200,
+        "final": "https://whoknowsapro.com/api/business-search?q=Davis+Exterminators"
+      }
+    }
+  },
+  "validation": {
+    "sourceSchemaAndQualification": "passed",
+    "retainedAllBaselineRows": "passed",
+    "existingApprovalAndNonTestGate": "passed",
+    "nationalBrandChecks": "passed",
+    "displayRecordCounts": "1120 pages audited from current city cards and published pages spot-verified"
+  }
+}
