@@ -1,0 +1,556 @@
+{
+  "baselineCommit": "fd38fe7c43c82b12561e1b4f4336b12d3021bfdb",
+  "previousLedger": "reports/historical-flags-fill1000hx-2026-12-24.json",
+  "checkedAt": "2026-12-24T17:16:31+00:00",
+  "mergeRule": "Apply flags below as upserts keyed by case-insensitive name, city, category, and domain to the previous ledger. Entries omitted here inherit their prior state.",
+  "newFlags": 2,
+  "recheckedHistoricalFlags": 7,
+  "flags": [
+    {
+      "name": "Salty Waters Marine",
+      "city": "crestview-fl",
+      "category": "marine-services",
+      "domain": "393marinerepair.com",
+      "reasons": [
+        "official_website_unconfirmed"
+      ],
+      "note": "Saved homepage and mobile-service page returned HTTP 502. The www and non-www official homepage failed during this run. The public placement cannot be counted until the official site returns business service content.",
+      "sourceUrls": [
+        "https://www.393marinerepair.com/",
+        "https://www.393marinerepair.com/mobile-services",
+        "https://393marinerepair.com/",
+        "https://whoknowsapro.com/crestview-fl/marine-services"
+      ],
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": true,
+      "checkedAt": "2026-12-24",
+      "officialHttpStatus": 502,
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.393marinerepair.com/",
+          "checkedAt": "2026-12-24T17:08:50.561636+00:00",
+          "status": 502,
+          "final": "https://www.393marinerepair.com/",
+          "error": "HTTP Error 502: Bad Gateway"
+        },
+        {
+          "url": "https://www.393marinerepair.com/mobile-services",
+          "checkedAt": "2026-12-24T17:09:53.012392+00:00",
+          "status": 502,
+          "final": "https://www.393marinerepair.com/mobile-services",
+          "error": "HTTP Error 502: Bad Gateway"
+        },
+        {
+          "url": "https://393marinerepair.com/",
+          "checkedAt": "2026-12-24T17:09:53.014578+00:00",
+          "status": 502,
+          "final": "https://393marinerepair.com/",
+          "error": "HTTP Error 502: Bad Gateway"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/crestview-fl/marine-services",
+          "checkedAt": "2026-12-24T17:08:50.560359+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/crestview-fl/marine-services",
+          "title": "Marine services in Crestview, FL | Who Knows a Pro?"
+        }
+      ]
+    },
+    {
+      "name": "Salty Waters Marine",
+      "city": "destin-fl",
+      "category": "marine-services",
+      "domain": "393marinerepair.com",
+      "reasons": [
+        "official_website_unconfirmed"
+      ],
+      "sourceUrls": [
+        "https://www.393marinerepair.com/",
+        "https://www.393marinerepair.com/mobile-services",
+        "https://393marinerepair.com/"
+      ],
+      "note": "Saved homepage and mobile-service page returned HTTP 502. The www and non-www official homepage failed during this run. The public placement cannot be counted until the official site returns business service content.",
+      "checkedAt": "2026-12-24",
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": true,
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.393marinerepair.com/",
+          "checkedAt": "2026-12-24T17:08:50.561636+00:00",
+          "status": 502,
+          "final": "https://www.393marinerepair.com/",
+          "error": "HTTP Error 502: Bad Gateway"
+        },
+        {
+          "url": "https://www.393marinerepair.com/mobile-services",
+          "checkedAt": "2026-12-24T17:09:53.012392+00:00",
+          "status": 502,
+          "final": "https://www.393marinerepair.com/mobile-services",
+          "error": "HTTP Error 502: Bad Gateway"
+        },
+        {
+          "url": "https://393marinerepair.com/",
+          "checkedAt": "2026-12-24T17:09:53.014578+00:00",
+          "status": 502,
+          "final": "https://393marinerepair.com/",
+          "error": "HTTP Error 502: Bad Gateway"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/destin-fl/marine-services",
+          "checkedAt": "2026-12-24T17:09:53.007557+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/destin-fl/marine-services",
+          "title": "Marine services in Destin, FL | Who Knows a Pro?"
+        }
+      ]
+    },
+    {
+      "name": "Salty Waters Marine",
+      "city": "fort-walton-beach-fl",
+      "category": "marine-services",
+      "domain": "393marinerepair.com",
+      "reasons": [
+        "official_website_unconfirmed"
+      ],
+      "sourceUrls": [
+        "https://www.393marinerepair.com/",
+        "https://www.393marinerepair.com/mobile-services",
+        "https://393marinerepair.com/"
+      ],
+      "note": "Saved homepage and mobile-service page returned HTTP 502. The www and non-www official homepage failed during this run. The public placement cannot be counted until the official site returns business service content.",
+      "checkedAt": "2026-12-24",
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": true,
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.393marinerepair.com/",
+          "checkedAt": "2026-12-24T17:08:50.561636+00:00",
+          "status": 502,
+          "final": "https://www.393marinerepair.com/",
+          "error": "HTTP Error 502: Bad Gateway"
+        },
+        {
+          "url": "https://www.393marinerepair.com/mobile-services",
+          "checkedAt": "2026-12-24T17:09:53.012392+00:00",
+          "status": 502,
+          "final": "https://www.393marinerepair.com/mobile-services",
+          "error": "HTTP Error 502: Bad Gateway"
+        },
+        {
+          "url": "https://393marinerepair.com/",
+          "checkedAt": "2026-12-24T17:09:53.014578+00:00",
+          "status": 502,
+          "final": "https://393marinerepair.com/",
+          "error": "HTTP Error 502: Bad Gateway"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/fort-walton-beach-fl/marine-services",
+          "checkedAt": "2026-12-24T17:09:53.008905+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/fort-walton-beach-fl/marine-services",
+          "title": "Marine services in Fort Walton Beach, FL | Who Knows a Pro?"
+        }
+      ]
+    },
+    {
+      "name": "Mako Contractors",
+      "city": "grayton-beach-fl",
+      "category": "landscaping",
+      "domain": "makocontractors.com",
+      "reasons": [
+        "invalid_official_website"
+      ],
+      "note": "Previously displayed an under-construction page. A fresh official request returned 403, and a working destination with the placement-specific service could not be verified.",
+      "sourceUrls": [
+        "https://makocontractors.com/"
+      ],
+      "checkedAt": "2026-12-24",
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": true,
+      "directoryListingUrls": [
+        "https://whoknowsapro.com/business/mako-contractors"
+      ],
+      "publicCategoryCheck": {
+        "url": "https://whoknowsapro.com/grayton-beach-fl/landscaping",
+        "final": "https://whoknowsapro.com/grayton-beach-fl/landscaping",
+        "status": 200,
+        "title": "Landscaping in Grayton Beach, FL | Who Knows a Pro?",
+        "checkedAt": "2026-12-22T10:58:15.460139+00:00"
+      },
+      "officialChecks": [
+        {
+          "url": "https://makocontractors.com/",
+          "final": "https://makocontractors.com/",
+          "status": 200,
+          "title": "Website Under Construction",
+          "checkedAt": "2026-12-22T10:58:15.455595+00:00"
+        }
+      ],
+      "latestOfficialChecks": [
+        {
+          "url": "https://makocontractors.com/",
+          "checkedAt": "2026-12-24T17:06:18.154554+00:00",
+          "status": 403,
+          "final": "https://makocontractors.com/",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/grayton-beach-fl/landscaping",
+          "checkedAt": "2026-12-24T17:09:53.009546+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/grayton-beach-fl/landscaping",
+          "title": "Landscaping in Grayton Beach, FL | Who Knows a Pro?"
+        }
+      ]
+    },
+    {
+      "name": "Mako Contractors",
+      "city": "grayton-beach-fl",
+      "category": "irrigation-sprinkler-repair",
+      "domain": "makocontractors.com",
+      "reasons": [
+        "invalid_official_website"
+      ],
+      "note": "Previously displayed an under-construction page. A fresh official request returned 403, and a working destination with the placement-specific service could not be verified.",
+      "sourceUrls": [
+        "https://makocontractors.com/"
+      ],
+      "checkedAt": "2026-12-24",
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": true,
+      "directoryListingUrls": [
+        "https://whoknowsapro.com/business/mako-contractors"
+      ],
+      "publicCategoryCheck": {
+        "url": "https://whoknowsapro.com/grayton-beach-fl/irrigation-sprinkler-repair",
+        "final": "https://whoknowsapro.com/grayton-beach-fl/irrigation-sprinkler-repair",
+        "status": 200,
+        "title": "Irrigation & sprinkler repair in Grayton Beach, FL | Who Knows a Pro?",
+        "checkedAt": "2026-12-22T10:58:15.465306+00:00"
+      },
+      "officialChecks": [
+        {
+          "url": "https://makocontractors.com/",
+          "final": "https://makocontractors.com/",
+          "status": 200,
+          "title": "Website Under Construction",
+          "checkedAt": "2026-12-22T10:58:15.455595+00:00"
+        }
+      ],
+      "latestOfficialChecks": [
+        {
+          "url": "https://makocontractors.com/",
+          "checkedAt": "2026-12-24T17:06:18.154554+00:00",
+          "status": 403,
+          "final": "https://makocontractors.com/",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/grayton-beach-fl/irrigation-sprinkler-repair",
+          "checkedAt": "2026-12-24T17:09:53.010100+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/grayton-beach-fl/irrigation-sprinkler-repair",
+          "title": "Irrigation & sprinkler repair in Grayton Beach, FL | Who Knows a Pro?"
+        }
+      ]
+    },
+    {
+      "name": "Mako Contractors",
+      "city": "grayton-beach-fl",
+      "category": "fence-builders",
+      "domain": "makocontractors.com",
+      "reasons": [
+        "invalid_official_website"
+      ],
+      "note": "Previously displayed an under-construction page. A fresh official request returned 403, and a working destination with the placement-specific service could not be verified.",
+      "sourceUrls": [
+        "https://makocontractors.com/"
+      ],
+      "checkedAt": "2026-12-24",
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": true,
+      "directoryListingUrls": [
+        "https://whoknowsapro.com/business/mako-contractors"
+      ],
+      "publicCategoryCheck": {
+        "url": "https://whoknowsapro.com/grayton-beach-fl/fence-builders",
+        "final": "https://whoknowsapro.com/grayton-beach-fl/fence-builders",
+        "status": 200,
+        "title": "Fence builders in Grayton Beach, FL | Who Knows a Pro?",
+        "checkedAt": "2026-12-22T11:03:52.973349+00:00"
+      },
+      "officialChecks": [
+        {
+          "url": "https://makocontractors.com/",
+          "final": "https://makocontractors.com/",
+          "status": 200,
+          "title": "Website Under Construction",
+          "checkedAt": "2026-12-22T10:58:15.455595+00:00"
+        }
+      ],
+      "latestOfficialChecks": [
+        {
+          "url": "https://makocontractors.com/",
+          "checkedAt": "2026-12-24T17:06:18.154554+00:00",
+          "status": 403,
+          "final": "https://makocontractors.com/",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/grayton-beach-fl/fence-builders",
+          "checkedAt": "2026-12-24T17:08:50.559003+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/grayton-beach-fl/fence-builders",
+          "title": "Fence builders in Grayton Beach, FL | Who Knows a Pro?"
+        }
+      ]
+    },
+    {
+      "name": "GraniteLand USA Kitchen & Bath",
+      "city": "dothan-al",
+      "category": "kitchen-bath-remodeling",
+      "domain": "granitelandusa.com",
+      "sourceUrls": [
+        "https://www.granitelandusa.com/",
+        "https://www.carpetlandusaal.com/about/locations/graniteland-dothan/",
+        "https://www.carpetlandusaal.com/countertops/",
+        "https://www.carpetlandusaal.com/services/",
+        "https://www.carpetlandusaal.com/about/our-team/",
+        "https://allianceflooring.net/history/"
+      ],
+      "reasons": [
+        "brand_scope_review",
+        "unsupported_category_scope"
+      ],
+      "note": "The saved URL redirects to the local Carpetland storefront. The Dothan GraniteLand page describes residential countertop selection and installation. These sources leave broader kitchen and bath remodeling scope unconfirmed.",
+      "officialHttpStatus": 200,
+      "latestOfficialCheck": {
+        "url": "https://www.granitelandusa.com/",
+        "final": "https://www.carpetlandusaal.com/",
+        "status": 200,
+        "title": "Home in Dothan, AL | Carpetland USA Granite & Flooring",
+        "checkedAt": "2026-12-22T22:52:45.354016+00:00"
+      },
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": true,
+      "checkedAt": "2026-12-24",
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.granitelandusa.com/",
+          "checkedAt": "2026-12-24T17:07:51.103156+00:00",
+          "status": 200,
+          "final": "https://www.carpetlandusaal.com/",
+          "title": "Home in Dothan, AL | Carpetland USA Granite & Flooring"
+        },
+        {
+          "url": "https://www.carpetlandusaal.com/about/locations/graniteland-dothan/",
+          "checkedAt": "2026-12-24T17:09:53.015897+00:00",
+          "status": 200,
+          "final": "https://www.carpetlandusaal.com/about/locations/graniteland-dothan/",
+          "title": "Graniteland – Dothan in Dothan, AL | Carpetland USA Granite & Flooring"
+        },
+        {
+          "url": "https://www.carpetlandusaal.com/countertops/",
+          "checkedAt": "2026-12-24T17:09:53.017152+00:00",
+          "status": 200,
+          "final": "https://www.carpetlandusaal.com/countertops/",
+          "title": "Countertops in Dothan, AL | Carpetland USA Granite & Flooring"
+        },
+        {
+          "url": "https://www.carpetlandusaal.com/services/",
+          "checkedAt": "2026-12-24T17:09:53.016625+00:00",
+          "status": 200,
+          "final": "https://www.carpetlandusaal.com/services/",
+          "title": "Services in Dothan, AL | Carpetland USA Granite & Flooring"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/dothan-al/kitchen-bath-remodeling",
+          "checkedAt": "2026-12-24T17:09:53.010630+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/dothan-al/kitchen-bath-remodeling",
+          "title": "Kitchen & bath remodeling in Dothan, AL | Who Knows a Pro?"
+        }
+      ]
+    },
+    {
+      "name": "Retail Fix It",
+      "city": null,
+      "category": null,
+      "domain": "retailfixit.com",
+      "reasons": [
+        "unsupported_residential_service",
+        "intermediary_status"
+      ],
+      "note": "First-party service page markets national locksmith dispatch for multi-location commercial customers.",
+      "sourceUrls": [
+        "https://www.retailfixit.com/services/national-locksmith"
+      ],
+      "officialHttpStatus": 200,
+      "officialTitle": "National Commercial Locksmith Services | Retail Fix It",
+      "directoryHttpStatus": 404,
+      "observedVisible": false,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-24",
+      "publicRecheck": {
+        "profile": {
+          "url": "https://whoknowsapro.com/business/retail-fix-it",
+          "final": "https://whoknowsapro.com/business/retail-fix-it",
+          "status": 404,
+          "checkedAt": "2026-12-22T04:51:36.230515+00:00",
+          "error": "HTTP Error 404: Not Found"
+        },
+        "search": {
+          "url": "https://whoknowsapro.com/api/business-search?q=Retail+Fix+It",
+          "final": "https://whoknowsapro.com/api/business-search?q=Retail+Fix+It",
+          "status": 200,
+          "checkedAt": "2026-12-22T04:51:34.405592+00:00"
+        },
+        "matchingPublicSearchResults": []
+      },
+      "officialCheck": {
+        "url": "https://www.retailfixit.com/services/national-locksmith",
+        "final": "https://www.retailfixit.com/services/national-locksmith",
+        "status": 200,
+        "title": "National Commercial Locksmith Services | Retail Fix It",
+        "checkedAt": "2026-12-21T16:55:59.280493+00:00"
+      },
+      "officialChecks": [
+        {
+          "url": "https://www.retailfixit.com/services/national-locksmith",
+          "final": "https://www.retailfixit.com/services/national-locksmith",
+          "status": 200,
+          "title": "National Commercial Locksmith Services | Retail Fix It",
+          "checkedAt": "2026-12-22T04:50:57.864750+00:00"
+        }
+      ],
+      "latestOfficialCheck": {
+        "url": "https://www.retailfixit.com/services/national-locksmith",
+        "final": "https://www.retailfixit.com/services/national-locksmith",
+        "status": 200,
+        "checkedAt": "2026-12-23T10:56:25.012295+00:00",
+        "title": "National Commercial Locksmith Services | Retail Fix It"
+      },
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/business/retail-fix-it",
+          "checkedAt": "2026-12-24T16:58:08.486985+00:00",
+          "status": 404,
+          "final": "https://whoknowsapro.com/business/retail-fix-it",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://whoknowsapro.com/api/business-search?q=Retail+Fix+It",
+          "checkedAt": "2026-12-24T16:58:08.521266+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/api/business-search?q=Retail+Fix+It"
+        }
+      ],
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.retailfixit.com/services/national-locksmith",
+          "checkedAt": "2026-12-24T16:58:08.377047+00:00",
+          "status": 200,
+          "final": "https://www.retailfixit.com/services/national-locksmith",
+          "title": "National Commercial Locksmith Services | Retail Fix It"
+        }
+      ]
+    },
+    {
+      "name": "Command7",
+      "city": null,
+      "category": null,
+      "domain": "command7.com",
+      "reasons": [
+        "unsupported_residential_service",
+        "intermediary_status"
+      ],
+      "note": "First-party site markets nationwide facilities maintenance and a managed service provider network.",
+      "sourceUrls": [
+        "https://www.command7.com/"
+      ],
+      "officialHttpStatus": 200,
+      "officialTitle": "National Building Maintenance Facility Services | Command7",
+      "directoryHttpStatus": 404,
+      "observedVisible": false,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-24",
+      "publicRecheck": {
+        "profile": {
+          "url": "https://whoknowsapro.com/business/command7",
+          "final": "https://whoknowsapro.com/business/command7",
+          "status": 404,
+          "checkedAt": "2026-12-22T04:51:36.351690+00:00",
+          "error": "HTTP Error 404: Not Found"
+        },
+        "search": {
+          "url": "https://whoknowsapro.com/api/business-search?q=Command7",
+          "final": "https://whoknowsapro.com/api/business-search?q=Command7",
+          "status": 200,
+          "checkedAt": "2026-12-22T04:51:34.516701+00:00"
+        },
+        "matchingPublicSearchResults": []
+      },
+      "officialCheck": {
+        "url": "https://www.command7.com/",
+        "final": "https://www.command7.com/",
+        "status": 200,
+        "title": "National Building Maintenance Facility Services | Command7",
+        "checkedAt": "2026-12-21T16:55:58.850305+00:00"
+      },
+      "officialChecks": [
+        {
+          "url": "https://command7.com/",
+          "final": "https://www.command7.com/",
+          "status": 200,
+          "title": "National Building Maintenance Facility Services | Command7",
+          "checkedAt": "2026-12-22T04:50:59.103523+00:00"
+        }
+      ],
+      "latestOfficialCheck": {
+        "url": "https://www.command7.com/",
+        "final": "https://www.command7.com/",
+        "status": 200,
+        "checkedAt": "2026-12-23T10:56:26.579193+00:00",
+        "title": "National Building Maintenance Facility Services | Command7"
+      },
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/business/command7",
+          "checkedAt": "2026-12-24T16:58:08.507217+00:00",
+          "status": 404,
+          "final": "https://whoknowsapro.com/business/command7",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://whoknowsapro.com/api/business-search?q=Command7",
+          "checkedAt": "2026-12-24T16:58:08.530666+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/api/business-search?q=Command7"
+        }
+      ],
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.command7.com/",
+          "checkedAt": "2026-12-24T16:58:08.431232+00:00",
+          "status": 200,
+          "final": "https://www.command7.com/",
+          "title": "National Building Maintenance Facility Services | Command7"
+        }
+      ]
+    }
+  ]
+}

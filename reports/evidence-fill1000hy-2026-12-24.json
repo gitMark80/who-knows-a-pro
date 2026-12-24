@@ -1,0 +1,254 @@
+{
+  "baselineCommit": "fd38fe7c43c82b12561e1b4f4336b12d3021bfdb",
+  "baselineTree": "cae48dd3ca555672f91a6385f16485891ef6b6a7",
+  "releases": [
+    {
+      "commit": "4a7f022ef205113f946691a10313921343a8e144",
+      "deploymentState": "READY",
+      "deploymentId": "dpl_EBE8HzhhQ2FSUp7qJvD4rBGYoawn",
+      "checkStatus": "success",
+      "actionId": 51631230735
+    },
+    {
+      "commit": "6a04a9915443c7c360e1f3a83bebb1ddc131ac1e",
+      "deploymentState": "READY",
+      "deploymentId": "dpl_HV8jLsZXTAickJ3Mj2BipF9wSA6g",
+      "checkStatus": "success",
+      "actionId": 51631944107
+    }
+  ],
+  "previousCheckpoint": "reports/progress-fill1000hx-2026-12-24.md",
+  "runDate": "2026-12-24",
+  "recordedAt": "2026-12-24T17:16:31+00:00",
+  "publicationStatus": "live_verified",
+  "catalog": {
+    "cities": 40,
+    "visibleCategories": 28,
+    "hiddenCategories": 12
+  },
+  "baselineSeedRows": 19362,
+  "summary": {
+    "newBusinessesLiveVerified": 10,
+    "newBusinessPlacements": 10,
+    "existingBusinessPlacements": 3,
+    "targetNewBusinesses": 1000,
+    "shortfall": 990,
+    "committedPlacements": 13,
+    "deployedPlacements": 13,
+    "liveVerifiedPlacements": 13,
+    "awaitingDeployment": 0,
+    "awaitingLiveVerification": 0,
+    "nationalRemovals": 0,
+    "researchedCandidateIdentities": 52,
+    "candidatePlacementDecisions": 52,
+    "pendingThisRun": 27,
+    "pendingQueue": 385,
+    "checkedDomains": 162,
+    "unresolvedScreenedDomains": 6,
+    "newHistoricalFlags": 2,
+    "recheckedHistoricalFlags": 7
+  },
+  "coverage": {
+    "start": {
+      "publicPages": 1120,
+      "displayAt20": 348,
+      "displayBelow": 772,
+      "displayEmpty": 0,
+      "displayDeficit": 5036,
+      "qualifyingAt20": 0,
+      "qualifyingBelow": 832,
+      "qualifyingEmpty": 1,
+      "unknownExact": 1112,
+      "qualifyingMinimumDeficit": 5498
+    },
+    "current": {
+      "publicPages": 1120,
+      "displayAt20": 351,
+      "displayBelow": 769,
+      "displayEmpty": 0,
+      "displayDeficit": 5025,
+      "qualifyingAt20": 0,
+      "qualifyingBelow": 829,
+      "qualifyingEmpty": 1,
+      "unknownExact": 1112,
+      "qualifyingMinimumDeficit": 5489
+    },
+    "exactQualifyingDeficit": null,
+    "unattributedDisplayDeltas": []
+  },
+  "nationalChecks": {
+    "Retail Fix It": {
+      "name": "Retail Fix It",
+      "checks": [
+        {
+          "url": "https://www.retailfixit.com/services/national-locksmith",
+          "checkedAt": "2026-12-24T16:58:08.377047+00:00",
+          "status": 200,
+          "final": "https://www.retailfixit.com/services/national-locksmith",
+          "title": "National Commercial Locksmith Services | Retail Fix It"
+        },
+        {
+          "url": "https://whoknowsapro.com/business/retail-fix-it",
+          "checkedAt": "2026-12-24T16:58:08.486985+00:00",
+          "status": 404,
+          "final": "https://whoknowsapro.com/business/retail-fix-it",
+          "error": "HTTP Error 404: Not Found"
+        }
+      ],
+      "searchMatches": {
+        "https://whoknowsapro.com/api/business-search?q=Retail+Fix+It": []
+      }
+    },
+    "Command7": {
+      "name": "Command7",
+      "checks": [
+        {
+          "url": "https://www.command7.com/",
+          "checkedAt": "2026-12-24T16:58:08.431232+00:00",
+          "status": 200,
+          "final": "https://www.command7.com/",
+          "title": "National Building Maintenance Facility Services | Command7"
+        },
+        {
+          "url": "https://whoknowsapro.com/business/command7",
+          "checkedAt": "2026-12-24T16:58:08.507217+00:00",
+          "status": 404,
+          "final": "https://whoknowsapro.com/business/command7",
+          "error": "HTTP Error 404: Not Found"
+        }
+      ],
+      "searchMatches": {
+        "https://whoknowsapro.com/api/business-search?q=Command7": []
+      }
+    },
+    "A1 and Armstrong": {
+      "name": "A1 and Armstrong",
+      "checks": [
+        {
+          "url": "https://a1garage.com/acquisition-of-armstrong-garage-door-orlando-fl/",
+          "checkedAt": "2026-12-24T16:58:07.529984+00:00",
+          "status": 200,
+          "final": "https://a1garage.com/acquisition-of-armstrong-garage-door-orlando-fl/",
+          "title": "Garage Door Repair Orlando FL | A1 Garage Door Service"
+        }
+      ],
+      "searchMatches": {
+        "https://whoknowsapro.com/api/business-search?q=A1+Garage+Door": [],
+        "https://whoknowsapro.com/api/business-search?q=Armstrong+Garage+Door": []
+      }
+    },
+    "Other public brand checks": {
+      "name": "Other public brand checks",
+      "checks": [
+        {
+          "url": "https://www.restoration1ofgulfcoast.com/contact-us/",
+          "checkedAt": "2026-12-24T17:01:27.050008+00:00",
+          "status": 200,
+          "final": "https://www.restoration1ofgulfcoast.com/contact-us/",
+          "title": "Contact Us | Restoration 1 of The Gulf Coast"
+        },
+        {
+          "url": "https://www.guaranteerestoration.com/about",
+          "checkedAt": "2026-12-24T17:08:50.564240+00:00",
+          "status": 200,
+          "final": "https://www.guaranteerestoration.com/about",
+          "title": "About Guarantee Restoration Services | Gulf Coast Restoration Company"
+        }
+      ],
+      "searchMatches": {
+        "https://whoknowsapro.com/api/business-search?q=Maaco": [],
+        "https://whoknowsapro.com/api/business-search?q=Precision+Door+Service": [],
+        "https://whoknowsapro.com/api/business-search?q=Restoration+1": [],
+        "https://whoknowsapro.com/api/business-search?q=Guarantee+Restoration": [],
+        "https://whoknowsapro.com/api/business-search?q=Joe+Hudson+Collision": []
+      }
+    }
+  },
+  "historicalFlagsChanged": [
+    {
+      "name": "Salty Waters Marine",
+      "city": "crestview-fl",
+      "category": "marine-services",
+      "reasons": [
+        "official_website_unconfirmed"
+      ],
+      "observedVisible": true
+    },
+    {
+      "name": "Salty Waters Marine",
+      "city": "destin-fl",
+      "category": "marine-services",
+      "reasons": [
+        "official_website_unconfirmed"
+      ],
+      "observedVisible": true
+    },
+    {
+      "name": "Salty Waters Marine",
+      "city": "fort-walton-beach-fl",
+      "category": "marine-services",
+      "reasons": [
+        "official_website_unconfirmed"
+      ],
+      "observedVisible": true
+    },
+    {
+      "name": "Mako Contractors",
+      "city": "grayton-beach-fl",
+      "category": "landscaping",
+      "reasons": [
+        "invalid_official_website"
+      ],
+      "observedVisible": true
+    },
+    {
+      "name": "Mako Contractors",
+      "city": "grayton-beach-fl",
+      "category": "irrigation-sprinkler-repair",
+      "reasons": [
+        "invalid_official_website"
+      ],
+      "observedVisible": true
+    },
+    {
+      "name": "Mako Contractors",
+      "city": "grayton-beach-fl",
+      "category": "fence-builders",
+      "reasons": [
+        "invalid_official_website"
+      ],
+      "observedVisible": true
+    },
+    {
+      "name": "GraniteLand USA Kitchen & Bath",
+      "city": "dothan-al",
+      "category": "kitchen-bath-remodeling",
+      "reasons": [
+        "brand_scope_review",
+        "unsupported_category_scope"
+      ],
+      "observedVisible": true
+    },
+    {
+      "name": "Retail Fix It",
+      "city": null,
+      "category": null,
+      "reasons": [
+        "unsupported_residential_service",
+        "intermediary_status"
+      ],
+      "observedVisible": false
+    },
+    {
+      "name": "Command7",
+      "city": null,
+      "category": null,
+      "reasons": [
+        "unsupported_residential_service",
+        "intermediary_status"
+      ],
+      "observedVisible": false
+    }
+  ],
+  "nextRun": "Use latest main, this fixed baseline, and the coverage CSV. Apply the two new ledger deltas to their prior cumulative files in order. Start with the priority deficits and use fresh first-party evidence before moving any pending candidate to publication."
+}
