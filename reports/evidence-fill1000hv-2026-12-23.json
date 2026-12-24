@@ -1,0 +1,153 @@
+{
+  "baselineCommit": "53df25915099bdd59f2e1bf7cc528ad5a4915fde",
+  "baselineTree": "5eb6d058bccda48cfe029ed3c23385594dad5ffe",
+  "previousCheckpoint": "progress-fill1000hu-2026-12-23.md",
+  "publicationStatus": "live_verified",
+  "fixedBaseline": {
+    "cities": 40,
+    "visibleCategories": 28,
+    "hiddenCategories": 12,
+    "rows": 19348,
+    "displayDeltasBeforeRun": [
+      {
+        "city": "atlanta-ga",
+        "category": "roofing",
+        "previous": 18,
+        "baseline": 19
+      }
+    ]
+  },
+  "summary": {
+    "newBusinessesLiveVerified": 3,
+    "newBusinessPlacements": 3,
+    "existingBusinessPlacements": 3,
+    "targetNewBusinesses": 1000,
+    "shortfall": 997,
+    "committedPlacements": 6,
+    "deployedPlacements": 6,
+    "liveVerifiedPlacements": 6,
+    "awaitingDeployment": 0,
+    "awaitingLiveVerification": 0,
+    "nationalRemovals": 0,
+    "candidateIdentities": 57,
+    "candidateDecisions": 57,
+    "pendingThisRun": 16,
+    "pendingQueue": 336,
+    "checkedDomains": 165,
+    "newHistoricalFlags": 14,
+    "recheckedHistoricalFlags": 6
+  },
+  "coverage": {
+    "start": {
+      "publicPages": 1120,
+      "displayAt20": 348,
+      "displayBelow": 772,
+      "displayEmpty": 0,
+      "displayDeficit": 5048,
+      "qualifyingAt20": 0,
+      "qualifyingBelow": 822,
+      "qualifyingEmpty": 1,
+      "unknownExact": 1112,
+      "qualifyingMinimumDeficit": 5468
+    },
+    "current": {
+      "publicPages": 1120,
+      "displayAt20": 348,
+      "displayBelow": 772,
+      "displayEmpty": 0,
+      "displayDeficit": 5042,
+      "qualifyingAt20": 0,
+      "qualifyingBelow": 826,
+      "qualifyingEmpty": 1,
+      "unknownExact": 1112,
+      "qualifyingMinimumDeficit": 5474
+    },
+    "exactQualifyingDeficit": null,
+    "unattributedDisplayChangesDuringRun": []
+  },
+  "releaseAudit": [
+    {
+      "commit": "3f3ef990cdf143b9fa46eeef521fa943ad0111cc",
+      "deploymentState": "READY",
+      "deploymentId": "dpl_7R1AGX84wJqp6kwr45DPMGvbdbWb",
+      "checkStatus": "cancelled",
+      "actionId": 51457679195
+    },
+    {
+      "commit": "42250e530f217eee7733560986bd795d3c53f809",
+      "deploymentState": "READY",
+      "deploymentId": "dpl_DT8ZtpsRgsRazvMQfS2qwBKbqD7i",
+      "checkStatus": "success",
+      "actionId": 51457986618
+    },
+    {
+      "commit": "f0b08cc88c20cc9d3c89c896609840f2f43e6144",
+      "deploymentState": "READY",
+      "deploymentId": "dpl_4rbvc2KkNK8e8XHBZvVy7GhA7h2w",
+      "checkStatus": "success",
+      "actionId": 51459029633
+    }
+  ],
+  "nationalChecks": {
+    "Retail Fix It": {
+      "profile": {
+        "url": "https://whoknowsapro.com/business/retail-fix-it",
+        "status": 404,
+        "checkedAt": "2026-12-23T22:49:04.347926+00:00",
+        "final": "https://whoknowsapro.com/business/retail-fix-it",
+        "error": "HTTP Error 404: Not Found"
+      },
+      "search": {
+        "url": "https://whoknowsapro.com/api/business-search?q=Retail+Fix+It",
+        "status": 200,
+        "checkedAt": "2026-12-23T22:49:04.356797+00:00",
+        "final": "https://whoknowsapro.com/api/business-search?q=Retail+Fix+It"
+      },
+      "official": {
+        "url": "https://www.retailfixit.com/services/national-locksmith",
+        "status": 200,
+        "checkedAt": "2026-12-23T22:49:04.357395+00:00",
+        "final": "https://www.retailfixit.com/services/national-locksmith",
+        "title": "National Commercial Locksmith Services | Retail Fix It"
+      }
+    },
+    "Command7": {
+      "profile": {
+        "url": "https://whoknowsapro.com/business/command7",
+        "status": 404,
+        "checkedAt": "2026-12-23T22:49:04.352846+00:00",
+        "final": "https://whoknowsapro.com/business/command7",
+        "error": "HTTP Error 404: Not Found"
+      },
+      "search": {
+        "url": "https://whoknowsapro.com/api/business-search?q=Command7",
+        "status": 200,
+        "checkedAt": "2026-12-23T22:51:57.004507+00:00",
+        "final": "https://whoknowsapro.com/api/business-search?q=Command7"
+      },
+      "official": {
+        "url": "https://www.command7.com/",
+        "status": 200,
+        "checkedAt": "2026-12-23T22:49:04.358202+00:00",
+        "final": "https://www.command7.com/",
+        "title": "National Building Maintenance Facility Services | Command7"
+      }
+    },
+    "LINE-X Auburn": {
+      "profile": {
+        "url": "https://whoknowsapro.com/business/line-x-custom-trucks-unlimited-of-auburn",
+        "status": 404,
+        "checkedAt": "2026-12-23T22:49:04.355942+00:00",
+        "final": "https://whoknowsapro.com/business/line-x-custom-trucks-unlimited-of-auburn",
+        "error": "HTTP Error 404: Not Found"
+      }
+    }
+  },
+  "validation": {
+    "retained": 19348,
+    "placements": 6,
+    "total": 19354,
+    "cities": 40,
+    "visibleCategories": 28
+  }
+}

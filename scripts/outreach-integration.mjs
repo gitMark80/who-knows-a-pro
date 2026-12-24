@@ -11,9 +11,11 @@ import { resolve } from "node:path";
 // Run only a disposable libSQL fixture, without inheriting any service configuration.
 const tmp = mkdtempSync(resolve(".outreach-test-"));
 try {
-  for (const dir of ["lib", "lib/outreach", "db", "data"])
+  for (const dir of ["lib", "lib/outreach", "lib/website-studio", "db", "data"])
     mkdirSync(tmp + "/" + dir);
   for (const file of [
+    "lib/website-studio/core.mjs",
+    "lib/website-studio/server.mjs",
     "db/runtime.ts",
     "db/setup.ts",
     "lib/stripe.ts",
@@ -49,7 +51,7 @@ try {
     tmp + "/data/directory.ts",
     "export const directorySeed=Array.from({length:3},(_,i)=>({id:'fixture'+i,slug:'fixture'+i,mainSlug:i<2?'fixture':'other',name:i<2?'A & B Roofing':'Other',website:'',region:i===1?'pace-fl':'pensacola-fl',trade:'roofing',location:'',summary:'',sourceUrl:null,sourceVerifiedAt:null,publicEmail:'test@example.invalid',emailSourceUrl:'fixture',emailVerifiedAt:'2026-01-01',is_test:0}))\n",
   );
-  for (const fixture of ["outreach", "bavimail"]) {
+  for (const fixture of ["outreach", "bavimail", "website-studio"]) {
     writeFileSync(
       tmp + "/test.mjs",
       readFileSync("scripts/" + fixture + "-fixture.mjs", "utf8"),

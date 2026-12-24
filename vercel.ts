@@ -11,6 +11,7 @@ export const config = {
     { path: "/api/outreach/cron", schedule: "*/10 14,15 * * 1-6" },
     // 10:15/10:35 Central, with a local-time guard and one notice per day.
     { path: "/api/outreach/report", schedule: "15,35 15,16 * * 1-6" },
+    { path: "/api/website-studio/cron", schedule: "0 13,14 * * 1-6" },
   ] : [],
 };
 console.log("Outreach schedules registered for this configuration", config.crons.length);

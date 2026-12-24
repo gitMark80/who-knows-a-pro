@@ -87,6 +87,7 @@ check(
 );
 
 for (const website of [
+  'https://www.linex.com/us/line-x-custom-trucks-unlimited-f0826/vehicle-accessories/window-tinting',
   'https://www.legendarymarine.com/service-destin-fl',
   'https://www.rambomarine.com/service-center',
   'https://www.onewatermarine.com/location/legendary-marine-panama-city/',

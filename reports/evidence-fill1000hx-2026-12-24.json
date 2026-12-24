@@ -1,0 +1,174 @@
+{
+  "baselineCommit": "6aa4c104ed43d8dae85f296d0b07a44cc408ec63",
+  "baselineTree": "c0bedb228798368e10175a417410f8ef35e9fde3",
+  "previousCheckpoint": "reports/progress-fill1000hw-2026-12-23.md",
+  "runDate": "2026-12-24",
+  "publicationStatus": "live_verified",
+  "catalog": {
+    "cities": 40,
+    "visibleCategories": 28,
+    "hiddenCategories": 12
+  },
+  "baselineSeedRows": 19357,
+  "summary": {
+    "newBusinessesLiveVerified": 3,
+    "newBusinessPlacements": 4,
+    "existingBusinessPlacements": 1,
+    "targetNewBusinesses": 1000,
+    "shortfall": 997,
+    "committedPlacements": 5,
+    "deployedPlacements": 5,
+    "liveVerifiedPlacements": 5,
+    "awaitingDeployment": 0,
+    "awaitingLiveVerification": 0,
+    "nationalRemovals": 0,
+    "researchedCandidateIdentities": 52,
+    "candidatePlacementDecisions": 53,
+    "pendingThisRun": 21,
+    "pendingQueue": 364,
+    "checkedDomains": 46,
+    "newHistoricalFlags": 28,
+    "recheckedHistoricalFlags": 6
+  },
+  "coverage": {
+    "start": {
+      "publicPages": 1120,
+      "displayAt20": 348,
+      "displayBelow": 772,
+      "displayEmpty": 0,
+      "displayDeficit": 5041,
+      "qualifyingAt20": 0,
+      "qualifyingBelow": 825,
+      "qualifyingEmpty": 1,
+      "unknownExact": 1112,
+      "qualifyingMinimumDeficit": 5475
+    },
+    "current": {
+      "publicPages": 1120,
+      "displayAt20": 348,
+      "displayBelow": 772,
+      "displayEmpty": 0,
+      "displayDeficit": 5036,
+      "qualifyingAt20": 0,
+      "qualifyingBelow": 832,
+      "qualifyingEmpty": 1,
+      "unknownExact": 1112,
+      "qualifyingMinimumDeficit": 5498
+    },
+    "exactQualifyingDeficit": null,
+    "unattributedDisplayDeltas": []
+  },
+  "releaseAudit": {
+    "commit": "784c17af62e7fae7ce7146e75f6a9e35c51a144f",
+    "deploymentState": "READY",
+    "deploymentId": "dpl_6hJLP828paHuJL8dPBUjgKmqBWZx",
+    "checkStatus": "success",
+    "actionId": 51571360960
+  },
+  "nationalChecks": {
+    "Retail Fix It": {
+      "profile": {
+        "url": "https://whoknowsapro.com/business/retail-fix-it",
+        "status": 404,
+        "final": "https://whoknowsapro.com/business/retail-fix-it",
+        "checkedAt": "2026-12-24T10:58:03.735386+00:00",
+        "error": "HTTP Error 404: Not Found"
+      },
+      "search": {
+        "url": "https://whoknowsapro.com/api/business-search?q=Retail+Fix+It",
+        "status": 200,
+        "final": "https://whoknowsapro.com/api/business-search?q=Retail+Fix+It",
+        "checkedAt": "2026-12-24T11:01:26.567856+00:00"
+      },
+      "official": {
+        "url": "https://www.retailfixit.com/services/national-locksmith",
+        "status": 200,
+        "final": "https://www.retailfixit.com/services/national-locksmith",
+        "checkedAt": "2026-12-24T10:58:01.906595+00:00",
+        "title": "National Commercial Locksmith Services | Retail Fix It"
+      }
+    },
+    "Command7": {
+      "profile": {
+        "url": "https://whoknowsapro.com/business/command7",
+        "status": 404,
+        "final": "https://whoknowsapro.com/business/command7",
+        "checkedAt": "2026-12-24T10:58:04.292306+00:00",
+        "error": "HTTP Error 404: Not Found"
+      },
+      "search": {
+        "url": "https://whoknowsapro.com/api/business-search?q=Command7",
+        "status": 200,
+        "final": "https://whoknowsapro.com/api/business-search?q=Command7",
+        "checkedAt": "2026-12-24T10:58:04.317909+00:00"
+      },
+      "official": {
+        "url": "https://www.command7.com/",
+        "status": 200,
+        "final": "https://www.command7.com/",
+        "checkedAt": "2026-12-24T10:58:02.192270+00:00",
+        "title": "National Building Maintenance Facility Services | Command7"
+      }
+    },
+    "Classic Collision": {
+      "publicSearch": {
+        "url": "https://whoknowsapro.com/api/business-search?q=Classic+Collision",
+        "status": 200,
+        "final": "https://whoknowsapro.com/api/business-search?q=Classic+Collision",
+        "checkedAt": "2026-12-24T11:04:04.733214+00:00"
+      }
+    },
+    "Lunsford": {
+      "publicSearch": {
+        "url": "https://whoknowsapro.com/api/business-search?q=Lunsford",
+        "status": 200,
+        "final": "https://whoknowsapro.com/api/business-search?q=Lunsford",
+        "checkedAt": "2026-12-24T11:04:04.731598+00:00"
+      }
+    },
+    "GenerX Generators": {
+      "publicSearch": {
+        "url": "https://whoknowsapro.com/api/business-search?q=GenerX+Generators",
+        "status": 200,
+        "final": "https://whoknowsapro.com/api/business-search?q=GenerX+Generators",
+        "checkedAt": "2026-12-24T11:01:26.569924+00:00"
+      }
+    },
+    "Stark Exterminators": {
+      "publicSearch": {
+        "url": "https://whoknowsapro.com/api/business-search?q=Stark+Exterminators",
+        "status": 200,
+        "final": "https://whoknowsapro.com/api/business-search?q=Stark+Exterminators",
+        "checkedAt": "2026-12-24T11:01:26.571627+00:00"
+      }
+    },
+    "Installed Building Products": {
+      "publicSearch": {
+        "url": "https://whoknowsapro.com/api/business-search?q=Installed+Building+Products",
+        "status": 200,
+        "final": "https://whoknowsapro.com/api/business-search?q=Installed+Building+Products",
+        "checkedAt": "2026-12-24T11:01:26.572277+00:00"
+      }
+    },
+    "Mr Rooter": {
+      "publicSearch": {
+        "url": "https://whoknowsapro.com/api/business-search?q=Mr+Rooter",
+        "status": 200,
+        "final": "https://whoknowsapro.com/api/business-search?q=Mr+Rooter",
+        "checkedAt": "2026-12-24T11:01:26.573164+00:00"
+      }
+    }
+  },
+  "validation": {
+    "sourceSchema": {
+      "retained": 19357,
+      "added": 5,
+      "activeCities": 40,
+      "visibleCategories": 28
+    },
+    "approvalNonTest": "passed",
+    "nationalBrand": "passed",
+    "automaticNewBusinessCandidateFilter": "4 placements accepted for 3 new businesses",
+    "displayRecords": "audited 1,120 city/category counts"
+  }
+}

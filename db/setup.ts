@@ -178,6 +178,14 @@ export const schemaStatements = [
   )`,
   `CREATE INDEX IF NOT EXISTS idx_analytics_events_event_date ON analytics_events (event, created_at)`,
   `CREATE INDEX IF NOT EXISTS idx_analytics_events_date ON analytics_events (created_at)`,
+  // Private website concepts; no customer data or raw share tokens.
+  `CREATE TABLE IF NOT EXISTS studio_draft (
+    business TEXT PRIMARY KEY NOT NULL,snapshot TEXT NOT NULL,created INTEGER NOT NULL,
+    updated INTEGER NOT NULL,actor TEXT NOT NULL,token_hash TEXT UNIQUE,expires INTEGER,
+    shared_at INTEGER,views INTEGER NOT NULL DEFAULT 0,last_view INTEGER
+  )`,
+  `CREATE TABLE IF NOT EXISTS studio_setting (id INTEGER PRIMARY KEY,enabled INTEGER NOT NULL DEFAULT 0)`,
+  `CREATE TABLE IF NOT EXISTS studio_run (day TEXT PRIMARY KEY,at INTEGER NOT NULL,generated INTEGER NOT NULL)`,
 ] as const;
 
 export const additiveColumns = {

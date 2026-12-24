@@ -1,0 +1,288 @@
+{
+  "baselineCommit": "c5beeb522f6261f12539a1d050c9a34badfa65e2",
+  "runStartTree": "19b94faf9dde969e6eb7816c728295dabafb467d",
+  "previousCheckpoint": "progress-fill1000ht-2026-12-23.md",
+  "fixedBaseline": {
+    "activeCities": 40,
+    "visibleCategories": 28,
+    "hiddenCategories": 12,
+    "publicPages": 1120,
+    "importedRows": 19340
+  },
+  "publicationStatus": "live_verified",
+  "counts": {
+    "distinctNewBusinessesLiveVerified": 6,
+    "newBusinessPlacements": 6,
+    "baselineBusinessPlacements": 3,
+    "target": 1000,
+    "newBusinessShortfall": 994,
+    "committedPlacements": 9,
+    "deployedPlacements": 9,
+    "liveVerifiedPlacements": 9,
+    "awaitingDeployment": 0,
+    "awaitingLiveVerification": 0,
+    "nationalProfilesLiveRemoved": 1,
+    "nationalPlacementsRemovedFromActivePages": 0,
+    "researchedCandidateIdentities": 69,
+    "researchedCandidatePlacements": 70,
+    "newOrRecheckedPending": 16,
+    "pendingCandidates": 325
+  },
+  "coverageSummary": {
+    "runStart": {
+      "display20": 348,
+      "displayBelow": 772,
+      "displayEmpty": 0,
+      "displayDeficit": 5058,
+      "qualifyingAt20": 0,
+      "qualifyingBelow": 822,
+      "qualifyingEmpty": 1,
+      "qualifyingUnknownExact": 1112,
+      "qualifyingMinimumDeficit": 5477
+    },
+    "current": {
+      "display20": 348,
+      "displayBelow": 772,
+      "displayEmpty": 0,
+      "displayDeficit": 5049,
+      "qualifyingAt20": 0,
+      "qualifyingBelow": 822,
+      "qualifyingEmpty": 1,
+      "qualifyingUnknownExact": 1112,
+      "qualifyingMinimumDeficit": 5469
+    },
+    "exactSitewideQualifyingDeficit": null,
+    "qualifiedEvidenceReusedFrom": "live-coverage-fill1000ht-2026-12-23.csv"
+  },
+  "nationalReview": {
+    "publicProfileRemovals": [
+      {
+        "name": "LINE-X Custom Trucks Unlimited of Auburn",
+        "sourceUrls": [
+          "https://www.linex.com/us/line-x-custom-trucks-unlimited-f0826",
+          "https://www.linexfranchise.com/available-territories/",
+          "https://www.linex.com/us/line-x-custom-trucks-unlimited-f0826/vehicle-accessories/window-tinting"
+        ],
+        "baseline": {
+          "url": "https://whoknowsapro.com/business/line-x-custom-trucks-unlimited-of-auburn",
+          "final": "https://whoknowsapro.com/business/line-x-custom-trucks-unlimited-of-auburn",
+          "status": 200,
+          "checkedAt": "2026-12-23T17:03:59.176268+00:00",
+          "title": "LINE-X Custom Trucks Unlimited of Auburn – Business profile | Who Knows a Pro?"
+        },
+        "after": {
+          "profile": {
+            "url": "https://whoknowsapro.com/business/line-x-custom-trucks-unlimited-of-auburn",
+            "status": 404,
+            "final": "https://whoknowsapro.com/business/line-x-custom-trucks-unlimited-of-auburn",
+            "checkedAt": "2026-12-23T17:08:19.909159+00:00"
+          },
+          "alternateProfile": {
+            "url": "https://whoknowsapro.com/business/line-x-custom-trucks-unlimited-of-auburn-auburn-al-window-tinting",
+            "status": 404,
+            "final": "https://whoknowsapro.com/business/line-x-custom-trucks-unlimited-of-auburn-auburn-al-window-tinting",
+            "checkedAt": "2026-12-23T17:08:19.910078+00:00"
+          },
+          "search": {
+            "url": "https://whoknowsapro.com/api/business-search?q=LINE-X+Custom+Trucks+Unlimited+of+Auburn",
+            "status": 200,
+            "final": "https://whoknowsapro.com/api/business-search?q=LINE-X+Custom+Trucks+Unlimited+of+Auburn",
+            "checkedAt": "2026-12-23T17:08:19.911781+00:00",
+            "data": {
+              "results": []
+            }
+          }
+        },
+        "categoryAlreadyHidden": true
+      }
+    ],
+    "retainedRegionalBrandReview": [
+      "Paradise Home Services",
+      "Cone Appliance Repair"
+    ],
+    "otherSpotChecks": [
+      {
+        "url": "https://whoknowsapro.com/api/business-search?q=Retail%20Fix%20It",
+        "final": "https://whoknowsapro.com/api/business-search?q=Retail%20Fix%20It",
+        "status": 200,
+        "checkedAt": "2026-12-23T16:52:30.327065+00:00"
+      },
+      {
+        "url": "https://whoknowsapro.com/api/business-search?q=Command7",
+        "final": "https://whoknowsapro.com/api/business-search?q=Command7",
+        "status": 200,
+        "checkedAt": "2026-12-23T17:02:15.303266+00:00"
+      },
+      {
+        "url": "https://whoknowsapro.com/api/business-search?q=Dothan+Overhead+Door",
+        "final": "https://whoknowsapro.com/api/business-search?q=Dothan+Overhead+Door",
+        "status": 200,
+        "checkedAt": "2026-12-23T16:55:48.539741+00:00"
+      },
+      {
+        "url": "https://whoknowsapro.com/api/business-search?q=Banko+Overhead",
+        "final": "https://whoknowsapro.com/api/business-search?q=Banko+Overhead",
+        "status": 200,
+        "checkedAt": "2026-12-23T16:55:48.540141+00:00"
+      },
+      {
+        "url": "https://whoknowsapro.com/api/business-search?q=TruTeam",
+        "final": "https://whoknowsapro.com/api/business-search?q=TruTeam",
+        "status": 200,
+        "checkedAt": "2026-12-23T16:55:48.540624+00:00"
+      },
+      {
+        "url": "https://whoknowsapro.com/api/business-search?q=Koala+Insulation",
+        "final": "https://whoknowsapro.com/api/business-search?q=Koala+Insulation",
+        "status": 200,
+        "checkedAt": "2026-12-23T16:55:48.541874+00:00"
+      },
+      {
+        "url": "https://whoknowsapro.com/api/business-search?q=Precision+Garage+Door",
+        "final": "https://whoknowsapro.com/api/business-search?q=Precision+Garage+Door",
+        "status": 200,
+        "checkedAt": "2026-12-23T16:55:48.543228+00:00"
+      },
+      {
+        "url": "https://whoknowsapro.com/api/business-search?q=ProLift+Garage+Doors",
+        "final": "https://whoknowsapro.com/api/business-search?q=ProLift+Garage+Doors",
+        "status": 200,
+        "checkedAt": "2026-12-23T16:55:48.544522+00:00"
+      },
+      {
+        "url": "https://whoknowsapro.com/api/business-search?q=Mr.+Appliance",
+        "final": "https://whoknowsapro.com/api/business-search?q=Mr.+Appliance",
+        "status": 200,
+        "checkedAt": "2026-12-23T16:55:48.545120+00:00"
+      },
+      {
+        "url": "https://whoknowsapro.com/api/business-search?q=SERVPRO",
+        "final": "https://whoknowsapro.com/api/business-search?q=SERVPRO",
+        "status": 200,
+        "checkedAt": "2026-12-23T16:55:48.545707+00:00"
+      },
+      {
+        "url": "https://whoknowsapro.com/api/business-search?q=Classic+Collision",
+        "final": "https://whoknowsapro.com/api/business-search?q=Classic+Collision",
+        "status": 200,
+        "checkedAt": "2026-12-23T17:00:02.866259+00:00"
+      },
+      {
+        "url": "https://whoknowsapro.com/api/business-search?q=TodayAir",
+        "final": "https://whoknowsapro.com/api/business-search?q=TodayAir",
+        "status": 200,
+        "checkedAt": "2026-12-23T17:00:02.910849+00:00"
+      },
+      {
+        "url": "https://whoknowsapro.com/api/business-search?q=BMR+Company",
+        "final": "https://whoknowsapro.com/api/business-search?q=BMR+Company",
+        "status": 200,
+        "checkedAt": "2026-12-23T17:00:02.916475+00:00"
+      },
+      {
+        "url": "https://whoknowsapro.com/api/business-search?q=Retail+Fix+It",
+        "final": "https://whoknowsapro.com/api/business-search?q=Retail+Fix+It",
+        "status": 200,
+        "checkedAt": "2026-12-23T17:02:15.302424+00:00"
+      },
+      {
+        "url": "https://whoknowsapro.com/api/business-search?q=LINE-X",
+        "final": "https://whoknowsapro.com/api/business-search?q=LINE-X",
+        "status": 200,
+        "checkedAt": "2026-12-23T17:03:45.549629+00:00"
+      },
+      {
+        "url": "https://whoknowsapro.com/api/business-search?q=Paradise+Home+Services",
+        "final": "https://whoknowsapro.com/api/business-search?q=Paradise+Home+Services",
+        "status": 200,
+        "checkedAt": "2026-12-23T17:03:45.550728+00:00"
+      },
+      {
+        "url": "https://whoknowsapro.com/api/business-search?q=A1A+Overhead+Door",
+        "final": "https://whoknowsapro.com/api/business-search?q=A1A+Overhead+Door",
+        "status": 200,
+        "checkedAt": "2026-12-23T17:03:45.552819+00:00"
+      },
+      {
+        "url": "https://whoknowsapro.com/api/business-search?q=Dove+Overhead+Door",
+        "final": "https://whoknowsapro.com/api/business-search?q=Dove+Overhead+Door",
+        "status": 200,
+        "checkedAt": "2026-12-23T17:03:45.553463+00:00"
+      },
+      {
+        "url": "https://whoknowsapro.com/api/business-search?q=Posten%27s+Overhead+Door",
+        "final": "https://whoknowsapro.com/api/business-search?q=Posten%27s+Overhead+Door",
+        "status": 200,
+        "checkedAt": "2026-12-23T17:03:45.554328+00:00"
+      },
+      {
+        "url": "https://whoknowsapro.com/api/business-search?q=Advance+Overhead+Door",
+        "final": "https://whoknowsapro.com/api/business-search?q=Advance+Overhead+Door",
+        "status": 200,
+        "checkedAt": "2026-12-23T17:03:45.555257+00:00"
+      },
+      {
+        "url": "https://whoknowsapro.com/api/business-search?q=Davis+Exterminators",
+        "final": "https://whoknowsapro.com/api/business-search?q=Davis+Exterminators",
+        "status": 200,
+        "checkedAt": "2026-12-23T17:10:16.536305+00:00"
+      },
+      {
+        "url": "https://whoknowsapro.com/api/business-search?q=Stark+Exterminators",
+        "final": "https://whoknowsapro.com/api/business-search?q=Stark+Exterminators",
+        "status": 200,
+        "checkedAt": "2026-12-23T17:10:16.536842+00:00"
+      }
+    ]
+  },
+  "releaseAudit": [
+    {
+      "sha": "12fbad852d96f084e958da72b038442321814f28",
+      "deploymentId": "dpl_GMaVJcEzcVeE1c8D3EAPaXQ6quwV",
+      "state": "READY",
+      "url": "who-knows-a-l12au3fre-restless-faith-media.vercel.app",
+      "actionId": 51388445624,
+      "checkStatus": "success"
+    },
+    {
+      "sha": "71c9e722e6e8e227c4d9fcb9874c7417ea678d00",
+      "deploymentId": "dpl_BF3hKgRqvHBFHyd3XMBbzCPfypuV",
+      "state": "READY",
+      "url": "who-knows-a-l4e4fursc-restless-faith-media.vercel.app",
+      "actionId": 51389034609,
+      "checkStatus": "success"
+    },
+    {
+      "sha": "cc79eef8f2f05e4180d0d766c4d7464b7bd4a5ac",
+      "deploymentId": "dpl_5nzYhQmMSN92QgJyDXJTHDahzXUK",
+      "state": "READY",
+      "url": "who-knows-a-jj9qtn03c-restless-faith-media.vercel.app",
+      "actionId": 51389633461,
+      "checkStatus": "success"
+    },
+    {
+      "sha": "966ba88dcb8d0369e375375c3d6a9b64fd2575b1",
+      "deploymentId": "dpl_CL1TsAGQJhdi6YPFCPSthbuYVeFX",
+      "state": "READY",
+      "url": "who-knows-a-n1zcr0pw1-restless-faith-media.vercel.app",
+      "actionId": 51390694357,
+      "checkStatus": "success"
+    }
+  ],
+  "validation": {
+    "importCheck": {
+      "retained": 19339,
+      "suppressed": [
+        "verified-v1-auburn-al-window-tinting-linex-com-us-line-x-custom-trucks-unlimited-f0826-vehicle-accessories-window-tinting"
+      ],
+      "placements": 9,
+      "total": 19348,
+      "city": 40,
+      "public": 28
+    },
+    "nationalAssertions": 119,
+    "unchangedPublicDisplayCountDiffsOutsideAdditions": true,
+    "placementEvidence": "placement-evidence-fill1000hu-2026-12-23.json",
+    "historicalFlags": "historical-flags-fill1000hu-2026-12-23.json"
+  }
+}
