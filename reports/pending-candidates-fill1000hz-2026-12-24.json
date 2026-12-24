@@ -1,0 +1,5420 @@
+{
+  "baselineCommit": "ac608758184f6528e0b2c889252e513c16e55863",
+  "previousLedger": "reports/pending-candidates-fill1000hy-2026-12-24.json",
+  "mergeRule": "Upsert named decisions by normalized business name, city and category. Keep unresolved prior entries. An independently screened domain awaiting review is not a verified placement.",
+  "directlyCheckedProviderDomains": 231,
+  "runCandidatePlacementDecisions": 44,
+  "runNamesWithCandidateDecisions": 43,
+  "newOrRecheckedPending": 16,
+  "pendingCount": 390,
+  "additionalSourceDomainsPendingPlacementReview": 39,
+  "candidates": [
+    {
+      "name": "Urban Gate Construction",
+      "city": "panama-city-beach-fl",
+      "category": "fence-builders",
+      "sourceUrl": "https://urbangateconstruction.com/",
+      "status": "pending_official_site",
+      "reason": "The official homepage again returned HTTP 503.",
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "name": "Oh Doggy Pool Service",
+      "city": "st-petersburg-fl",
+      "category": "pool-service",
+      "sourceUrl": "https://ohdoggypools.com/",
+      "status": "pending_official_site",
+      "reason": "The official homepage again returned HTTP 502.",
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "name": "Rogers Appliance Repair",
+      "city": "birmingham-al",
+      "category": "appliance-repair",
+      "sourceUrl": "https://www.rogersappliancerepair.com/birmingham-al/",
+      "status": "pending_provider_identity",
+      "reason": "The prior operator-identity concern remains unresolved. A geographic landing page alone is insufficient.",
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "name": "Mr. Budget Appliance Repair Service",
+      "city": "crestview-fl",
+      "category": "appliance-repair",
+      "sourceUrl": "https://mrbudgetapplianceservice.com/about-us.html",
+      "status": "pending_official_site",
+      "reason": "Homepage and About requests returned HTTP 503. Exact Crestview operation also needs verification.",
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "name": "Hometown Garage Doors LLC",
+      "city": "crestview-fl",
+      "category": "garage-door-repair",
+      "sourceUrl": "https://www.hometowngaragedoorsnf.com/contact-us",
+      "status": "resolved_existing_alias",
+      "reason": "The current and alternate official domains show the same Crestview address, phone and fax. The business already has the placement.",
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "name": "Anchor Point Marine Service",
+      "city": "fort-walton-beach-fl",
+      "category": "marine-services",
+      "sourceUrl": "https://anchorpointmarineservice.squarespace.com/",
+      "status": "resolved_existing_alias",
+      "reason": "Same business name and Fort Walton Beach operating address as the previously matched official site. The business is already listed.",
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "name": "Emerald Coast RIB Boats",
+      "city": "grayton-beach-fl",
+      "category": "marine-services",
+      "sourceUrl": "https://www.ecrboats.com/service/",
+      "status": "pending_official_content",
+      "reason": "The service page again returned HTTP 403. A working first-party destination and Grayton Beach coverage remain open.",
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "name": "Lakes Region Septic",
+      "city": "new-orleans-la",
+      "category": "septic-services",
+      "sourceUrl": "https://lakesregionseptic.com/terms-of-service/",
+      "status": "rejected_national_brand",
+      "reason": "Its own terms describe United States-wide service and it already matches a national exclusion.",
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "name": "US In Home Services",
+      "city": "baton-rouge-la",
+      "category": "appliance-repair",
+      "sourceUrl": "https://www.usinhomeservices.com/louisiana/batonrogue",
+      "status": "rejected_national_scope",
+      "reason": "The official site markets appliance technician dispatch across a multi-state national footprint. The Louisiana page lists New Orleans and Lake Charles.",
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "name": "Mr. Appliance of Auburn",
+      "city": "auburn-al",
+      "category": "appliance-repair",
+      "sourceUrl": "https://www.mrapplianceofauburn.com/",
+      "status": "rejected_national_brand",
+      "reason": "The first-party website identifies the operator as a Mr. Appliance franchise and the national branch domain is already excluded.",
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "name": "Precision Garage Door Service",
+      "city": "destin-fl",
+      "category": "garage-door-repair",
+      "sourceUrl": "https://precisiondoorpensacola.com/destin",
+      "status": "rejected_national_brand",
+      "reason": "The company describes its location as operating under a national franchise.",
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "name": "Gerber Collision & Glass",
+      "city": "crestview-fl",
+      "category": "auto-body-collision",
+      "sourceUrl": "https://www.gerbercollision.com/locations/crestview-fl",
+      "status": "rejected_national_brand",
+      "reason": "The Crestview shop is part of the national Gerber brand. No exact public search match.",
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "name": "Classic Collision",
+      "city": "crestview-fl",
+      "category": "auto-body-collision",
+      "sourceUrl": "https://classiccollision.com/locations/classic-collision-crestview/",
+      "status": "rejected_national_brand",
+      "reason": "The Crestview shop is a national Classic Collision location. No exact public search match.",
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "name": "All Four Seasons Garage and Entry Doors",
+      "city": "atlanta-ga",
+      "category": "garage-door-repair",
+      "sourceUrl": "https://www.all4seasonsgarages.com/about-us/",
+      "status": "rejected_existing_national_rule",
+      "reason": "The name appears local on the site, but its official domain is covered by the existing nationwide group exclusion. The import guard withheld the candidate.",
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "name": "Ware Appliance Repair",
+      "city": "montgomery-al",
+      "category": "appliance-repair",
+      "sourceUrl": "https://www.wareappliancerepair.com/service-area/",
+      "status": "rejected_intermediary",
+      "reason": "The official service-area footer says the site connects homeowners with independent providers and disclaims the work performed.",
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "name": "BJE Appliance Repair",
+      "city": "atlanta-ga",
+      "category": "appliance-repair",
+      "sourceUrl": "https://bjeappliancerepair.com/about/",
+      "status": "pending_page_qualification",
+      "reason": "The confirmed minimum gap was used by FastFixes1. Reassess both provider identity and the category gap before staging.",
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "name": "Decatur Solution Works",
+      "city": "atlanta-ga",
+      "category": "appliance-repair",
+      "sourceUrl": "https://www.decatursolutionworks.com/",
+      "status": "pending_exact_city",
+      "reason": "The official pages reviewed name Decatur. Exact Atlanta service and an independently established gap are needed.",
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "name": "Economy Appliance Heat & Air",
+      "city": "foley-al",
+      "category": "appliance-repair",
+      "sourceUrl": "https://economyaha.weebly.com/",
+      "status": "pending_official_site",
+      "reason": "The hosted site names Foley, but the baseline business site returned HTTP 403 and another apparent domain serves unrelated content. Check the current authorized business destination before adding a placement.",
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "name": "Marko Garage Doors",
+      "city": "west-palm-beach-fl",
+      "category": "garage-door-repair",
+      "sourceUrl": "https://www.markogaragedoors.com/services",
+      "status": "pending_exact_city",
+      "reason": "The family-owned company verifies residential repair. Its broad Palm Beach market references need an unambiguous connection to this city.",
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "name": "Restoration New Orleans",
+      "city": "new-orleans-la",
+      "category": "water-damage-mold-remediation",
+      "sourceUrl": "https://getrestorationneworleans.com/about/",
+      "status": "pending_provider_identity",
+      "reason": "The site claims a local restoration crew. Independent operator identity and responsibility for the work need corroboration before publication.",
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "name": "Cherith Inspections LLC",
+      "city": "pensacola-fl",
+      "category": "home-inspections",
+      "sourceUrl": "https://www.cherithinspectionsllc.com/",
+      "status": "verified_service_no_confirmed_gap",
+      "reason": "The official website names Pensacola and verifies residential inspections, but the page has 20 displayed records with no confirmed qualifying gap.",
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "name": "Window Pros of NWFL",
+      "city": "panama-city-fl",
+      "category": "hurricane-shutters-impact-windows",
+      "sourceUrl": "https://windowprosnwfl.com/faq/",
+      "status": "verified_service_no_confirmed_gap",
+      "reason": "The branded FAQ names Panama City and impact-window installation. The target page already displays above 20 with no verified shortage.",
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "name": "Ground-Up Exteriors",
+      "city": "tallahassee-fl",
+      "category": "fence-builders",
+      "sourceUrl": "https://www.ground-upexteriors.com/",
+      "status": "pending_official_content",
+      "reason": "The homepage returned HTTP 200 with no readable service or identity content in the direct check.",
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "name": "Alabama Fence",
+      "city": "montgomery-al",
+      "category": "fence-builders",
+      "sourceUrl": "https://alabamafencing.com/",
+      "status": "pending_residential_evidence",
+      "reason": "The homepage shows fence and gate work and a Prattville operation. Obtain first-party evidence tying completed residential fence projects to Montgomery service.",
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "name": "Roll-A-Guard",
+      "city": "clearwater-fl",
+      "category": "hurricane-shutters-impact-windows",
+      "sourceUrl": "https://www.rollaguard.com/installation/",
+      "status": "verified_service_no_confirmed_gap",
+      "reason": "Official Clearwater page describes direct home shutter installations. Clearwater currently has 20 displayed and no confirmed deficit for this category.",
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "name": "Bortl Construction Services",
+      "city": "panama-city-beach-fl",
+      "category": "hurricane-shutters-impact-windows",
+      "sourceUrl": "https://bortl.com/about-bortl-construction-services/",
+      "status": "pending_page_qualification",
+      "reason": "The first-party history supports technical residential window installation. Confirm installed impact-rated products and a true page gap before staging.",
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "name": "WaterSports Central",
+      "city": "dothan-al",
+      "category": "marine-services",
+      "sourceUrl": "https://www.watersportscentral.com/dothan-al-mobile-boat-repair-service/",
+      "status": "pending_official_content",
+      "reason": "Existing Panama City identity. The Dothan page returned HTTP 403 and could not be verified for consumer repairs and exact service.",
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "name": "Poseidon Marine",
+      "city": "mobile-al",
+      "category": "marine-services",
+      "sourceUrl": "https://poseidonmarine.com/mobile-al/",
+      "status": "pending_brand_scope",
+      "reason": "City-marketed page uses out-of-area Florida contacts and addresses. Corroborate direct local marine operations and brand footprint.",
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "name": "Southern Lakes Marine Services",
+      "city": "dothan-al",
+      "category": "marine-services",
+      "sourceUrl": "https://www.southernlakesmarineservices.com/",
+      "status": "pending_official_site",
+      "reason": "The candidate’s official destination returned HTTP 404. Exact Dothan operation is unconfirmed.",
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "name": "Chandler Appliance Repair",
+      "city": "montgomery-al",
+      "category": "appliance-repair",
+      "sourceUrl": "https://chandlerappliancerepairs.com/our-services/",
+      "status": "historical_website_recheck",
+      "reason": "The services route returned HTTP 404. The historical website flag remains in the separate audit.",
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "name": "Hittman Services",
+      "city": "baton-rouge-la",
+      "category": "appliance-repair",
+      "sourceUrl": "https://www.hittmanservices.com/",
+      "status": "resolved_existing",
+      "reason": "Official site describes its own appliance repair for Baton Rouge and New Orleans homeowners in addition to commercial service. Both city placements already exist.",
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "name": "Rogan's Pro Appliance Repair",
+      "city": "panama-city-fl",
+      "category": "pool-service",
+      "sourceUrl": "https://www.rogansproappliance.com/",
+      "status": "historical_website_recheck",
+      "reason": "The homepage now advertises its own new pool cleaning service and names Panama City. The direct launch page and standing route details need confirmation for the historical placement.",
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "name": "Window Pros of NWFL",
+      "city": "crestview-fl",
+      "category": "hurricane-shutters-impact-windows",
+      "sourceUrl": "https://windowprosnwfl.com/faq/",
+      "evidenceNote": "Window Pros of NWFL specifies impact-rated vinyl window installation for homeowners. Its crew measures, removes and replaces the window units and checks their operation after installation. The company’s FAQ names Crestview among the Northwest Florida communities receiving the installation service. The listing describes service coverage without a Crestview office address.",
+      "publishedBy": "4169c27347858b413b4a22fb1d53a62d7f17fbaa",
+      "status": "live_verified",
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "name": "A-Team Appliance Consultants",
+      "city": "tallahassee-fl",
+      "category": "appliance-repair",
+      "sourceUrl": "https://ateamapplianceconsultants.com/",
+      "evidenceNote": "A-Team Appliance Consultants repairs household appliances, including dryers, dishwashers and refrigerator ice makers. Its service pages explain diagnoses and repairs provided by its technicians. The official site names Tallahassee, Florida in the regional service area and publishes a separate Tallahassee service number. The operating base is in Moultrie, Georgia.",
+      "publishedBy": "4169c27347858b413b4a22fb1d53a62d7f17fbaa",
+      "status": "live_verified",
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "name": "FastFixes1",
+      "city": "atlanta-ga",
+      "category": "appliance-repair",
+      "sourceUrl": "https://www.fastfixes1.com/",
+      "evidenceNote": "FastFixes1 advertises direct repair of residential refrigerators, ovens, ranges, dishwashers, washers and dryers. It shows completed repairs and offers assessments for household appliances. The home page and booking page both explicitly offer the independent appliance repair service in Atlanta, Georgia, using the same Atlanta business contact.",
+      "publishedBy": "4169c27347858b413b4a22fb1d53a62d7f17fbaa",
+      "status": "live_verified",
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "name": "Appliance Repair Company of Florida",
+      "city": "sarasota-fl",
+      "category": "appliance-repair",
+      "sourceUrl": "https://appliancerepaircompanyofflorida.com/",
+      "evidenceNote": "The family-operated company describes direct visits to homes for appliance diagnosis and repair. Its specific services include household washers, dryers, ovens and refrigerators. The company expressly names the Sarasota service area and Sarasota County on the service site. Sarasota is within Sarasota County. No local shop address is represented.",
+      "publishedBy": "4169c27347858b413b4a22fb1d53a62d7f17fbaa",
+      "status": "live_verified",
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "name": "HomeShield Industries",
+      "city": "naples-fl",
+      "category": "hurricane-shutters-impact-windows",
+      "sourceUrl": "https://homeshieldindustries.com/faq",
+      "evidenceNote": "HomeShield Industries offers in-home hurricane protection, including direct repair and maintenance of installed storm protection shutters. It describes technicians evaluating the existing system in the home. Its official FAQ explicitly states that the business services homes in Naples and lists Naples in the hurricane protection permitting overview. The operating address is in Cape Coral.",
+      "publishedBy": "4169c27347858b413b4a22fb1d53a62d7f17fbaa",
+      "status": "live_verified",
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "name": "All About Garage Doors LLC",
+      "city": "baton-rouge-la",
+      "category": "hurricane-shutters-impact-windows",
+      "sourceUrl": "https://www.all-aboutgaragedoors.com/security-shutters/",
+      "evidenceNote": "The company directly installs hurricane-approved shutters for homes. Its service page describes storm protection for residential openings and on-site estimates by its team. The official service-area page and service description connect the storm shutters service to the Baton Rouge business. Its Baton Rouge operation is on Plank Road.",
+      "publishedBy": "4169c27347858b413b4a22fb1d53a62d7f17fbaa",
+      "status": "live_verified",
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "name": "Tallahassee Fence and Deck LLC",
+      "city": "tallahassee-fl",
+      "category": "fence-builders",
+      "sourceUrl": "https://tallyfenceanddeck.com/services",
+      "evidenceNote": "Tallahassee Fence and Deck designs and constructs fences and gates for homeowners. Its service page describes privacy and safety fencing with direct installation by the company. The official contact page lists the business on Hays Street in Tallahassee and the service pages identify its Tallahassee residential fencing operation.",
+      "publishedBy": "9fe311d58d3f5cc61332c759126472bde1c9daeb",
+      "status": "live_verified",
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "name": "Garcia Bro's Landscaping",
+      "city": "montgomery-al",
+      "category": "fence-builders",
+      "sourceUrl": "https://garciabroslandscaping.com/fence-installation/",
+      "evidenceNote": "Garcia Bro’s Landscaping directly builds treated wood fences for homeowners and discusses residential privacy fence options on its dedicated fence installation page. The fence installation and contact pages expressly name Montgomery, Alabama as a market for the work. Its separate service-area page lists a Montgomery service area as well.",
+      "publishedBy": "9fe311d58d3f5cc61332c759126472bde1c9daeb",
+      "status": "live_verified",
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "name": "Crawford & Associates Inspections",
+      "city": "birmingham-al",
+      "category": "home-inspections",
+      "sourceUrl": "https://crawfordhomeinspections.info/",
+      "evidenceNote": "The company offers direct residential home inspections for buyers and sellers. Its owner personally inspects home structure and systems and documents findings for the customer. The provider officially names Birmingham and its greater metro, in addition to Hoover, as part of its home inspection service territory.",
+      "publishedBy": "9fe311d58d3f5cc61332c759126472bde1c9daeb",
+      "status": "live_verified",
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "name": "Sterling Home Inspection LLC",
+      "city": "birmingham-al",
+      "category": "home-inspections",
+      "sourceUrl": "https://www.sterlinginspectionservices.com/",
+      "evidenceNote": "Sterling Home Inspection offers full inspections of homes by its staff, including roof, basement and building systems. The firm identifies residential home inspectors and describes their work. The official site identifies the business as a home inspector for Birmingham, Alabama and describes home inspection work in the Birmingham area.",
+      "publishedBy": "9fe311d58d3f5cc61332c759126472bde1c9daeb",
+      "status": "live_verified",
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "name": "Absolut Appliance Service",
+      "city": "naples-fl",
+      "category": "appliance-repair",
+      "sourceUrl": "https://www.absolutappliance.net/",
+      "evidenceNote": "Absolut Appliance Service offers direct repairs of household ovens, ranges, washers, dryers and refrigerators. Its service website describes maintaining and repairing appliances in the home. The company’s home and contact pages explicitly list Naples as a market, along with Bonita Springs, Estero and Marco Island.",
+      "publishedBy": "9fe311d58d3f5cc61332c759126472bde1c9daeb",
+      "status": "live_verified",
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "name": "Home-Tech",
+      "city": "naples-fl",
+      "category": "appliance-repair",
+      "sourceUrl": "https://home-tech.com/appliance-repair-naples/",
+      "evidenceNote": "Home-Tech provides appliance repairs for Naples households, including refrigerators, washers, dryers and ranges. Its company technicians perform direct repairs and emergency visits. The company’s Naples appliance repair page explicitly names the city and surrounding neighborhoods. The placement records service coverage independently of its Fort Myers operation.",
+      "publishedBy": "9fe311d58d3f5cc61332c759126472bde1c9daeb",
+      "status": "live_verified",
+      "checkedAt": "2026-12-24"
+    }
+  ],
+  "officialDomainAudit": [
+    {
+      "domain": "30afixology.com",
+      "baselineNames": [
+        "30A Home Fixology"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://30afixology.com/contact/",
+          "checkedAt": "2026-12-24T22:51:30+00:00",
+          "status": 200,
+          "final": "https://30afixology.com/contact/",
+          "title": "Contact Us — Free Handyman Estimate | 30A Fixology"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "393marinerepair.com",
+      "baselineNames": [
+        "Salty Waters Marine"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.393marinerepair.com/",
+          "checkedAt": "2026-12-24T22:51:32+00:00",
+          "status": 502,
+          "final": "https://www.393marinerepair.com/",
+          "error": "HTTP Error 502: Bad Gateway"
+        },
+        {
+          "url": "https://www.393marinerepair.com/mobile-services",
+          "checkedAt": "2026-12-24T22:59:42+00:00",
+          "status": 502,
+          "final": "https://www.393marinerepair.com/mobile-services",
+          "error": "HTTP Error 502: Bad Gateway"
+        }
+      ],
+      "outcomes": [
+        "historical_recheck"
+      ]
+    },
+    {
+      "domain": "a2zappliancerepairs.com",
+      "baselineNames": [
+        "A2Z Appliance Repairs"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://a2zappliancerepairs.com/",
+          "checkedAt": "2026-12-24T22:51:18+00:00",
+          "status": 200,
+          "final": "https://a2zappliancerepairs.com/",
+          "title": "Local Appliance Repair Service in Birmingham, AL - A2Z Appliance Repairs"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "a2zgaragedoorfl.com",
+      "baselineNames": [
+        "A2Z Garage Door Services"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://a2zgaragedoorfl.com/",
+          "checkedAt": "2026-12-24T22:53:13+00:00",
+          "status": 200,
+          "final": "https://a2zgaragedoorfl.com/",
+          "title": "A2Z Garage Doors"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "abinspects.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://abinspects.com/",
+          "checkedAt": "2026-12-24T22:57:13+00:00",
+          "status": 200,
+          "final": "https://abinspects.com/",
+          "title": "Home - A B Home Inspections, Inc."
+        },
+        {
+          "url": "https://abinspects.com/meet-the-team/",
+          "checkedAt": "2026-12-24T22:57:13+00:00",
+          "status": 200,
+          "final": "https://abinspects.com/meet-the-team/",
+          "title": "Meet the Team - A B Home Inspections, Inc."
+        },
+        {
+          "url": "https://abinspects.com/service-area/",
+          "checkedAt": "2026-12-24T22:57:46+00:00",
+          "status": 200,
+          "final": "https://abinspects.com/service-area/",
+          "title": "Service Area - A B Home Inspections, Inc."
+        },
+        {
+          "url": "https://abinspects.com/contact-us/",
+          "checkedAt": "2026-12-24T22:57:46+00:00",
+          "status": 200,
+          "final": "https://abinspects.com/contact-us/",
+          "title": "Contact us - A B Home Inspections, Inc."
+        }
+      ],
+      "outcomes": [
+        "source_screened_pending_placement_review"
+      ]
+    },
+    {
+      "domain": "absolutappliance.net",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://www.absolutappliance.net/",
+          "checkedAt": "2026-12-24T22:57:15+00:00",
+          "status": 200,
+          "final": "https://www.absolutappliance.net/",
+          "title": "Absolut Appliance Service | Appliance Repairs | Naples, FL Close Close"
+        },
+        {
+          "url": "https://www.absolutappliance.net/about",
+          "checkedAt": "2026-12-24T22:57:46+00:00",
+          "status": 200,
+          "final": "https://www.absolutappliance.net/about",
+          "title": "About Absolut Appliance Service | Naples, FL | Stove Repairs Close Close"
+        },
+        {
+          "url": "https://www.absolutappliance.net/contact",
+          "checkedAt": "2026-12-24T22:57:46+00:00",
+          "status": 200,
+          "final": "https://www.absolutappliance.net/contact",
+          "title": "Contact Absolut Appliance Service | Naples, FL 239-565-5281 Close Close"
+        }
+      ],
+      "outcomes": [
+        "live_verified"
+      ]
+    },
+    {
+      "domain": "acadianwindows.com",
+      "baselineNames": [
+        "Acadian Windows & Siding"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://acadianwindows.com/hurricane-shutters/baton-rouge/",
+          "checkedAt": "2026-12-24T22:53:14+00:00",
+          "status": 403,
+          "final": "https://acadianwindows.com/hurricane-shutters/baton-rouge/",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "actionmarinedothan.com",
+      "baselineNames": [
+        "Action Marine"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.actionmarinedothan.com/",
+          "checkedAt": "2026-12-24T22:57:09+00:00",
+          "status": 403,
+          "final": "https://www.actionmarinedothan.com/",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "advantaclean.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://www.advantaclean.com/new-orleans-la/",
+          "checkedAt": "2026-12-24T22:51:25+00:00",
+          "status": 502,
+          "final": "https://www.advantaclean.com/new-orleans-la/",
+          "error": "HTTP Error 502: Bad Gateway"
+        }
+      ],
+      "outcomes": [
+        "source_screened_pending_placement_review"
+      ]
+    },
+    {
+      "domain": "advantagehpe.com",
+      "baselineNames": [
+        "Advantage HVAC",
+        "Advantage HVAC, Plumbing & Electrical",
+        "Advantage HVAC, Plumbing and Electrical"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://advantagehpe.com/electrical-services/",
+          "checkedAt": "2026-12-24T22:53:39+00:00",
+          "status": 403,
+          "final": "https://advantagehpe.com/electrical-services/",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://advantagehpe.com/generator-installation/",
+          "checkedAt": "2026-12-24T22:53:39+00:00",
+          "status": 403,
+          "final": "https://advantagehpe.com/generator-installation/",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "aegonecall.com",
+      "baselineNames": [
+        "AEG"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://aegonecall.com/service-areas/",
+          "checkedAt": "2026-12-24T22:51:26+00:00",
+          "status": 200,
+          "final": "https://aegonecall.com/service-areas/",
+          "title": "Septic & Well Service Areas: Hattiesburg to New Orleans | AEG"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "affordablegarage.repair",
+      "baselineNames": [
+        "Affordable Garage Door Repair"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://affordablegarage.repair/contact/",
+          "checkedAt": "2026-12-24T22:53:30+00:00",
+          "status": 200,
+          "final": "https://affordablegarage.repair/contact/",
+          "title": "Contact Us | Affordable Garage Door Repair"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "airportmarine.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://airportmarine.com/about-us/",
+          "checkedAt": "2026-12-24T22:51:22+00:00",
+          "status": 200,
+          "final": "https://airportmarine.com/about-us/",
+          "title": "About Us - Airport Marine"
+        }
+      ],
+      "outcomes": [
+        "source_screened_pending_placement_review"
+      ]
+    },
+    {
+      "domain": "alabamafencing.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://alabamafencing.com/",
+          "checkedAt": "2026-12-24T22:57:09+00:00",
+          "status": 200,
+          "final": "https://alabamafencing.com/",
+          "title": "Alabama Fence - Fencing in Montgomery - Birmingham, Alabama"
+        }
+      ],
+      "outcomes": [
+        "pending_residential_evidence"
+      ]
+    },
+    {
+      "domain": "alabamapumper.com",
+      "baselineNames": [
+        "Alabama Pumper"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.alabamapumper.com/about-us",
+          "checkedAt": "2026-12-24T22:51:19+00:00",
+          "status": 200,
+          "final": "https://www.alabamapumper.com/about-us",
+          "title": "About Alabama Pumper | Birmingham & Huntsville Septic Black telephone handset icon on a white background. A silhouette of three black lines on a white background menu button Line drawing of a person in a cap and uniform, with three stars above their head. Line drawing of a flashlight emitting a dotted beam toward the right. Black compass icon with a diagonal needle inside a circle, with a small north mark above."
+        },
+        {
+          "url": "https://www.alabamapumper.com/",
+          "checkedAt": "2026-12-24T22:53:37+00:00",
+          "status": 200,
+          "final": "https://www.alabamapumper.com/",
+          "title": "Septic Tank Service Birmingham AL | Alabama Pumper Black telephone handset icon on a white background. A silhouette of three black lines on a white background menu button Black-and-white line drawing of a tanker truck with a cylindrical tank and cab. Black-and-white line drawing of a tanker truck with a cylindrical cargo tank. Black-and-white line drawing of a tanker truck with a cylindrical tank and cab. Black-and-white line drawing of a tanker truck with a cylindrical cargo tank and cab. Black-and-white line drawing of a tanker truck with a cylindrical tank and cab. Black line icon showing a map with a location pin and a house. Black gear with a user icon, surrounded by stars and three checkmarked task lists. Black line icon of a thumbs-up inside a shield, with a check-mark badge suggesting verified protection. Black icon of a receipt with a percentage symbol and a dollar coin, representing a discount or savings. Black outline icon of a phone handset beside a speech bubble containing a person and a gear. A black curved line rises from the bottom edge against a white background. A small gray icon showing a rounded rectangle with a short horizontal line beneath it on a white background."
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "alabamasepticservices.com",
+      "baselineNames": [
+        "Alabama Septic Services"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://alabamasepticservices.com/",
+          "checkedAt": "2026-12-24T22:51:19+00:00",
+          "status": 200,
+          "final": "https://alabamasepticservices.com/",
+          "title": "Alabama Septic Services"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "alexcitymarine.com",
+      "baselineNames": [
+        "Alex City Marine"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.alexcitymarine.com/service-repair-boats-dealership--service",
+          "checkedAt": "2026-12-24T22:51:22+00:00",
+          "status": 403,
+          "final": "https://www.alexcitymarine.com/service-repair-boats-dealership--service",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "all-aboutgaragedoors.com",
+      "baselineNames": [
+        "All About Garage Doors LLC"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.all-aboutgaragedoors.com/security-shutters/",
+          "checkedAt": "2026-12-24T22:53:15+00:00",
+          "status": 200,
+          "final": "https://www.all-aboutgaragedoors.com/security-shutters/",
+          "title": "Security Shutters in Baton Rouge, LA | All About Garage Doors"
+        },
+        {
+          "url": "https://www.all-aboutgaragedoors.com/",
+          "checkedAt": "2026-12-24T22:53:52+00:00",
+          "status": 200,
+          "final": "https://www.all-aboutgaragedoors.com/",
+          "title": "Garage Door Repair & Installation in Baton Rouge, LA | All About Garage Doors"
+        },
+        {
+          "url": "https://www.all-aboutgaragedoors.com/about/",
+          "checkedAt": "2026-12-24T22:54:28+00:00",
+          "status": 200,
+          "final": "https://www.all-aboutgaragedoors.com/about/",
+          "title": "About Us | All About Garage Doors — Baton Rouge & Gonzales, LA"
+        },
+        {
+          "url": "https://www.all-aboutgaragedoors.com/service-areas/",
+          "checkedAt": "2026-12-24T22:54:28+00:00",
+          "status": 200,
+          "final": "https://www.all-aboutgaragedoors.com/service-areas/",
+          "title": "Service Areas | All About Garage Doors — Baton Rouge, Gonzales & Beyond"
+        }
+      ],
+      "outcomes": [
+        "live_verified"
+      ]
+    },
+    {
+      "domain": "all4seasonsgarages.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://www.all4seasonsgarages.com/about-us/",
+          "checkedAt": "2026-12-24T22:57:12+00:00",
+          "status": 200,
+          "final": "https://www.all4seasonsgarages.com/about-us/",
+          "title": "About Us - All Four Seasons Garage Doors"
+        },
+        {
+          "url": "https://www.all4seasonsgarages.com/",
+          "checkedAt": "2026-12-24T22:57:46+00:00",
+          "status": 200,
+          "final": "https://www.all4seasonsgarages.com/",
+          "title": "Atlanta Garage Doors – Repair & Installation | All Four Seasons"
+        },
+        {
+          "url": "https://www.all4seasonsgarages.com/contact-us/",
+          "checkedAt": "2026-12-24T22:57:46+00:00",
+          "status": 200,
+          "final": "https://www.all4seasonsgarages.com/contact-us/",
+          "title": "Contact Us"
+        }
+      ],
+      "outcomes": [
+        "rejected_existing_national_rule"
+      ]
+    },
+    {
+      "domain": "allbrandrepairs.com",
+      "baselineNames": [
+        "All Brand Appliance Repair"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://allbrandrepairs.com/appliance-repair-services/",
+          "checkedAt": "2026-12-24T22:51:21+00:00",
+          "status": 200,
+          "final": "https://allbrandrepairs.com/appliance-repair-services/",
+          "title": "Expert Appliance Repair Services | All Brand Appliance Repair"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "allpropaintandbody.com",
+      "baselineNames": [
+        "All Pro Paint and Body"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://allpropaintandbody.com/Accessibility?domain=allpropaintandbody",
+          "checkedAt": "2026-12-24T22:51:15+00:00",
+          "status": 200,
+          "final": "https://allpropaintandbody.com/Accessibility?domain=allpropaintandbody",
+          "title": "All Pro Paint and Body - Fort Walton Beach, FL"
+        },
+        {
+          "url": "https://allpropaintandbody.com/",
+          "checkedAt": "2026-12-24T22:51:15+00:00",
+          "status": 200,
+          "final": "https://allpropaintandbody.com/",
+          "title": "All Pro Paint and Body - Fort Walton Beach, FL"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "alufabusa.com",
+      "baselineNames": [
+        "Alufab USA"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://alufabusa.com/impact-windows/",
+          "checkedAt": "2026-12-24T22:53:18+00:00",
+          "status": 200,
+          "final": "https://alufabusa.com/impact-windows/",
+          "title": "Fort Myers Impact Windows | Sales & Installation | Alufab USA"
+        },
+        {
+          "url": "https://alufabusa.com/about/",
+          "checkedAt": "2026-12-24T22:53:18+00:00",
+          "status": 200,
+          "final": "https://alufabusa.com/about/",
+          "title": "Hurricane Protection Experts in Southwest FL | Alufab USA"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "amenappliancerepair.com",
+      "baselineNames": [
+        "Amen Appliance Repair"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.amenappliancerepair.com/",
+          "checkedAt": "2026-12-24T22:51:23+00:00",
+          "status": 200,
+          "final": "https://www.amenappliancerepair.com/",
+          "title": "Amen Appliance Repair"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "americangaragedoorandrepair.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://americangaragedoorandrepair.com/west-palm-beach-fl/",
+          "checkedAt": "2026-12-24T22:53:38+00:00",
+          "status": 200,
+          "final": "https://americangaragedoorandrepair.com/west-palm-beach-fl/",
+          "title": "American Garage Door Repair & Installation - West Palm Beach, FL"
+        }
+      ],
+      "outcomes": [
+        "source_screened_pending_placement_review"
+      ]
+    },
+    {
+      "domain": "anchorpointmarineservice.squarespace.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://anchorpointmarineservice.squarespace.com/faqs-3",
+          "checkedAt": "2026-12-24T22:51:30+00:00",
+          "status": 200,
+          "final": "https://anchorpointmarineservice.squarespace.com/faqs-3",
+          "title": "ANCHOR POINT MARINE SERVICE - FAQs 3"
+        },
+        {
+          "url": "https://anchorpointmarineservice.squarespace.com/",
+          "checkedAt": "2026-12-24T22:52:06+00:00",
+          "status": 200,
+          "final": "https://anchorpointmarineservice.squarespace.com/",
+          "title": "Anchor Point Marine I Fort Walton Beach, FL I Expert Marine Service"
+        }
+      ],
+      "outcomes": [
+        "resolved_existing_alias"
+      ]
+    },
+    {
+      "domain": "appliancedoctorfl.com",
+      "baselineNames": [
+        "Appliance Doctor"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://appliancedoctorfl.com/contact",
+          "checkedAt": "2026-12-24T22:53:35+00:00",
+          "status": 200,
+          "final": "https://appliancedoctorfl.com/contact",
+          "title": "Request Appliance Service | Appliance Doctor, Panama City"
+        },
+        {
+          "url": "https://appliancedoctorfl.com/appliance-repair",
+          "checkedAt": "2026-12-24T22:53:35+00:00",
+          "status": 200,
+          "final": "https://appliancedoctorfl.com/appliance-repair",
+          "title": "Appliance Repair Panama City & Bay County | Appliance Doctor"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "applianceexpertal.com",
+      "baselineNames": [
+        "Appliance Expert"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://applianceexpertal.com/home.html",
+          "checkedAt": "2026-12-24T22:53:11+00:00",
+          "status": 200,
+          "final": "https://applianceexpertal.com/home.html",
+          "title": "Appliance Repair | Baldwin County, AL"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "appliancerepaircompanyofflorida.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://appliancerepaircompanyofflorida.com/",
+          "checkedAt": "2026-12-24T22:53:19+00:00",
+          "status": 200,
+          "final": "https://appliancerepaircompanyofflorida.com/",
+          "title": "Appliance Repair Company | Appliance Repair Florida"
+        },
+        {
+          "url": "https://appliancerepaircompanyofflorida.com/about-us",
+          "checkedAt": "2026-12-24T22:53:52+00:00",
+          "status": 404,
+          "final": "https://appliancerepaircompanyofflorida.com/about-us",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://appliancerepaircompanyofflorida.com/#about",
+          "checkedAt": "2026-12-24T22:54:28+00:00",
+          "status": 200,
+          "final": "https://appliancerepaircompanyofflorida.com/#about",
+          "title": "Appliance Repair Company | Appliance Repair Florida"
+        }
+      ],
+      "outcomes": [
+        "live_verified"
+      ]
+    },
+    {
+      "domain": "appliancespecialistsllc.com",
+      "baselineNames": [
+        "Appliance Specialists"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://appliancespecialistsllc.com/",
+          "checkedAt": "2026-12-24T22:53:18+00:00",
+          "status": 200,
+          "final": "https://appliancespecialistsllc.com/",
+          "title": "Appliance Specialists – Service Repair Installation"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "aroundtheclockplumbinghsv.com",
+      "baselineNames": [
+        "Around the Clock Plumbing & Septic"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://aroundtheclockplumbinghsv.com/services/",
+          "checkedAt": "2026-12-24T22:53:35+00:00",
+          "status": 200,
+          "final": "https://aroundtheclockplumbinghsv.com/services/",
+          "title": "Our Services | Around the Clock Plumbing & Septic"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "arrowps.com",
+      "baselineNames": [
+        "Arrow Pest Service"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://arrowps.com/about-us/",
+          "checkedAt": "2026-12-24T22:53:30+00:00",
+          "status": 200,
+          "final": "https://arrowps.com/about-us/",
+          "title": "Pest Control Experts in Panama, FL | Arrow Pest Service"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "ateamapplianceconsultants.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://ateamapplianceconsultants.com/",
+          "checkedAt": "2026-12-24T22:53:07+00:00",
+          "status": 200,
+          "final": "https://ateamapplianceconsultants.com/",
+          "title": "Appliance Repair in South Georgia | A-Team Appliance Consultants"
+        },
+        {
+          "url": "https://ateamapplianceconsultants.com/moultrie-ga",
+          "checkedAt": "2026-12-24T22:53:07+00:00",
+          "status": 200,
+          "final": "https://ateamapplianceconsultants.com/moultrie-ga",
+          "title": "Appliance Repair Moultrie, GA | Washer, Dryer & Fridge | A-Team"
+        },
+        {
+          "url": "https://ateamapplianceconsultants.com/ice-maker-repair",
+          "checkedAt": "2026-12-24T22:53:07+00:00",
+          "status": 200,
+          "final": "https://ateamapplianceconsultants.com/ice-maker-repair",
+          "title": "Ice Maker Repair | South GA & North FL | A-Team Appliance"
+        },
+        {
+          "url": "https://ateamapplianceconsultants.com/service-status",
+          "checkedAt": "2026-12-24T22:53:07+00:00",
+          "status": 200,
+          "final": "https://ateamapplianceconsultants.com/service-status",
+          "title": "-SERVICE STATUS"
+        },
+        {
+          "url": "https://ateamapplianceconsultants.com/dryer-repair",
+          "checkedAt": "2026-12-24T22:53:52+00:00",
+          "status": 200,
+          "final": "https://ateamapplianceconsultants.com/dryer-repair",
+          "title": "Dryer Repair | South GA & North FL | A-Team Appliance"
+        },
+        {
+          "url": "https://ateamapplianceconsultants.com/dishwasher-repair",
+          "checkedAt": "2026-12-24T22:53:52+00:00",
+          "status": 200,
+          "final": "https://ateamapplianceconsultants.com/dishwasher-repair",
+          "title": "Dishwasher Repair | South GA & North FL | A-Team Appliance"
+        },
+        {
+          "url": "https://ateamapplianceconsultants.com/cairo-ga",
+          "checkedAt": "2026-12-24T22:53:07+00:00",
+          "status": 200,
+          "final": "https://ateamapplianceconsultants.com/cairo-ga",
+          "title": "Appliance Repair Cairo, GA | Washer, Dryer & Fridge | A-Team"
+        },
+        {
+          "url": "https://ateamapplianceconsultants.com/tallahassee-fl",
+          "checkedAt": "2026-12-24T22:53:21+00:00",
+          "status": 200,
+          "final": "https://ateamapplianceconsultants.com/tallahassee-fl",
+          "title": "Appliance Repair Tallahassee, FL | Washer, Dryer & Fridge | A-Team"
+        },
+        {
+          "url": "https://www.ateamapplianceconsultants.com/",
+          "checkedAt": "2026-12-24T22:53:52+00:00",
+          "status": 200,
+          "final": "https://ateamapplianceconsultants.com/",
+          "title": "Appliance Repair in South Georgia | A-Team Appliance Consultants"
+        }
+      ],
+      "outcomes": [
+        "live_verified"
+      ]
+    },
+    {
+      "domain": "atozmaintenance.jimdofree.com",
+      "baselineNames": [
+        "A to Z Appliances"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://atozmaintenance.jimdofree.com/",
+          "checkedAt": "2026-12-24T22:51:26+00:00",
+          "status": 200,
+          "final": "https://atozmaintenance.jimdofree.com/",
+          "title": "REFRIGERATORS,Washers, Dryers and MORE - atozmaintenance"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "auburninsulationcompany.com",
+      "baselineNames": [
+        "Auburn Insulation"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.auburninsulationcompany.com/",
+          "checkedAt": "2026-12-24T22:53:34+00:00",
+          "status": 200,
+          "final": "https://www.auburninsulationcompany.com/",
+          "title": "Expert Insulation Contractor Auburn AL | Auburn Insulation"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "authorized-appliance.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://www.authorized-appliance.com/location/montgomery-al",
+          "checkedAt": "2026-12-24T22:53:07+00:00",
+          "status": 200,
+          "final": "https://www.authorized-appliance.com/location/montgomery-al",
+          "title": "Authorized Appliance in Montgomery, AL"
+        }
+      ],
+      "outcomes": [
+        "source_screened_pending_placement_review"
+      ]
+    },
+    {
+      "domain": "baileyssepticservice.com",
+      "baselineNames": [
+        "Bailey's Septic Service"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.baileyssepticservice.com/",
+          "checkedAt": "2026-12-24T22:53:37+00:00",
+          "status": 200,
+          "final": "https://www.baileyssepticservice.com/",
+          "title": "Bailey's Septic Service LLC | Athens, AL A black and white icon of a stopwatch on a white background. A black and white icon of a price tag with a check mark on it. calculator and coin icon A silhouette of a person with three stars around his head. A black and white icon of a speech bubble on a white background. Close Close"
+        },
+        {
+          "url": "https://www.baileyssepticservice.com/septic-tank-pumping",
+          "checkedAt": "2026-12-24T22:53:37+00:00",
+          "status": 200,
+          "final": "https://www.baileyssepticservice.com/septic-tank-pumping",
+          "title": "Septic Tank Pumping Services | Athens, AL Close Close"
+        },
+        {
+          "url": "https://www.baileyssepticservice.com/septic-system-installation",
+          "checkedAt": "2026-12-24T22:53:37+00:00",
+          "status": 200,
+          "final": "https://www.baileyssepticservice.com/septic-system-installation",
+          "title": "Septic System Installation Support | Athens, AL Close Close"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "baldwinappliance.com",
+      "baselineNames": [
+        "Baldwin Appliance & HVAC"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://baldwinappliance.com/service-areas/foley",
+          "checkedAt": "2026-12-24T22:53:13+00:00",
+          "status": 200,
+          "final": "https://baldwinappliance.com/service-areas/foley",
+          "title": "Appliance repair and heating & air in Foley, AL | Baldwin Appliance & HVAC"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "bandtfencing.com",
+      "baselineNames": [
+        "B&T Fencing"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://bandtfencing.com/services/",
+          "checkedAt": "2026-12-24T22:57:09+00:00",
+          "status": 403,
+          "final": "https://bandtfencing.com/services/",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "bayareayachtservices.com",
+      "baselineNames": [
+        "Bay Area Yacht Services"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.bayareayachtservices.com/mobile-marine-services-tampa-bay.html",
+          "checkedAt": "2026-12-24T22:52:02+00:00",
+          "status": 200,
+          "final": "https://www.bayareayachtservices.com/mobile-marine-services-tampa-bay.html",
+          "title": "Mobile Marine Services Tampa Bay"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "bensonsappliancecenter.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://www.bensonsappliancecenter.com/index.htm",
+          "checkedAt": "2026-12-24T22:53:11+00:00",
+          "status": null,
+          "final": "https://www.bensonsappliancecenter.com/index.htm",
+          "error": "The read operation timed out"
+        }
+      ],
+      "outcomes": [
+        "source_screened_pending_placement_review"
+      ]
+    },
+    {
+      "domain": "bigeasyremediation.com",
+      "baselineNames": [
+        "Big Easy Remediation"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.bigeasyremediation.com/about/",
+          "checkedAt": "2026-12-24T22:51:25+00:00",
+          "status": 200,
+          "final": "https://www.bigeasyremediation.com/about/",
+          "title": "About Big Easy Remediation | New Orleans Restoration"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "birminghambodyshop.com",
+      "baselineNames": [
+        "Chrisenberry Paint & Body Shop"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://birminghambodyshop.com/about-us/",
+          "checkedAt": "2026-12-24T22:53:10+00:00",
+          "status": 200,
+          "final": "https://birminghambodyshop.com/about-us/",
+          "title": "About Chrisenberry Paint & Body Shop | Chrisenberry"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "bjeappliancerepair.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://bjeappliancerepair.com/about/",
+          "checkedAt": "2026-12-24T22:53:07+00:00",
+          "status": 200,
+          "final": "https://bjeappliancerepair.com/about/",
+          "title": "About BJE Appliance Repair Atlanta | Our Crew & Story"
+        },
+        {
+          "url": "https://bjeappliancerepair.com/",
+          "checkedAt": "2026-12-24T22:53:07+00:00",
+          "status": 200,
+          "final": "https://bjeappliancerepair.com/",
+          "title": "BJE Appliance Repair | Same-Day Service Metro Atlanta"
+        },
+        {
+          "url": "https://bjeappliancerepair.com/contact/",
+          "checkedAt": "2026-12-24T22:53:07+00:00",
+          "status": 200,
+          "final": "https://bjeappliancerepair.com/contact/",
+          "title": "Contact BJE Appliance Repair Atlanta | Dispatch Hours"
+        },
+        {
+          "url": "https://bjeappliancerepair.com/services/",
+          "checkedAt": "2026-12-24T22:53:07+00:00",
+          "status": 200,
+          "final": "https://bjeappliancerepair.com/services/",
+          "title": "Atlanta Appliance Repair Services | BJE Appliance Repair"
+        },
+        {
+          "url": "https://bjeappliancerepair.com/terms/",
+          "checkedAt": "2026-12-24T22:53:21+00:00",
+          "status": 404,
+          "final": "https://bjeappliancerepair.com/terms/",
+          "error": "HTTP Error 404: Not Found"
+        }
+      ],
+      "outcomes": [
+        "pending_page_qualification"
+      ]
+    },
+    {
+      "domain": "bluelinefence.com",
+      "baselineNames": [
+        "Blue Line Fence"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://bluelinefence.com/fence-installation",
+          "checkedAt": "2026-12-24T22:57:09+00:00",
+          "status": 200,
+          "final": "https://bluelinefence.com/fence-installation",
+          "title": "Fence Installation in Tallahassee, FL-Blueline Fence"
+        },
+        {
+          "url": "https://bluelinefence.com/",
+          "checkedAt": "2026-12-24T22:57:09+00:00",
+          "status": 200,
+          "final": "https://bluelinefence.com/",
+          "title": "Blue Line Fence and Outdoor Services"
+        },
+        {
+          "url": "https://bluelinefence.com/tallahasse-fence-install",
+          "checkedAt": "2026-12-24T22:57:09+00:00",
+          "status": 404,
+          "final": "https://bluelinefence.com/tallahasse-fence-install",
+          "error": "HTTP Error 404: Not Found"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "bluewatergaragedoorservices.com",
+      "baselineNames": [
+        "Blue Water Garage Door Services"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://bluewatergaragedoorservices.com/about-us/",
+          "checkedAt": "2026-12-24T22:52:02+00:00",
+          "status": 200,
+          "final": "https://bluewatergaragedoorservices.com/about-us/",
+          "title": "About Us | Blue Water Garage Door Services"
+        },
+        {
+          "url": "https://bluewatergaragedoorservices.com/",
+          "checkedAt": "2026-12-24T22:53:30+00:00",
+          "status": 200,
+          "final": "https://bluewatergaragedoorservices.com/",
+          "title": "Blue Water Garage Door Services | Servicing Florida's Gulf Coast"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "book.proliftdoors.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://book.proliftdoors.com/florida-panhandle/",
+          "checkedAt": "2026-12-24T22:53:30+00:00",
+          "status": 200,
+          "final": "https://book.proliftdoors.com/florida-panhandle/",
+          "title": "Garage Door Service | ProLift Garage Doors"
+        }
+      ],
+      "outcomes": [
+        "source_screened_pending_placement_review"
+      ]
+    },
+    {
+      "domain": "bortl.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://bortl.com/about-bortl-construction-services/",
+          "checkedAt": "2026-12-24T22:57:16+00:00",
+          "status": 200,
+          "final": "https://bortl.com/about-bortl-construction-services/",
+          "title": "about Bortl Construction Services windows + doors"
+        }
+      ],
+      "outcomes": [
+        "pending_page_qualification"
+      ]
+    },
+    {
+      "domain": "callgrizzly.com",
+      "baselineNames": [
+        "Grizzly Service Company"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://callgrizzly.com/residential-refrigeration-appliance-services/",
+          "checkedAt": "2026-12-24T22:52:05+00:00",
+          "status": 200,
+          "final": "https://callgrizzly.wpcomstaging.com/residential-refrigeration-appliance-services/",
+          "title": "Residential | Refrigeration & Appliance Services - Grizzly Service and Repair"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "calsappliancerepair.com",
+      "baselineNames": [
+        "Cal's Appliance Repair"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.calsappliancerepair.com/",
+          "checkedAt": "2026-12-24T22:51:15+00:00",
+          "status": 200,
+          "final": "https://www.calsappliancerepair.com/",
+          "title": "Appliance Repairs | Niceville, FL | Cal's Appliance Repair"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "carterinsulation.com",
+      "baselineNames": [
+        "Carter Insulation LLC"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.carterinsulation.com/about-us",
+          "checkedAt": "2026-12-24T22:51:22+00:00",
+          "status": 200,
+          "final": "https://www.carterinsulation.com/about-us",
+          "title": "About Carter Insulation LLC | Milton, FL | Dothan, AL"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "caspihomeservice.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://caspihomeservice.com/sarasota/",
+          "checkedAt": "2026-12-24T22:53:21+00:00",
+          "status": 200,
+          "final": "https://caspihomeservice.com/sarasota/",
+          "title": "Appliance Repair Services in Sarasota | Caspi Home Service"
+        },
+        {
+          "url": "https://caspihomeservice.com/about-us/",
+          "checkedAt": "2026-12-24T22:53:52+00:00",
+          "status": 404,
+          "final": "https://caspihomeservice.com/about-us/",
+          "error": "HTTP Error 404: Not Found"
+        }
+      ],
+      "outcomes": [
+        "source_screened_pending_placement_review"
+      ]
+    },
+    {
+      "domain": "centralalabamasepticservice.com",
+      "baselineNames": [
+        "Central Alabama Septic Service"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://centralalabamasepticservice.com/",
+          "checkedAt": "2026-12-24T22:51:19+00:00",
+          "status": 200,
+          "final": "https://centralalabamasepticservice.com/",
+          "title": "Septic Services in Central Alabama | Pumping, Repair & Installation"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "chandlerappliancerepairs.com",
+      "baselineNames": [
+        "Chandler Appliance Repair"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://chandlerappliancerepairs.com/our-services/",
+          "checkedAt": "2026-12-24T22:53:07+00:00",
+          "status": 404,
+          "final": "https://chandlerappliancerepairs.com/our-services/",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://chandlerappliancerepairs.com/",
+          "checkedAt": "2026-12-24T22:59:42+00:00",
+          "status": 200,
+          "final": "https://chandlerappliancerepairs.com/",
+          "title": ""
+        }
+      ],
+      "outcomes": [
+        "historical_recheck",
+        "historical_website_recheck"
+      ]
+    },
+    {
+      "domain": "cherithinspectionsllc.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://www.cherithinspectionsllc.com/",
+          "checkedAt": "2026-12-24T22:52:06+00:00",
+          "status": 200,
+          "final": "https://www.cherithinspectionsllc.com/",
+          "title": "Home | Cherith Inspections LLC"
+        },
+        {
+          "url": "https://www.cherithinspectionsllc.com/contact",
+          "checkedAt": "2026-12-24T22:53:22+00:00",
+          "status": 200,
+          "final": "https://www.cherithinspectionsllc.com/contact",
+          "title": "Contact | Cherith Inspections"
+        }
+      ],
+      "outcomes": [
+        "verified_service_no_confirmed_gap"
+      ]
+    },
+    {
+      "domain": "chillappliancerepair.com",
+      "baselineNames": [
+        "Chill Appliance Repair"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://chillappliancerepair.com/faq",
+          "checkedAt": "2026-12-24T22:51:21+00:00",
+          "status": 200,
+          "final": "https://chillappliancerepair.com/faq",
+          "title": "Chill Appliance Repair - FAQs on Appliance Repair Services"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "classiccollision.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://classiccollision.com/locations/classic-collision-crestview/",
+          "checkedAt": "2026-12-24T22:51:15+00:00",
+          "status": 403,
+          "final": "https://classiccollision.com/locations/classic-collision-crestview/",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "outcomes": [
+        "rejected_national_brand"
+      ]
+    },
+    {
+      "domain": "clearwaterspc.com",
+      "baselineNames": [
+        "Clear Waters Pool Care"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.clearwaterspc.com/",
+          "checkedAt": "2026-12-24T22:51:26+00:00",
+          "status": 200,
+          "final": "https://clearwaterspc.com/",
+          "title": "Clear Waters Pool Care — Pool Service in Clearwater, FL"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "coastalexcellencemobiledentrepair.com",
+      "baselineNames": [
+        "Coastal Excellence Mobile Dent Repair"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.coastalexcellencemobiledentrepair.com/our-story",
+          "checkedAt": "2026-12-24T22:51:15+00:00",
+          "status": 200,
+          "final": "https://www.coastalexcellencemobiledentrepair.com/our-story",
+          "title": "About Us | Coastal Excellence Mobile Dent Repair | Paintless Dent Repair - PDR"
+        },
+        {
+          "url": "https://www.coastalexcellencemobiledentrepair.com/location/navarre-fl",
+          "checkedAt": "2026-12-24T22:53:10+00:00",
+          "status": 200,
+          "final": "https://www.coastalexcellencemobiledentrepair.com/location/navarre-fl",
+          "title": "Navarre FL | Coastal Excellence Mobile Dent Repair"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "coastaloverheaddoor.org",
+      "baselineNames": [
+        "Coastal Overhead Door"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://coastaloverheaddoor.org/",
+          "checkedAt": "2026-12-24T22:53:13+00:00",
+          "status": 200,
+          "final": "https://coastaloverheaddoor.org/",
+          "title": "GARAGE DOOR - GARAGE DOORS - GARAGE DOOR COMPANY"
+        },
+        {
+          "url": "https://coastaloverheaddoor.org/Destin/Garage_Door.html",
+          "checkedAt": "2026-12-24T22:53:33+00:00",
+          "status": 200,
+          "final": "https://coastaloverheaddoor.org/Destin/Garage_Door.html",
+          "title": "DESTIN GARAGE DOOR - GARAGE DOOR REPAIR - GARAGE DOORS DESTIN FL."
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "colsonselectric.com",
+      "baselineNames": [
+        "Colson's Electrical Services"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.colsonselectric.com/",
+          "checkedAt": "2026-12-24T22:53:38+00:00",
+          "status": 200,
+          "final": "https://www.colsonselectric.com/",
+          "title": "Electrician in Crestview, FL | Colson's Electrical Services"
+        },
+        {
+          "url": "https://www.colsonselectric.com/generators",
+          "checkedAt": "2026-12-24T22:53:40+00:00",
+          "status": 200,
+          "final": "https://www.colsonselectric.com/generators",
+          "title": "Generac Standby Generators in Crestview, FL — Colson's Electric"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "command7.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://www.command7.com/",
+          "checkedAt": "2026-12-24T22:51:30+00:00",
+          "status": 200,
+          "final": "https://www.command7.com/",
+          "title": "National Building Maintenance Facility Services | Command7"
+        }
+      ],
+      "outcomes": [
+        "historical_recheck"
+      ]
+    },
+    {
+      "domain": "cookspest.com",
+      "baselineNames": [
+        "Cook's Pest Control",
+        "Cook's Pest Control — Biloxi-Gulfport"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://cookspest.com/branch/panama-city/",
+          "checkedAt": "2026-12-24T22:53:30+00:00",
+          "status": 200,
+          "final": "https://cookspest.com/branch/panama-city/",
+          "title": "Panama City - Cook's Pest Control"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "crawfordhomeinspections.info",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://crawfordhomeinspections.info/",
+          "checkedAt": "2026-12-24T22:57:13+00:00",
+          "status": 200,
+          "final": "https://crawfordhomeinspections.info/",
+          "title": "Crawford & Associates Inspections | Home Inspections in Hoover & Birmingham, AL"
+        },
+        {
+          "url": "https://crawfordhomeinspections.info/about",
+          "checkedAt": "2026-12-24T22:57:46+00:00",
+          "status": 200,
+          "final": "https://crawfordhomeinspections.info/about",
+          "title": "About | Crawford & Associates Inspections"
+        },
+        {
+          "url": "https://crawfordhomeinspections.info/contact",
+          "checkedAt": "2026-12-24T22:57:46+00:00",
+          "status": 200,
+          "final": "https://crawfordhomeinspections.info/contact",
+          "title": "Contact | Crawford & Associates Inspections"
+        }
+      ],
+      "outcomes": [
+        "live_verified"
+      ]
+    },
+    {
+      "domain": "credencefence.com",
+      "baselineNames": [
+        "Credence Land and Fence"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://credencefence.com/",
+          "checkedAt": "2026-12-24T22:57:09+00:00",
+          "status": 200,
+          "final": "https://credencefence.com/",
+          "title": "Credence Land and Fence - Credence Land and Fence"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "crestviewgenerators.com",
+      "baselineNames": [
+        "Casey Electric Inc"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://crestviewgenerators.com/",
+          "checkedAt": "2026-12-24T22:53:39+00:00",
+          "status": 200,
+          "final": "https://crestviewgenerators.com/",
+          "title": "Casey Electric Inc | Crestview, FL | Generac Power Systems"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "crestviewmarine.wixsite.com",
+      "baselineNames": [
+        "Crestview Marine"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://crestviewmarine.wixsite.com/crestviewmarine",
+          "checkedAt": "2026-12-24T22:52:02+00:00",
+          "status": 200,
+          "final": "https://crestviewmarine.wixsite.com/crestviewmarine",
+          "title": "Crestview Marine, LLC"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "decatursolutionworks.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://www.decatursolutionworks.com/contact",
+          "checkedAt": "2026-12-24T22:52:05+00:00",
+          "status": 200,
+          "final": "https://www.decatursolutionworks.com/contact",
+          "title": "Appliance Repair Decatur GA | Decatur Solution Works"
+        },
+        {
+          "url": "https://www.decatursolutionworks.com/",
+          "checkedAt": "2026-12-24T22:52:05+00:00",
+          "status": 200,
+          "final": "https://www.decatursolutionworks.com/",
+          "title": "Appliance Repair Decatur GA | Decatur Solution Works"
+        }
+      ],
+      "outcomes": [
+        "pending_exact_city"
+      ]
+    },
+    {
+      "domain": "dees-marine.com",
+      "baselineNames": [
+        "Dees Marine"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.dees-marine.com/",
+          "checkedAt": "2026-12-24T22:51:19+00:00",
+          "status": 200,
+          "final": "https://www.dees-marine.com/",
+          "title": "Dees Marine | Boat Repair & Marine Electrical — Silverhill, AL"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "dobbsappliance.com",
+      "baselineNames": [
+        "Dobbs Appliance Repair LLC"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://dobbsappliance.com/",
+          "checkedAt": "2026-12-24T22:53:34+00:00",
+          "status": 200,
+          "final": "https://dobbsappliance.com/",
+          "title": "Dobbs appliance repair llc"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "dockserv.us",
+      "baselineNames": [
+        "DockServ"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://dockserv.us/",
+          "checkedAt": "2026-12-24T22:52:02+00:00",
+          "status": 200,
+          "final": "https://dockserv.us/",
+          "title": "Mobile Marine Maintenance & Boat Repair - Tampa and St Pete file file file"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "dockside-marine-services.com",
+      "baselineNames": [
+        "Dockside Marine Services"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.dockside-marine-services.com/boat-repair/gulfport-ms",
+          "checkedAt": "2026-12-24T22:51:19+00:00",
+          "status": 200,
+          "final": "https://www.dockside-marine-services.com/boat-repair/gulfport-ms",
+          "title": "Boat Repair | Gulfport, MS | Dockside Marine Services"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "dogrivermarina.com",
+      "baselineNames": [
+        "Dog River Marina"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://dogrivermarina.com/boat-and-yacht-repairs/",
+          "checkedAt": "2026-12-24T22:57:09+00:00",
+          "status": 200,
+          "final": "https://dogrivermarina.com/boat-and-yacht-repairs/",
+          "title": "Boat and Yacht Repairs - Dog River Marina"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "ecologicalinsulation.com",
+      "baselineNames": [
+        "EcoLogical Insulation",
+        "EcoLogical Insulation of Montgomery"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://ecologicalinsulation.com/about-us/",
+          "checkedAt": "2026-12-24T22:53:34+00:00",
+          "status": 200,
+          "final": "https://ecologicalinsulation.com/about-us/",
+          "title": "About | EcoLogical Insulation | Insulation Contractor For Builders"
+        },
+        {
+          "url": "https://ecologicalinsulation.com/locations/",
+          "checkedAt": "2026-12-24T22:53:34+00:00",
+          "status": 200,
+          "final": "https://ecologicalinsulation.com/locations/",
+          "title": "EcoLogical Insulation in Montgomery, Auburn, & Birmingham, AL"
+        },
+        {
+          "url": "https://ecologicalinsulation.com/services/",
+          "checkedAt": "2026-12-24T22:53:34+00:00",
+          "status": 200,
+          "final": "https://ecologicalinsulation.com/services/",
+          "title": "EcoLogical Insulation Services | Alabama Insulation Contractors"
+        },
+        {
+          "url": "https://ecologicalinsulation.com/contact-us/",
+          "checkedAt": "2026-12-24T22:53:34+00:00",
+          "status": 200,
+          "final": "https://ecologicalinsulation.com/contact-us/",
+          "title": "Contact Us | EcoLogical Insulation | Alabama Insulation Contractors"
+        },
+        {
+          "url": "https://ecologicalinsulation.com/locations/auburn/",
+          "checkedAt": "2026-12-24T22:53:34+00:00",
+          "status": 200,
+          "final": "https://ecologicalinsulation.com/locations/auburn/",
+          "title": "Spray Foam Insulation Services Auburn, AL | EcoLogical Insulation"
+        },
+        {
+          "url": "https://ecologicalinsulation.com/existing-home-2/",
+          "checkedAt": "2026-12-24T22:53:34+00:00",
+          "status": 200,
+          "final": "https://ecologicalinsulation.com/existing-home-2/",
+          "title": "Spray Foam Insulation for Existing Homes | EcoLogical Insulation"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "economyaha.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://www.economyaha.com/",
+          "checkedAt": "2026-12-24T22:53:52+00:00",
+          "status": 200,
+          "final": "https://economyaha.com/",
+          "title": "Legitimate Online Casinos: 15 Tested 2026"
+        }
+      ],
+      "outcomes": [
+        "historical_recheck"
+      ]
+    },
+    {
+      "domain": "economyaha.weebly.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://economyaha.weebly.com/",
+          "checkedAt": "2026-12-24T22:53:11+00:00",
+          "status": 200,
+          "final": "https://economyaha.weebly.com/",
+          "title": "Home"
+        },
+        {
+          "url": "https://economyaha.weebly.com/contact.html",
+          "checkedAt": "2026-12-24T22:53:52+00:00",
+          "status": 200,
+          "final": "https://economyaha.weebly.com/contact.html",
+          "title": "Contact"
+        }
+      ],
+      "outcomes": [
+        "historical_recheck",
+        "pending_official_site"
+      ]
+    },
+    {
+      "domain": "economyapplianceheatandair.com",
+      "baselineNames": [
+        "Economy Appliance Heat & Air"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://economyapplianceheatandair.com/",
+          "checkedAt": "2026-12-24T22:54:28+00:00",
+          "status": 403,
+          "final": "https://economyapplianceheatandair.com/",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://economyapplianceheatandair.com/appliance-repair/",
+          "checkedAt": "2026-12-24T22:54:28+00:00",
+          "status": 403,
+          "final": "https://economyapplianceheatandair.com/appliance-repair/",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "outcomes": [
+        "historical_recheck"
+      ]
+    },
+    {
+      "domain": "ecrboats.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://www.ecrboats.com/service/",
+          "checkedAt": "2026-12-24T22:52:07+00:00",
+          "status": 403,
+          "final": "https://www.ecrboats.com/service/",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "outcomes": [
+        "pending_official_content"
+      ]
+    },
+    {
+      "domain": "efhcontracting.com",
+      "baselineNames": [
+        "EFH Contracting, LLC"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://efhcontracting.com/flooring",
+          "checkedAt": "2026-12-24T22:53:30+00:00",
+          "status": 200,
+          "final": "https://efhcontracting.com/flooring",
+          "title": "Flooring"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "elliottsappliancellc.com",
+      "baselineNames": [
+        "Elliott's Appliance LLC"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://elliottsappliancellc.com/",
+          "checkedAt": "2026-12-24T22:53:34+00:00",
+          "status": 200,
+          "final": "https://elliottsappliancellc.com/",
+          "title": "Elliott's Appliance: Your Trusted Appliance Store"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "emeraldcoastapplianceservice.com",
+      "baselineNames": [
+        "Emerald Coast Appliance Service"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://emeraldcoastapplianceservice.com/",
+          "checkedAt": "2026-12-24T22:51:15+00:00",
+          "status": 200,
+          "final": "https://emeraldcoastapplianceservice.com/",
+          "title": "Emerald Coast Appliance Service"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "enkgaragedoor.com",
+      "baselineNames": [
+        "E.N.K Garage Door Services"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.enkgaragedoor.com/about/",
+          "checkedAt": "2026-12-24T22:53:38+00:00",
+          "status": 200,
+          "final": "https://www.enkgaragedoor.com/about/",
+          "title": "About E.N.K Garage Door Services"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "eurexshutters.com",
+      "baselineNames": [
+        "Eurex Shutters"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://eurexshutters.com/eurex-shutters-installs-hurricane-shutters-in-fort-myers-fl/",
+          "checkedAt": "2026-12-24T22:53:18+00:00",
+          "status": 200,
+          "final": "https://eurexshutters.com/eurex-shutters-installs-hurricane-shutters-in-fort-myers-fl/",
+          "title": "Hurricane Shutters Fort Myers FL - Eurex Installation"
+        },
+        {
+          "url": "https://eurexshutters.com/tampa-fl/",
+          "checkedAt": "2026-12-24T22:57:12+00:00",
+          "status": 200,
+          "final": "https://eurexshutters.com/tampa-fl/",
+          "title": "Storm Protection Tampa FL | Quality Hurricane Products"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "exodusmarineservices.com",
+      "baselineNames": [
+        "Exodus Marine Services"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.exodusmarineservices.com/",
+          "checkedAt": "2026-12-24T22:51:19+00:00",
+          "status": 200,
+          "final": "https://www.exodusmarineservices.com/",
+          "title": "Mobile Boat Repair & Boating Instruction | Mobile AL • Gulfport MS • Pensacola FL | Exodus Marine Services"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "fastfixes1.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://www.fastfixes1.com/",
+          "checkedAt": "2026-12-24T22:53:07+00:00",
+          "status": 200,
+          "final": "https://www.fastfixes1.com/",
+          "title": "Appliance Repair in Atlanta, GA | Ovens, Fridges & More | FastFixes1"
+        },
+        {
+          "url": "https://www.fastfixes1.com/book-online",
+          "checkedAt": "2026-12-24T22:53:52+00:00",
+          "status": 200,
+          "final": "https://www.fastfixes1.com/book-online",
+          "title": "Request Appliance Repair in Atlanta, GA | FastFixes1"
+        }
+      ],
+      "outcomes": [
+        "live_verified"
+      ]
+    },
+    {
+      "domain": "flfence.com",
+      "baselineNames": [
+        "Florida Fence and Deck"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.flfence.com/fencing",
+          "checkedAt": "2026-12-24T22:57:09+00:00",
+          "status": 200,
+          "final": "https://www.flfence.com/fencing",
+          "title": "FENCING — Florida Fence and Deck | Expert Solutions for Outdoor Living"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "flgaragedoor.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://flgaragedoor.com/about",
+          "checkedAt": "2026-12-24T22:53:38+00:00",
+          "status": 200,
+          "final": "https://flgaragedoor.com/about",
+          "title": "About Precision Door Service Of South Florida | Repair, Openers & New Garage Doors"
+        }
+      ],
+      "outcomes": [
+        "source_screened_pending_placement_review"
+      ]
+    },
+    {
+      "domain": "floridamanresidential.com",
+      "baselineNames": [
+        "Florida Man Residential"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://floridamanresidential.com/",
+          "checkedAt": "2026-12-24T22:51:22+00:00",
+          "status": 200,
+          "final": "https://floridamanresidential.com/",
+          "title": "Appliance Repair in Pensacola, FL | Florida Man Residential"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "floridawindowcoverings.com",
+      "baselineNames": [
+        "Florida Window Coverings"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://floridawindowcoverings.com/",
+          "checkedAt": "2026-12-24T22:51:21+00:00",
+          "status": 200,
+          "final": "https://floridawindowcoverings.com/",
+          "title": "Window Treatments | Hurrcane & Storm Shutters Carrabelle"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "front2backboatservice.com",
+      "baselineNames": [
+        "Front 2 Back Boat Service"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.front2backboatservice.com/",
+          "checkedAt": "2026-12-24T22:51:25+00:00",
+          "status": 200,
+          "final": "https://www.front2backboatservice.com/",
+          "title": "Marine Shop | Baton Rouge, LA | Front 2 Back Boat Service Black shield with a white circle and a checkmark. Boat and wrench icon. Icon of a person with three stars above them and a ribbon below. Black storefront with a checked badge, indicating verified shop. Document with dollar sign and calculator. Scissors cutting a ribbon, symbolizing a grand opening or event. Three overlapping speech bubbles with dots. Contact Us"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "gandsfence.net",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://gandsfence.net/",
+          "checkedAt": "2026-12-24T22:57:09+00:00",
+          "status": 403,
+          "final": "https://gandsfence.net/",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "outcomes": [
+        "source_screened_pending_placement_review"
+      ]
+    },
+    {
+      "domain": "garagedooratl.com",
+      "baselineNames": [
+        "Gray Wolf Garage Door"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://garagedooratl.com/",
+          "checkedAt": "2026-12-24T22:57:09+00:00",
+          "status": 200,
+          "final": "https://garagedooratl.com/",
+          "title": "Gray Wolf Garage Door | Repair & Installation Atlanta, GA"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "garagedoorgurullc.com",
+      "baselineNames": [
+        "Garage Door Guru LLC"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://garagedoorgurullc.com/",
+          "checkedAt": "2026-12-24T22:52:02+00:00",
+          "status": 503,
+          "final": "https://garagedoorgurullc.com/",
+          "error": "HTTP Error 503: Service Unavailable"
+        },
+        {
+          "url": "https://garagedoorgurullc.com/about-us/",
+          "checkedAt": "2026-12-24T22:52:07+00:00",
+          "status": 503,
+          "final": "https://garagedoorgurullc.com/about-us/",
+          "error": "HTTP Error 503: Service Unavailable"
+        }
+      ],
+      "outcomes": [
+        "historical_recheck"
+      ]
+    },
+    {
+      "domain": "garagedoorus.com",
+      "baselineNames": [
+        "American Garage Door"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.garagedoorus.com/about-us",
+          "checkedAt": "2026-12-24T22:53:14+00:00",
+          "status": 200,
+          "final": "https://www.garagedoorus.com/about-us",
+          "title": "About American Garage Door | Garage Door Company"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "garciabroslandscaping.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://garciabroslandscaping.com/fence-installation/",
+          "checkedAt": "2026-12-24T22:57:09+00:00",
+          "status": 200,
+          "final": "https://garciabroslandscaping.com/fence-installation/",
+          "title": "Fence Installation Service | Wood Fence Installation in Montgomery & Prattville, AL | Garcia Bro's Landscaping"
+        },
+        {
+          "url": "https://garciabroslandscaping.com/service-area/",
+          "checkedAt": "2026-12-24T22:57:46+00:00",
+          "status": 200,
+          "final": "https://garciabroslandscaping.com/service-area/",
+          "title": "Service Area | Garcia Bro's Landscaping"
+        },
+        {
+          "url": "https://garciabroslandscaping.com/contact-us/",
+          "checkedAt": "2026-12-24T22:57:46+00:00",
+          "status": 200,
+          "final": "https://garciabroslandscaping.com/contact-us/",
+          "title": "Schedule Professional Lawn Care in Montgomery or Prattville, AL | Garcia Bro's Landscaping"
+        },
+        {
+          "url": "https://garciabroslandscaping.com/",
+          "checkedAt": "2026-12-24T22:57:46+00:00",
+          "status": 200,
+          "final": "https://garciabroslandscaping.com/",
+          "title": "Professional Lawn Care | Landscaping Company | Garcia Bro's Landscaping Montgomery & Prattville, AL"
+        }
+      ],
+      "outcomes": [
+        "live_verified"
+      ]
+    },
+    {
+      "domain": "garrettplumbinginc.com",
+      "baselineNames": [
+        "Garrett Plumbing"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://garrettplumbinginc.com/septic-system/",
+          "checkedAt": "2026-12-24T22:51:26+00:00",
+          "status": 200,
+          "final": "https://garrettplumbinginc.com/septic-system/",
+          "title": "Septic System Maintenance Clearwater & Madeira Beach FL | Garrett Plumbing"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "generac.colsonselectric.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://generac.colsonselectric.com/",
+          "checkedAt": "2026-12-24T22:53:39+00:00",
+          "status": 200,
+          "final": "https://generac.colsonselectric.com/",
+          "title": "Colson's Electrical Services LLC | Crestview, FL | Generac Power Systems"
+        },
+        {
+          "url": "https://generac.colsonselectric.com/home-standby-generators",
+          "checkedAt": "2026-12-24T22:53:39+00:00",
+          "status": 200,
+          "final": "https://generac.colsonselectric.com/home-standby-generators",
+          "title": "Home Standby Generators | Colson's Electrical Services LLC | Crestview, FL | Generac Power Systems"
+        }
+      ],
+      "outcomes": [
+        "source_screened_pending_placement_review"
+      ]
+    },
+    {
+      "domain": "generalgaragedoor.com",
+      "baselineNames": [
+        "General Garage Door"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.generalgaragedoor.com/about/company-background.php",
+          "checkedAt": "2026-12-24T22:53:38+00:00",
+          "status": 404,
+          "final": "https://www.generalgaragedoor.com/about/company-background.php",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://generalgaragedoor.com/why-ggd/",
+          "checkedAt": "2026-12-24T22:53:38+00:00",
+          "status": 200,
+          "final": "https://generalgaragedoor.com/why-ggd/",
+          "title": "Reliable Garage Door Services | Why GGD"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "gerbercollision.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://www.gerbercollision.com/locations/crestview-fl",
+          "checkedAt": "2026-12-24T22:57:16+00:00",
+          "status": 200,
+          "final": "https://www.gerbercollision.com/locations/crestview-fl",
+          "title": "Crestview FL Collision Repair"
+        },
+        {
+          "url": "https://www.gerbercollision.com/locations/destin-fl",
+          "checkedAt": "2026-12-24T22:51:15+00:00",
+          "status": 200,
+          "final": "https://www.gerbercollision.com/locations/destin-fl",
+          "title": "Destin FL Collision Repair"
+        },
+        {
+          "url": "https://www.gerbercollision.com/locations/navarre-fl",
+          "checkedAt": "2026-12-24T22:53:10+00:00",
+          "status": 200,
+          "final": "https://www.gerbercollision.com/locations/navarre-fl",
+          "title": "Navarre FL Auto Body Repair"
+        },
+        {
+          "url": "https://www.gerbercollision.com/contact/navarre-fl",
+          "checkedAt": "2026-12-24T22:53:10+00:00",
+          "status": 200,
+          "final": "https://www.gerbercollision.com/contact/navarre-fl",
+          "title": "Contact Navarre FL"
+        }
+      ],
+      "outcomes": [
+        "rejected_national_brand"
+      ]
+    },
+    {
+      "domain": "getrestorationneworleans.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://getrestorationneworleans.com/",
+          "checkedAt": "2026-12-24T22:51:25+00:00",
+          "status": 200,
+          "final": "https://getrestorationneworleans.com/",
+          "title": "Property Restoration New Orleans | 24/7 Emergency Response"
+        },
+        {
+          "url": "https://getrestorationneworleans.com/privacy-policy/",
+          "checkedAt": "2026-12-24T22:52:06+00:00",
+          "status": 200,
+          "final": "https://getrestorationneworleans.com/privacy-policy/",
+          "title": "Privacy Policy | Property Restoration New Orleans"
+        },
+        {
+          "url": "https://getrestorationneworleans.com/about/",
+          "checkedAt": "2026-12-24T22:53:21+00:00",
+          "status": 200,
+          "final": "https://getrestorationneworleans.com/about/",
+          "title": "About Restoration New Orleans | Locally Owned & Certified"
+        },
+        {
+          "url": "https://getrestorationneworleans.com/terms-and-conditions/",
+          "checkedAt": "2026-12-24T22:53:52+00:00",
+          "status": 404,
+          "final": "https://getrestorationneworleans.com/terms-and-conditions/",
+          "error": "HTTP Error 404: Not Found"
+        }
+      ],
+      "outcomes": [
+        "pending_provider_identity"
+      ]
+    },
+    {
+      "domain": "goodgollygarage.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://goodgollygarage.com/atlanta-ga/company/about-us",
+          "checkedAt": "2026-12-24T22:57:09+00:00",
+          "status": 200,
+          "final": "https://goodgollygarage.com/atlanta-ga/company/about-us",
+          "title": "About Us for Good Golly Atlanta"
+        }
+      ],
+      "outcomes": [
+        "source_screened_pending_placement_review"
+      ]
+    },
+    {
+      "domain": "ground-upexteriors.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://www.ground-upexteriors.com/",
+          "checkedAt": "2026-12-24T22:57:09+00:00",
+          "status": 200,
+          "final": "https://www.ground-upexteriors.com/",
+          "title": ""
+        },
+        {
+          "url": "https://www.ground-upexteriors.com/about",
+          "checkedAt": "2026-12-24T22:57:46+00:00",
+          "status": 404,
+          "final": "https://www.ground-upexteriors.com/about",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://www.ground-upexteriors.com/contact",
+          "checkedAt": "2026-12-24T22:57:46+00:00",
+          "status": 404,
+          "final": "https://www.ground-upexteriors.com/contact",
+          "error": "HTTP Error 404: Not Found"
+        }
+      ],
+      "outcomes": [
+        "pending_official_content"
+      ]
+    },
+    {
+      "domain": "gulfcoastpoolcarefl.com",
+      "baselineNames": [
+        "Gulf Coast Pool Care"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.gulfcoastpoolcarefl.com/clearwater-pool-service",
+          "checkedAt": "2026-12-24T22:51:26+00:00",
+          "status": 200,
+          "final": "https://www.gulfcoastpoolcarefl.com/clearwater-pool-service",
+          "title": "#1 Clearwater Pool Cleaning & Service | Gulf Coast Pool Care Black water splash icon with ripples Black test tube icon tilted on a white background Black outline icon of a water bucket with waves inside and a strainer resting on top Black-and-white icon of a ladder descending into water near a floating device and bubbles Pool brush cleaning water tiles icon Line-drawn shopping basket with two handles on a white background Black icon of a battery surrounded by wavy lines, suggesting heat or charging activity Black line icon of a water pump with pipe above wavy water lines"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "hasdestin.com",
+      "baselineNames": [
+        "Home Appliance Service of Destin"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://hasdestin.com/",
+          "checkedAt": "2026-12-24T22:51:15+00:00",
+          "status": 200,
+          "final": "https://hasdestin.com/",
+          "title": "Home Appliance Services of Destin"
+        },
+        {
+          "url": "https://hasdestin.com/home-appliance-repair-services/",
+          "checkedAt": "2026-12-24T22:51:15+00:00",
+          "status": 200,
+          "final": "https://hasdestin.com/home-appliance-repair-services/",
+          "title": "Home Appliance Repair Services - Home Appliance Services of Destin"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "hawkgaragedoors.com",
+      "baselineNames": [
+        "Hawk Garage Doors"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.hawkgaragedoors.com/about",
+          "checkedAt": "2026-12-24T22:57:12+00:00",
+          "status": 200,
+          "final": "https://www.hawkgaragedoors.com/about",
+          "title": "About Hawk Garage Doors | Atlanta, GA"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "highergroundinspections.com",
+      "baselineNames": [
+        "Higher Ground Inspections"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.highergroundinspections.com/our-staff",
+          "checkedAt": "2026-12-24T22:57:12+00:00",
+          "status": 200,
+          "final": "https://www.highergroundinspections.com/our-staff",
+          "title": "Our Staff | Birmingham | Higher Ground"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "highway280paintandbody.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://www.highway280paintandbody.com/",
+          "checkedAt": "2026-12-24T22:53:10+00:00",
+          "status": 403,
+          "final": "https://www.highway280paintandbody.com/",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "outcomes": [
+        "source_screened_pending_placement_review"
+      ]
+    },
+    {
+      "domain": "highwindshutters.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://highwindshutters.com/",
+          "checkedAt": "2026-12-24T22:57:12+00:00",
+          "status": 200,
+          "final": "https://highwindshutters.com/",
+          "title": "High Wind Shutters | Hurricane Storm Shutters for SWFL"
+        }
+      ],
+      "outcomes": [
+        "source_screened_pending_placement_review"
+      ]
+    },
+    {
+      "domain": "hiswayapplianceservice.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://hiswayapplianceservice.com/index.htm",
+          "checkedAt": "2026-12-24T22:51:18+00:00",
+          "status": 406,
+          "final": "https://hiswayapplianceservice.com/index.htm",
+          "error": "HTTP Error 406: Not Acceptable"
+        }
+      ],
+      "outcomes": [
+        "source_screened_pending_placement_review"
+      ]
+    },
+    {
+      "domain": "hittmanservices.com",
+      "baselineNames": [
+        "Hittman Services"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.hittmanservices.com/",
+          "checkedAt": "2026-12-24T22:52:06+00:00",
+          "status": 200,
+          "final": "https://www.hittmanservices.com/",
+          "title": "Hittman Services Appliance Repair | Commercial appliance services"
+        }
+      ],
+      "outcomes": [
+        "resolved_existing"
+      ]
+    },
+    {
+      "domain": "hoffmanswindowsanddoors.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://www.hoffmanswindowsanddoors.com/",
+          "checkedAt": "2026-12-24T22:53:14+00:00",
+          "status": 200,
+          "final": "https://www.hoffmanswindowsanddoors.com/",
+          "title": "Hoffman's Windows & Doors | Window Replacement |  Louisiana"
+        },
+        {
+          "url": "https://www.hoffmanswindowsanddoors.com/services",
+          "checkedAt": "2026-12-24T22:53:52+00:00",
+          "status": 200,
+          "final": "https://www.hoffmanswindowsanddoors.com/services",
+          "title": "Types of Windows & Doors | Hoffman's Windows & Doors"
+        }
+      ],
+      "outcomes": [
+        "source_screened_pending_placement_review"
+      ]
+    },
+    {
+      "domain": "home-tech.com",
+      "baselineNames": [
+        "Home-Tech"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://home-tech.com/appliance-repair-sarasota/",
+          "checkedAt": "2026-12-24T22:53:18+00:00",
+          "status": 200,
+          "final": "https://home-tech.com/appliance-repair-sarasota/",
+          "title": "Home-Tech | Expert Sarasota Appliance Repair Facebook RSS Twitter YouTube"
+        },
+        {
+          "url": "https://home-tech.com/appliance-repair-naples/",
+          "checkedAt": "2026-12-24T22:57:15+00:00",
+          "status": 200,
+          "final": "https://home-tech.com/appliance-repair-naples/",
+          "title": "Home-Tech | Expert Naples Appliance Repair Facebook RSS Twitter YouTube"
+        },
+        {
+          "url": "https://home-tech.com/about-us/",
+          "checkedAt": "2026-12-24T22:57:46+00:00",
+          "status": 200,
+          "final": "https://home-tech.com/about-us/",
+          "title": "About Home-Tech: Employee Owned A/C & Appliance Repair Service Facebook RSS Twitter YouTube"
+        }
+      ],
+      "outcomes": [
+        "live_verified"
+      ]
+    },
+    {
+      "domain": "homelyft.net",
+      "baselineNames": [
+        "HomeLyft Restoration"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.homelyft.net/emergency/",
+          "checkedAt": "2026-12-24T22:52:02+00:00",
+          "status": 200,
+          "final": "https://www.homelyft.net/emergency/",
+          "title": "Water Emergency in Gulfport & the Mississippi Gulf Coast? What"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "homeshieldindustries.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://homeshieldindustries.com/faq",
+          "checkedAt": "2026-12-24T22:53:18+00:00",
+          "status": 200,
+          "final": "https://homeshieldindustries.com/faq",
+          "title": "FAQs | Explore Hurricane Protection Solutions — HOMESHIELD INDUSTRIES"
+        },
+        {
+          "url": "https://homeshieldindustries.com/",
+          "checkedAt": "2026-12-24T22:53:52+00:00",
+          "status": 200,
+          "final": "https://homeshieldindustries.com/",
+          "title": "HOMESHIELD INDUSTRIES | Your First line of Defense"
+        },
+        {
+          "url": "https://homeshieldindustries.com/about",
+          "checkedAt": "2026-12-24T22:53:52+00:00",
+          "status": 404,
+          "final": "https://homeshieldindustries.com/about",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://homeshieldindustries.com/contact-us",
+          "checkedAt": "2026-12-24T22:54:28+00:00",
+          "status": 200,
+          "final": "https://homeshieldindustries.com/contact-us",
+          "title": "Schedule an Estimate | Get Your Free Quote Today — HOMESHIELD INDUSTRIES"
+        },
+        {
+          "url": "https://homeshieldindustries.com/windows-doors",
+          "checkedAt": "2026-12-24T22:57:18+00:00",
+          "status": 200,
+          "final": "https://homeshieldindustries.com/windows-doors",
+          "title": "Hurricane Impact Windows & Doors | Naples • Fort Myers — HOMESHIELD INDUSTRIES"
+        }
+      ],
+      "outcomes": [
+        "live_verified"
+      ]
+    },
+    {
+      "domain": "hometowncontractorsinc.com",
+      "baselineNames": [
+        "Hometown Contractors"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://hometowncontractorsinc.com/panama-city/replacement-windows/impact-windows/",
+          "checkedAt": "2026-12-24T22:57:16+00:00",
+          "status": 200,
+          "final": "https://hometowncontractorsinc.com/panama-city/replacement-windows/impact-windows/",
+          "title": "Panama City Impact Windows | Window Replacement Company"
+        },
+        {
+          "url": "https://hometowncontractorsinc.com/panama-city/replacement-windows/",
+          "checkedAt": "2026-12-24T22:57:16+00:00",
+          "status": 200,
+          "final": "https://hometowncontractorsinc.com/panama-city/replacement-windows/",
+          "title": "Window Replacement In Panama City, FL | Window Replacement Company"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "hometowngaragedoorsnf.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://www.hometowngaragedoorsnf.com/",
+          "checkedAt": "2026-12-24T22:53:30+00:00",
+          "status": 200,
+          "final": "https://www.hometowngaragedoorsnf.com/",
+          "title": "Residential Garage Doors - Crestview, FL - HOMETOWN GARAGE DOORS, Co."
+        },
+        {
+          "url": "https://www.hometowngaragedoorsnf.com/contact-us",
+          "checkedAt": "2026-12-24T22:53:30+00:00",
+          "status": 200,
+          "final": "https://www.hometowngaragedoorsnf.com/contact-us",
+          "title": "Garage Door Estimates - Crestview, FL - HOMETOWN GARAGE DOORS, Co."
+        },
+        {
+          "url": "https://www.hometowngaragedoorsnf.com/products-n-services",
+          "checkedAt": "2026-12-24T22:53:30+00:00",
+          "status": 200,
+          "final": "https://www.hometowngaragedoorsnf.com/products-n-services",
+          "title": "Garage Door Repair - Crestview, FL - HOMETOWN GARAGE DOORS, Co."
+        }
+      ],
+      "outcomes": [
+        "resolved_existing_alias"
+      ]
+    },
+    {
+      "domain": "hometowngaragenwfl.com",
+      "baselineNames": [
+        "Hometown Garage Doors",
+        "Hometown Garage Doors LLC"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.hometowngaragenwfl.com/contact-us",
+          "checkedAt": "2026-12-24T22:53:30+00:00",
+          "status": 200,
+          "final": "https://www.hometowngaragenwfl.com/contact-us",
+          "title": "Contact Us | Hometown Garage Doors LLC | Crestview, FL"
+        },
+        {
+          "url": "https://www.hometowngaragenwfl.com/",
+          "checkedAt": "2026-12-24T22:53:30+00:00",
+          "status": 200,
+          "final": "https://www.hometowngaragenwfl.com/",
+          "title": "Hometown Garage Doors LLC | Crestview, FL | Garage Door Contractor"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "huntsvillesepticpumping.com",
+      "baselineNames": [
+        "Cora Environmental"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://huntsvillesepticpumping.com/",
+          "checkedAt": "2026-12-24T22:53:36+00:00",
+          "status": 200,
+          "final": "https://huntsvillesepticpumping.com/",
+          "title": "Cora Environmental | Septic Services in Huntsville, AL"
+        },
+        {
+          "url": "https://huntsvillesepticpumping.com/about/",
+          "checkedAt": "2026-12-24T22:53:36+00:00",
+          "status": 200,
+          "final": "https://huntsvillesepticpumping.com/about/",
+          "title": "About | Cora Environmental, Huntsville AL"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "independentappliance.com",
+      "baselineNames": [
+        "Independent Appliance"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.independentappliance.com/appliance-repair.htm",
+          "checkedAt": "2026-12-24T22:53:34+00:00",
+          "status": 200,
+          "final": "https://www.independentappliance.com/appliance-repair.htm",
+          "title": "Appliance Repair in Panama City, FL | Independent Appliance"
+        },
+        {
+          "url": "https://www.independentappliance.com/contact-us.htm",
+          "checkedAt": "2026-12-24T22:53:34+00:00",
+          "status": 200,
+          "final": "https://www.independentappliance.com/contact-us.htm",
+          "title": "Contact & Book Appliance Repair | Independent Appliance, Panama City"
+        },
+        {
+          "url": "https://www.independentappliance.com/service-area.htm",
+          "checkedAt": "2026-12-24T22:53:35+00:00",
+          "status": 200,
+          "final": "https://www.independentappliance.com/service-area.htm",
+          "title": "Appliance Repair Service Area – Bay County, FL | Independent Appliance"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "jekelinspections.com",
+      "baselineNames": [
+        "Jekel Inspections"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.jekelinspections.com/",
+          "checkedAt": "2026-12-24T22:52:06+00:00",
+          "status": 200,
+          "final": "https://www.jekelinspections.com/",
+          "title": "Jekel Inspections | Jekel Inspections - Pensacola FL Home Inspections"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "jgregoryinspections.com",
+      "baselineNames": [
+        "J. Gregory Home Inspections"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.jgregoryinspections.com/",
+          "checkedAt": "2026-12-24T22:52:06+00:00",
+          "status": 200,
+          "final": "https://www.jgregoryinspections.com/",
+          "title": "Home Inspector Pensacola, Navarre & Northwest FL | J. Gregory Home Inspections"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "jvfencingservice.com",
+      "baselineNames": [
+        "J&V Fencing Service LLC"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://jvfencingservice.com/about/",
+          "checkedAt": "2026-12-24T22:52:02+00:00",
+          "status": 200,
+          "final": "https://jvfencingservice.com/about/",
+          "title": "About – J&V Fencing Service LLC"
+        },
+        {
+          "url": "https://jvfencingservice.com/",
+          "checkedAt": "2026-12-24T22:52:02+00:00",
+          "status": 200,
+          "final": "https://jvfencingservice.com/",
+          "title": "J&V Fencing Service LLC – Baton Rouge quality fence installation and repair services"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "kevinsapplianceservice.com",
+      "baselineNames": [
+        "Kevin's Appliance Service"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.kevinsapplianceservice.com/about-us",
+          "checkedAt": "2026-12-24T22:53:18+00:00",
+          "status": 200,
+          "final": "https://www.kevinsapplianceservice.com/about-us",
+          "title": "Know More About Our Home Appliance Repair | Kevin's Appliance Service | Manatee County, Sarasota & Port Charlotte, FL"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "kingdomappliancerepairfl.com",
+      "baselineNames": [
+        "Kingdom Appliance Repair Services"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.kingdomappliancerepairfl.com/",
+          "checkedAt": "2026-12-24T22:53:18+00:00",
+          "status": 403,
+          "final": "https://www.kingdomappliancerepairfl.com/",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://www.kingdomappliancerepairfl.com/about/",
+          "checkedAt": "2026-12-24T22:53:19+00:00",
+          "status": 403,
+          "final": "https://www.kingdomappliancerepairfl.com/about/",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "lakesregionseptic.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://lakesregionseptic.com/service-areas/louisiana/new-orleans/",
+          "checkedAt": "2026-12-24T22:51:25+00:00",
+          "status": 200,
+          "final": "https://lakesregionseptic.com/service-areas/louisiana/new-orleans/",
+          "title": "New Orleans LA Septic System Service - Lakes Region Septic"
+        },
+        {
+          "url": "https://lakesregionseptic.com/",
+          "checkedAt": "2026-12-24T22:52:06+00:00",
+          "status": 200,
+          "final": "https://lakesregionseptic.com/",
+          "title": "Lakes Region Septic - A Septic System Service Company - Lakes Region Septic"
+        },
+        {
+          "url": "https://lakesregionseptic.com/terms-of-service/",
+          "checkedAt": "2026-12-24T22:53:22+00:00",
+          "status": 200,
+          "final": "https://lakesregionseptic.com/terms-of-service/",
+          "title": "Terms Of Service - Lakes Region Septic"
+        },
+        {
+          "url": "https://lakesregionseptic.com/service-areas/alabama/auburn/",
+          "checkedAt": "2026-12-24T22:57:16+00:00",
+          "status": 200,
+          "final": "https://lakesregionseptic.com/service-areas/alabama/auburn/",
+          "title": "Auburn AL Septic System Service - Lakes Region Septic"
+        }
+      ],
+      "outcomes": [
+        "rejected_national_brand"
+      ]
+    },
+    {
+      "domain": "leecountyshutters.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://leecountyshutters.com/services/impact-windows/",
+          "checkedAt": "2026-12-24T22:53:18+00:00",
+          "status": 200,
+          "final": "https://leecountyshutters.com/services/impact-windows/",
+          "title": "Impact Windows in Lee County, FL | Lee County Shutters"
+        },
+        {
+          "url": "https://leecountyshutters.com/",
+          "checkedAt": "2026-12-24T22:53:52+00:00",
+          "status": 200,
+          "final": "https://leecountyshutters.com/",
+          "title": "Hurricane Shutters & Impact Windows in Lee County, FL"
+        }
+      ],
+      "outcomes": [
+        "source_screened_pending_placement_review"
+      ]
+    },
+    {
+      "domain": "louisianashuttersblindsandshades.com",
+      "baselineNames": [
+        "Louisiana Shutters Blinds & Shades"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://louisianashuttersblindsandshades.com/shutters/",
+          "checkedAt": "2026-12-24T22:53:15+00:00",
+          "status": 200,
+          "final": "https://louisianashuttersblindsandshades.com/shutters/",
+          "title": "Shutters in Monroe and Baton Rouge, LA"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "maddensepticservices.com",
+      "baselineNames": [
+        "Madden Septic"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.maddensepticservices.com/septic-services",
+          "checkedAt": "2026-12-24T22:52:02+00:00",
+          "status": 200,
+          "final": "https://www.maddensepticservices.com/septic-services",
+          "title": "Residential & Commercial Septic Services | Crestview, FL"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "madeintheshadeblinds.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://madeintheshadeblinds.com/locations/made-in-the-shade-tallahassee/",
+          "checkedAt": "2026-12-24T22:51:20+00:00",
+          "status": 200,
+          "final": "https://madeintheshadeblinds.com/locations/made-in-the-shade-tallahassee/",
+          "title": "Made in the Shade Tallahassee - Locations - Made in the Shade"
+        }
+      ],
+      "outcomes": [
+        "source_screened_pending_placement_review"
+      ]
+    },
+    {
+      "domain": "magiccityautoworks.com",
+      "baselineNames": [
+        "Magic City Autoworks"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://magiccityautoworks.com/",
+          "checkedAt": "2026-12-24T22:53:10+00:00",
+          "status": 200,
+          "final": "https://magiccityautoworks.com/",
+          "title": "Magic City Auto Works — Paint & Body Specialist | Birmingham, AL"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "markogaragedoors.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://www.markogaragedoors.com/about-us",
+          "checkedAt": "2026-12-24T22:53:38+00:00",
+          "status": 200,
+          "final": "https://www.markogaragedoors.com/about-us",
+          "title": "About | MARKO GARAGE DOORS INC"
+        },
+        {
+          "url": "https://www.markogaragedoors.com/contact-us",
+          "checkedAt": "2026-12-24T22:54:28+00:00",
+          "status": 200,
+          "final": "https://www.markogaragedoors.com/contact-us",
+          "title": "Contact Us | MARKO GARAGE DOORS INC"
+        },
+        {
+          "url": "https://www.markogaragedoors.com/",
+          "checkedAt": "2026-12-24T22:54:28+00:00",
+          "status": 200,
+          "final": "https://www.markogaragedoors.com/",
+          "title": "Home | MARKO GARAGE DOORS INC"
+        },
+        {
+          "url": "https://www.markogaragedoors.com/services",
+          "checkedAt": "2026-12-24T22:57:18+00:00",
+          "status": 200,
+          "final": "https://www.markogaragedoors.com/services",
+          "title": "Service | MARKO GARAGE DOORS INC"
+        }
+      ],
+      "outcomes": [
+        "pending_exact_city"
+      ]
+    },
+    {
+      "domain": "maydaymarineservices.com",
+      "baselineNames": [
+        "Mayday Marine Services"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.maydaymarineservices.com/steve-olmstead-bachle",
+          "checkedAt": "2026-12-24T22:52:02+00:00",
+          "status": 200,
+          "final": "https://www.maydaymarineservices.com/steve-olmstead-bachle",
+          "title": "Steve Olmstead Bachle | Mayday Marine Services LLC Contact Us"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "meanscreensla.com",
+      "baselineNames": [
+        "Mean Screens LA"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://meanscreensla.com/",
+          "checkedAt": "2026-12-24T22:53:14+00:00",
+          "status": 200,
+          "final": "https://meanscreensla.com/",
+          "title": "Mean Screens LA | Motorized Screens & Security Shutters"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "merriamelitesolutions.com",
+      "baselineNames": [
+        "Merriam Elite Solutions"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://merriamelitesolutions.com/",
+          "checkedAt": "2026-12-24T22:51:28+00:00",
+          "status": 406,
+          "final": "https://merriamelitesolutions.com/",
+          "error": "HTTP Error 406: Not Acceptable"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "metrogaragedoorsinc.com",
+      "baselineNames": [
+        "Metro Garage Doors Inc."
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.metrogaragedoorsinc.com/",
+          "checkedAt": "2026-12-24T22:57:12+00:00",
+          "status": 200,
+          "final": "https://www.metrogaragedoorsinc.com/",
+          "title": "Atlanta Garage Door Repair & Install · Metro Since 1979"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "middlebrookscontractors.com",
+      "baselineNames": [
+        "Middlebrooks Contractors, Inc."
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.middlebrookscontractors.com/septic-tank-services/2716326",
+          "checkedAt": "2026-12-24T22:51:15+00:00",
+          "status": 200,
+          "final": "https://www.middlebrookscontractors.com/septic-tank-services/2716326",
+          "title": "Septic Tank Services | Septic Cleaning | Septic Repair"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "mikesautocollision.net",
+      "baselineNames": [
+        "Mike's Auto Collision"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.mikesautocollision.net/collision-repair",
+          "checkedAt": "2026-12-24T22:51:15+00:00",
+          "status": 200,
+          "final": "https://www.mikesautocollision.net/collision-repair",
+          "title": "Collision Repair | Bumper Repair | Panama City, FL"
+        },
+        {
+          "url": "https://www.mikesautocollision.net/contact",
+          "checkedAt": "2026-12-24T22:51:15+00:00",
+          "status": 200,
+          "final": "https://www.mikesautocollision.net/contact",
+          "title": "Contact Mike's Auto Collision Panama City FL | 850-265-6065"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "miraclestripbodyshop.com",
+      "baselineNames": [
+        "Miracle Strip Body Shop"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.miraclestripbodyshop.com/",
+          "checkedAt": "2026-12-24T22:51:15+00:00",
+          "status": 200,
+          "final": "https://www.miraclestripbodyshop.com/",
+          "title": "Collision Repair | MIRACLE STRIP BODY SHOP, INC."
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "montgomerymarine.com",
+      "baselineNames": [
+        "Montgomery Marine"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://montgomerymarine.com/",
+          "checkedAt": "2026-12-24T22:51:19+00:00",
+          "status": 200,
+          "final": "https://montgomerymarine.com/",
+          "title": "Home - Montgomery Marine"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "mrappliance.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://www.mrappliance.com/locations/alabama/auburn-university/",
+          "checkedAt": "2026-12-24T22:51:22+00:00",
+          "status": 200,
+          "final": "https://www.mrappliance.com/locations/alabama/auburn-university/",
+          "title": "Local Appliance Repair in Auburn University, AL | Mr. Appliance®"
+        },
+        {
+          "url": "https://www.mrappliance.com/locations/alabama/auburn/",
+          "checkedAt": "2026-12-24T22:51:22+00:00",
+          "status": 200,
+          "final": "https://www.mrappliance.com/locations/alabama/auburn/",
+          "title": "Local Appliance Repair in Auburn, AL | Mr. Appliance®"
+        },
+        {
+          "url": "https://www.mrappliance.com/naples/residential/",
+          "checkedAt": "2026-12-24T22:57:16+00:00",
+          "status": 200,
+          "final": "https://www.mrappliance.com/naples/residential/",
+          "title": "Naples Residential Appliance Repair | Mr. Appliance of Naples"
+        }
+      ],
+      "outcomes": [
+        "source_screened_pending_placement_review"
+      ]
+    },
+    {
+      "domain": "mrapplianceofauburn.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://www.mrapplianceofauburn.com/",
+          "checkedAt": "2026-12-24T22:51:22+00:00",
+          "status": 200,
+          "final": "https://www.mrapplianceofauburn.com/",
+          "title": "Mr. Appliance of Auburn | Appliance Repair Services"
+        }
+      ],
+      "outcomes": [
+        "rejected_national_brand"
+      ]
+    },
+    {
+      "domain": "mrbudgetapplianceservice.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://mrbudgetapplianceservice.com/about-us.html",
+          "checkedAt": "2026-12-24T22:51:15+00:00",
+          "status": 503,
+          "final": "https://mrbudgetapplianceservice.com/about-us.html",
+          "error": "HTTP Error 503: Service Unavailable"
+        },
+        {
+          "url": "https://mrbudgetapplianceservice.com/",
+          "checkedAt": "2026-12-24T22:52:06+00:00",
+          "status": 503,
+          "final": "https://mrbudgetapplianceservice.com/",
+          "error": "HTTP Error 503: Service Unavailable"
+        }
+      ],
+      "outcomes": [
+        "pending_official_site"
+      ]
+    },
+    {
+      "domain": "mrfixerappliance.com",
+      "baselineNames": [
+        "Mr. Fixer Appliance Repair"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.mrfixerappliance.com/about",
+          "checkedAt": "2026-12-24T22:52:05+00:00",
+          "status": 200,
+          "final": "https://www.mrfixerappliance.com/about",
+          "title": "About Mr. Fixer Appliance Repair | Mr. Fixer"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "mypatriotappliance.com",
+      "baselineNames": [
+        "Patriot Appliance Repair"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://mypatriotappliance.com/services.html",
+          "checkedAt": "2026-12-24T22:51:22+00:00",
+          "status": 200,
+          "final": "https://mypatriotappliance.com/services.html",
+          "title": "Repair Gulf Breeze, Lillian, Pensacola area - PATRIOT APPLIANCE"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "nationalblindshade.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://www.nationalblindshade.com/",
+          "checkedAt": "2026-12-24T22:53:52+00:00",
+          "status": 503,
+          "final": "https://www.nationalblindshade.com/",
+          "error": "HTTP Error 503: Service Unavailable"
+        }
+      ],
+      "outcomes": [
+        "source_screened_pending_placement_review"
+      ]
+    },
+    {
+      "domain": "nosweatautomotive.com",
+      "baselineNames": [
+        "No Sweat Automotive"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.nosweatautomotive.com/services/auto-body-repair/navarre",
+          "checkedAt": "2026-12-24T22:53:10+00:00",
+          "status": 200,
+          "final": "https://www.nosweatautomotive.com/services/auto-body-repair/navarre",
+          "title": "Auto Body Repair in Navarre, FL | No Sweat Automotive"
+        },
+        {
+          "url": "https://www.nosweatautomotive.com/services/collision-repair/navarre",
+          "checkedAt": "2026-12-24T22:53:10+00:00",
+          "status": 200,
+          "final": "https://www.nosweatautomotive.com/services/collision-repair/navarre",
+          "title": "Collision Repair in Navarre, FL | No Sweat Automotive"
+        },
+        {
+          "url": "https://www.nosweatautomotive.com/services/paintless-dent-repair/navarre",
+          "checkedAt": "2026-12-24T22:53:11+00:00",
+          "status": 200,
+          "final": "https://www.nosweatautomotive.com/services/paintless-dent-repair/navarre",
+          "title": "Paintless Dent Repair in Navarre, FL | No Sweat Automotive"
+        },
+        {
+          "url": "https://www.nosweatautomotive.com/locations/navarre",
+          "checkedAt": "2026-12-24T22:53:11+00:00",
+          "status": 200,
+          "final": "https://www.nosweatautomotive.com/locations/navarre",
+          "title": "Collision Repair & Body Shop for Navarre, FL | No Sweat Automotive"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "nucodeshutters.com",
+      "baselineNames": [
+        "Nu Code Shutters"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://nucodeshutters.com/",
+          "checkedAt": "2026-12-24T22:53:14+00:00",
+          "status": 200,
+          "final": "https://nucodeshutters.com/",
+          "title": "Nu Code Shutters | Protecting & Enhancing Louisiana Homes Since 1998"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "oddjobswillie.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://www.oddjobswillie.com/flooring",
+          "checkedAt": "2026-12-24T22:53:30+00:00",
+          "status": 200,
+          "final": "https://www.oddjobswillie.com/flooring",
+          "title": "Flooring Replacement & Subfloor Repair | Fort Walton Beach, FL | Odd Jobs Willie"
+        }
+      ],
+      "outcomes": [
+        "source_screened_pending_placement_review"
+      ]
+    },
+    {
+      "domain": "ohdoggypools.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://ohdoggypools.com/",
+          "checkedAt": "2026-12-24T22:52:06+00:00",
+          "status": 502,
+          "final": "https://ohdoggypools.com/",
+          "error": "HTTP Error 502: Bad Gateway"
+        }
+      ],
+      "outcomes": [
+        "pending_official_site"
+      ]
+    },
+    {
+      "domain": "orangetreeappliances.com",
+      "baselineNames": [
+        "Orangetree Appliance Repair"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.orangetreeappliances.com/",
+          "checkedAt": "2026-12-24T22:57:13+00:00",
+          "status": 200,
+          "final": "https://www.orangetreeappliances.com/",
+          "title": "Orangetree Appliance Repair | Golden Gate Estates Appliance Repair"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "orkin.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://www.orkin.com/locations/branch-230",
+          "checkedAt": "2026-12-24T22:53:30+00:00",
+          "status": 200,
+          "final": "https://www.orkin.com/locations/branch-230",
+          "title": "Pest Control Services & Exterminators Near Panama City, FL: #230 | Orkin"
+        },
+        {
+          "url": "https://www.orkin.com/locations/florida-fl/panama-city-pest-control/branch-230",
+          "checkedAt": "2026-12-24T22:53:30+00:00",
+          "status": 200,
+          "final": "https://www.orkin.com/locations/florida-fl/panama-city-pest-control/branch-230",
+          "title": "Pest Control Services & Exterminators Near Panama City, FL: #230 | Orkin"
+        }
+      ],
+      "outcomes": [
+        "source_screened_pending_placement_review"
+      ]
+    },
+    {
+      "domain": "overheadgaragedoorpensacola.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://overheadgaragedoorpensacola.com/about-overhead-garage-door-llc/",
+          "checkedAt": "2026-12-24T22:53:13+00:00",
+          "status": 200,
+          "final": "https://overheadgaragedoorpensacola.com/about-overhead-garage-door-llc/",
+          "title": "About OGD™ Overhead Garage Door - OGD™ Overhead Garage Door"
+        }
+      ],
+      "outcomes": [
+        "source_screened_pending_placement_review"
+      ]
+    },
+    {
+      "domain": "panamacitydentrepair.com",
+      "baselineNames": [
+        "The Dent-ist Paintless Dent Repair"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://panamacitydentrepair.com/",
+          "checkedAt": "2026-12-24T22:52:02+00:00",
+          "status": 200,
+          "final": "https://panamacitydentrepair.com/",
+          "title": "Panama City Paintless Dent Repair"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "paradiserepairpensacola.com",
+      "baselineNames": [
+        "Paradise Appliance Repair"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.paradiserepairpensacola.com/",
+          "checkedAt": "2026-12-24T22:51:22+00:00",
+          "status": 200,
+          "final": "https://www.paradiserepairpensacola.com/",
+          "title": "Paradise Appliance Repair | Pensacola FL | Refrigerator Repair"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "parkersepticpanamacity.com",
+      "baselineNames": [
+        "Parker Septic"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.parkersepticpanamacity.com/",
+          "checkedAt": "2026-12-24T22:51:15+00:00",
+          "status": 200,
+          "final": "https://www.parkersepticpanamacity.com/",
+          "title": "Septic Pumping | Panama City, FL | Parker Septic"
+        },
+        {
+          "url": "https://www.parkersepticpanamacity.com/septic-service-installation",
+          "checkedAt": "2026-12-24T22:51:15+00:00",
+          "status": 200,
+          "final": "https://www.parkersepticpanamacity.com/septic-service-installation",
+          "title": "Septic Systems | Panama City, FL | Parker Septic"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "pensacolappliancerepair.com",
+      "baselineNames": [
+        "Emerald Coast Appliance Repair"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.pensacolappliancerepair.com/contact-us",
+          "checkedAt": "2026-12-24T22:51:22+00:00",
+          "status": 200,
+          "final": "https://www.pensacolappliancerepair.com/contact-us",
+          "title": "Contact Emerald Coast Appliance Repair | Trusted Service"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "perfectreflectionsbodyshop.com",
+      "baselineNames": [
+        "Perfect Reflections"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.perfectreflectionsbodyshop.com/",
+          "checkedAt": "2026-12-24T22:53:10+00:00",
+          "status": 200,
+          "final": "https://www.perfectreflectionsbodyshop.com/",
+          "title": "Collision Repair | PERFECT REFLECTIONS | Birmingham, AL"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "pickupandinstall.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://www.pickupandinstall.com/",
+          "checkedAt": "2026-12-24T22:53:07+00:00",
+          "status": 503,
+          "final": "https://www.pickupandinstall.com/",
+          "error": "HTTP Error 503: Service Unavailable"
+        }
+      ],
+      "outcomes": [
+        "source_screened_pending_placement_review"
+      ]
+    },
+    {
+      "domain": "plainsman-pumping.com",
+      "baselineNames": [
+        "Plainsman Pumping"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://plainsman-pumping.com/residential-pumping/",
+          "checkedAt": "2026-12-24T22:57:16+00:00",
+          "status": 403,
+          "final": "https://plainsman-pumping.com/residential-pumping/",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://plainsman-pumping.com/contact/",
+          "checkedAt": "2026-12-24T22:57:16+00:00",
+          "status": 403,
+          "final": "https://plainsman-pumping.com/contact/",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://plainsman-pumping.com/",
+          "checkedAt": "2026-12-24T22:57:18+00:00",
+          "status": 403,
+          "final": "https://plainsman-pumping.com/",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "polarinsulation.us",
+      "baselineNames": [
+        "Polar Insulation"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://polarinsulation.us/service-areas/alabama/houston-county/dothan/",
+          "checkedAt": "2026-12-24T22:51:22+00:00",
+          "status": 200,
+          "final": "https://polarinsulation.us/service-areas/alabama/houston-county/dothan/",
+          "title": "Insulation Contractor in Dothan, AL | Polar Insulation"
+        },
+        {
+          "url": "https://polarinsulation.us/service-areas/alabama/",
+          "checkedAt": "2026-12-24T22:51:23+00:00",
+          "status": 200,
+          "final": "https://polarinsulation.us/service-areas/alabama/",
+          "title": "Alabama Home Insulation Service Areas | Polar Insulation"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "poppools.com",
+      "baselineNames": [
+        "Point of Pines Pools & Service"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://poppools.com/service-areas/clearwater-fl/",
+          "checkedAt": "2026-12-24T22:51:26+00:00",
+          "status": 200,
+          "final": "https://poppools.com/service-areas/clearwater-fl/",
+          "title": "Pool Service Pinellas County FL | Point of Pines Pools & Service"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "poseidonmarine.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://poseidonmarine.com/mobile-al/",
+          "checkedAt": "2026-12-24T22:57:09+00:00",
+          "status": 200,
+          "final": "https://poseidonmarine.com/mobile-al/",
+          "title": "Boat Repair Mobile, AL - Poseidon Marine close menu icon"
+        }
+      ],
+      "outcomes": [
+        "pending_brand_scope"
+      ]
+    },
+    {
+      "domain": "precisiondoormobile.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://precisiondoormobile.com/",
+          "checkedAt": "2026-12-24T22:51:27+00:00",
+          "status": 200,
+          "final": "https://precisiondoormobile.com/",
+          "title": "Precision Garage Door Service Mobile | Repair, Openers & New Garage Doors"
+        }
+      ],
+      "outcomes": [
+        "source_screened_pending_placement_review"
+      ]
+    },
+    {
+      "domain": "precisiondoorpensacola.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://precisiondoorpensacola.com/about",
+          "checkedAt": "2026-12-24T22:53:13+00:00",
+          "status": 200,
+          "final": "https://precisiondoorpensacola.com/about",
+          "title": "About Precision Garage Door Service Pensacola | Repair, Openers & New Garage Doors"
+        },
+        {
+          "url": "https://precisiondoorpensacola.com/destin",
+          "checkedAt": "2026-12-24T22:53:30+00:00",
+          "status": 200,
+          "final": "https://precisiondoorpensacola.com/destin",
+          "title": "Precision Garage Door of Destin | Repair, Openers, & New Garage Doors"
+        },
+        {
+          "url": "https://precisiondoorpensacola.com/",
+          "checkedAt": "2026-12-24T22:53:30+00:00",
+          "status": 200,
+          "final": "https://precisiondoorpensacola.com/",
+          "title": "Precision Garage Door Service Pensacola | Repair, Openers & New Garage Doors"
+        }
+      ],
+      "outcomes": [
+        "rejected_national_brand"
+      ]
+    },
+    {
+      "domain": "premierapplianceswfl.com",
+      "baselineNames": [
+        "Premier Appliance Repair of Southwest Florida"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://premierapplianceswfl.com/service-areas/sarasota-fl/",
+          "checkedAt": "2026-12-24T22:53:19+00:00",
+          "status": 403,
+          "final": "https://premierapplianceswfl.com/service-areas/sarasota-fl/",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://premierapplianceswfl.com/about-us/",
+          "checkedAt": "2026-12-24T22:53:19+00:00",
+          "status": 403,
+          "final": "https://premierapplianceswfl.com/about-us/",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "purvisappliancerepair.com",
+      "baselineNames": [
+        "Purvis Appliance Repair LLC"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://purvisappliancerepair.com/",
+          "checkedAt": "2026-12-24T22:51:15+00:00",
+          "status": 200,
+          "final": "https://purvisappliancerepair.com/",
+          "title": ""
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "qualitygaragedoorwestpalm.com",
+      "baselineNames": [
+        "Quality Garage Door Services of West Palm Beach"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.qualitygaragedoorwestpalm.com/about-us.html",
+          "checkedAt": "2026-12-24T22:53:37+00:00",
+          "status": 200,
+          "final": "https://www.qualitygaragedoorwestpalm.com/about-us.html",
+          "title": "Quality Garage Door Services of West Palm Beach, Florida"
+        },
+        {
+          "url": "https://www.qualitygaragedoorwestpalm.com/",
+          "checkedAt": "2026-12-24T22:53:38+00:00",
+          "status": 200,
+          "final": "https://www.qualitygaragedoorwestpalm.com/",
+          "title": "West Palm Beach Garage Door Repair - Quality Garage Door Services"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "qualitysepticanddrain.com",
+      "baselineNames": [
+        "Quality Septic LLC"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://qualitysepticanddrain.com/",
+          "checkedAt": "2026-12-24T22:52:02+00:00",
+          "status": 200,
+          "final": "https://qualitysepticanddrain.com/",
+          "title": "Quality Septic LLC – Quality Septic Tank Pumping Field Line Installation in Mobile, Al."
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "randrbackhoeseptic.com",
+      "baselineNames": [
+        "R & R Backhoe, Dozer & Discount Septic Tank Service"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.randrbackhoeseptic.com/about-us",
+          "checkedAt": "2026-12-24T22:51:22+00:00",
+          "status": 200,
+          "final": "https://www.randrbackhoeseptic.com/about-us",
+          "title": "Septic Tank Installation & Backhoe Services | R and R Backhoe, Dozer Septic Services | Dothan, AL"
+        },
+        {
+          "url": "https://www.randrbackhoeseptic.com/",
+          "checkedAt": "2026-12-24T22:51:23+00:00",
+          "status": 200,
+          "final": "https://www.randrbackhoeseptic.com/",
+          "title": "Septic Tank Installation & Repair | R and R Backhoe, Dozer Septic Services | Dothan, AL"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "reliablegarages.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://www.reliablegarages.com/about",
+          "checkedAt": "2026-12-24T22:57:12+00:00",
+          "status": 200,
+          "final": "https://www.reliablegarages.com/about",
+          "title": "About Us | Reliable Garage Doors"
+        }
+      ],
+      "outcomes": [
+        "source_screened_pending_placement_review"
+      ]
+    },
+    {
+      "domain": "reliefwindows.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://reliefwindows.com/shutters/",
+          "checkedAt": "2026-12-24T22:53:15+00:00",
+          "status": 403,
+          "final": "https://reliefwindows.com/shutters/",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "outcomes": [
+        "source_screened_pending_placement_review"
+      ]
+    },
+    {
+      "domain": "retailfixit.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://www.retailfixit.com/services/national-locksmith",
+          "checkedAt": "2026-12-24T22:51:30+00:00",
+          "status": 200,
+          "final": "https://www.retailfixit.com/services/national-locksmith",
+          "title": "National Commercial Locksmith Services | Retail Fix It"
+        }
+      ],
+      "outcomes": [
+        "historical_recheck"
+      ]
+    },
+    {
+      "domain": "revolutionsmarinegulfcoast.com",
+      "baselineNames": [
+        "Revolutions Marine"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://revolutionsmarinegulfcoast.com/mobile-boat-mechanic/",
+          "checkedAt": "2026-12-24T22:51:28+00:00",
+          "status": 200,
+          "final": "https://revolutionsmarinegulfcoast.com/mobile-boat-mechanic/",
+          "title": "Mobile Boat Mechanic | On-site Repairs"
+        },
+        {
+          "url": "https://revolutionsmarinegulfcoast.com/service-area/",
+          "checkedAt": "2026-12-24T22:51:28+00:00",
+          "status": 200,
+          "final": "https://revolutionsmarinegulfcoast.com/service-area/",
+          "title": "Service Area"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "riddickappliancerepair.com",
+      "baselineNames": [
+        "Riddick Appliance Repair LLC"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://riddickappliancerepair.com/",
+          "checkedAt": "2026-12-24T22:51:23+00:00",
+          "status": 403,
+          "final": "https://riddickappliancerepair.com/",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "rivierautilities.com",
+      "baselineNames": [
+        "Riviera Utilities"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://rivierautilities.com/",
+          "checkedAt": "2026-12-24T22:53:12+00:00",
+          "status": 200,
+          "final": "https://rivierautilities.com/",
+          "title": "Riviera Utilities - a utility company serving Baldwin County and South Alabama"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "rogansproappliance.com",
+      "baselineNames": [
+        "Rogan's Pro Appliance Repair"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.rogansproappliance.com/panama-city-appliance-repair",
+          "checkedAt": "2026-12-24T22:53:34+00:00",
+          "status": 200,
+          "final": "https://www.rogansproappliance.com/panama-city-appliance-repair",
+          "title": "Panama City, FL Appliance Repair | Rogan's Pro Appliance Repair"
+        },
+        {
+          "url": "https://www.rogansproappliance.com/pool-services",
+          "checkedAt": "2026-12-24T22:54:28+00:00",
+          "status": 404,
+          "final": "https://www.rogansproappliance.com/pool-services",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://www.rogansproappliance.com/",
+          "checkedAt": "2026-12-24T22:54:28+00:00",
+          "status": 200,
+          "final": "https://www.rogansproappliance.com/",
+          "title": "Appliance Repair in the Florida Panhandle."
+        },
+        {
+          "url": "https://www.rogansproappliance.com/pool-launch-list",
+          "checkedAt": "2026-12-24T22:59:42+00:00",
+          "status": 200,
+          "final": "https://www.rogansproappliance.com/pool-launch-list",
+          "title": "Pool Launch List! | Rogan's Pro Appliance Repair"
+        }
+      ],
+      "outcomes": [
+        "historical_recheck",
+        "historical_website_recheck"
+      ]
+    },
+    {
+      "domain": "rogersappliancerepair.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://www.rogersappliancerepair.com/birmingham-al/",
+          "checkedAt": "2026-12-24T22:51:18+00:00",
+          "status": 200,
+          "final": "https://www.rogersappliancerepair.com/birmingham-al/",
+          "title": "Appliance Repair Birmingham, AL | 205-448-6738 | Rogers Appliance Repair"
+        }
+      ],
+      "outcomes": [
+        "pending_provider_identity"
+      ]
+    },
+    {
+      "domain": "rogersgrantseptic.com",
+      "baselineNames": [
+        "Rogers & Grant Septic Services"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.rogersgrantseptic.com/about",
+          "checkedAt": "2026-12-24T22:52:02+00:00",
+          "status": 200,
+          "final": "https://www.rogersgrantseptic.com/about",
+          "title": "About"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "rollaguard.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://www.rollaguard.com/about-us/",
+          "checkedAt": "2026-12-24T22:57:12+00:00",
+          "status": 200,
+          "final": "https://www.rollaguard.com/about-us",
+          "title": "About Roll A Guard Hurricane Experts in Clearwater, FL phone icon"
+        },
+        {
+          "url": "https://www.rollaguard.com/installation/",
+          "checkedAt": "2026-12-24T22:57:12+00:00",
+          "status": 200,
+          "final": "https://www.rollaguard.com/installation",
+          "title": "Hurricane Shutter Installation in Clearwater, FL phone icon"
+        },
+        {
+          "url": "https://www.rollaguard.com/",
+          "checkedAt": "2026-12-24T22:57:12+00:00",
+          "status": 200,
+          "final": "https://www.rollaguard.com/",
+          "title": "Hurricane Shutters and Screens in Clearwater, FL phone icon"
+        }
+      ],
+      "outcomes": [
+        "verified_service_no_confirmed_gap"
+      ]
+    },
+    {
+      "domain": "rtsallamericangaragedoors.com",
+      "baselineNames": [
+        "RTS All American Garage Doors",
+        "RTS All-American Garage Doors"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.rtsallamericangaragedoors.com/",
+          "checkedAt": "2026-12-24T22:53:14+00:00",
+          "status": 200,
+          "final": "https://www.rtsallamericangaragedoors.com/",
+          "title": "RTS All American Garage Doors - Pensacola Garage Door Company - RTS All-American Garage Doors"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "sarservicesllc.com",
+      "baselineNames": [
+        "SAR SERVICES, LLC"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.sarservicesllc.com/about.html",
+          "checkedAt": "2026-12-24T22:51:26+00:00",
+          "status": 200,
+          "final": "https://www.sarservicesllc.com/about.html",
+          "title": "Appliance Repair Company | Appliance Technicians Mobile  - SAR SERVICES, LLC"
+        },
+        {
+          "url": "https://www.sarservicesllc.com/",
+          "checkedAt": "2026-12-24T22:51:27+00:00",
+          "status": 200,
+          "final": "https://www.sarservicesllc.com/",
+          "title": "SAR SERVICES, LLC - Appliance Repair and Installation Mobile | SAR SERVICES, LLC"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "scenicgroup.com",
+      "baselineNames": [
+        "B & L Vacuum Services"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.scenicgroup.com/",
+          "checkedAt": "2026-12-24T22:51:19+00:00",
+          "status": 200,
+          "final": "https://www.scenicgroup.com/",
+          "title": "Scenic Environmental | Home"
+        },
+        {
+          "url": "https://www.scenicgroup.com/septic.html",
+          "checkedAt": "2026-12-24T22:51:19+00:00",
+          "status": 200,
+          "final": "https://www.scenicgroup.com/septic.html",
+          "title": "Scenic Environmental | Companies | B&L Septic Tank Services"
+        },
+        {
+          "url": "https://www.scenicgroup.com/companies.html",
+          "checkedAt": "2026-12-24T22:51:19+00:00",
+          "status": 200,
+          "final": "https://www.scenicgroup.com/companies.html",
+          "title": "Scenic Environmental | Companies"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "scottsappservice.com",
+      "baselineNames": [
+        "Scott's Appliance Service"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.scottsappservice.com/",
+          "checkedAt": "2026-12-24T22:53:13+00:00",
+          "status": 200,
+          "final": "https://www.scottsappservice.com/",
+          "title": "Home - Scott's Appliance Service"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "searshomeservices.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://www.searshomeservices.com/locations/al/montgomery",
+          "checkedAt": "2026-12-24T22:53:10+00:00",
+          "status": 403,
+          "final": "https://www.searshomeservices.com/locations/al/montgomery",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://www.searshomeservices.com/locations/fl/naples/sears-appliance-repair",
+          "checkedAt": "2026-12-24T22:57:16+00:00",
+          "status": 403,
+          "final": "https://www.searshomeservices.com/locations/fl/naples/sears-appliance-repair",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "outcomes": [
+        "source_screened_pending_placement_review"
+      ]
+    },
+    {
+      "domain": "sensigreen.com",
+      "baselineNames": [
+        "Sensigreen Heating, Cooling & Insulation"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.sensigreen.com/insulation/attic-insulation",
+          "checkedAt": "2026-12-24T22:52:02+00:00",
+          "status": 403,
+          "final": "https://www.sensigreen.com/insulation/attic-insulation",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://www.sensigreen.com/about-us",
+          "checkedAt": "2026-12-24T22:52:02+00:00",
+          "status": 403,
+          "final": "https://www.sensigreen.com/about-us",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "septeksepticpumping.com",
+      "baselineNames": [
+        "Sep-Tek Services"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://septeksepticpumping.com/",
+          "checkedAt": "2026-12-24T22:53:36+00:00",
+          "status": 200,
+          "final": "https://septeksepticpumping.com/",
+          "title": "Sep-Tek Services | Septic Pumping, Repair, Installation"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "servicecare.net",
+      "baselineNames": [
+        "Service Care, Inc."
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.servicecare.net/",
+          "checkedAt": "2026-12-24T22:51:18+00:00",
+          "status": 200,
+          "final": "https://www.servicecare.net/",
+          "title": "Appliance Repair Birmingham AL | Service Care, Inc."
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "shawnsapplianceservices.com",
+      "baselineNames": [
+        "Shawn's Appliance Repair & HVAC Services"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://shawnsapplianceservices.com/faq.html",
+          "checkedAt": "2026-12-24T22:53:11+00:00",
+          "status": 200,
+          "final": "https://shawnsapplianceservices.com/faq.html",
+          "title": "FAQ | Shawn’s Appliance Repair & HVAC Services"
+        },
+        {
+          "url": "https://www.shawnsapplianceservices.com/about.html",
+          "checkedAt": "2026-12-24T22:53:11+00:00",
+          "status": 200,
+          "final": "https://www.shawnsapplianceservices.com/about.html",
+          "title": "About Us | Shawn’s Appliance Repair & HVAC Services"
+        },
+        {
+          "url": "https://shawnsapplianceservices.com/areas.html",
+          "checkedAt": "2026-12-24T22:53:13+00:00",
+          "status": 200,
+          "final": "https://shawnsapplianceservices.com/areas.html",
+          "title": "Service Areas | Shawn’s Appliance Repair & HVAC Services"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "shepardsplumbing.com",
+      "baselineNames": [
+        "Shepard's Plumbing and Septic"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://shepardsplumbing.com/",
+          "checkedAt": "2026-12-24T22:52:02+00:00",
+          "status": 200,
+          "final": "https://shepardsplumbing.com/",
+          "title": "Homepage - Shepard's Plumbing and Septic - Shepard's Plumbing and Septic"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "sherrillpaintandbody.com",
+      "baselineNames": [
+        "Sherrill Paint & Body Co."
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://sherrillpaintandbody.com/collision-repair-birmingham/",
+          "checkedAt": "2026-12-24T22:53:10+00:00",
+          "status": 200,
+          "final": "https://sherrillpaintandbody.com/collision-repair-birmingham/",
+          "title": "Collision Repair Birmingham - Sherrill Paint & Body"
+        },
+        {
+          "url": "https://sherrillpaintandbody.com/auto-body-shop-birmingham/",
+          "checkedAt": "2026-12-24T22:53:10+00:00",
+          "status": 200,
+          "final": "https://sherrillpaintandbody.com/auto-body-shop-birmingham/",
+          "title": "Quality Auto Body Shop Birmingham - Sherrill Paint & Body"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "shoremansmarine.com",
+      "baselineNames": [
+        "Shoreman's Marine"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://shoremansmarine.com/areas-we-serve/",
+          "checkedAt": "2026-12-24T22:51:30+00:00",
+          "status": 200,
+          "final": "https://shoremansmarine.com/areas-we-serve/",
+          "title": "Areas We Serve | Shoreman's Marine"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "shutteraddicts.net",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://www.shutteraddicts.net/services",
+          "checkedAt": "2026-12-24T22:57:12+00:00",
+          "status": 200,
+          "final": "https://www.shutteraddicts.net/services",
+          "title": "STORM PROTECTION | Shutter Addicts LLC"
+        }
+      ],
+      "outcomes": [
+        "source_screened_pending_placement_review"
+      ]
+    },
+    {
+      "domain": "skpumping.com",
+      "baselineNames": [
+        "SK Pumping"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.skpumping.com/",
+          "checkedAt": "2026-12-24T22:57:16+00:00",
+          "status": 200,
+          "final": "https://www.skpumping.com/",
+          "title": "Home"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "southern-homeinspection.com",
+      "baselineNames": [
+        "Southern Home Inspection LLC"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://southern-homeinspection.com/about/",
+          "checkedAt": "2026-12-24T22:57:12+00:00",
+          "status": 200,
+          "final": "https://southern-homeinspection.com/about/",
+          "title": "–  About – Southern Home Inspection LLC"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "southerngaragedoorsllc.com",
+      "baselineNames": [
+        "Southern Garage Doors LLC"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.southerngaragedoorsllc.com/",
+          "checkedAt": "2026-12-24T22:53:30+00:00",
+          "status": 200,
+          "final": "https://www.southerngaragedoorsllc.com/",
+          "title": "Southern Garage Doors LLC / Same Day Garage Door Repair / Serving NW Florida"
+        },
+        {
+          "url": "https://www.southerngaragedoorsllc.com/about-us",
+          "checkedAt": "2026-12-24T22:53:30+00:00",
+          "status": 200,
+          "final": "https://www.southerngaragedoorsllc.com/about-us",
+          "title": "Southern Garage Doors LLC / All Garage Door Services"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "southernlakesmarineservices.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://www.southernlakesmarineservices.com/",
+          "checkedAt": "2026-12-24T22:57:09+00:00",
+          "status": 404,
+          "final": "https://www.southernlakesmarineservices.com/",
+          "error": "HTTP Error 404: Not Found"
+        }
+      ],
+      "outcomes": [
+        "pending_official_site"
+      ]
+    },
+    {
+      "domain": "southernmarinebr.wixsite.com",
+      "baselineNames": [
+        "Southern Marine Specialists LLC"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://southernmarinebr.wixsite.com/southernmarine",
+          "checkedAt": "2026-12-24T22:51:24+00:00",
+          "status": 200,
+          "final": "https://southernmarinebr.wixsite.com/southernmarine",
+          "title": "SOUTHERN MARINE SPECIALISTS, LLC"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "speedyappliance.com",
+      "baselineNames": [
+        "Always Speedy Appliance Service"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.speedyappliance.com/areas/naples",
+          "checkedAt": "2026-12-24T22:57:15+00:00",
+          "status": 200,
+          "final": "https://www.speedyappliance.com/areas/naples",
+          "title": "Naples Appliance Repair: Downtown to Pelican Bay | Speedy"
+        },
+        {
+          "url": "https://www.speedyappliance.com/",
+          "checkedAt": "2026-12-24T22:57:16+00:00",
+          "status": 200,
+          "final": "https://www.speedyappliance.com/",
+          "title": "Appliance Repair Naples FL | Speedy Appliance Service"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "srq-appliancerepair.com",
+      "baselineNames": [
+        "SRQ Appliance Repair"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://srq-appliancerepair.com/about-us/",
+          "checkedAt": "2026-12-24T22:53:18+00:00",
+          "status": 200,
+          "final": "https://srq-appliancerepair.com/about-us/",
+          "title": "About Us: Professional Appliance Repair Services | SRQ Appliance Repair"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "starkexterminators.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://www.starkexterminators.com/florida/panama-city-service-center",
+          "checkedAt": "2026-12-24T22:53:30+00:00",
+          "status": 200,
+          "final": "https://www.starkexterminators.com/florida/panama-city-service-center",
+          "title": "Panama City, FL Pest Control: Stark Exterminators"
+        }
+      ],
+      "outcomes": [
+        "source_screened_pending_placement_review"
+      ]
+    },
+    {
+      "domain": "sterlinginspectionservices.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://www.sterlinginspectionservices.com/",
+          "checkedAt": "2026-12-24T22:57:13+00:00",
+          "status": 200,
+          "final": "https://www.sterlinginspectionservices.com/",
+          "title": "Home Inspector | Birmingham, AL | Sterling Home Inspection, LLC"
+        }
+      ],
+      "outcomes": [
+        "live_verified"
+      ]
+    },
+    {
+      "domain": "storm-solutions.net",
+      "baselineNames": [
+        "Storm Solutions"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.storm-solutions.net/",
+          "checkedAt": "2026-12-24T22:53:18+00:00",
+          "status": 403,
+          "final": "https://www.storm-solutions.net/",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://www.storm-solutions.net/service-area/windows-doors-fort-myers-fl/",
+          "checkedAt": "2026-12-24T22:53:18+00:00",
+          "status": 403,
+          "final": "https://www.storm-solutions.net/service-area/windows-doors-fort-myers-fl/",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "stormshielder.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://stormshielder.com/about-us-stormshielder/",
+          "checkedAt": "2026-12-24T22:57:12+00:00",
+          "status": 200,
+          "final": "https://stormshielder.com/about-us-stormshielder/",
+          "title": "About Us Storm Shielder Tampa Hurricane Protection Products"
+        }
+      ],
+      "outcomes": [
+        "source_screened_pending_placement_review"
+      ]
+    },
+    {
+      "domain": "stormshutterwarehouse.com",
+      "baselineNames": [
+        "Storm Shutter Warehouse"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.stormshutterwarehouse.com/impact-windows",
+          "checkedAt": "2026-12-24T22:53:18+00:00",
+          "status": 200,
+          "final": "https://www.stormshutterwarehouse.com/impact-windows",
+          "title": "Impact Windows | Fort Myers, FL | Storm Shutter Warehouse"
+        },
+        {
+          "url": "https://www.stormshutterwarehouse.com/",
+          "checkedAt": "2026-12-24T22:53:18+00:00",
+          "status": 200,
+          "final": "https://www.stormshutterwarehouse.com/",
+          "title": "Hurricane Shutters | Fort Myers, FL | Storm Shutter Warehouse"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "sunmillworks.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://www.sunmillworks.com/",
+          "checkedAt": "2026-12-24T22:53:15+00:00",
+          "status": 200,
+          "final": "https://www.sunmillworks.com/",
+          "title": "Sun Millworks Baton Rouge - Doors, Windows, Shutters & More"
+        }
+      ],
+      "outcomes": [
+        "source_screened_pending_placement_review"
+      ]
+    },
+    {
+      "domain": "sunshinestatewindows.com",
+      "baselineNames": [
+        "Sunshine State Hurricane Protection"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.sunshinestatewindows.com/",
+          "checkedAt": "2026-12-24T22:53:18+00:00",
+          "status": 200,
+          "final": "https://www.sunshinestatewindows.com/",
+          "title": "Sunshine State Hurricane Protection: Impact Windows & Doors"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "suntech-fl.com",
+      "baselineNames": [
+        "SunTech Appliance Repair"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.suntech-fl.com/naples-appliance-repair/",
+          "checkedAt": "2026-12-24T22:57:15+00:00",
+          "status": 200,
+          "final": "https://www.suntech-fl.com/naples-appliance-repair/",
+          "title": "Appliance Repair in Naples, FL | SUNTECH"
+        },
+        {
+          "url": "https://www.suntech-fl.com/contact-us/",
+          "checkedAt": "2026-12-24T22:57:16+00:00",
+          "status": 200,
+          "final": "https://www.suntech-fl.com/contact-us/",
+          "title": "Contact Us: Fort Myers & Bonita Springs | SUNTECH"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "superiorgaragedoorsatlanta.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://superiorgaragedoorsatlanta.com/",
+          "checkedAt": "2026-12-24T22:57:09+00:00",
+          "status": 406,
+          "final": "https://superiorgaragedoorsatlanta.com/",
+          "error": "HTTP Error 406: Not Acceptable"
+        }
+      ],
+      "outcomes": [
+        "source_screened_pending_placement_review"
+      ]
+    },
+    {
+      "domain": "superiorsepticsewer.com",
+      "baselineNames": [
+        "Superior Septic Sewer"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.superiorsepticsewer.com/septic-tank-repair-maintenance",
+          "checkedAt": "2026-12-24T22:51:15+00:00",
+          "status": 200,
+          "final": "https://www.superiorsepticsewer.com/septic-tank-repair-maintenance",
+          "title": "Septic Tank Repairs | Septic Maintenance | Panama City, FL"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "takeovamobiledetailing.com",
+      "baselineNames": [
+        "Take Ova Mobile Detailing"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.takeovamobiledetailing.com/abouttakeovamobilecarwash",
+          "checkedAt": "2026-12-24T22:52:02+00:00",
+          "status": 200,
+          "final": "https://www.takeovamobiledetailing.com/abouttakeovamobilecarwash",
+          "title": "About Take Ova Mobile Car Wash |  Take Ova Detailing"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "tallyfenceanddeck.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://tallyfenceanddeck.com/services",
+          "checkedAt": "2026-12-24T22:57:09+00:00",
+          "status": 200,
+          "final": "https://tallyfenceanddeck.com/services",
+          "title": "Tallahassee Fence and Deck, LLC"
+        },
+        {
+          "url": "https://tallyfenceanddeck.com/about-us",
+          "checkedAt": "2026-12-24T22:57:46+00:00",
+          "status": 200,
+          "final": "https://tallyfenceanddeck.com/about-us",
+          "title": "About Us"
+        },
+        {
+          "url": "https://tallyfenceanddeck.com/contact-us",
+          "checkedAt": "2026-12-24T22:57:46+00:00",
+          "status": 200,
+          "final": "https://tallyfenceanddeck.com/contact-us",
+          "title": "Tallahassee Fence and Deck, LLC"
+        }
+      ],
+      "outcomes": [
+        "live_verified"
+      ]
+    },
+    {
+      "domain": "tampahurricaneshutters.com",
+      "baselineNames": [
+        "Florida Hurricane Shutters"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://tampahurricaneshutters.com/about/",
+          "checkedAt": "2026-12-24T22:57:12+00:00",
+          "status": 200,
+          "final": "https://tampahurricaneshutters.com/about/",
+          "title": "Your Hurricane Protection Partner - Florida Hurricane Shutters for Homes & Businesses"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "thatgaragedoorguyllc.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://www.thatgaragedoorguyllc.com/",
+          "checkedAt": "2026-12-24T22:53:14+00:00",
+          "status": 404,
+          "final": "https://www.thatgaragedoorguyllc.com/",
+          "error": "HTTP Error 404: Not Found"
+        }
+      ],
+      "outcomes": [
+        "source_screened_pending_placement_review"
+      ]
+    },
+    {
+      "domain": "thecrownplumbing.com",
+      "baselineNames": [
+        "Crown Plumbing"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.thecrownplumbing.com/",
+          "checkedAt": "2026-12-24T22:52:02+00:00",
+          "status": 200,
+          "final": "https://www.thecrownplumbing.com/",
+          "title": "Crown Plumbing | #1 Crestview Plumber"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "theflooringauthority.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://www.theflooringauthority.com/",
+          "checkedAt": "2026-12-24T22:53:30+00:00",
+          "status": 200,
+          "final": "https://www.theflooringauthority.com/",
+          "title": "The Flooring Authority"
+        }
+      ],
+      "outcomes": [
+        "source_screened_pending_placement_review"
+      ]
+    },
+    {
+      "domain": "tierceplumbingandseptic.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://tierceplumbingandseptic.com/",
+          "checkedAt": "2026-12-24T22:51:19+00:00",
+          "status": 503,
+          "final": "https://tierceplumbingandseptic.com/",
+          "error": "HTTP Error 503: Service Unavailable"
+        },
+        {
+          "url": "https://tierceplumbingandseptic.com/contact",
+          "checkedAt": "2026-12-24T22:51:19+00:00",
+          "status": 503,
+          "final": "https://tierceplumbingandseptic.com/contact",
+          "error": "HTTP Error 503: Service Unavailable"
+        }
+      ],
+      "outcomes": [
+        "source_screened_pending_placement_review"
+      ]
+    },
+    {
+      "domain": "trinityfencingcompany.com",
+      "baselineNames": [
+        "Trinity Fencing"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.trinityfencingcompany.com/services/",
+          "checkedAt": "2026-12-24T22:52:02+00:00",
+          "status": 200,
+          "final": "https://trinityfencingcompany.com/services/",
+          "title": "Professional Fence Installation Services"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "tropicguardcorp.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://www.tropicguardcorp.com/",
+          "checkedAt": "2026-12-24T22:57:12+00:00",
+          "status": 200,
+          "final": "https://www.tropicguardcorp.com/",
+          "title": "TropicGuard Window Replacement Pinellas Hurricance Shutters Tampa Bay"
+        }
+      ],
+      "outcomes": [
+        "source_screened_pending_placement_review"
+      ]
+    },
+    {
+      "domain": "tvandappliancetechofmobile.com",
+      "baselineNames": [
+        "Appliance Tech of Mobile"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.tvandappliancetechofmobile.com/",
+          "checkedAt": "2026-12-24T22:51:26+00:00",
+          "status": 200,
+          "final": "https://www.tvandappliancetechofmobile.com/",
+          "title": "Appliance Repair Service | Appliancetech Of Mobile | Mobile"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "urbangateconstruction.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://urbangateconstruction.com/",
+          "checkedAt": "2026-12-24T22:51:32+00:00",
+          "status": 503,
+          "final": "https://urbangateconstruction.com/",
+          "error": "HTTP Error 503: Service Unavailable"
+        }
+      ],
+      "outcomes": [
+        "pending_official_site"
+      ]
+    },
+    {
+      "domain": "usinhomeservices.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://www.usinhomeservices.com/louisiana/batonrogue",
+          "checkedAt": "2026-12-24T22:51:25+00:00",
+          "status": 200,
+          "final": "https://www.usinhomeservices.com/louisiana",
+          "title": "Appliance Repair in Louisiana | US In Home Services"
+        }
+      ],
+      "outcomes": [
+        "rejected_national_scope"
+      ]
+    },
+    {
+      "domain": "villageparkdoors.com",
+      "baselineNames": [
+        "Village Park Doors LLC"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://villageparkdoors.com/",
+          "checkedAt": "2026-12-24T22:57:09+00:00",
+          "status": 200,
+          "final": "https://villageparkdoors.com/",
+          "title": "Garage Door Repair Services | Village Park Doors"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "wareappliancerepair.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://www.wareappliancerepair.com/",
+          "checkedAt": "2026-12-24T22:53:10+00:00",
+          "status": 200,
+          "final": "https://www.wareappliancerepair.com/",
+          "title": "Same-Day Appliance Service | Call Today! | Ware Appliance Repair"
+        },
+        {
+          "url": "https://www.wareappliancerepair.com/service-area/",
+          "checkedAt": "2026-12-24T22:53:52+00:00",
+          "status": 200,
+          "final": "https://www.wareappliancerepair.com/service-area/",
+          "title": "Service Area | Ware Appliance Repair"
+        }
+      ],
+      "outcomes": [
+        "rejected_intermediary"
+      ]
+    },
+    {
+      "domain": "water-removal-pros.com",
+      "baselineNames": [
+        "Water Removal Pros"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.water-removal-pros.com/",
+          "checkedAt": "2026-12-24T22:51:25+00:00",
+          "status": 200,
+          "final": "https://www.water-removal-pros.com/",
+          "title": "Home | Water Removal Pros"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "watersportscentral.com",
+      "baselineNames": [
+        "WaterSports Central"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.watersportscentral.com/dothan-al-mobile-boat-repair-service/",
+          "checkedAt": "2026-12-24T22:57:09+00:00",
+          "status": 403,
+          "final": "https://www.watersportscentral.com/dothan-al-mobile-boat-repair-service/",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "outcomes": [
+        "pending_official_content"
+      ]
+    },
+    {
+      "domain": "waynepickleseptictank.com",
+      "baselineNames": [
+        "Wayne Pickle Septic Tank"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.waynepickleseptictank.com/",
+          "checkedAt": "2026-12-24T22:51:19+00:00",
+          "status": 200,
+          "final": "https://www.waynepickleseptictank.com/",
+          "title": "Septic Systems | Birmingham, AL | Wayne Pickle Septic Tank Silhouette of a tanker truck. Black award ribbon icon. Person with stars around head, symbolizing recognition or achievement. Black location pin icon with farm silhouette within a circle on a white background. Handshake icon with a shield and a checkmark, symbolizing trust and agreement. A calendar and stopwatch with a check mark, indicating scheduled or completed time. Paint bucket with a roller brush. Icon of a building with a fire next to it, connected to a pipe. Black and white icon of plumbing pipes and a valve. Black silhouette of a water filtration system, depicting inflow and outflow of water. A pipe emptying into water, likely indicating pollution or waste disposal. Three overlapping speech bubbles with dots. Contact Us"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "westfloridayacht.com",
+      "baselineNames": [
+        "West Florida Yacht & Marine"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://westfloridayacht.com/",
+          "checkedAt": "2026-12-24T22:52:02+00:00",
+          "status": 200,
+          "final": "https://westfloridayacht.com/",
+          "title": "West Florida Yacht & Marine, LLC"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "windowprosnwfl.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://windowprosnwfl.com/",
+          "checkedAt": "2026-12-24T22:57:16+00:00",
+          "status": 404,
+          "final": "https://windowprosnwfl.com/",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://windowprosnwfl.com/faq/",
+          "checkedAt": "2026-12-24T22:53:07+00:00",
+          "status": 200,
+          "final": "https://windowprosnwfl.com/faq/",
+          "title": "Window & Door Replacement FAQ | Window Pros of NWFL"
+        },
+        {
+          "url": "https://windowprosnwfl.com/about-us/",
+          "checkedAt": "2026-12-24T22:53:21+00:00",
+          "status": 200,
+          "final": "https://windowprosnwfl.com/about-us/",
+          "title": "About Us - Window Pros of NWFL"
+        },
+        {
+          "url": "https://windowprosnwfl.com/services/",
+          "checkedAt": "2026-12-24T22:53:21+00:00",
+          "status": 404,
+          "final": "https://windowprosnwfl.com/services/",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://windowprosnwfl.com/service-areas/",
+          "checkedAt": "2026-12-24T22:53:21+00:00",
+          "status": 200,
+          "final": "https://windowprosnwfl.com/service-areas/",
+          "title": "Service Areas - Window Pros of NWFL"
+        },
+        {
+          "url": "https://windowprosnwfl.com/contact/",
+          "checkedAt": "2026-12-24T22:53:21+00:00",
+          "status": 200,
+          "final": "https://windowprosnwfl.com/contact/",
+          "title": "Contact - Window Pros of NWFL"
+        },
+        {
+          "url": "https://windowprosnwfl.com/vinyl-windows/",
+          "checkedAt": "2026-12-24T22:53:52+00:00",
+          "status": 404,
+          "final": "https://windowprosnwfl.com/vinyl-windows/",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://windowprosnwfl.com/crestview-fl/",
+          "checkedAt": "2026-12-24T22:53:52+00:00",
+          "status": 404,
+          "final": "https://windowprosnwfl.com/crestview-fl/",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://windowprosnwfl.com/services/vinyl-windows/",
+          "checkedAt": "2026-12-24T22:54:28+00:00",
+          "status": 200,
+          "final": "https://windowprosnwfl.com/services/vinyl-windows/",
+          "title": "Impact Vinyl Replacement Windows in the Florida Panhandle | Window Pros of NWFL"
+        }
+      ],
+      "outcomes": [
+        "live_verified",
+        "verified_service_no_confirmed_gap"
+      ]
+    },
+    {
+      "domain": "windowworldpanamacity.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://www.windowworldpanamacity.com/category/impact",
+          "checkedAt": "2026-12-24T22:57:16+00:00",
+          "status": 200,
+          "final": "https://www.windowworldpanamacity.com/category/impact",
+          "title": "Hurricane Impact Products Panama City FL | Window World of Panama City"
+        }
+      ],
+      "outcomes": [
+        "source_screened_pending_placement_review"
+      ]
+    },
+    {
+      "domain": "wrightappliancerepair.com",
+      "baselineNames": [
+        "Wright Appliance Repair"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.wrightappliancerepair.com/",
+          "checkedAt": "2026-12-24T22:53:07+00:00",
+          "status": 200,
+          "final": "https://www.wrightappliancerepair.com/",
+          "title": "Same-Day Appliance Service | Wright Appliance Repair"
+        },
+        {
+          "url": "https://www.wrightappliancerepair.com/montgomery-al/",
+          "checkedAt": "2026-12-24T22:53:07+00:00",
+          "status": 200,
+          "final": "https://www.wrightappliancerepair.com/montgomery-al/",
+          "title": "Appliance Repair Montgomery, AL | 334-339-7314 | Wright Appliance Repair"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "xtremefl.com",
+      "baselineNames": [
+        "Xtreme Plumbing & Septic"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.xtremefl.com/service-area",
+          "checkedAt": "2026-12-24T22:51:15+00:00",
+          "status": 200,
+          "final": "https://www.xtremefl.com/service-area",
+          "title": "Service Area | Xtreme, FL | Northwest, FL | Baldwin, AL"
+        }
+      ],
+      "outcomes": [
+        "baseline_domain_match"
+      ]
+    },
+    {
+      "domain": "yellowfinoceansports.com",
+      "baselineNames": [],
+      "sourceChecks": [
+        {
+          "url": "https://www.yellowfinoceansports.com/contact/",
+          "checkedAt": "2026-12-24T22:51:30+00:00",
+          "status": 200,
+          "final": "https://www.yellowfinoceansports.com/contact/",
+          "title": "Contact Us | Yellowfin Ocean Sports"
+        }
+      ],
+      "outcomes": [
+        "source_screened_pending_placement_review"
+      ]
+    }
+  ]
+}

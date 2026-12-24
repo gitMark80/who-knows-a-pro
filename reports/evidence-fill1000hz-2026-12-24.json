@@ -1,0 +1,148 @@
+{
+  "baselineCommit": "ac608758184f6528e0b2c889252e513c16e55863",
+  "baselineTree": "7f7dd0880e5fbbae63e1129be48a5fc7871e0d23",
+  "releases": [
+    {
+      "commit": "4169c27347858b413b4a22fb1d53a62d7f17fbaa",
+      "deploymentState": "READY",
+      "deploymentId": "dpl_FvvvWC2Av55nVe1s614ykua25BFe",
+      "actionId": 51682187954,
+      "checkStatus": "success"
+    },
+    {
+      "commit": "9fe311d58d3f5cc61332c759126472bde1c9daeb",
+      "deploymentState": "READY",
+      "deploymentId": "dpl_EZbEr4zCCzk7etTX62NkxfoFztWD",
+      "actionId": 51682564051,
+      "checkStatus": "success"
+    }
+  ],
+  "runDate": "2026-12-24",
+  "recordedAt": "2026-12-24T23:03:33+00:00",
+  "publicationStatus": "live_verified",
+  "previousCheckpoint": "reports/progress-fill1000hy-2026-12-24.md",
+  "catalog": {
+    "cities": 40,
+    "visibleCategories": 28,
+    "hiddenCategories": 12
+  },
+  "baselineSeedRows": 19375,
+  "summary": {
+    "newBusinessesLiveVerified": 10,
+    "newBusinessPlacements": 10,
+    "existingBusinessPlacements": 2,
+    "targetNewBusinesses": 1000,
+    "shortfall": 990,
+    "committedPlacements": 12,
+    "deployedPlacements": 12,
+    "liveVerifiedPlacements": 12,
+    "awaitingDeployment": 0,
+    "awaitingLiveVerification": 0,
+    "nationalRemovals": 0,
+    "researchedCandidateIdentities": 43,
+    "candidatePlacementDecisions": 44,
+    "pendingThisRun": 16,
+    "pendingQueue": 390,
+    "checkedDomains": 231,
+    "unresolvedScreenedDomains": 39,
+    "newHistoricalFlags": 0,
+    "recheckedHistoricalFlags": 10
+  },
+  "coverage": {
+    "start": {
+      "publicPages": 1120,
+      "displayAt20": 351,
+      "displayBelow": 769,
+      "displayEmpty": 0,
+      "displayDeficit": 5025,
+      "qualifyingAt20": 0,
+      "qualifyingBelow": 829,
+      "qualifyingEmpty": 1,
+      "unknownExact": 1112,
+      "qualifyingMinimumDeficit": 5489
+    },
+    "current": {
+      "publicPages": 1120,
+      "displayAt20": 352,
+      "displayBelow": 768,
+      "displayEmpty": 0,
+      "displayDeficit": 5016,
+      "qualifyingAt20": 0,
+      "qualifyingBelow": 825,
+      "qualifyingEmpty": 1,
+      "unknownExact": 1112,
+      "qualifyingMinimumDeficit": 5478
+    },
+    "exactQualifyingDeficit": null,
+    "unattributedDisplayDeltas": []
+  },
+  "nationalSearchChecks": {
+    "https://whoknowsapro.com/api/business-search?q=Retail+Fix+It": {
+      "url": "https://whoknowsapro.com/api/business-search?q=Retail+Fix+It",
+      "checkedAt": "2026-12-24T22:51:30+00:00",
+      "status": 200,
+      "final": "https://whoknowsapro.com/api/business-search?q=Retail+Fix+It",
+      "matches": []
+    },
+    "https://whoknowsapro.com/api/business-search?q=Command7": {
+      "url": "https://whoknowsapro.com/api/business-search?q=Command7",
+      "checkedAt": "2026-12-24T22:51:31+00:00",
+      "status": 200,
+      "final": "https://whoknowsapro.com/api/business-search?q=Command7",
+      "matches": []
+    },
+    "https://whoknowsapro.com/api/business-search?q=Gerber+Collision": {
+      "url": "https://whoknowsapro.com/api/business-search?q=Gerber+Collision",
+      "checkedAt": "2026-12-24T22:51:31+00:00",
+      "status": 200,
+      "final": "https://whoknowsapro.com/api/business-search?q=Gerber+Collision",
+      "matches": []
+    },
+    "https://whoknowsapro.com/api/business-search?q=Mr+Appliance": {
+      "url": "https://whoknowsapro.com/api/business-search?q=Mr+Appliance",
+      "checkedAt": "2026-12-24T22:51:31+00:00",
+      "status": 200,
+      "final": "https://whoknowsapro.com/api/business-search?q=Mr+Appliance",
+      "matches": [
+        "Mr. Fixer Appliance Repair",
+        "Mr. Shark Appliance Repair"
+      ]
+    },
+    "https://whoknowsapro.com/api/business-search?q=Classic+Collision": {
+      "url": "https://whoknowsapro.com/api/business-search?q=Classic+Collision",
+      "checkedAt": "2026-12-24T22:51:31+00:00",
+      "status": 200,
+      "final": "https://whoknowsapro.com/api/business-search?q=Classic+Collision",
+      "matches": []
+    },
+    "https://whoknowsapro.com/api/business-search?q=ProLift+Garage+Doors": {
+      "url": "https://whoknowsapro.com/api/business-search?q=ProLift+Garage+Doors",
+      "checkedAt": "2026-12-24T22:53:22+00:00",
+      "status": 200,
+      "final": "https://whoknowsapro.com/api/business-search?q=ProLift+Garage+Doors",
+      "matches": []
+    },
+    "https://whoknowsapro.com/api/business-search?q=OGD+Overhead+Garage+Door": {
+      "url": "https://whoknowsapro.com/api/business-search?q=OGD+Overhead+Garage+Door",
+      "checkedAt": "2026-12-24T22:53:22+00:00",
+      "status": 200,
+      "final": "https://whoknowsapro.com/api/business-search?q=OGD+Overhead+Garage+Door",
+      "matches": []
+    },
+    "https://whoknowsapro.com/api/business-search?q=All+Four+Seasons+Garage+Doors": {
+      "url": "https://whoknowsapro.com/api/business-search?q=All+Four+Seasons+Garage+Doors",
+      "checkedAt": "2026-12-24T22:59:42+00:00",
+      "status": 200,
+      "final": "https://whoknowsapro.com/api/business-search?q=All+Four+Seasons+Garage+Doors",
+      "matches": []
+    },
+    "https://whoknowsapro.com/api/business-search?q=Precision+Garage+Door": {
+      "url": "https://whoknowsapro.com/api/business-search?q=Precision+Garage+Door",
+      "checkedAt": "2026-12-24T22:59:42+00:00",
+      "status": 200,
+      "final": "https://whoknowsapro.com/api/business-search?q=Precision+Garage+Door",
+      "matches": []
+    }
+  },
+  "nextRun": "Start from latest main and replay the candidate and historical ledger upserts. Compare the fresh public audit with the checkpoint CSV."
+}

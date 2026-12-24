@@ -1,0 +1,612 @@
+{
+  "baselineCommit": "ac608758184f6528e0b2c889252e513c16e55863",
+  "previousLedger": "reports/historical-flags-fill1000hy-2026-12-24.json",
+  "checkedAt": "2026-12-24T23:03:33+00:00",
+  "mergeRule": "Upsert the flags by normalized business name, city, category and domain. Omitted entries inherit the referenced ledger state.",
+  "newFlags": 0,
+  "recheckedHistoricalFlags": 10,
+  "flags": [
+    {
+      "name": "Garage Door Guru LLC",
+      "city": "fort-walton-beach-fl",
+      "category": "garage-door-repair",
+      "domain": "garagedoorgurullc.com",
+      "reasons": [
+        "website_recheck_blocked",
+        "official_website_unconfirmed"
+      ],
+      "note": "Official homepage and About pages returned HTTP 503. The placement is visible, and its official website cannot be verified until a service page loads.",
+      "sourceUrls": [
+        "https://garagedoorgurullc.com/",
+        "https://garagedoorgurullc.com/about-us/"
+      ],
+      "directoryHttpStatus": 200,
+      "officialHttpStatus": 503,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": true,
+      "checkedAt": "2026-12-24",
+      "latestOfficialRecheck": {
+        "date": "2026-12-17",
+        "checks": [
+          {
+            "source": "https://garagedoorgurullc.com/about-us/",
+            "status": 503,
+            "final": "https://garagedoorgurullc.com/about-us/"
+          }
+        ]
+      },
+      "mainSlug": "garage-door-guru-llc",
+      "officialCheck": {
+        "url": "https://garagedoorgurullc.com/",
+        "final": "https://garagedoorgurullc.com/",
+        "status": 503,
+        "title": "",
+        "checkedAt": "2026-12-21T04:56:44.457003+00:00"
+      },
+      "directoryListingUrls": [
+        "https://whoknowsapro.com/business/garage-door-guru-llc"
+      ],
+      "publicCategoryCheck": {
+        "status": 200,
+        "url": "https://whoknowsapro.com/fort-walton-beach-fl/garage-door-repair"
+      },
+      "latestOfficialChecks": [
+        {
+          "url": "https://garagedoorgurullc.com/",
+          "checkedAt": "2026-12-24T22:52:02+00:00",
+          "status": 503,
+          "final": "https://garagedoorgurullc.com/",
+          "error": "HTTP Error 503: Service Unavailable"
+        },
+        {
+          "url": "https://garagedoorgurullc.com/about-us/",
+          "checkedAt": "2026-12-24T22:52:07+00:00",
+          "status": 503,
+          "final": "https://garagedoorgurullc.com/about-us/",
+          "error": "HTTP Error 503: Service Unavailable"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/fort-walton-beach-fl/garage-door-repair",
+          "checkedAt": "2026-12-24T22:54:28+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/fort-walton-beach-fl/garage-door-repair",
+          "title": "Garage door repair in Fort Walton Beach, FL | Who Knows a Pro?"
+        }
+      ]
+    },
+    {
+      "name": "Salty Waters Marine",
+      "city": "crestview-fl",
+      "category": "marine-services",
+      "domain": "393marinerepair.com",
+      "reasons": [
+        "official_website_unconfirmed"
+      ],
+      "note": "The official home and services routes were rechecked. The prior availability concern persists.",
+      "sourceUrls": [
+        "https://www.393marinerepair.com/",
+        "https://www.393marinerepair.com/mobile-services",
+        "https://393marinerepair.com/",
+        "https://whoknowsapro.com/crestview-fl/marine-services"
+      ],
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": true,
+      "checkedAt": "2026-12-24",
+      "officialHttpStatus": 502,
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.393marinerepair.com/",
+          "checkedAt": "2026-12-24T22:51:32+00:00",
+          "status": 502,
+          "final": "https://www.393marinerepair.com/",
+          "error": "HTTP Error 502: Bad Gateway"
+        },
+        {
+          "url": "https://www.393marinerepair.com/mobile-services",
+          "checkedAt": "2026-12-24T22:59:42+00:00",
+          "status": 502,
+          "final": "https://www.393marinerepair.com/mobile-services",
+          "error": "HTTP Error 502: Bad Gateway"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/crestview-fl/marine-services",
+          "checkedAt": "2026-12-24T22:59:42+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/crestview-fl/marine-services",
+          "title": "Marine services in Crestview, FL | Who Knows a Pro?"
+        }
+      ]
+    },
+    {
+      "name": "Salty Waters Marine",
+      "city": "destin-fl",
+      "category": "marine-services",
+      "domain": "393marinerepair.com",
+      "reasons": [
+        "official_website_unconfirmed"
+      ],
+      "sourceUrls": [
+        "https://www.393marinerepair.com/",
+        "https://www.393marinerepair.com/mobile-services",
+        "https://393marinerepair.com/"
+      ],
+      "note": "The official home and services routes were rechecked. The prior availability concern persists.",
+      "checkedAt": "2026-12-24",
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": true,
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.393marinerepair.com/",
+          "checkedAt": "2026-12-24T22:51:32+00:00",
+          "status": 502,
+          "final": "https://www.393marinerepair.com/",
+          "error": "HTTP Error 502: Bad Gateway"
+        },
+        {
+          "url": "https://www.393marinerepair.com/mobile-services",
+          "checkedAt": "2026-12-24T22:59:42+00:00",
+          "status": 502,
+          "final": "https://www.393marinerepair.com/mobile-services",
+          "error": "HTTP Error 502: Bad Gateway"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/destin-fl/marine-services",
+          "checkedAt": "2026-12-24T22:59:42+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/destin-fl/marine-services",
+          "title": "Marine services in Destin, FL | Who Knows a Pro?"
+        }
+      ]
+    },
+    {
+      "name": "Salty Waters Marine",
+      "city": "fort-walton-beach-fl",
+      "category": "marine-services",
+      "domain": "393marinerepair.com",
+      "reasons": [
+        "official_website_unconfirmed"
+      ],
+      "sourceUrls": [
+        "https://www.393marinerepair.com/",
+        "https://www.393marinerepair.com/mobile-services",
+        "https://393marinerepair.com/"
+      ],
+      "note": "The official home and services routes were rechecked. The prior availability concern persists.",
+      "checkedAt": "2026-12-24",
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": true,
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.393marinerepair.com/",
+          "checkedAt": "2026-12-24T22:51:32+00:00",
+          "status": 502,
+          "final": "https://www.393marinerepair.com/",
+          "error": "HTTP Error 502: Bad Gateway"
+        },
+        {
+          "url": "https://www.393marinerepair.com/mobile-services",
+          "checkedAt": "2026-12-24T22:59:42+00:00",
+          "status": 502,
+          "final": "https://www.393marinerepair.com/mobile-services",
+          "error": "HTTP Error 502: Bad Gateway"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/fort-walton-beach-fl/marine-services",
+          "checkedAt": "2026-12-24T22:59:42+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/fort-walton-beach-fl/marine-services",
+          "title": "Marine services in Fort Walton Beach, FL | Who Knows a Pro?"
+        }
+      ]
+    },
+    {
+      "name": "Economy Appliance Heat & Air",
+      "city": "destin-fl",
+      "category": "appliance-repair",
+      "domain": "economyapplianceheatandair.com",
+      "reasons": [
+        "website_recheck_blocked"
+      ],
+      "note": "The listed domain returned HTTP 403. A legacy hosted site names the operator and another apparent domain contains unrelated content. The official current destination is pending review.",
+      "sourceUrls": [
+        "https://economyapplianceheatandair.com/",
+        "https://economyaha.weebly.com/",
+        "https://www.economyaha.com/",
+        "https://whoknowsapro.com/destin-fl/appliance-repair"
+      ],
+      "directoryHttpStatus": 200,
+      "officialHttpStatus": 403,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-24",
+      "latestOfficialChecks": [
+        {
+          "url": "https://economyapplianceheatandair.com/",
+          "checkedAt": "2026-12-24T22:54:28+00:00",
+          "status": 403,
+          "final": "https://economyapplianceheatandair.com/",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://economyaha.weebly.com/",
+          "checkedAt": "2026-12-24T22:53:11+00:00",
+          "status": 200,
+          "final": "https://economyaha.weebly.com/",
+          "title": "Home"
+        },
+        {
+          "url": "https://www.economyaha.com/",
+          "checkedAt": "2026-12-24T22:53:52+00:00",
+          "status": 200,
+          "final": "https://economyaha.com/",
+          "title": "Legitimate Online Casinos: 15 Tested 2026"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/destin-fl/appliance-repair",
+          "checkedAt": "2026-12-24T22:59:42+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/destin-fl/appliance-repair",
+          "title": "Appliance repair in Destin, FL | Who Knows a Pro?"
+        }
+      ]
+    },
+    {
+      "name": "Economy Appliance Heat & Air",
+      "city": "fort-walton-beach-fl",
+      "category": "appliance-repair",
+      "domain": "economyapplianceheatandair.com",
+      "reasons": [
+        "website_recheck_blocked"
+      ],
+      "note": "The listed domain returned HTTP 403. A legacy hosted site names the operator and another apparent domain contains unrelated content. The official current destination is pending review.",
+      "sourceUrls": [
+        "https://economyapplianceheatandair.com/",
+        "https://economyaha.weebly.com/",
+        "https://www.economyaha.com/",
+        "https://whoknowsapro.com/fort-walton-beach-fl/appliance-repair"
+      ],
+      "directoryHttpStatus": 200,
+      "officialHttpStatus": 403,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-24",
+      "latestOfficialChecks": [
+        {
+          "url": "https://economyapplianceheatandair.com/",
+          "checkedAt": "2026-12-24T22:54:28+00:00",
+          "status": 403,
+          "final": "https://economyapplianceheatandair.com/",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://economyaha.weebly.com/",
+          "checkedAt": "2026-12-24T22:53:11+00:00",
+          "status": 200,
+          "final": "https://economyaha.weebly.com/",
+          "title": "Home"
+        },
+        {
+          "url": "https://www.economyaha.com/",
+          "checkedAt": "2026-12-24T22:53:52+00:00",
+          "status": 200,
+          "final": "https://economyaha.com/",
+          "title": "Legitimate Online Casinos: 15 Tested 2026"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/fort-walton-beach-fl/appliance-repair",
+          "checkedAt": "2026-12-24T22:59:42+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/fort-walton-beach-fl/appliance-repair",
+          "title": "Appliance repair in Fort Walton Beach, FL | Who Knows a Pro?"
+        }
+      ]
+    },
+    {
+      "name": "Chandler Appliance Repair",
+      "city": "montgomery-al",
+      "category": "appliance-repair",
+      "domain": "chandlerappliancerepairs.com",
+      "reasons": [
+        "invalid_official_website"
+      ],
+      "note": "Rechecked the saved business site and a service URL. The earlier official website concern is retained for manual review.",
+      "sourceUrls": [
+        "https://chandlerappliancerepairs.com/",
+        "https://chandlerappliancerepairs.com/our-services/"
+      ],
+      "checkedAt": "2026-12-24",
+      "excludeFromQualifyingUpperBound": true,
+      "observedVisible": true,
+      "publicRecheck": {
+        "checkedAt": "2026-12-19",
+        "pageUrl": "https://whoknowsapro.com/montgomery-al/appliance-repair",
+        "pageStatus": "200",
+        "cards": [
+          {
+            "name": "Chandler Appliance Repair",
+            "url": "https://whoknowsapro.com/business/chandler-appliance-repair"
+          }
+        ]
+      },
+      "latestOfficialCheck": {
+        "url": "https://chandlerappliancerepairs.com/",
+        "final": "https://chandlerappliancerepairs.com/",
+        "status": 200,
+        "checkedAt": "2026-12-23T11:04:08.298253+00:00",
+        "title": ""
+      },
+      "latestScopeAssessment": "The root displayed an expired registration notice. The service page returned HTTP 404.",
+      "latestOfficialChecks": [
+        {
+          "url": "https://chandlerappliancerepairs.com/",
+          "checkedAt": "2026-12-24T22:59:42+00:00",
+          "status": 200,
+          "final": "https://chandlerappliancerepairs.com/",
+          "title": ""
+        },
+        {
+          "url": "https://chandlerappliancerepairs.com/our-services/",
+          "checkedAt": "2026-12-24T22:53:07+00:00",
+          "status": 404,
+          "final": "https://chandlerappliancerepairs.com/our-services/",
+          "error": "HTTP Error 404: Not Found"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/montgomery-al/appliance-repair",
+          "checkedAt": "2026-12-24T22:59:42+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/montgomery-al/appliance-repair",
+          "title": "Appliance repair in Montgomery, AL | Who Knows a Pro?"
+        }
+      ]
+    },
+    {
+      "name": "Rogan's Pro Appliance Repair",
+      "city": "panama-city-fl",
+      "category": "pool-service",
+      "domain": "rogansproappliance.com",
+      "reasons": [
+        "unsupported_geography_for_recheck"
+      ],
+      "note": "The updated official homepage describes its own pool cleaning and names Panama City. The page still describes initial routes and asks homeowners to join a launch list. Confirm ongoing availability before certifying the historical placement.",
+      "sourceUrls": [
+        "https://www.rogansproappliance.com/",
+        "https://www.rogansproappliance.com/pool-launch-list"
+      ],
+      "checkedAt": "2026-12-24",
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "directoryListingUrls": [
+        "https://whoknowsapro.com/business/rogan-s-pro-appliance-repair"
+      ],
+      "publicCategoryCheck": {
+        "url": "https://whoknowsapro.com/panama-city-fl/pool-service",
+        "final": "https://whoknowsapro.com/panama-city-fl/pool-service",
+        "status": 200,
+        "title": "Pool service in Panama City, FL | Who Knows a Pro?",
+        "checkedAt": "2026-12-22T10:58:18.600355+00:00"
+      },
+      "officialChecks": [
+        {
+          "url": "https://www.rogansproappliance.com/pool-launch-list",
+          "final": "https://www.rogansproappliance.com/pool-launch-list",
+          "status": 200,
+          "title": "Pool Launch List! | Rogan's Pro Appliance Repair",
+          "checkedAt": "2026-12-22T10:58:15.455041+00:00"
+        },
+        {
+          "url": "https://www.rogansproappliance.com/",
+          "final": "https://www.rogansproappliance.com/",
+          "status": 200,
+          "title": "Appliance Repair in the Florida Panhandle.",
+          "checkedAt": "2026-12-22T10:58:15.454319+00:00"
+        }
+      ],
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.rogansproappliance.com/",
+          "checkedAt": "2026-12-24T22:54:28+00:00",
+          "status": 200,
+          "final": "https://www.rogansproappliance.com/",
+          "title": "Appliance Repair in the Florida Panhandle."
+        },
+        {
+          "url": "https://www.rogansproappliance.com/pool-launch-list",
+          "checkedAt": "2026-12-24T22:59:42+00:00",
+          "status": 200,
+          "final": "https://www.rogansproappliance.com/pool-launch-list",
+          "title": "Pool Launch List! | Rogan's Pro Appliance Repair"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/panama-city-fl/pool-service",
+          "checkedAt": "2026-12-24T22:54:28+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/panama-city-fl/pool-service",
+          "title": "Pool service in Panama City, FL | Who Knows a Pro?"
+        }
+      ]
+    },
+    {
+      "name": "Retail Fix It",
+      "city": null,
+      "category": null,
+      "domain": "retailfixit.com",
+      "reasons": [
+        "unsupported_residential_service",
+        "intermediary_status"
+      ],
+      "note": "First-party service page markets national locksmith dispatch for multi-location commercial customers.",
+      "sourceUrls": [
+        "https://www.retailfixit.com/services/national-locksmith"
+      ],
+      "officialHttpStatus": 200,
+      "officialTitle": "National Commercial Locksmith Services | Retail Fix It",
+      "directoryHttpStatus": 404,
+      "observedVisible": false,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-24",
+      "publicRecheck": {
+        "profile": {
+          "url": "https://whoknowsapro.com/business/retail-fix-it",
+          "final": "https://whoknowsapro.com/business/retail-fix-it",
+          "status": 404,
+          "checkedAt": "2026-12-22T04:51:36.230515+00:00",
+          "error": "HTTP Error 404: Not Found"
+        },
+        "search": {
+          "url": "https://whoknowsapro.com/api/business-search?q=Retail+Fix+It",
+          "final": "https://whoknowsapro.com/api/business-search?q=Retail+Fix+It",
+          "status": 200,
+          "checkedAt": "2026-12-22T04:51:34.405592+00:00"
+        },
+        "matchingPublicSearchResults": []
+      },
+      "officialCheck": {
+        "url": "https://www.retailfixit.com/services/national-locksmith",
+        "final": "https://www.retailfixit.com/services/national-locksmith",
+        "status": 200,
+        "title": "National Commercial Locksmith Services | Retail Fix It",
+        "checkedAt": "2026-12-21T16:55:59.280493+00:00"
+      },
+      "officialChecks": [
+        {
+          "url": "https://www.retailfixit.com/services/national-locksmith",
+          "final": "https://www.retailfixit.com/services/national-locksmith",
+          "status": 200,
+          "title": "National Commercial Locksmith Services | Retail Fix It",
+          "checkedAt": "2026-12-22T04:50:57.864750+00:00"
+        }
+      ],
+      "latestOfficialCheck": {
+        "url": "https://www.retailfixit.com/services/national-locksmith",
+        "final": "https://www.retailfixit.com/services/national-locksmith",
+        "status": 200,
+        "checkedAt": "2026-12-23T10:56:25.012295+00:00",
+        "title": "National Commercial Locksmith Services | Retail Fix It"
+      },
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/business/retail-fix-it",
+          "checkedAt": "2026-12-24T22:51:31+00:00",
+          "status": 404,
+          "final": "https://whoknowsapro.com/business/retail-fix-it",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://whoknowsapro.com/api/business-search?q=Retail+Fix+It",
+          "checkedAt": "2026-12-24T22:51:30+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/api/business-search?q=Retail+Fix+It"
+        }
+      ],
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.retailfixit.com/services/national-locksmith",
+          "checkedAt": "2026-12-24T22:51:30+00:00",
+          "status": 200,
+          "final": "https://www.retailfixit.com/services/national-locksmith",
+          "title": "National Commercial Locksmith Services | Retail Fix It"
+        }
+      ]
+    },
+    {
+      "name": "Command7",
+      "city": null,
+      "category": null,
+      "domain": "command7.com",
+      "reasons": [
+        "unsupported_residential_service",
+        "intermediary_status"
+      ],
+      "note": "First-party site markets nationwide facilities maintenance and a managed service provider network.",
+      "sourceUrls": [
+        "https://www.command7.com/"
+      ],
+      "officialHttpStatus": 200,
+      "officialTitle": "National Building Maintenance Facility Services | Command7",
+      "directoryHttpStatus": 404,
+      "observedVisible": false,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-24",
+      "publicRecheck": {
+        "profile": {
+          "url": "https://whoknowsapro.com/business/command7",
+          "final": "https://whoknowsapro.com/business/command7",
+          "status": 404,
+          "checkedAt": "2026-12-22T04:51:36.351690+00:00",
+          "error": "HTTP Error 404: Not Found"
+        },
+        "search": {
+          "url": "https://whoknowsapro.com/api/business-search?q=Command7",
+          "final": "https://whoknowsapro.com/api/business-search?q=Command7",
+          "status": 200,
+          "checkedAt": "2026-12-22T04:51:34.516701+00:00"
+        },
+        "matchingPublicSearchResults": []
+      },
+      "officialCheck": {
+        "url": "https://www.command7.com/",
+        "final": "https://www.command7.com/",
+        "status": 200,
+        "title": "National Building Maintenance Facility Services | Command7",
+        "checkedAt": "2026-12-21T16:55:58.850305+00:00"
+      },
+      "officialChecks": [
+        {
+          "url": "https://command7.com/",
+          "final": "https://www.command7.com/",
+          "status": 200,
+          "title": "National Building Maintenance Facility Services | Command7",
+          "checkedAt": "2026-12-22T04:50:59.103523+00:00"
+        }
+      ],
+      "latestOfficialCheck": {
+        "url": "https://www.command7.com/",
+        "final": "https://www.command7.com/",
+        "status": 200,
+        "checkedAt": "2026-12-23T10:56:26.579193+00:00",
+        "title": "National Building Maintenance Facility Services | Command7"
+      },
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/business/command7",
+          "checkedAt": "2026-12-24T22:51:31+00:00",
+          "status": 404,
+          "final": "https://whoknowsapro.com/business/command7",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://whoknowsapro.com/api/business-search?q=Command7",
+          "checkedAt": "2026-12-24T22:51:31+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/api/business-search?q=Command7"
+        }
+      ],
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.command7.com/",
+          "checkedAt": "2026-12-24T22:51:30+00:00",
+          "status": 200,
+          "final": "https://www.command7.com/",
+          "title": "National Building Maintenance Facility Services | Command7"
+        }
+      ]
+    }
+  ]
+}
