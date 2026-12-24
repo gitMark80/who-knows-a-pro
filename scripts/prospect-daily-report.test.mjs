@@ -5,12 +5,14 @@ const base = { accepted: 0, paused: false, automatic: true, live: true, policy: 
   researchEnabled: true, limit: 20, gates: [], stops: [], noEligible: false,
   planned: null, incomplete: 0, windows: 6 };
 test("report runs after dispatch, Monday through Saturday, in Central standard and daylight time", () => {
-  assert.equal(reportClock(Date.parse("2026-12-22T15:50:00Z")), null);
-  assert.equal(reportClock(Date.parse("2026-12-22T16:15:00Z")).date, "2026-12-22");
-  assert.equal(reportClock(Date.parse("2026-07-14T15:15:00Z")).date, "2026-07-14");
-  assert.equal(reportClock(Date.parse("2026-12-26T16:35:00Z")).date, "2026-12-26");
-  assert.equal(reportClock(Date.parse("2026-12-27T16:15:00Z")), null);
-  assert.equal(reportClock(Date.parse("2026-12-22T17:00:00Z")), null);
+  assert.equal(reportClock(Date.parse("2026-12-22T16:15:00Z")), null);
+  assert.equal(reportClock(Date.parse("2026-12-22T22:50:00Z")), null);
+  assert.equal(reportClock(Date.parse("2026-12-22T23:14:00Z")), null);
+  assert.equal(reportClock(Date.parse("2026-12-22T23:15:00Z")).date, "2026-12-22");
+  assert.equal(reportClock(Date.parse("2026-07-14T22:15:00Z")).date, "2026-07-14");
+  assert.equal(reportClock(Date.parse("2026-12-26T23:35:00Z")).date, "2026-12-26");
+  assert.equal(reportClock(Date.parse("2026-12-27T23:15:00Z")), null);
+  assert.equal(reportClock(Date.parse("2026-12-23T00:00:00Z")), null);
 });
 test("reports only shortfalls and does not claim delivered equals accepted", () => {
   assert.equal(shortfallReport({ ...base, accepted: 20 }), null);

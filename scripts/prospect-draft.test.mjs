@@ -252,7 +252,13 @@ test("Pensacola hours follow daylight saving and do not admit Sundays",async()=>
   assert.equal(central(saturday+86400000).dispatch,false);
   assert.equal(nextMorning(saturday),saturday+2*86400000);
   assert.equal(central(Date.parse("2027-06-07T14:10:00Z")).dispatch,true);
-  assert.equal(central(Date.parse("2027-06-07T15:10:00Z")).dispatch,false);
+  assert.equal(central(Date.parse("2027-06-07T15:10:00Z")).dispatch,true);
+  assert.equal(central(Date.parse("2027-06-07T21:59:00Z")).dispatch,true);
+  assert.equal(central(Date.parse("2027-06-07T22:00:00Z")).dispatch,false);
+  assert.equal(central(Date.parse("2026-12-19T14:59:00Z")).dispatch,false);
+  assert.equal(central(Date.parse("2026-12-19T22:59:00Z")).dispatch,true);
+  assert.equal(central(Date.parse("2026-12-19T23:00:00Z")).dispatch,false);
+  assert.equal(nextMorning(saturday+3*3600000),saturday+2*86400000);
   assert.equal(central(Date.parse("2027-03-14T14:00:00Z")).dispatch,false);
   assert.equal(central(Date.parse("2027-11-07T15:00:00Z")).dispatch,false);
 });
@@ -265,11 +271,14 @@ test("shared daily cap includes pilot, no repeats, Sunday closed, Monday fresh",
   await Promise.all([work(),work()]);
   assert.equal(submitted.length,4);
   assert.equal(await work(),0);
-  for(let slot=1;slot<6;slot++){
+  // Miss the original 9–10 a.m. slots; resume the same batch through the afternoon.
+  for(const slot of [12,24,36,46,47]){
     set(saturday+slot*600000);
     await work();
   }
   assert.equal(submitted.length,20);
+  set(saturday+8*3600000);
+  assert.equal(await work(),0);
   assert.equal(new Set(submitted).size,20);
   assert.deepEqual(submitted.slice(0,3).sort(),originalNames.map(n=>"hello@"+n+".com"));
   const view=await dashboard({f:firstMarket});

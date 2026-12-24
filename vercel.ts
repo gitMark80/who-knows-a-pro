@@ -8,9 +8,9 @@ if (process.env.B2B_AUTOMATION && process.env.VERCEL_ENV === "production" && !pr
 export const config = {
   crons: primary ? [
     { path: "/api/outreach/prepare", schedule: "*/10 11-14 * * 1-6" },
-    { path: "/api/outreach/cron", schedule: "*/10 14,15 * * 1-6" },
-    // 10:15/10:35 Central, with a local-time guard and one notice per day.
-    { path: "/api/outreach/report", schedule: "15,35 15,16 * * 1-6" },
+    { path: "/api/outreach/cron", schedule: "*/10 14-22 * * 1-6" },
+    // 5:15/5:35 p.m. Central, after delivery closes; local-time guard deduplicates.
+    { path: "/api/outreach/report", schedule: "15,35 22,23 * * 1-6" },
     { path: "/api/website-studio/cron", schedule: "0 13,14 * * 1-6" },
   ] : [],
 };

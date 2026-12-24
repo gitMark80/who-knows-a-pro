@@ -62,7 +62,7 @@ export async function GET(req) {
     const admin = config("ADMIN_EMAIL");
     if (!validEmail(admin)) throw new Error("Admin notification recipient not configured");
     const subject = "Who Knows a Pro — Outreach shortfall: " + report.accepted + "/" + report.target + " (" + clock.date + ")";
-    const html = "<h2>Morning outreach report — " + clock.date + "</h2>" +
+    const html = "<h2>Daily outreach report — " + clock.date + "</h2>" +
       "<p><strong>" + report.accepted + " of " + report.target + "</strong> accepted by the provider; " +
       report.missing + " below target. " + signals.delivered + " delivery confirmations as of this report. " +
       signals.issues + " job(s) with a failure, bounce or complaint reported today.</p>" +
