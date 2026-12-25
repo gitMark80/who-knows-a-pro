@@ -1,0 +1,476 @@
+{
+  "baselineCommit": "1a4d06d6d050c516ce02f03310fad5253ca6db1c",
+  "previousLedger": "reports/historical-flags-fill1000ic-2026-12-25.json",
+  "checkedAt": "2026-12-25T23:10:38+00:00",
+  "mergeRule": "Upsert by normalized business name, city, category and domain. Omitted entries inherit the previous decisions.",
+  "newFlags": 2,
+  "recheckedHistoricalFlags": 4,
+  "flags": [
+    {
+      "name": "Elite Sanitation Services",
+      "city": "biloxi-ms",
+      "category": "septic-services",
+      "domain": "elitesanitationservices.com",
+      "reasons": [
+        "qualification_verified"
+      ],
+      "checkedAt": "2026-12-25",
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "sourceUrls": [
+        "https://elitesanitationservices.com/septic-pumping",
+        "https://elitesanitationservices.com/",
+        "https://www.mscoast.org/who-we-are",
+        "https://dasecondcircuitms.com/municipalities/"
+      ],
+      "latestOfficialChecks": [
+        {
+          "url": "https://elitesanitationservices.com/septic-pumping",
+          "checkedAt": "2026-12-25T23:02:23+00:00",
+          "status": 200,
+          "final": "https://elitesanitationservices.com/septic-pumping",
+          "title": "Septic Pumping"
+        },
+        {
+          "url": "https://elitesanitationservices.com/",
+          "checkedAt": "2026-12-25T22:56:27+00:00",
+          "status": 200,
+          "final": "https://elitesanitationservices.com/",
+          "title": "Elite Sanitation Services"
+        },
+        {
+          "url": "https://www.mscoast.org/who-we-are",
+          "checkedAt": "2026-12-25T23:07:34+00:00",
+          "status": 200,
+          "final": "https://www.mscoast.org/who-we-are",
+          "title": "Who We Are | Explore Opportunities Today — Harrison County Development Commission"
+        },
+        {
+          "url": "https://dasecondcircuitms.com/municipalities/",
+          "checkedAt": "2026-12-25T23:07:34+00:00",
+          "status": 200,
+          "final": "https://dasecondcircuitms.com/municipalities/",
+          "title": "Municipalities - Harrison County Mississippi District Attorney"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/biloxi-ms/septic-services",
+          "checkedAt": "2026-12-25T23:01:34+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/biloxi-ms/septic-services",
+          "title": "Septic services in Biloxi, MS | Who Knows a Pro?"
+        },
+        {
+          "url": "https://whoknowsapro.com/business/elite-sanitation-services",
+          "checkedAt": "2026-12-25T23:01:34+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/business/elite-sanitation-services",
+          "title": "Elite Sanitation Services – Business profile | Who Knows a Pro?"
+        },
+        {
+          "url": "https://elitesanitationservices.com/",
+          "checkedAt": "2026-12-25T22:56:27+00:00",
+          "status": 200,
+          "final": "https://elitesanitationservices.com/",
+          "title": "Elite Sanitation Services"
+        }
+      ],
+      "directoryListingUrls": [
+        "https://whoknowsapro.com/business/elite-sanitation-services"
+      ],
+      "note": "Elite directly offers residential septic pumping using its equipment. Its service area lists Harrison County, Mississippi. The county development commission and district attorney identify Biloxi as a Harrison County municipality. The directory profile links to the same official operator."
+    },
+    {
+      "name": "Elite Sanitation Services",
+      "city": "gulfport-ms",
+      "category": "septic-services",
+      "domain": "elitesanitationservices.com",
+      "reasons": [
+        "qualification_verified"
+      ],
+      "checkedAt": "2026-12-25",
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "sourceUrls": [
+        "https://elitesanitationservices.com/septic-pumping",
+        "https://elitesanitationservices.com/",
+        "https://www.mscoast.org/who-we-are",
+        "https://dasecondcircuitms.com/municipalities/"
+      ],
+      "latestOfficialChecks": [
+        {
+          "url": "https://elitesanitationservices.com/septic-pumping",
+          "checkedAt": "2026-12-25T23:02:23+00:00",
+          "status": 200,
+          "final": "https://elitesanitationservices.com/septic-pumping",
+          "title": "Septic Pumping"
+        },
+        {
+          "url": "https://elitesanitationservices.com/",
+          "checkedAt": "2026-12-25T22:56:27+00:00",
+          "status": 200,
+          "final": "https://elitesanitationservices.com/",
+          "title": "Elite Sanitation Services"
+        },
+        {
+          "url": "https://www.mscoast.org/who-we-are",
+          "checkedAt": "2026-12-25T23:07:34+00:00",
+          "status": 200,
+          "final": "https://www.mscoast.org/who-we-are",
+          "title": "Who We Are | Explore Opportunities Today — Harrison County Development Commission"
+        },
+        {
+          "url": "https://dasecondcircuitms.com/municipalities/",
+          "checkedAt": "2026-12-25T23:07:34+00:00",
+          "status": 200,
+          "final": "https://dasecondcircuitms.com/municipalities/",
+          "title": "Municipalities - Harrison County Mississippi District Attorney"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/gulfport-ms/septic-services",
+          "checkedAt": "2026-12-25T23:01:34+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/gulfport-ms/septic-services",
+          "title": "Septic services in Gulfport, MS | Who Knows a Pro?"
+        },
+        {
+          "url": "https://whoknowsapro.com/business/elite-sanitation-services",
+          "checkedAt": "2026-12-25T23:01:34+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/business/elite-sanitation-services",
+          "title": "Elite Sanitation Services – Business profile | Who Knows a Pro?"
+        },
+        {
+          "url": "https://elitesanitationservices.com/",
+          "checkedAt": "2026-12-25T22:56:27+00:00",
+          "status": 200,
+          "final": "https://elitesanitationservices.com/",
+          "title": "Elite Sanitation Services"
+        }
+      ],
+      "directoryListingUrls": [
+        "https://whoknowsapro.com/business/elite-sanitation-services"
+      ],
+      "note": "Elite directly offers residential septic pumping using its equipment. Its service area lists Harrison County, Mississippi. The county development commission and district attorney identify Gulfport as a Harrison County municipality. The directory profile links to the same official operator."
+    },
+    {
+      "name": "Rettig Auto Body",
+      "domain": "rettigautobody.com",
+      "city": "mobile-al",
+      "category": "auto-body-collision",
+      "reasons": [
+        "duplicate_identity"
+      ],
+      "note": "The legacy website redirects to Rettig Collision Pros. The company describes its Mobile and Daphne body shops on a shared official site. Both directory profiles are listed on this page, so one profile is excluded from the distinct-business upper bound.",
+      "sourceUrls": [
+        "https://www.rettigautobody.com/",
+        "https://rettigcollision.com/about",
+        "https://rettigcollision.squarespace.com/"
+      ],
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": true,
+      "checkedAt": "2026-12-25",
+      "officialCheck": {
+        "url": "https://www.rettigautobody.com/",
+        "final": "https://rettigcollision.com/",
+        "status": 200,
+        "title": "Rettig Collision Pros | Get Your Vehicle Repaired Today",
+        "checkedAt": "2026-12-21T17:05:29.378204+00:00"
+      },
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.rettigautobody.com/",
+          "checkedAt": "2026-12-25T22:57:31+00:00",
+          "status": 200,
+          "final": "https://rettigcollision.com/",
+          "title": "Rettig Collision Pros | Get Your Vehicle Repaired Today"
+        },
+        {
+          "url": "https://rettigcollision.com/about",
+          "checkedAt": "2026-12-25T22:56:27+00:00",
+          "status": 200,
+          "final": "https://rettigcollision.com/about",
+          "title": "About | Trusted Auto Repair - Book Your Service — Rettig Collision Pros"
+        },
+        {
+          "url": "https://rettigcollision.squarespace.com/",
+          "checkedAt": "2026-12-25T22:57:31+00:00",
+          "status": 200,
+          "final": "https://rettigcollision.squarespace.com/",
+          "title": "Rettig Collision Pros | Get Your Vehicle Repaired Today"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/mobile-al/auto-body-collision",
+          "checkedAt": "2026-12-25T22:57:31+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/mobile-al/auto-body-collision",
+          "title": "Auto body & collision in Mobile, AL | Who Knows a Pro?"
+        },
+        {
+          "url": "https://whoknowsapro.com/business/rettig-auto-body",
+          "checkedAt": "2026-12-25T22:57:31+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/business/rettig-auto-body",
+          "title": "Rettig Auto Body – Business profile | Who Knows a Pro?"
+        },
+        {
+          "url": "https://whoknowsapro.com/business/rettig-collision-pros",
+          "checkedAt": "2026-12-25T22:57:31+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/business/rettig-collision-pros",
+          "title": "Rettig Collision Pros – Business profile | Who Knows a Pro?"
+        }
+      ],
+      "directoryListingUrls": [
+        "https://whoknowsapro.com/business/rettig-auto-body",
+        "https://whoknowsapro.com/business/rettig-collision-pros"
+      ]
+    },
+    {
+      "name": "Rettig Auto Body",
+      "domain": "rettigautobody.com",
+      "city": "daphne-al",
+      "category": "auto-body-collision",
+      "reasons": [
+        "duplicate_identity"
+      ],
+      "note": "The legacy website redirects to Rettig Collision Pros. The company describes its Mobile and Daphne body shops on a shared official site. Both directory profiles are listed on this page, so one profile is excluded from the distinct-business upper bound.",
+      "sourceUrls": [
+        "https://www.rettigautobody.com/",
+        "https://rettigcollision.com/about",
+        "https://rettigcollision.squarespace.com/"
+      ],
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": true,
+      "checkedAt": "2026-12-25",
+      "officialCheck": {
+        "url": "https://www.rettigautobody.com/",
+        "final": "https://rettigcollision.com/",
+        "status": 200,
+        "title": "Rettig Collision Pros | Get Your Vehicle Repaired Today",
+        "checkedAt": "2026-12-21T17:05:29.378204+00:00"
+      },
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.rettigautobody.com/",
+          "checkedAt": "2026-12-25T22:57:31+00:00",
+          "status": 200,
+          "final": "https://rettigcollision.com/",
+          "title": "Rettig Collision Pros | Get Your Vehicle Repaired Today"
+        },
+        {
+          "url": "https://rettigcollision.com/about",
+          "checkedAt": "2026-12-25T22:56:27+00:00",
+          "status": 200,
+          "final": "https://rettigcollision.com/about",
+          "title": "About | Trusted Auto Repair - Book Your Service — Rettig Collision Pros"
+        },
+        {
+          "url": "https://rettigcollision.squarespace.com/",
+          "checkedAt": "2026-12-25T22:57:31+00:00",
+          "status": 200,
+          "final": "https://rettigcollision.squarespace.com/",
+          "title": "Rettig Collision Pros | Get Your Vehicle Repaired Today"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/daphne-al/auto-body-collision",
+          "checkedAt": "2026-12-25T22:57:31+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/daphne-al/auto-body-collision",
+          "title": "Auto body & collision in Daphne, AL | Who Knows a Pro?"
+        },
+        {
+          "url": "https://whoknowsapro.com/business/rettig-auto-body",
+          "checkedAt": "2026-12-25T22:57:31+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/business/rettig-auto-body",
+          "title": "Rettig Auto Body – Business profile | Who Knows a Pro?"
+        },
+        {
+          "url": "https://whoknowsapro.com/business/rettig-collision-pros",
+          "checkedAt": "2026-12-25T22:57:31+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/business/rettig-collision-pros",
+          "title": "Rettig Collision Pros – Business profile | Who Knows a Pro?"
+        }
+      ],
+      "directoryListingUrls": [
+        "https://whoknowsapro.com/business/rettig-auto-body",
+        "https://whoknowsapro.com/business/rettig-collision-pros"
+      ]
+    },
+    {
+      "name": "Retail Fix It",
+      "city": null,
+      "category": null,
+      "domain": "retailfixit.com",
+      "reasons": [
+        "unsupported_residential_service",
+        "intermediary_status"
+      ],
+      "note": "The official locksmith page describes a national commercial service connecting business customers with local vendors. The named profile and exact public search returned no public listing.",
+      "sourceUrls": [
+        "https://www.retailfixit.com/services/national-locksmith"
+      ],
+      "officialHttpStatus": 200,
+      "officialTitle": "National Commercial Locksmith Services | Retail Fix It",
+      "directoryHttpStatus": 404,
+      "observedVisible": false,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-25",
+      "publicRecheck": {
+        "profile": {
+          "url": "https://whoknowsapro.com/business/retail-fix-it",
+          "final": "https://whoknowsapro.com/business/retail-fix-it",
+          "status": 404,
+          "checkedAt": "2026-12-22T04:51:36.230515+00:00",
+          "error": "HTTP Error 404: Not Found"
+        },
+        "search": {
+          "url": "https://whoknowsapro.com/api/business-search?q=Retail+Fix+It",
+          "final": "https://whoknowsapro.com/api/business-search?q=Retail+Fix+It",
+          "status": 200,
+          "checkedAt": "2026-12-22T04:51:34.405592+00:00"
+        },
+        "matchingPublicSearchResults": []
+      },
+      "officialCheck": {
+        "url": "https://www.retailfixit.com/services/national-locksmith",
+        "final": "https://www.retailfixit.com/services/national-locksmith",
+        "status": 200,
+        "title": "National Commercial Locksmith Services | Retail Fix It",
+        "checkedAt": "2026-12-21T16:55:59.280493+00:00"
+      },
+      "officialChecks": [
+        {
+          "url": "https://www.retailfixit.com/services/national-locksmith",
+          "final": "https://www.retailfixit.com/services/national-locksmith",
+          "status": 200,
+          "title": "National Commercial Locksmith Services | Retail Fix It",
+          "checkedAt": "2026-12-22T04:50:57.864750+00:00"
+        }
+      ],
+      "latestOfficialCheck": {
+        "url": "https://www.retailfixit.com/services/national-locksmith",
+        "final": "https://www.retailfixit.com/services/national-locksmith",
+        "status": 200,
+        "checkedAt": "2026-12-23T10:56:25.012295+00:00",
+        "title": "National Commercial Locksmith Services | Retail Fix It"
+      },
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/business/retail-fix-it",
+          "checkedAt": "2026-12-25T23:07:34+00:00",
+          "status": 404,
+          "final": "https://whoknowsapro.com/business/retail-fix-it",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://whoknowsapro.com/api/business-search?q=Retail+Fix+It",
+          "checkedAt": "2026-12-25T23:07:34+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/api/business-search?q=Retail+Fix+It"
+        }
+      ],
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.retailfixit.com/services/national-locksmith",
+          "checkedAt": "2026-12-25T23:07:34+00:00",
+          "status": 200,
+          "final": "https://www.retailfixit.com/services/national-locksmith",
+          "title": "National Commercial Locksmith Services | Retail Fix It"
+        }
+      ]
+    },
+    {
+      "name": "Command7",
+      "city": null,
+      "category": null,
+      "domain": "command7.com",
+      "reasons": [
+        "unsupported_residential_service",
+        "intermediary_status"
+      ],
+      "note": "The company describes a commercial property-maintenance service using approved provider partners across 50 states. The named profile and exact public search returned no public listing.",
+      "sourceUrls": [
+        "https://www.command7.com/"
+      ],
+      "officialHttpStatus": 200,
+      "officialTitle": "National Building Maintenance Facility Services | Command7",
+      "directoryHttpStatus": 404,
+      "observedVisible": false,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-25",
+      "publicRecheck": {
+        "profile": {
+          "url": "https://whoknowsapro.com/business/command7",
+          "final": "https://whoknowsapro.com/business/command7",
+          "status": 404,
+          "checkedAt": "2026-12-22T04:51:36.351690+00:00",
+          "error": "HTTP Error 404: Not Found"
+        },
+        "search": {
+          "url": "https://whoknowsapro.com/api/business-search?q=Command7",
+          "final": "https://whoknowsapro.com/api/business-search?q=Command7",
+          "status": 200,
+          "checkedAt": "2026-12-22T04:51:34.516701+00:00"
+        },
+        "matchingPublicSearchResults": []
+      },
+      "officialCheck": {
+        "url": "https://www.command7.com/",
+        "final": "https://www.command7.com/",
+        "status": 200,
+        "title": "National Building Maintenance Facility Services | Command7",
+        "checkedAt": "2026-12-21T16:55:58.850305+00:00"
+      },
+      "officialChecks": [
+        {
+          "url": "https://command7.com/",
+          "final": "https://www.command7.com/",
+          "status": 200,
+          "title": "National Building Maintenance Facility Services | Command7",
+          "checkedAt": "2026-12-22T04:50:59.103523+00:00"
+        }
+      ],
+      "latestOfficialCheck": {
+        "url": "https://www.command7.com/",
+        "final": "https://www.command7.com/",
+        "status": 200,
+        "checkedAt": "2026-12-23T10:56:26.579193+00:00",
+        "title": "National Building Maintenance Facility Services | Command7"
+      },
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/business/command7",
+          "checkedAt": "2026-12-25T23:07:34+00:00",
+          "status": 404,
+          "final": "https://whoknowsapro.com/business/command7",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://whoknowsapro.com/api/business-search?q=Command7",
+          "checkedAt": "2026-12-25T23:07:34+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/api/business-search?q=Command7"
+        }
+      ],
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.command7.com/",
+          "checkedAt": "2026-12-25T23:07:34+00:00",
+          "status": 200,
+          "final": "https://www.command7.com/",
+          "title": "National Building Maintenance Facility Services | Command7"
+        }
+      ]
+    }
+  ]
+}

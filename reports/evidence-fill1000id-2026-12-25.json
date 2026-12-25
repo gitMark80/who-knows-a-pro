@@ -1,0 +1,544 @@
+{
+  "baselineCommit": "1a4d06d6d050c516ce02f03310fad5253ca6db1c",
+  "baselineTree": "3e5d55658c49be17c395688270d20f28b7c5dd50",
+  "baselineSeedRows": 19454,
+  "catalog": {
+    "cities": 40,
+    "visibleCategories": 28,
+    "hiddenCategories": 12
+  },
+  "previousCheckpoint": "reports/progress-fill1000ic-2026-12-25.md",
+  "runDate": "2026-12-25",
+  "recordedAt": "2026-12-25T23:10:38+00:00",
+  "publicationStatus": "live_verified",
+  "releases": [
+    {
+      "commit": "5ccef86fd56ddbcb2abcbc57aa53a59c19a2d69c",
+      "tree": "116bad9cb5bf052bf73a1cafc0c088d41a45cc34",
+      "parent": "1a4d06d6d050c516ce02f03310fad5253ca6db1c",
+      "deploymentState": "READY",
+      "deploymentId": "dpl_7NXRDpw3bmfaxko48XCy9Bwezp9o",
+      "deploymentUrl": "https://vercel.com/restless-faith-media/who-knows-a-pro/7NXRDpw3bmfaxko48XCy9Bwezp9o",
+      "actionId": 51861134606,
+      "checkStatus": "success"
+    },
+    {
+      "commit": "e75227ef5bae39989822cdaee801b5d58ee7cc1e",
+      "tree": "4bfdc1589d6444e58a34b8fba234f0b8a0465d35",
+      "parent": "5ccef86fd56ddbcb2abcbc57aa53a59c19a2d69c",
+      "deploymentState": "READY",
+      "deploymentId": "dpl_2CarB84re8fkmBDE6Fv1RiCbtcxV",
+      "deploymentUrl": "https://vercel.com/restless-faith-media/who-knows-a-pro/2CarB84re8fkmBDE6Fv1RiCbtcxV",
+      "actionId": 51861882361,
+      "checkStatus": "success"
+    }
+  ],
+  "coverage": {
+    "start": {
+      "publicPages": 1120,
+      "displayAt20": 360,
+      "displayBelow": 760,
+      "displayEmpty": 0,
+      "displayDeficit": 4956,
+      "qualifyingAt20": 0,
+      "qualifyingBelow": 817,
+      "qualifyingEmpty": 1,
+      "unknownExact": 1112,
+      "qualifyingMinimumDeficit": 5423
+    },
+    "current": {
+      "publicPages": 1120,
+      "displayAt20": 362,
+      "displayBelow": 758,
+      "displayEmpty": 0,
+      "displayDeficit": 4940,
+      "qualifyingAt20": 0,
+      "qualifyingBelow": 816,
+      "qualifyingEmpty": 1,
+      "unknownExact": 1112,
+      "qualifyingMinimumDeficit": 5406
+    },
+    "exactQualifyingDeficit": null,
+    "unattributedDisplayDeltas": []
+  },
+  "summary": {
+    "researchedCandidateIdentities": 35,
+    "candidatePlacementDecisions": 37,
+    "pendingThisRun": 18,
+    "pendingQueue": 424,
+    "checkedDomains": 205,
+    "unresolvedScreenedDomains": 35,
+    "newHistoricalFlags": 0,
+    "recheckedHistoricalFlags": 4,
+    "newHistoricalQualificationChecks": 2,
+    "newQualifyingExclusions": 0,
+    "newBusinessesLiveVerified": 15,
+    "newBusinessPlacements": 15,
+    "existingBusinessPlacements": 2,
+    "targetNewBusinesses": 1000,
+    "shortfall": 985,
+    "committedPlacements": 17,
+    "deployedPlacements": 17,
+    "liveVerifiedPlacements": 17,
+    "awaitingDeployment": 0,
+    "awaitingLiveVerification": 0,
+    "nationalRemovals": 0
+  },
+  "changedCityCategoryPages": [
+    {
+      "city": "baton-rouge-la",
+      "category": "hvac",
+      "cityLabel": "Baton Rouge, LA",
+      "categoryLabel": "HVAC",
+      "displayBefore": 12,
+      "displayAfter": 13,
+      "newBusinessPlacements": 1,
+      "existingBusinessPlacements": 0,
+      "minimumQualifyingDeficit": 7,
+      "exactQualifyingCount": null
+    },
+    {
+      "city": "birmingham-al",
+      "category": "kitchen-bath-remodeling",
+      "cityLabel": "Birmingham, AL",
+      "categoryLabel": "Kitchen & bath remodeling",
+      "displayBefore": 14,
+      "displayAfter": 15,
+      "newBusinessPlacements": 1,
+      "existingBusinessPlacements": 0,
+      "minimumQualifyingDeficit": 5,
+      "exactQualifyingCount": null
+    },
+    {
+      "city": "fort-myers-fl",
+      "category": "electrical",
+      "cityLabel": "Fort Myers, FL",
+      "categoryLabel": "Electrical",
+      "displayBefore": 16,
+      "displayAfter": 18,
+      "newBusinessPlacements": 1,
+      "existingBusinessPlacements": 1,
+      "minimumQualifyingDeficit": 3,
+      "exactQualifyingCount": null
+    },
+    {
+      "city": "fort-myers-fl",
+      "category": "hvac",
+      "cityLabel": "Fort Myers, FL",
+      "categoryLabel": "HVAC",
+      "displayBefore": 15,
+      "displayAfter": 17,
+      "newBusinessPlacements": 2,
+      "existingBusinessPlacements": 0,
+      "minimumQualifyingDeficit": 4,
+      "exactQualifyingCount": null
+    },
+    {
+      "city": "mobile-al",
+      "category": "auto-body-collision",
+      "cityLabel": "Mobile, AL",
+      "categoryLabel": "Auto body & collision",
+      "displayBefore": 11,
+      "displayAfter": 12,
+      "newBusinessPlacements": 1,
+      "existingBusinessPlacements": 0,
+      "minimumQualifyingDeficit": 9,
+      "exactQualifyingCount": null
+    },
+    {
+      "city": "montgomery-al",
+      "category": "painting",
+      "cityLabel": "Montgomery, AL",
+      "categoryLabel": "Painting",
+      "displayBefore": 7,
+      "displayAfter": 8,
+      "newBusinessPlacements": 1,
+      "existingBusinessPlacements": 0,
+      "minimumQualifyingDeficit": 14,
+      "exactQualifyingCount": null
+    },
+    {
+      "city": "new-orleans-la",
+      "category": "gutters",
+      "cityLabel": "New Orleans, LA",
+      "categoryLabel": "Gutters",
+      "displayBefore": 12,
+      "displayAfter": 13,
+      "newBusinessPlacements": 1,
+      "existingBusinessPlacements": 0,
+      "minimumQualifyingDeficit": 7,
+      "exactQualifyingCount": null
+    },
+    {
+      "city": "new-orleans-la",
+      "category": "pest-control",
+      "cityLabel": "New Orleans, LA",
+      "categoryLabel": "Pest control",
+      "displayBefore": 12,
+      "displayAfter": 13,
+      "newBusinessPlacements": 1,
+      "existingBusinessPlacements": 0,
+      "minimumQualifyingDeficit": 7,
+      "exactQualifyingCount": null
+    },
+    {
+      "city": "orlando-fl",
+      "category": "plumbing",
+      "cityLabel": "Orlando, FL",
+      "categoryLabel": "Plumbing",
+      "displayBefore": 18,
+      "displayAfter": 20,
+      "newBusinessPlacements": 2,
+      "existingBusinessPlacements": 0,
+      "minimumQualifyingDeficit": 2,
+      "exactQualifyingCount": null
+    },
+    {
+      "city": "sarasota-fl",
+      "category": "electrical",
+      "cityLabel": "Sarasota, FL",
+      "categoryLabel": "Electrical",
+      "displayBefore": 19,
+      "displayAfter": 21,
+      "newBusinessPlacements": 1,
+      "existingBusinessPlacements": 1,
+      "minimumQualifyingDeficit": 0,
+      "exactQualifyingCount": null
+    },
+    {
+      "city": "sarasota-fl",
+      "category": "hvac",
+      "cityLabel": "Sarasota, FL",
+      "categoryLabel": "HVAC",
+      "displayBefore": 16,
+      "displayAfter": 17,
+      "newBusinessPlacements": 1,
+      "existingBusinessPlacements": 0,
+      "minimumQualifyingDeficit": 4,
+      "exactQualifyingCount": null
+    },
+    {
+      "city": "tampa-fl",
+      "category": "garage-door-repair",
+      "cityLabel": "Tampa, FL",
+      "categoryLabel": "Garage door repair",
+      "displayBefore": 17,
+      "displayAfter": 18,
+      "newBusinessPlacements": 1,
+      "existingBusinessPlacements": 0,
+      "minimumQualifyingDeficit": 3,
+      "exactQualifyingCount": null
+    },
+    {
+      "city": "tampa-fl",
+      "category": "pool-installation",
+      "cityLabel": "Tampa, FL",
+      "categoryLabel": "Pool installation",
+      "displayBefore": 18,
+      "displayAfter": 19,
+      "newBusinessPlacements": 1,
+      "existingBusinessPlacements": 0,
+      "minimumQualifyingDeficit": 1,
+      "exactQualifyingCount": null
+    }
+  ],
+  "priorityCityGaps": {
+    "destin-fl": [
+      {
+        "category": "auto-body-collision",
+        "categoryLabel": "Auto body & collision",
+        "minimumQualifyingDeficit": 15
+      },
+      {
+        "category": "appliance-repair",
+        "categoryLabel": "Appliance repair",
+        "minimumQualifyingDeficit": 6
+      },
+      {
+        "category": "septic-services",
+        "categoryLabel": "Septic services",
+        "minimumQualifyingDeficit": 4
+      },
+      {
+        "category": "garage-door-repair",
+        "categoryLabel": "Garage door repair",
+        "minimumQualifyingDeficit": 3
+      }
+    ],
+    "fort-walton-beach-fl": [
+      {
+        "category": "auto-body-collision",
+        "categoryLabel": "Auto body & collision",
+        "minimumQualifyingDeficit": 9
+      },
+      {
+        "category": "appliance-repair",
+        "categoryLabel": "Appliance repair",
+        "minimumQualifyingDeficit": 8
+      },
+      {
+        "category": "garage-door-repair",
+        "categoryLabel": "Garage door repair",
+        "minimumQualifyingDeficit": 4
+      },
+      {
+        "category": "septic-services",
+        "categoryLabel": "Septic services",
+        "minimumQualifyingDeficit": 4
+      }
+    ],
+    "crestview-fl": [
+      {
+        "category": "auto-body-collision",
+        "categoryLabel": "Auto body & collision",
+        "minimumQualifyingDeficit": 15
+      },
+      {
+        "category": "appliance-repair",
+        "categoryLabel": "Appliance repair",
+        "minimumQualifyingDeficit": 14
+      },
+      {
+        "category": "marine-services",
+        "categoryLabel": "Marine services",
+        "minimumQualifyingDeficit": 13
+      },
+      {
+        "category": "garage-door-repair",
+        "categoryLabel": "Garage door repair",
+        "minimumQualifyingDeficit": 6
+      }
+    ],
+    "panama-city-fl": [
+      {
+        "category": "auto-body-collision",
+        "categoryLabel": "Auto body & collision",
+        "minimumQualifyingDeficit": 14
+      },
+      {
+        "category": "septic-services",
+        "categoryLabel": "Septic services",
+        "minimumQualifyingDeficit": 9
+      },
+      {
+        "category": "appliance-repair",
+        "categoryLabel": "Appliance repair",
+        "minimumQualifyingDeficit": 7
+      },
+      {
+        "category": "pest-control",
+        "categoryLabel": "Pest control",
+        "minimumQualifyingDeficit": 7
+      }
+    ]
+  },
+  "historicalPlacementVerifications": [
+    {
+      "name": "Elite Sanitation Services",
+      "city": "biloxi-ms",
+      "category": "septic-services",
+      "domain": "elitesanitationservices.com",
+      "reasons": [
+        "qualification_verified"
+      ],
+      "checkedAt": "2026-12-25",
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "sourceUrls": [
+        "https://elitesanitationservices.com/septic-pumping",
+        "https://elitesanitationservices.com/",
+        "https://www.mscoast.org/who-we-are",
+        "https://dasecondcircuitms.com/municipalities/"
+      ],
+      "latestOfficialChecks": [
+        {
+          "url": "https://elitesanitationservices.com/septic-pumping",
+          "checkedAt": "2026-12-25T23:02:23+00:00",
+          "status": 200,
+          "final": "https://elitesanitationservices.com/septic-pumping",
+          "title": "Septic Pumping"
+        },
+        {
+          "url": "https://elitesanitationservices.com/",
+          "checkedAt": "2026-12-25T22:56:27+00:00",
+          "status": 200,
+          "final": "https://elitesanitationservices.com/",
+          "title": "Elite Sanitation Services"
+        },
+        {
+          "url": "https://www.mscoast.org/who-we-are",
+          "checkedAt": "2026-12-25T23:07:34+00:00",
+          "status": 200,
+          "final": "https://www.mscoast.org/who-we-are",
+          "title": "Who We Are | Explore Opportunities Today — Harrison County Development Commission"
+        },
+        {
+          "url": "https://dasecondcircuitms.com/municipalities/",
+          "checkedAt": "2026-12-25T23:07:34+00:00",
+          "status": 200,
+          "final": "https://dasecondcircuitms.com/municipalities/",
+          "title": "Municipalities - Harrison County Mississippi District Attorney"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/biloxi-ms/septic-services",
+          "checkedAt": "2026-12-25T23:01:34+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/biloxi-ms/septic-services",
+          "title": "Septic services in Biloxi, MS | Who Knows a Pro?"
+        },
+        {
+          "url": "https://whoknowsapro.com/business/elite-sanitation-services",
+          "checkedAt": "2026-12-25T23:01:34+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/business/elite-sanitation-services",
+          "title": "Elite Sanitation Services – Business profile | Who Knows a Pro?"
+        },
+        {
+          "url": "https://elitesanitationservices.com/",
+          "checkedAt": "2026-12-25T22:56:27+00:00",
+          "status": 200,
+          "final": "https://elitesanitationservices.com/",
+          "title": "Elite Sanitation Services"
+        }
+      ],
+      "directoryListingUrls": [
+        "https://whoknowsapro.com/business/elite-sanitation-services"
+      ],
+      "note": "Elite directly offers residential septic pumping using its equipment. Its service area lists Harrison County, Mississippi. The county development commission and district attorney identify Biloxi as a Harrison County municipality. The directory profile links to the same official operator."
+    },
+    {
+      "name": "Elite Sanitation Services",
+      "city": "gulfport-ms",
+      "category": "septic-services",
+      "domain": "elitesanitationservices.com",
+      "reasons": [
+        "qualification_verified"
+      ],
+      "checkedAt": "2026-12-25",
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "sourceUrls": [
+        "https://elitesanitationservices.com/septic-pumping",
+        "https://elitesanitationservices.com/",
+        "https://www.mscoast.org/who-we-are",
+        "https://dasecondcircuitms.com/municipalities/"
+      ],
+      "latestOfficialChecks": [
+        {
+          "url": "https://elitesanitationservices.com/septic-pumping",
+          "checkedAt": "2026-12-25T23:02:23+00:00",
+          "status": 200,
+          "final": "https://elitesanitationservices.com/septic-pumping",
+          "title": "Septic Pumping"
+        },
+        {
+          "url": "https://elitesanitationservices.com/",
+          "checkedAt": "2026-12-25T22:56:27+00:00",
+          "status": 200,
+          "final": "https://elitesanitationservices.com/",
+          "title": "Elite Sanitation Services"
+        },
+        {
+          "url": "https://www.mscoast.org/who-we-are",
+          "checkedAt": "2026-12-25T23:07:34+00:00",
+          "status": 200,
+          "final": "https://www.mscoast.org/who-we-are",
+          "title": "Who We Are | Explore Opportunities Today — Harrison County Development Commission"
+        },
+        {
+          "url": "https://dasecondcircuitms.com/municipalities/",
+          "checkedAt": "2026-12-25T23:07:34+00:00",
+          "status": 200,
+          "final": "https://dasecondcircuitms.com/municipalities/",
+          "title": "Municipalities - Harrison County Mississippi District Attorney"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/gulfport-ms/septic-services",
+          "checkedAt": "2026-12-25T23:01:34+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/gulfport-ms/septic-services",
+          "title": "Septic services in Gulfport, MS | Who Knows a Pro?"
+        },
+        {
+          "url": "https://whoknowsapro.com/business/elite-sanitation-services",
+          "checkedAt": "2026-12-25T23:01:34+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/business/elite-sanitation-services",
+          "title": "Elite Sanitation Services – Business profile | Who Knows a Pro?"
+        },
+        {
+          "url": "https://elitesanitationservices.com/",
+          "checkedAt": "2026-12-25T22:56:27+00:00",
+          "status": 200,
+          "final": "https://elitesanitationservices.com/",
+          "title": "Elite Sanitation Services"
+        }
+      ],
+      "directoryListingUrls": [
+        "https://whoknowsapro.com/business/elite-sanitation-services"
+      ],
+      "note": "Elite directly offers residential septic pumping using its equipment. Its service area lists Harrison County, Mississippi. The county development commission and district attorney identify Gulfport as a Harrison County municipality. The directory profile links to the same official operator."
+    }
+  ],
+  "nationalSearchChecks": {
+    "https://whoknowsapro.com/api/business-search?q=Retail+Fix+It": {
+      "url": "https://whoknowsapro.com/api/business-search?q=Retail+Fix+It",
+      "checkedAt": "2026-12-25T23:07:34+00:00",
+      "status": 200,
+      "final": "https://whoknowsapro.com/api/business-search?q=Retail+Fix+It",
+      "matchingResults": []
+    },
+    "https://whoknowsapro.com/api/business-search?q=Command7": {
+      "url": "https://whoknowsapro.com/api/business-search?q=Command7",
+      "checkedAt": "2026-12-25T23:07:34+00:00",
+      "status": 200,
+      "final": "https://whoknowsapro.com/api/business-search?q=Command7",
+      "matchingResults": []
+    },
+    "https://whoknowsapro.com/api/business-search?q=ProLift+Garage+Doors": {
+      "url": "https://whoknowsapro.com/api/business-search?q=ProLift+Garage+Doors",
+      "checkedAt": "2026-12-25T23:07:34+00:00",
+      "status": 200,
+      "final": "https://whoknowsapro.com/api/business-search?q=ProLift+Garage+Doors",
+      "matchingResults": []
+    },
+    "https://whoknowsapro.com/api/business-search?q=Sears+Home+Services": {
+      "url": "https://whoknowsapro.com/api/business-search?q=Sears+Home+Services",
+      "checkedAt": "2026-12-25T23:07:34+00:00",
+      "status": 200,
+      "final": "https://whoknowsapro.com/api/business-search?q=Sears+Home+Services",
+      "matchingResults": []
+    },
+    "https://whoknowsapro.com/api/business-search?q=Mr.+Rooter": {
+      "url": "https://whoknowsapro.com/api/business-search?q=Mr.+Rooter",
+      "checkedAt": "2026-12-25T23:07:34+00:00",
+      "status": 200,
+      "final": "https://whoknowsapro.com/api/business-search?q=Mr.+Rooter",
+      "matchingResults": []
+    },
+    "https://whoknowsapro.com/api/business-search?q=Gerber+Collision": {
+      "url": "https://whoknowsapro.com/api/business-search?q=Gerber+Collision",
+      "checkedAt": "2026-12-25T23:07:34+00:00",
+      "status": 200,
+      "final": "https://whoknowsapro.com/api/business-search?q=Gerber+Collision",
+      "matchingResults": []
+    },
+    "https://whoknowsapro.com/api/business-search?q=EnviroGuard": {
+      "url": "https://whoknowsapro.com/api/business-search?q=EnviroGuard",
+      "checkedAt": "2026-12-25T23:07:34+00:00",
+      "status": 200,
+      "final": "https://whoknowsapro.com/api/business-search?q=EnviroGuard",
+      "matchingResults": []
+    }
+  },
+  "sourceFiles": [
+    "reports/placement-evidence-fill1000id-2026-12-25.json",
+    "reports/historical-flags-fill1000id-2026-12-25.json",
+    "reports/pending-candidates-fill1000id-2026-12-25.json",
+    "reports/live-coverage-fill1000id-2026-12-25.csv"
+  ]
+}
