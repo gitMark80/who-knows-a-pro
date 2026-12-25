@@ -1,0 +1,786 @@
+{
+  "baselineCommit": "72126f35a45b787c095e7324b1fe9626c77cc56e",
+  "previousLedger": "reports/historical-flags-fill1000ia-2026-12-24.json",
+  "checkedAt": "2026-12-25T11:04:37+00:00",
+  "mergeRule": "Upsert by normalized business name, city, category and domain. Unlisted entries inherit the previous decisions.",
+  "newFlags": 2,
+  "recheckedHistoricalFlags": 9,
+  "flags": [
+    {
+      "name": "Focco Construction & Design Corp",
+      "domain": "foccocd.com",
+      "city": "destin-fl",
+      "category": "marine-services",
+      "reasons": [
+        "unsupported_geography"
+      ],
+      "note": "The company advertises marine structures and has a North Miami office. Its named local markets and broad statewide marketing do not establish coverage for Destin.",
+      "sourceUrls": [
+        "https://www.foccocd.com/services/",
+        "https://www.foccocd.com/",
+        "https://www.foccocd.com/contact/"
+      ],
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": true,
+      "checkedAt": "2026-12-25",
+      "officialCheck": {
+        "url": "https://www.foccocd.com/",
+        "final": "https://www.foccocd.com/",
+        "status": 0,
+        "title": "",
+        "checkedAt": "2026-12-21T04:56:42.209103+00:00"
+      },
+      "publicCategoryCheck": {
+        "url": "https://whoknowsapro.com/destin-fl/marine-services",
+        "final": "https://whoknowsapro.com/destin-fl/marine-services",
+        "status": 200,
+        "title": "Marine services in Destin, FL | Who Knows a Pro?",
+        "checkedAt": "2026-12-22T17:04:47.141561+00:00"
+      },
+      "directoryListingUrls": [
+        "https://whoknowsapro.com/business/focco-construction-design-corp"
+      ],
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.foccocd.com/services/",
+          "checkedAt": "2026-12-25T10:55:52+00:00",
+          "status": 200,
+          "final": "https://www.foccocd.com/services/",
+          "title": "Services – Focco Construction & Design Corp"
+        },
+        {
+          "url": "https://www.foccocd.com/",
+          "checkedAt": "2026-12-25T10:55:52+00:00",
+          "status": 200,
+          "final": "https://www.foccocd.com/",
+          "title": "Focco Construction & Design Corp – Excellence in High-End Construction & Remodeling"
+        },
+        {
+          "url": "https://www.foccocd.com/contact/",
+          "checkedAt": "2026-12-25T10:55:52+00:00",
+          "status": 200,
+          "final": "https://www.foccocd.com/contact/",
+          "title": "Contact – Focco Construction & Design Corp"
+        }
+      ],
+      "officialHttpStatus": 200,
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/destin-fl/marine-services",
+          "checkedAt": "2026-12-25T10:55:52+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/destin-fl/marine-services",
+          "title": "Marine services in Destin, FL | Who Knows a Pro?"
+        }
+      ],
+      "directoryHttpStatus": 200
+    },
+    {
+      "name": "Focco Construction & Design Corp",
+      "domain": "foccocd.com",
+      "city": "fort-walton-beach-fl",
+      "category": "marine-services",
+      "reasons": [
+        "unsupported_geography"
+      ],
+      "note": "The company advertises marine structures and has a North Miami office. Its named local markets and broad statewide marketing do not establish coverage for Fort Walton Beach.",
+      "sourceUrls": [
+        "https://www.foccocd.com/services/",
+        "https://www.foccocd.com/",
+        "https://www.foccocd.com/contact/"
+      ],
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": true,
+      "checkedAt": "2026-12-25",
+      "officialCheck": {
+        "url": "https://www.foccocd.com/",
+        "final": "https://www.foccocd.com/",
+        "status": 0,
+        "title": "",
+        "checkedAt": "2026-12-21T04:56:42.209103+00:00"
+      },
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.foccocd.com/services/",
+          "checkedAt": "2026-12-25T10:55:52+00:00",
+          "status": 200,
+          "final": "https://www.foccocd.com/services/",
+          "title": "Services – Focco Construction & Design Corp"
+        },
+        {
+          "url": "https://www.foccocd.com/",
+          "checkedAt": "2026-12-25T10:55:52+00:00",
+          "status": 200,
+          "final": "https://www.foccocd.com/",
+          "title": "Focco Construction & Design Corp – Excellence in High-End Construction & Remodeling"
+        },
+        {
+          "url": "https://www.foccocd.com/contact/",
+          "checkedAt": "2026-12-25T10:55:52+00:00",
+          "status": 200,
+          "final": "https://www.foccocd.com/contact/",
+          "title": "Contact – Focco Construction & Design Corp"
+        }
+      ],
+      "officialHttpStatus": 200,
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/fort-walton-beach-fl/marine-services",
+          "checkedAt": "2026-12-25T10:55:52+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/fort-walton-beach-fl/marine-services",
+          "title": "Marine services in Fort Walton Beach, FL | Who Knows a Pro?"
+        }
+      ],
+      "directoryHttpStatus": 200,
+      "directoryListingUrls": [
+        "https://whoknowsapro.com/business/focco-construction-design-corp"
+      ]
+    },
+    {
+      "name": "Focco Construction & Design Corp",
+      "domain": "foccocd.com",
+      "city": "panama-city-fl",
+      "category": "marine-services",
+      "reasons": [
+        "unsupported_geography"
+      ],
+      "note": "The company advertises marine structures and has a North Miami office. Its named local markets and broad statewide marketing do not establish coverage for Panama City.",
+      "sourceUrls": [
+        "https://www.foccocd.com/services/",
+        "https://www.foccocd.com/",
+        "https://www.foccocd.com/contact/"
+      ],
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": true,
+      "checkedAt": "2026-12-25",
+      "officialCheck": {
+        "url": "https://www.foccocd.com/",
+        "final": "https://www.foccocd.com/",
+        "status": 0,
+        "title": "",
+        "checkedAt": "2026-12-21T04:56:42.209103+00:00"
+      },
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.foccocd.com/services/",
+          "checkedAt": "2026-12-25T10:55:52+00:00",
+          "status": 200,
+          "final": "https://www.foccocd.com/services/",
+          "title": "Services – Focco Construction & Design Corp"
+        },
+        {
+          "url": "https://www.foccocd.com/",
+          "checkedAt": "2026-12-25T10:55:52+00:00",
+          "status": 200,
+          "final": "https://www.foccocd.com/",
+          "title": "Focco Construction & Design Corp – Excellence in High-End Construction & Remodeling"
+        },
+        {
+          "url": "https://www.foccocd.com/contact/",
+          "checkedAt": "2026-12-25T10:55:52+00:00",
+          "status": 200,
+          "final": "https://www.foccocd.com/contact/",
+          "title": "Contact – Focco Construction & Design Corp"
+        }
+      ],
+      "officialHttpStatus": 200,
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/panama-city-fl/marine-services",
+          "checkedAt": "2026-12-25T10:55:52+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/panama-city-fl/marine-services",
+          "title": "Marine services in Panama City, FL | Who Knows a Pro?"
+        }
+      ],
+      "directoryHttpStatus": 200,
+      "directoryListingUrls": [
+        "https://whoknowsapro.com/business/focco-construction-design-corp"
+      ]
+    },
+    {
+      "name": "Focco Construction & Design Corp",
+      "city": "panama-city-beach-fl",
+      "category": "marine-services",
+      "domain": "foccocd.com",
+      "reasons": [
+        "unsupported_geography"
+      ],
+      "note": "The company advertises marine structures and has a North Miami office. Its named local markets and broad statewide marketing do not establish coverage for Panama City Beach.",
+      "checkedAt": "2026-12-25",
+      "sourceUrls": [
+        "https://www.foccocd.com/services/",
+        "https://www.foccocd.com/",
+        "https://www.foccocd.com/contact/"
+      ],
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.foccocd.com/services/",
+          "checkedAt": "2026-12-25T10:55:52+00:00",
+          "status": 200,
+          "final": "https://www.foccocd.com/services/",
+          "title": "Services – Focco Construction & Design Corp"
+        },
+        {
+          "url": "https://www.foccocd.com/",
+          "checkedAt": "2026-12-25T10:55:52+00:00",
+          "status": 200,
+          "final": "https://www.foccocd.com/",
+          "title": "Focco Construction & Design Corp – Excellence in High-End Construction & Remodeling"
+        },
+        {
+          "url": "https://www.foccocd.com/contact/",
+          "checkedAt": "2026-12-25T10:55:52+00:00",
+          "status": 200,
+          "final": "https://www.foccocd.com/contact/",
+          "title": "Contact – Focco Construction & Design Corp"
+        }
+      ],
+      "officialHttpStatus": 200,
+      "excludeFromQualifyingUpperBound": true,
+      "observedVisible": true,
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/panama-city-beach-fl/marine-services",
+          "checkedAt": "2026-12-25T10:55:52+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/panama-city-beach-fl/marine-services",
+          "title": "Marine services in Panama City Beach, FL | Who Knows a Pro?"
+        }
+      ],
+      "directoryHttpStatus": 200,
+      "directoryListingUrls": [
+        "https://whoknowsapro.com/business/focco-construction-design-corp"
+      ]
+    },
+    {
+      "name": "Atlantic Pileworks",
+      "domain": "atlanticpileworks.com",
+      "city": "destin-fl",
+      "category": "marine-services",
+      "reasons": [
+        "qualification_verified"
+      ],
+      "note": "The official pages describe direct residential waterfront dock repairs, including dock pilings. The Panhandle service page explicitly names Destin.",
+      "sourceUrls": [
+        "https://atlanticpileworks.com/areas/panhandle",
+        "https://atlanticpileworks.com/",
+        "https://atlanticpileworks.com/areas/florida"
+      ],
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-25",
+      "officialCheck": {
+        "url": "https://atlanticpileworks.com/",
+        "final": "https://atlanticpileworks.com/",
+        "status": 0,
+        "title": "",
+        "checkedAt": "2026-12-21T04:56:42.753304+00:00"
+      },
+      "publicCategoryCheck": {
+        "url": "https://whoknowsapro.com/destin-fl/marine-services",
+        "final": "https://whoknowsapro.com/destin-fl/marine-services",
+        "status": 200,
+        "title": "Marine services in Destin, FL | Who Knows a Pro?",
+        "checkedAt": "2026-12-22T17:04:47.141561+00:00"
+      },
+      "directoryListingUrls": [
+        "https://whoknowsapro.com/business/atlantic-pileworks"
+      ],
+      "latestOfficialChecks": [
+        {
+          "url": "https://atlanticpileworks.com/areas/panhandle",
+          "checkedAt": "2026-12-25T10:55:52+00:00",
+          "status": 200,
+          "final": "https://atlanticpileworks.com/areas/panhandle",
+          "title": "Dock Repair in Florida Panhandle, FL | Atlantic Pileworks"
+        },
+        {
+          "url": "https://atlanticpileworks.com/",
+          "checkedAt": "2026-12-25T11:01:37+00:00",
+          "status": 200,
+          "final": "https://atlanticpileworks.com/",
+          "title": "Florida Dock & Piling Repair | Atlantic Pileworks"
+        },
+        {
+          "url": "https://atlanticpileworks.com/areas/florida",
+          "checkedAt": "2026-12-25T10:55:52+00:00",
+          "status": 200,
+          "final": "https://atlanticpileworks.com/areas/florida",
+          "title": "Florida Dock Repair — Statewide Coverage | Atlantic Pileworks"
+        }
+      ],
+      "officialHttpStatus": 200,
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/destin-fl/marine-services",
+          "checkedAt": "2026-12-25T10:55:52+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/destin-fl/marine-services",
+          "title": "Marine services in Destin, FL | Who Knows a Pro?"
+        },
+        {
+          "url": "https://whoknowsapro.com/business/atlantic-pileworks",
+          "checkedAt": "2026-12-25T10:58:29+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/business/atlantic-pileworks",
+          "title": "Atlantic Pileworks – Business profile | Who Knows a Pro?"
+        },
+        {
+          "url": "https://atlanticpileworks.com/",
+          "checkedAt": "2026-12-25T11:01:37+00:00",
+          "status": 200,
+          "final": "https://atlanticpileworks.com/",
+          "title": "Florida Dock & Piling Repair | Atlantic Pileworks"
+        }
+      ],
+      "directoryHttpStatus": 200
+    },
+    {
+      "name": "Atlantic Pileworks",
+      "domain": "atlanticpileworks.com",
+      "city": "panama-city-fl",
+      "category": "marine-services",
+      "reasons": [
+        "qualification_verified"
+      ],
+      "note": "The official pages describe direct residential waterfront dock repairs, including dock pilings. The Panhandle service page explicitly names Panama City.",
+      "sourceUrls": [
+        "https://atlanticpileworks.com/areas/panhandle",
+        "https://atlanticpileworks.com/",
+        "https://atlanticpileworks.com/areas/florida"
+      ],
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-25",
+      "officialCheck": {
+        "url": "https://atlanticpileworks.com/",
+        "final": "https://atlanticpileworks.com/",
+        "status": 0,
+        "title": "",
+        "checkedAt": "2026-12-21T04:56:42.753304+00:00"
+      },
+      "latestOfficialChecks": [
+        {
+          "url": "https://atlanticpileworks.com/areas/panhandle",
+          "checkedAt": "2026-12-25T10:55:52+00:00",
+          "status": 200,
+          "final": "https://atlanticpileworks.com/areas/panhandle",
+          "title": "Dock Repair in Florida Panhandle, FL | Atlantic Pileworks"
+        },
+        {
+          "url": "https://atlanticpileworks.com/",
+          "checkedAt": "2026-12-25T11:01:37+00:00",
+          "status": 200,
+          "final": "https://atlanticpileworks.com/",
+          "title": "Florida Dock & Piling Repair | Atlantic Pileworks"
+        },
+        {
+          "url": "https://atlanticpileworks.com/areas/florida",
+          "checkedAt": "2026-12-25T10:55:52+00:00",
+          "status": 200,
+          "final": "https://atlanticpileworks.com/areas/florida",
+          "title": "Florida Dock Repair — Statewide Coverage | Atlantic Pileworks"
+        }
+      ],
+      "officialHttpStatus": 200,
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/panama-city-fl/marine-services",
+          "checkedAt": "2026-12-25T10:55:52+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/panama-city-fl/marine-services",
+          "title": "Marine services in Panama City, FL | Who Knows a Pro?"
+        },
+        {
+          "url": "https://whoknowsapro.com/business/atlantic-pileworks",
+          "checkedAt": "2026-12-25T10:58:29+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/business/atlantic-pileworks",
+          "title": "Atlantic Pileworks – Business profile | Who Knows a Pro?"
+        },
+        {
+          "url": "https://atlanticpileworks.com/",
+          "checkedAt": "2026-12-25T11:01:37+00:00",
+          "status": 200,
+          "final": "https://atlanticpileworks.com/",
+          "title": "Florida Dock & Piling Repair | Atlantic Pileworks"
+        }
+      ],
+      "directoryHttpStatus": 200,
+      "directoryListingUrls": [
+        "https://whoknowsapro.com/business/atlantic-pileworks"
+      ]
+    },
+    {
+      "name": "Atlantic Pileworks",
+      "domain": "atlanticpileworks.com",
+      "city": "fort-walton-beach-fl",
+      "category": "marine-services",
+      "reasons": [
+        "unsupported_geography"
+      ],
+      "note": "The regional page supports residential dock repairs and names several cities, including Destin and Panama City. The reviewed coverage does not identify this separate municipality or a service boundary that clearly covers it.",
+      "sourceUrls": [
+        "https://atlanticpileworks.com/areas/panhandle",
+        "https://atlanticpileworks.com/",
+        "https://atlanticpileworks.com/areas/florida"
+      ],
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": true,
+      "checkedAt": "2026-12-25",
+      "officialCheck": {
+        "url": "https://atlanticpileworks.com/",
+        "final": "https://atlanticpileworks.com/",
+        "status": 0,
+        "title": "",
+        "checkedAt": "2026-12-21T04:56:42.753304+00:00"
+      },
+      "latestOfficialChecks": [
+        {
+          "url": "https://atlanticpileworks.com/areas/panhandle",
+          "checkedAt": "2026-12-25T10:55:52+00:00",
+          "status": 200,
+          "final": "https://atlanticpileworks.com/areas/panhandle",
+          "title": "Dock Repair in Florida Panhandle, FL | Atlantic Pileworks"
+        },
+        {
+          "url": "https://atlanticpileworks.com/",
+          "checkedAt": "2026-12-25T11:01:37+00:00",
+          "status": 200,
+          "final": "https://atlanticpileworks.com/",
+          "title": "Florida Dock & Piling Repair | Atlantic Pileworks"
+        },
+        {
+          "url": "https://atlanticpileworks.com/areas/florida",
+          "checkedAt": "2026-12-25T10:55:52+00:00",
+          "status": 200,
+          "final": "https://atlanticpileworks.com/areas/florida",
+          "title": "Florida Dock Repair — Statewide Coverage | Atlantic Pileworks"
+        }
+      ],
+      "officialHttpStatus": 200,
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/fort-walton-beach-fl/marine-services",
+          "checkedAt": "2026-12-25T10:55:52+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/fort-walton-beach-fl/marine-services",
+          "title": "Marine services in Fort Walton Beach, FL | Who Knows a Pro?"
+        }
+      ],
+      "directoryHttpStatus": 200,
+      "directoryListingUrls": [
+        "https://whoknowsapro.com/business/atlantic-pileworks"
+      ]
+    },
+    {
+      "name": "Atlantic Pileworks",
+      "city": "panama-city-beach-fl",
+      "category": "marine-services",
+      "domain": "atlanticpileworks.com",
+      "reasons": [
+        "unsupported_geography"
+      ],
+      "note": "The regional page supports residential dock repairs and names several cities, including Destin and Panama City. The reviewed coverage does not identify this separate municipality or a service boundary that clearly covers it.",
+      "checkedAt": "2026-12-25",
+      "sourceUrls": [
+        "https://atlanticpileworks.com/areas/panhandle",
+        "https://atlanticpileworks.com/",
+        "https://atlanticpileworks.com/areas/florida"
+      ],
+      "latestOfficialChecks": [
+        {
+          "url": "https://atlanticpileworks.com/areas/panhandle",
+          "checkedAt": "2026-12-25T10:55:52+00:00",
+          "status": 200,
+          "final": "https://atlanticpileworks.com/areas/panhandle",
+          "title": "Dock Repair in Florida Panhandle, FL | Atlantic Pileworks"
+        },
+        {
+          "url": "https://atlanticpileworks.com/",
+          "checkedAt": "2026-12-25T11:01:37+00:00",
+          "status": 200,
+          "final": "https://atlanticpileworks.com/",
+          "title": "Florida Dock & Piling Repair | Atlantic Pileworks"
+        },
+        {
+          "url": "https://atlanticpileworks.com/areas/florida",
+          "checkedAt": "2026-12-25T10:55:52+00:00",
+          "status": 200,
+          "final": "https://atlanticpileworks.com/areas/florida",
+          "title": "Florida Dock Repair — Statewide Coverage | Atlantic Pileworks"
+        }
+      ],
+      "officialHttpStatus": 200,
+      "excludeFromQualifyingUpperBound": true,
+      "observedVisible": true,
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/panama-city-beach-fl/marine-services",
+          "checkedAt": "2026-12-25T10:55:52+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/panama-city-beach-fl/marine-services",
+          "title": "Marine services in Panama City Beach, FL | Who Knows a Pro?"
+        }
+      ],
+      "directoryHttpStatus": 200,
+      "directoryListingUrls": [
+        "https://whoknowsapro.com/business/atlantic-pileworks"
+      ]
+    },
+    {
+      "name": "Rogan's Pro Appliance Repair",
+      "city": "panama-city-fl",
+      "category": "pool-service",
+      "domain": "rogansproappliance.com",
+      "reasons": [
+        "qualification_verified"
+      ],
+      "note": "The official pool page offers direct weekly and biweekly pool cleaning for homeowners and explicitly includes Panama City in its service area. The page offers a quote and describes a family-operated provider.",
+      "sourceUrls": [
+        "https://www.rogansproappliance.com/pool-launch-list",
+        "https://www.rogansproappliance.com/"
+      ],
+      "checkedAt": "2026-12-25",
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "directoryListingUrls": [
+        "https://whoknowsapro.com/business/rogan-s-pro-appliance-repair"
+      ],
+      "publicCategoryCheck": {
+        "url": "https://whoknowsapro.com/panama-city-fl/pool-service",
+        "final": "https://whoknowsapro.com/panama-city-fl/pool-service",
+        "status": 200,
+        "title": "Pool service in Panama City, FL | Who Knows a Pro?",
+        "checkedAt": "2026-12-22T10:58:18.600355+00:00"
+      },
+      "officialChecks": [
+        {
+          "url": "https://www.rogansproappliance.com/pool-launch-list",
+          "final": "https://www.rogansproappliance.com/pool-launch-list",
+          "status": 200,
+          "title": "Pool Launch List! | Rogan's Pro Appliance Repair",
+          "checkedAt": "2026-12-22T10:58:15.455041+00:00"
+        },
+        {
+          "url": "https://www.rogansproappliance.com/",
+          "final": "https://www.rogansproappliance.com/",
+          "status": 200,
+          "title": "Appliance Repair in the Florida Panhandle.",
+          "checkedAt": "2026-12-22T10:58:15.454319+00:00"
+        }
+      ],
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.rogansproappliance.com/pool-launch-list",
+          "checkedAt": "2026-12-25T10:58:29+00:00",
+          "status": 200,
+          "final": "https://www.rogansproappliance.com/pool-launch-list",
+          "title": "Pool Launch List! | Rogan's Pro Appliance Repair"
+        },
+        {
+          "url": "https://www.rogansproappliance.com/",
+          "checkedAt": "2026-12-25T10:55:52+00:00",
+          "status": 200,
+          "final": "https://www.rogansproappliance.com/",
+          "title": "Appliance Repair in the Florida Panhandle."
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/panama-city-fl/pool-service",
+          "checkedAt": "2026-12-25T10:55:52+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/panama-city-fl/pool-service",
+          "title": "Pool service in Panama City, FL | Who Knows a Pro?"
+        },
+        {
+          "url": "https://whoknowsapro.com/business/rogan-s-pro-appliance-repair",
+          "checkedAt": "2026-12-25T11:01:37+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/business/rogan-s-pro-appliance-repair",
+          "title": "Rogan's Pro Appliance Repair – Business profile | Who Knows a Pro?"
+        },
+        {
+          "url": "https://www.rogansproappliance.com/",
+          "checkedAt": "2026-12-25T10:55:52+00:00",
+          "status": 200,
+          "final": "https://www.rogansproappliance.com/",
+          "title": "Appliance Repair in the Florida Panhandle."
+        }
+      ],
+      "officialHttpStatus": 200,
+      "directoryHttpStatus": 200
+    },
+    {
+      "name": "Retail Fix It",
+      "city": null,
+      "category": null,
+      "domain": "retailfixit.com",
+      "reasons": [
+        "unsupported_residential_service",
+        "intermediary_status"
+      ],
+      "note": "The official locksmith page describes dispatch of its nationwide network for multi-location commercial customers. The named profile and exact public search were checked and no public placement was found.",
+      "sourceUrls": [
+        "https://www.retailfixit.com/services/national-locksmith"
+      ],
+      "officialHttpStatus": 200,
+      "officialTitle": "National Commercial Locksmith Services | Retail Fix It",
+      "directoryHttpStatus": 404,
+      "observedVisible": false,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-25",
+      "publicRecheck": {
+        "profile": {
+          "url": "https://whoknowsapro.com/business/retail-fix-it",
+          "final": "https://whoknowsapro.com/business/retail-fix-it",
+          "status": 404,
+          "checkedAt": "2026-12-22T04:51:36.230515+00:00",
+          "error": "HTTP Error 404: Not Found"
+        },
+        "search": {
+          "url": "https://whoknowsapro.com/api/business-search?q=Retail+Fix+It",
+          "final": "https://whoknowsapro.com/api/business-search?q=Retail+Fix+It",
+          "status": 200,
+          "checkedAt": "2026-12-22T04:51:34.405592+00:00"
+        },
+        "matchingPublicSearchResults": []
+      },
+      "officialCheck": {
+        "url": "https://www.retailfixit.com/services/national-locksmith",
+        "final": "https://www.retailfixit.com/services/national-locksmith",
+        "status": 200,
+        "title": "National Commercial Locksmith Services | Retail Fix It",
+        "checkedAt": "2026-12-21T16:55:59.280493+00:00"
+      },
+      "officialChecks": [
+        {
+          "url": "https://www.retailfixit.com/services/national-locksmith",
+          "final": "https://www.retailfixit.com/services/national-locksmith",
+          "status": 200,
+          "title": "National Commercial Locksmith Services | Retail Fix It",
+          "checkedAt": "2026-12-22T04:50:57.864750+00:00"
+        }
+      ],
+      "latestOfficialCheck": {
+        "url": "https://www.retailfixit.com/services/national-locksmith",
+        "final": "https://www.retailfixit.com/services/national-locksmith",
+        "status": 200,
+        "checkedAt": "2026-12-23T10:56:25.012295+00:00",
+        "title": "National Commercial Locksmith Services | Retail Fix It"
+      },
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/business/retail-fix-it",
+          "checkedAt": "2026-12-25T10:51:25+00:00",
+          "status": 404,
+          "final": "https://whoknowsapro.com/business/retail-fix-it",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://whoknowsapro.com/api/business-search?q=Retail+Fix+It",
+          "checkedAt": "2026-12-25T10:51:26+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/api/business-search?q=Retail+Fix+It",
+          "resultCount": 0
+        }
+      ],
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.retailfixit.com/services/national-locksmith",
+          "checkedAt": "2026-12-25T10:51:23+00:00",
+          "status": 200,
+          "final": "https://www.retailfixit.com/services/national-locksmith",
+          "title": "National Commercial Locksmith Services | Retail Fix It"
+        }
+      ]
+    },
+    {
+      "name": "Command7",
+      "city": null,
+      "category": null,
+      "domain": "command7.com",
+      "reasons": [
+        "unsupported_residential_service",
+        "intermediary_status"
+      ],
+      "note": "The business describes national multi-location facility management. Its named public profile returned 404 and exact public search returned no match.",
+      "sourceUrls": [
+        "https://www.command7.com/"
+      ],
+      "officialHttpStatus": 200,
+      "officialTitle": "National Building Maintenance Facility Services | Command7",
+      "directoryHttpStatus": 404,
+      "observedVisible": false,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-25",
+      "publicRecheck": {
+        "profile": {
+          "url": "https://whoknowsapro.com/business/command7",
+          "final": "https://whoknowsapro.com/business/command7",
+          "status": 404,
+          "checkedAt": "2026-12-22T04:51:36.351690+00:00",
+          "error": "HTTP Error 404: Not Found"
+        },
+        "search": {
+          "url": "https://whoknowsapro.com/api/business-search?q=Command7",
+          "final": "https://whoknowsapro.com/api/business-search?q=Command7",
+          "status": 200,
+          "checkedAt": "2026-12-22T04:51:34.516701+00:00"
+        },
+        "matchingPublicSearchResults": []
+      },
+      "officialCheck": {
+        "url": "https://www.command7.com/",
+        "final": "https://www.command7.com/",
+        "status": 200,
+        "title": "National Building Maintenance Facility Services | Command7",
+        "checkedAt": "2026-12-21T16:55:58.850305+00:00"
+      },
+      "officialChecks": [
+        {
+          "url": "https://command7.com/",
+          "final": "https://www.command7.com/",
+          "status": 200,
+          "title": "National Building Maintenance Facility Services | Command7",
+          "checkedAt": "2026-12-22T04:50:59.103523+00:00"
+        }
+      ],
+      "latestOfficialCheck": {
+        "url": "https://www.command7.com/",
+        "final": "https://www.command7.com/",
+        "status": 200,
+        "checkedAt": "2026-12-23T10:56:26.579193+00:00",
+        "title": "National Building Maintenance Facility Services | Command7"
+      },
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/business/command7",
+          "checkedAt": "2026-12-25T10:51:25+00:00",
+          "status": 404,
+          "final": "https://whoknowsapro.com/business/command7",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://whoknowsapro.com/api/business-search?q=Command7",
+          "checkedAt": "2026-12-25T10:51:26+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/api/business-search?q=Command7",
+          "resultCount": 0
+        }
+      ],
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.command7.com/",
+          "checkedAt": "2026-12-25T10:51:23+00:00",
+          "status": 200,
+          "final": "https://www.command7.com/",
+          "title": "National Building Maintenance Facility Services | Command7"
+        }
+      ]
+    }
+  ]
+}
