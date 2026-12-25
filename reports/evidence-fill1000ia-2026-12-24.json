@@ -1,0 +1,411 @@
+{
+  "baselineCommit": "590ab447fcf2d3fa1b410984801dc8e17c9b1d60",
+  "baselineTree": "3c240674333fc7d12604065a06fe2438efec9d98",
+  "releases": [
+    {
+      "commit": "4fb29eba5fac65125b03daec5ddedaa24581f60e",
+      "tree": "edca07db55e7e426c5a44bb92d8580d96bcf4d53",
+      "parent": "590ab447fcf2d3fa1b410984801dc8e17c9b1d60",
+      "deploymentState": "READY",
+      "deploymentId": "dpl_5aondcyvmLGAPp6d2UnhVz3JiXvM",
+      "actionId": 51728402838,
+      "checkStatus": "success"
+    },
+    {
+      "commit": "b2db1d5f22d4b123980e8b4674978ce331b829a2",
+      "tree": "80b0726e2962701955a70d8356b1094510877d14",
+      "parent": "4fb29eba5fac65125b03daec5ddedaa24581f60e",
+      "deploymentState": "READY",
+      "deploymentId": "dpl_YNnNZg84mxjZNB98EHo4GHBKUSCg",
+      "actionId": 51728822846,
+      "checkStatus": "success"
+    }
+  ],
+  "runDate": "2026-12-24",
+  "recordedAt": "2026-12-25T05:09:35+00:00",
+  "publicationStatus": "live_verified",
+  "previousCheckpoint": "reports/progress-fill1000hz-2026-12-24.md",
+  "catalog": {
+    "cities": 40,
+    "visibleCategories": 28,
+    "hiddenCategories": 12
+  },
+  "baselineSeedRows": 19387,
+  "summary": {
+    "newBusinessesLiveVerified": 19,
+    "newBusinessPlacements": 19,
+    "existingBusinessPlacements": 0,
+    "targetNewBusinesses": 1000,
+    "shortfall": 981,
+    "committedPlacements": 19,
+    "deployedPlacements": 19,
+    "liveVerifiedPlacements": 19,
+    "awaitingDeployment": 0,
+    "awaitingLiveVerification": 0,
+    "nationalRemovals": 0,
+    "researchedCandidateIdentities": 42,
+    "candidatePlacementDecisions": 42,
+    "pendingThisRun": 19,
+    "pendingQueue": 383,
+    "checkedDomains": 282,
+    "unresolvedScreenedDomains": 66,
+    "newHistoricalFlags": 2,
+    "recheckedHistoricalFlags": 10,
+    "newQualifyingExclusions": 6,
+    "newHistoricalQualificationChecks": 2
+  },
+  "coverage": {
+    "start": {
+      "publicPages": 1120,
+      "displayAt20": 352,
+      "displayBelow": 768,
+      "displayEmpty": 0,
+      "displayDeficit": 5016,
+      "qualifyingAt20": 0,
+      "qualifyingBelow": 825,
+      "qualifyingEmpty": 1,
+      "unknownExact": 1112,
+      "qualifyingMinimumDeficit": 5478
+    },
+    "current": {
+      "publicPages": 1120,
+      "displayAt20": 354,
+      "displayBelow": 766,
+      "displayEmpty": 0,
+      "displayDeficit": 4999,
+      "qualifyingAt20": 0,
+      "qualifyingBelow": 821,
+      "qualifyingEmpty": 1,
+      "unknownExact": 1112,
+      "qualifyingMinimumDeficit": 5465
+    },
+    "exactQualifyingDeficit": null,
+    "unattributedDisplayDeltas": []
+  },
+  "changedCityCategoryPages": [
+    {
+      "city": "atlanta-ga",
+      "category": "septic-services",
+      "newBusinessPlacements": 1,
+      "existingBusinessPlacements": 0,
+      "remainingMinimumQualifyingDeficit": 0
+    },
+    {
+      "city": "biloxi-ms",
+      "category": "garage-door-repair",
+      "newBusinessPlacements": 1,
+      "existingBusinessPlacements": 0,
+      "remainingMinimumQualifyingDeficit": 11
+    },
+    {
+      "city": "fort-myers-fl",
+      "category": "home-inspections",
+      "newBusinessPlacements": 2,
+      "existingBusinessPlacements": 0,
+      "remainingMinimumQualifyingDeficit": 0
+    },
+    {
+      "city": "jacksonville-fl",
+      "category": "hurricane-shutters-impact-windows",
+      "newBusinessPlacements": 1,
+      "existingBusinessPlacements": 0,
+      "remainingMinimumQualifyingDeficit": 2
+    },
+    {
+      "city": "jacksonville-fl",
+      "category": "pool-service",
+      "newBusinessPlacements": 1,
+      "existingBusinessPlacements": 0,
+      "remainingMinimumQualifyingDeficit": 0
+    },
+    {
+      "city": "miami-fl",
+      "category": "concrete",
+      "newBusinessPlacements": 3,
+      "existingBusinessPlacements": 0,
+      "remainingMinimumQualifyingDeficit": 4
+    },
+    {
+      "city": "montgomery-al",
+      "category": "hvac",
+      "newBusinessPlacements": 2,
+      "existingBusinessPlacements": 0,
+      "remainingMinimumQualifyingDeficit": 10
+    },
+    {
+      "city": "montgomery-al",
+      "category": "kitchen-bath-remodeling",
+      "newBusinessPlacements": 1,
+      "existingBusinessPlacements": 0,
+      "remainingMinimumQualifyingDeficit": 8
+    },
+    {
+      "city": "new-orleans-la",
+      "category": "kitchen-bath-remodeling",
+      "newBusinessPlacements": 3,
+      "existingBusinessPlacements": 0,
+      "remainingMinimumQualifyingDeficit": 3
+    },
+    {
+      "city": "new-orleans-la",
+      "category": "pool-service",
+      "newBusinessPlacements": 1,
+      "existingBusinessPlacements": 0,
+      "remainingMinimumQualifyingDeficit": 4
+    },
+    {
+      "city": "st-petersburg-fl",
+      "category": "water-damage-mold-remediation",
+      "newBusinessPlacements": 2,
+      "existingBusinessPlacements": 0,
+      "remainingMinimumQualifyingDeficit": 4
+    },
+    {
+      "city": "tallahassee-fl",
+      "category": "painting",
+      "newBusinessPlacements": 1,
+      "existingBusinessPlacements": 0,
+      "remainingMinimumQualifyingDeficit": 0
+    }
+  ],
+  "priorityCityGaps": {
+    "destin-fl": [
+      {
+        "category": "auto-body-collision",
+        "minimumQualifyingDeficit": 15
+      },
+      {
+        "category": "appliance-repair",
+        "minimumQualifyingDeficit": 6
+      },
+      {
+        "category": "septic-services",
+        "minimumQualifyingDeficit": 4
+      },
+      {
+        "category": "garage-door-repair",
+        "minimumQualifyingDeficit": 3
+      },
+      {
+        "category": "pest-control",
+        "minimumQualifyingDeficit": 2
+      },
+      {
+        "category": "auto-mechanics",
+        "minimumQualifyingDeficit": 1
+      },
+      {
+        "category": "marine-services",
+        "minimumQualifyingDeficit": 1
+      }
+    ],
+    "fort-walton-beach-fl": [
+      {
+        "category": "auto-body-collision",
+        "minimumQualifyingDeficit": 9
+      },
+      {
+        "category": "appliance-repair",
+        "minimumQualifyingDeficit": 8
+      },
+      {
+        "category": "garage-door-repair",
+        "minimumQualifyingDeficit": 4
+      },
+      {
+        "category": "septic-services",
+        "minimumQualifyingDeficit": 4
+      },
+      {
+        "category": "insulation",
+        "minimumQualifyingDeficit": 2
+      },
+      {
+        "category": "pest-control",
+        "minimumQualifyingDeficit": 2
+      },
+      {
+        "category": "marine-services",
+        "minimumQualifyingDeficit": 1
+      }
+    ],
+    "crestview-fl": [
+      {
+        "category": "auto-body-collision",
+        "minimumQualifyingDeficit": 15
+      },
+      {
+        "category": "appliance-repair",
+        "minimumQualifyingDeficit": 14
+      },
+      {
+        "category": "marine-services",
+        "minimumQualifyingDeficit": 13
+      },
+      {
+        "category": "garage-door-repair",
+        "minimumQualifyingDeficit": 6
+      },
+      {
+        "category": "irrigation-sprinkler-repair",
+        "minimumQualifyingDeficit": 5
+      },
+      {
+        "category": "pool-service",
+        "minimumQualifyingDeficit": 3
+      },
+      {
+        "category": "pest-control",
+        "minimumQualifyingDeficit": 2
+      },
+      {
+        "category": "septic-services",
+        "minimumQualifyingDeficit": 2
+      },
+      {
+        "category": "insulation",
+        "minimumQualifyingDeficit": 1
+      },
+      {
+        "category": "pool-installation",
+        "minimumQualifyingDeficit": 1
+      },
+      {
+        "category": "water-damage-mold-remediation",
+        "minimumQualifyingDeficit": 1
+      }
+    ],
+    "panama-city-fl": [
+      {
+        "category": "auto-body-collision",
+        "minimumQualifyingDeficit": 14
+      },
+      {
+        "category": "septic-services",
+        "minimumQualifyingDeficit": 9
+      },
+      {
+        "category": "appliance-repair",
+        "minimumQualifyingDeficit": 7
+      },
+      {
+        "category": "pest-control",
+        "minimumQualifyingDeficit": 7
+      },
+      {
+        "category": "garage-door-repair",
+        "minimumQualifyingDeficit": 4
+      },
+      {
+        "category": "insulation",
+        "minimumQualifyingDeficit": 4
+      },
+      {
+        "category": "irrigation-sprinkler-repair",
+        "minimumQualifyingDeficit": 1
+      }
+    ]
+  },
+  "historicalPlacementVerifications": [
+    {
+      "name": "Decked Out Docks LLC",
+      "city": "crestview-fl",
+      "category": "marine-services",
+      "sourceUrls": [
+        "https://www.dock-construction.com/about-marine-construction-in-fort-walton-beach",
+        "https://www.dock-construction.com/"
+      ],
+      "verifiedAt": "2026-12-24",
+      "liveProfileUrl": "https://whoknowsapro.com/business/decked-out-docks-llc",
+      "websiteCheck": {
+        "url": "https://www.dock-construction.com/",
+        "checkedAt": "2026-12-25T05:08:06+00:00",
+        "status": 200,
+        "final": "https://www.dock-construction.com/",
+        "title": "Decked Out Docks LLC | Marine Construction | Dock Construction"
+      },
+      "residentialEvidence": "Official service material describes direct residential waterfront and dock work.",
+      "geographicEvidence": "The official service area names Crestview explicitly.",
+      "status": "verified_historical_placement"
+    },
+    {
+      "name": "Straight Line Marine Construction",
+      "city": "crestview-fl",
+      "category": "marine-services",
+      "sourceUrls": [
+        "https://www.straightlinenwf.com/"
+      ],
+      "verifiedAt": "2026-12-24",
+      "liveProfileUrl": "https://whoknowsapro.com/business/straight-line-marine-construction",
+      "websiteCheck": {
+        "url": "https://www.straightlinenwf.com/",
+        "checkedAt": "2026-12-25T05:02:32+00:00",
+        "status": 200,
+        "final": "https://www.straightlinenwf.com/",
+        "title": "Marine Construction - Niceville, FL - Docks, Decks & more - Straight Line Marine"
+      },
+      "residentialEvidence": "Official service material describes direct residential waterfront and dock work.",
+      "geographicEvidence": "The official service area names Crestview explicitly.",
+      "status": "verified_historical_placement"
+    }
+  ],
+  "nationalSearchChecks": {
+    "https://whoknowsapro.com/api/business-search?q=Retail+Fix+It": {
+      "url": "https://whoknowsapro.com/api/business-search?q=Retail+Fix+It",
+      "checkedAt": "2026-12-25T04:56:00+00:00",
+      "status": 200,
+      "final": "https://whoknowsapro.com/api/business-search?q=Retail+Fix+It",
+      "returnedBusinessNames": []
+    },
+    "https://whoknowsapro.com/api/business-search?q=Command7": {
+      "url": "https://whoknowsapro.com/api/business-search?q=Command7",
+      "checkedAt": "2026-12-25T04:56:00+00:00",
+      "status": 200,
+      "final": "https://whoknowsapro.com/api/business-search?q=Command7",
+      "returnedBusinessNames": []
+    },
+    "https://whoknowsapro.com/api/business-search?q=Dothan+Overhead+Door": {
+      "url": "https://whoknowsapro.com/api/business-search?q=Dothan+Overhead+Door",
+      "checkedAt": "2026-12-25T04:57:48+00:00",
+      "status": 200,
+      "final": "https://whoknowsapro.com/api/business-search?q=Dothan+Overhead+Door",
+      "returnedBusinessNames": []
+    },
+    "https://whoknowsapro.com/api/business-search?q=United+Water+Restoration+Group": {
+      "url": "https://whoknowsapro.com/api/business-search?q=United+Water+Restoration+Group",
+      "checkedAt": "2026-12-25T04:57:49+00:00",
+      "status": 200,
+      "final": "https://whoknowsapro.com/api/business-search?q=United+Water+Restoration+Group",
+      "returnedBusinessNames": []
+    },
+    "https://whoknowsapro.com/api/business-search?q=Gerber+Collision": {
+      "url": "https://whoknowsapro.com/api/business-search?q=Gerber+Collision",
+      "checkedAt": "2026-12-25T04:57:49+00:00",
+      "status": 200,
+      "final": "https://whoknowsapro.com/api/business-search?q=Gerber+Collision",
+      "returnedBusinessNames": []
+    },
+    "https://whoknowsapro.com/api/business-search?q=Window+World": {
+      "url": "https://whoknowsapro.com/api/business-search?q=Window+World",
+      "checkedAt": "2026-12-25T04:57:49+00:00",
+      "status": 200,
+      "final": "https://whoknowsapro.com/api/business-search?q=Window+World",
+      "returnedBusinessNames": []
+    },
+    "https://whoknowsapro.com/api/business-search?q=Flooring+America": {
+      "url": "https://whoknowsapro.com/api/business-search?q=Flooring+America",
+      "checkedAt": "2026-12-25T04:57:49+00:00",
+      "status": 200,
+      "final": "https://whoknowsapro.com/api/business-search?q=Flooring+America",
+      "returnedBusinessNames": [
+        "American Flooring, Cabinets & Granite"
+      ]
+    }
+  },
+  "sourceFiles": {
+    "live-coverage": "reports/live-coverage-fill1000ia-2026-12-24.csv",
+    "placement-evidence": "reports/placement-evidence-fill1000ia-2026-12-24.json",
+    "historical-flags": "reports/historical-flags-fill1000ia-2026-12-24.json",
+    "pending-candidates": "reports/pending-candidates-fill1000ia-2026-12-24.json"
+  }
+}

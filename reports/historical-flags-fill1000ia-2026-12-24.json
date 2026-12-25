@@ -1,0 +1,734 @@
+{
+  "baselineCommit": "590ab447fcf2d3fa1b410984801dc8e17c9b1d60",
+  "previousLedger": "reports/historical-flags-fill1000hz-2026-12-24.json",
+  "checkedAt": "2026-12-25T05:09:35+00:00",
+  "mergeRule": "Upsert by normalized business name, city, category and domain. Unlisted entries inherit the previous checkpoint.",
+  "newFlags": 2,
+  "recheckedHistoricalFlags": 10,
+  "flags": [
+    {
+      "name": "Jon Diesel Marine",
+      "city": "crestview-fl",
+      "category": "marine-services",
+      "domain": "jondieselmarine.com",
+      "reasons": [
+        "unsupported_geography"
+      ],
+      "note": "The Myakka City operation identifies its core marine service territory as Manatee, Sarasota and Charlotte counties. General travel for jobs gives no Crestview coverage evidence.",
+      "sourceUrls": [
+        "https://www.jondieselmarine.com/",
+        "https://www.jondieselmarine.com/service-areas",
+        "https://www.jondieselmarine.com/contact-us"
+      ],
+      "checkedAt": "2026-12-24",
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.jondieselmarine.com/",
+          "checkedAt": "2026-12-25T05:02:32+00:00",
+          "status": 200,
+          "final": "https://www.jondieselmarine.com/",
+          "title": "Marine Diesel Service and Engine Surveys | Jon Diesel Marine"
+        },
+        {
+          "url": "https://www.jondieselmarine.com/service-areas",
+          "checkedAt": "2026-12-25T05:03:01+00:00",
+          "status": 200,
+          "final": "https://www.jondieselmarine.com/service-areas",
+          "title": "Marine Diesel Service Areas | Jon Diesel Marine, FL"
+        },
+        {
+          "url": "https://www.jondieselmarine.com/contact-us",
+          "checkedAt": "2026-12-25T05:03:01+00:00",
+          "status": 200,
+          "final": "https://www.jondieselmarine.com/contact-us",
+          "title": "Contact Jon Diesel Marine | Marine Diesel Service FL"
+        }
+      ],
+      "officialHttpStatus": 200,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": true,
+      "directoryHttpStatus": 200,
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/crestview-fl/marine-services",
+          "checkedAt": "2026-12-25T05:01:03+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/crestview-fl/marine-services",
+          "title": "Marine services in Crestview, FL | Who Knows a Pro?"
+        }
+      ],
+      "directoryListingUrls": [
+        "https://whoknowsapro.com/business/jon-diesel-marine"
+      ]
+    },
+    {
+      "name": "Express Marine Repair",
+      "city": "crestview-fl",
+      "category": "marine-services",
+      "domain": "expressmarinerepair.com",
+      "reasons": [
+        "unsupported_geography"
+      ],
+      "note": "The official site advertises boat and yacht restoration and broad Florida service. The service and contact pages give no named Crestview territory or relevant local operation.",
+      "sourceUrls": [
+        "https://expressmarinerepair.com/",
+        "https://expressmarinerepair.com/contact"
+      ],
+      "checkedAt": "2026-12-24",
+      "latestOfficialChecks": [
+        {
+          "url": "https://expressmarinerepair.com/",
+          "checkedAt": "2026-12-25T05:02:32+00:00",
+          "status": 200,
+          "final": "https://expressmarinerepair.com/",
+          "title": "Yacht Repair Services | Fiberglass, Detailing & Painting"
+        },
+        {
+          "url": "https://expressmarinerepair.com/contact",
+          "checkedAt": "2026-12-25T05:03:01+00:00",
+          "status": 200,
+          "final": "https://expressmarinerepair.com/contact",
+          "title": "Expert Marine Repair Services for Boats and Yachts"
+        }
+      ],
+      "officialHttpStatus": 200,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": true,
+      "directoryHttpStatus": 200,
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/crestview-fl/marine-services",
+          "checkedAt": "2026-12-25T05:01:03+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/crestview-fl/marine-services",
+          "title": "Marine services in Crestview, FL | Who Knows a Pro?"
+        }
+      ],
+      "directoryListingUrls": [
+        "https://whoknowsapro.com/business/express-marine-repair"
+      ]
+    },
+    {
+      "name": "Fiberglass Solutions",
+      "domain": "fiberglasssolutionsfl.com",
+      "city": "crestview-fl",
+      "category": "marine-services",
+      "mainSlug": "fiberglass-solutions",
+      "reasons": [
+        "unsupported_geography"
+      ],
+      "note": "The company markets statewide vessel transport to its yard. Its repair and location pages identify Stuart and Pompano Beach operations and named South Florida service areas. The reviewed sources give no Crestview repair operation or specific Crestview coverage.",
+      "sourceUrls": [
+        "https://fiberglasssolutionsfl.com/boat-transport-florida/",
+        "https://fiberglasssolutionsfl.com/boat-repair-stuart-fl/",
+        "https://fiberglasssolutionsfl.com/contact/"
+      ],
+      "officialCheck": {
+        "url": "https://fiberglasssolutionsfl.com/",
+        "final": "https://fiberglasssolutionsfl.com/",
+        "status": 502,
+        "title": "",
+        "checkedAt": "2026-12-21T04:56:36.077685+00:00"
+      },
+      "checkedAt": "2026-12-24",
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": true,
+      "directoryListingUrls": [
+        "https://whoknowsapro.com/business/fiberglass-solutions"
+      ],
+      "publicCategoryCheck": {
+        "status": 200,
+        "url": "https://whoknowsapro.com/crestview-fl/marine-services"
+      },
+      "latestOfficialChecks": [
+        {
+          "url": "https://fiberglasssolutionsfl.com/boat-transport-florida/",
+          "checkedAt": "2026-12-25T05:02:32+00:00",
+          "status": 200,
+          "final": "https://fiberglasssolutionsfl.com/boat-transport-florida/",
+          "title": "Statewide Florida Boat Transport To Our Repair Yard"
+        },
+        {
+          "url": "https://fiberglasssolutionsfl.com/boat-repair-stuart-fl/",
+          "checkedAt": "2026-12-25T05:03:01+00:00",
+          "status": 200,
+          "final": "https://fiberglasssolutionsfl.com/boat-repair-stuart-fl/",
+          "title": "Boat Repair Stuart, FL | Expert 25+ Year Pros"
+        },
+        {
+          "url": "https://fiberglasssolutionsfl.com/contact/",
+          "checkedAt": "2026-12-25T05:03:01+00:00",
+          "status": 200,
+          "final": "https://fiberglasssolutionsfl.com/contact/",
+          "title": "Contact Fiberglass Solutions Florida | Stuart & Pompano Beach"
+        }
+      ],
+      "officialHttpStatus": 200,
+      "directoryHttpStatus": 200,
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/crestview-fl/marine-services",
+          "checkedAt": "2026-12-25T05:01:03+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/crestview-fl/marine-services",
+          "title": "Marine services in Crestview, FL | Who Knows a Pro?"
+        }
+      ]
+    },
+    {
+      "name": "Focco Construction & Design Corp",
+      "domain": "foccocd.com",
+      "city": "crestview-fl",
+      "category": "marine-services",
+      "reasons": [
+        "unsupported_geography"
+      ],
+      "note": "The company advertises seawalls and marine structures. Its North Miami office, named service cities and general statewide claims give no specific Crestview coverage.",
+      "sourceUrls": [
+        "https://www.foccocd.com/services/",
+        "https://www.foccocd.com/",
+        "https://www.foccocd.com/contact/"
+      ],
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": true,
+      "checkedAt": "2026-12-24",
+      "officialCheck": {
+        "url": "https://www.foccocd.com/",
+        "final": "https://www.foccocd.com/",
+        "status": 0,
+        "title": "",
+        "checkedAt": "2026-12-21T04:56:42.209103+00:00"
+      },
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.foccocd.com/services/",
+          "checkedAt": "2026-12-25T05:02:32+00:00",
+          "status": 200,
+          "final": "https://www.foccocd.com/services/",
+          "title": "Services – Focco Construction & Design Corp"
+        },
+        {
+          "url": "https://www.foccocd.com/",
+          "checkedAt": "2026-12-25T05:05:42+00:00",
+          "status": 200,
+          "final": "https://www.foccocd.com/",
+          "title": "Focco Construction & Design Corp – Excellence in High-End Construction & Remodeling"
+        },
+        {
+          "url": "https://www.foccocd.com/contact/",
+          "checkedAt": "2026-12-25T05:03:01+00:00",
+          "status": 200,
+          "final": "https://www.foccocd.com/contact/",
+          "title": "Contact – Focco Construction & Design Corp"
+        }
+      ],
+      "officialHttpStatus": 200,
+      "directoryHttpStatus": 200,
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/crestview-fl/marine-services",
+          "checkedAt": "2026-12-25T05:01:03+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/crestview-fl/marine-services",
+          "title": "Marine services in Crestview, FL | Who Knows a Pro?"
+        }
+      ],
+      "directoryListingUrls": [
+        "https://whoknowsapro.com/business/focco-construction-design-corp"
+      ]
+    },
+    {
+      "name": "Atlantic Pileworks",
+      "domain": "atlanticpileworks.com",
+      "city": "crestview-fl",
+      "category": "marine-services",
+      "reasons": [
+        "unsupported_geography"
+      ],
+      "note": "Residential dock repairs are explicit. The official Panhandle page identifies specific waterfront communities and service corridors without identifying Crestview or a covered boundary that includes it.",
+      "sourceUrls": [
+        "https://atlanticpileworks.com/",
+        "https://atlanticpileworks.com/areas/panhandle",
+        "https://atlanticpileworks.com/areas/florida"
+      ],
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": true,
+      "checkedAt": "2026-12-24",
+      "officialCheck": {
+        "url": "https://atlanticpileworks.com/",
+        "final": "https://atlanticpileworks.com/",
+        "status": 0,
+        "title": "",
+        "checkedAt": "2026-12-21T04:56:42.753304+00:00"
+      },
+      "latestOfficialChecks": [
+        {
+          "url": "https://atlanticpileworks.com/",
+          "checkedAt": "2026-12-25T05:02:32+00:00",
+          "status": 200,
+          "final": "https://atlanticpileworks.com/",
+          "title": "Florida Dock & Piling Repair | Atlantic Pileworks"
+        },
+        {
+          "url": "https://atlanticpileworks.com/areas/panhandle",
+          "checkedAt": "2026-12-25T05:05:42+00:00",
+          "status": 200,
+          "final": "https://atlanticpileworks.com/areas/panhandle",
+          "title": "Dock Repair in Florida Panhandle, FL | Atlantic Pileworks"
+        },
+        {
+          "url": "https://atlanticpileworks.com/areas/florida",
+          "checkedAt": "2026-12-25T05:03:01+00:00",
+          "status": 200,
+          "final": "https://atlanticpileworks.com/areas/florida",
+          "title": "Florida Dock Repair — Statewide Coverage | Atlantic Pileworks"
+        }
+      ],
+      "officialHttpStatus": 200,
+      "directoryHttpStatus": 200,
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/crestview-fl/marine-services",
+          "checkedAt": "2026-12-25T05:01:03+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/crestview-fl/marine-services",
+          "title": "Marine services in Crestview, FL | Who Knows a Pro?"
+        }
+      ],
+      "directoryListingUrls": [
+        "https://whoknowsapro.com/business/atlantic-pileworks"
+      ]
+    },
+    {
+      "name": "Seffens Mobile Mechanic LLC",
+      "domain": "seffensmobilemechanic.com",
+      "city": "crestview-fl",
+      "category": "marine-services",
+      "mainSlug": "seffens-mobile-mechanic-llc",
+      "reasons": [
+        "incorrect_category",
+        "unsupported_geography"
+      ],
+      "note": "The first-party pages identify a Pensacola-area mobile automotive mechanic. The reviewed service and locations pages give no boat or marine service in Crestview.",
+      "sourceUrls": [
+        "https://seffensmobilemechanic.com/",
+        "https://seffensmobilemechanic.com/locations"
+      ],
+      "officialCheck": {
+        "url": "https://seffensmobilemechanic.com/",
+        "status": 0,
+        "final": "https://seffensmobilemechanic.com/",
+        "title": "",
+        "checkedAt": "2026-12-20T22:58:15.885434+00:00"
+      },
+      "checkedAt": "2026-12-24",
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": true,
+      "directoryListingUrls": [
+        "https://whoknowsapro.com/business/seffens-mobile-mechanic-llc"
+      ],
+      "publicCategoryCheck": {
+        "status": 200,
+        "url": "https://whoknowsapro.com/crestview-fl/marine-services"
+      },
+      "latestOfficialChecks": [
+        {
+          "url": "https://seffensmobilemechanic.com/",
+          "checkedAt": "2026-12-25T05:02:32+00:00",
+          "status": 200,
+          "final": "https://seffensmobilemechanic.com/",
+          "title": "Champion Mobile Mechanics"
+        },
+        {
+          "url": "https://seffensmobilemechanic.com/locations",
+          "checkedAt": "2026-12-25T05:03:01+00:00",
+          "status": 200,
+          "final": "https://seffensmobilemechanic.com/locations",
+          "title": "Locations Index | Champion Mobile Mechanics"
+        }
+      ],
+      "officialHttpStatus": 200,
+      "directoryHttpStatus": 200,
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/crestview-fl/marine-services",
+          "checkedAt": "2026-12-25T05:01:03+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/crestview-fl/marine-services",
+          "title": "Marine services in Crestview, FL | Who Knows a Pro?"
+        }
+      ]
+    },
+    {
+      "name": "Garage Door Guru LLC",
+      "city": "fort-walton-beach-fl",
+      "category": "garage-door-repair",
+      "domain": "garagedoorgurullc.com",
+      "reasons": [
+        "website_recheck_blocked",
+        "official_website_unconfirmed"
+      ],
+      "note": "The official homepage returned HTTP 503. The public card continues to display while website verification remains pending.",
+      "sourceUrls": [
+        "https://garagedoorgurullc.com/"
+      ],
+      "directoryHttpStatus": 200,
+      "officialHttpStatus": 503,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": true,
+      "checkedAt": "2026-12-24",
+      "latestOfficialRecheck": {
+        "date": "2026-12-17",
+        "checks": [
+          {
+            "source": "https://garagedoorgurullc.com/about-us/",
+            "status": 503,
+            "final": "https://garagedoorgurullc.com/about-us/"
+          }
+        ]
+      },
+      "mainSlug": "garage-door-guru-llc",
+      "officialCheck": {
+        "url": "https://garagedoorgurullc.com/",
+        "final": "https://garagedoorgurullc.com/",
+        "status": 503,
+        "title": "",
+        "checkedAt": "2026-12-21T04:56:44.457003+00:00"
+      },
+      "directoryListingUrls": [
+        "https://whoknowsapro.com/business/garage-door-guru-llc"
+      ],
+      "publicCategoryCheck": {
+        "status": 200,
+        "url": "https://whoknowsapro.com/fort-walton-beach-fl/garage-door-repair"
+      },
+      "latestOfficialChecks": [
+        {
+          "url": "https://garagedoorgurullc.com/",
+          "checkedAt": "2026-12-25T04:56:00+00:00",
+          "status": 503,
+          "final": "https://garagedoorgurullc.com/",
+          "error": "HTTP Error 503: Service Unavailable"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/fort-walton-beach-fl/garage-door-repair",
+          "checkedAt": "2026-12-25T05:01:03+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/fort-walton-beach-fl/garage-door-repair",
+          "title": "Garage door repair in Fort Walton Beach, FL | Who Knows a Pro?"
+        }
+      ]
+    },
+    {
+      "name": "Salty Waters Marine",
+      "city": "crestview-fl",
+      "category": "marine-services",
+      "domain": "393marinerepair.com",
+      "reasons": [
+        "official_website_unconfirmed"
+      ],
+      "note": "The official homepage and mobile-service page returned HTTP 502. The public card continues to display while website verification remains pending.",
+      "sourceUrls": [
+        "https://www.393marinerepair.com/",
+        "https://www.393marinerepair.com/mobile-services"
+      ],
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": true,
+      "checkedAt": "2026-12-24",
+      "officialHttpStatus": 502,
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.393marinerepair.com/",
+          "checkedAt": "2026-12-25T04:56:00+00:00",
+          "status": 502,
+          "final": "https://www.393marinerepair.com/",
+          "error": "HTTP Error 502: Bad Gateway"
+        },
+        {
+          "url": "https://www.393marinerepair.com/mobile-services",
+          "checkedAt": "2026-12-25T05:01:06+00:00",
+          "status": 502,
+          "final": "https://www.393marinerepair.com/mobile-services",
+          "error": "HTTP Error 502: Bad Gateway"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/crestview-fl/marine-services",
+          "checkedAt": "2026-12-25T05:01:03+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/crestview-fl/marine-services",
+          "title": "Marine services in Crestview, FL | Who Knows a Pro?"
+        }
+      ],
+      "directoryHttpStatus": 200,
+      "directoryListingUrls": [
+        "https://whoknowsapro.com/business/salty-waters-marine"
+      ]
+    },
+    {
+      "name": "Salty Waters Marine",
+      "city": "destin-fl",
+      "category": "marine-services",
+      "domain": "393marinerepair.com",
+      "reasons": [
+        "official_website_unconfirmed"
+      ],
+      "sourceUrls": [
+        "https://www.393marinerepair.com/",
+        "https://www.393marinerepair.com/mobile-services"
+      ],
+      "note": "The official homepage and mobile-service page returned HTTP 502. The public card continues to display while website verification remains pending.",
+      "checkedAt": "2026-12-24",
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": true,
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.393marinerepair.com/",
+          "checkedAt": "2026-12-25T04:56:00+00:00",
+          "status": 502,
+          "final": "https://www.393marinerepair.com/",
+          "error": "HTTP Error 502: Bad Gateway"
+        },
+        {
+          "url": "https://www.393marinerepair.com/mobile-services",
+          "checkedAt": "2026-12-25T05:01:06+00:00",
+          "status": 502,
+          "final": "https://www.393marinerepair.com/mobile-services",
+          "error": "HTTP Error 502: Bad Gateway"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/destin-fl/marine-services",
+          "checkedAt": "2026-12-25T05:01:05+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/destin-fl/marine-services",
+          "title": "Marine services in Destin, FL | Who Knows a Pro?"
+        }
+      ],
+      "officialHttpStatus": 502,
+      "directoryHttpStatus": 200,
+      "directoryListingUrls": [
+        "https://whoknowsapro.com/business/salty-waters-marine"
+      ]
+    },
+    {
+      "name": "Salty Waters Marine",
+      "city": "fort-walton-beach-fl",
+      "category": "marine-services",
+      "domain": "393marinerepair.com",
+      "reasons": [
+        "official_website_unconfirmed"
+      ],
+      "sourceUrls": [
+        "https://www.393marinerepair.com/",
+        "https://www.393marinerepair.com/mobile-services"
+      ],
+      "note": "The official homepage and mobile-service page returned HTTP 502. The public card continues to display while website verification remains pending.",
+      "checkedAt": "2026-12-24",
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": true,
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.393marinerepair.com/",
+          "checkedAt": "2026-12-25T04:56:00+00:00",
+          "status": 502,
+          "final": "https://www.393marinerepair.com/",
+          "error": "HTTP Error 502: Bad Gateway"
+        },
+        {
+          "url": "https://www.393marinerepair.com/mobile-services",
+          "checkedAt": "2026-12-25T05:01:06+00:00",
+          "status": 502,
+          "final": "https://www.393marinerepair.com/mobile-services",
+          "error": "HTTP Error 502: Bad Gateway"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/fort-walton-beach-fl/marine-services",
+          "checkedAt": "2026-12-25T05:01:06+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/fort-walton-beach-fl/marine-services",
+          "title": "Marine services in Fort Walton Beach, FL | Who Knows a Pro?"
+        }
+      ],
+      "officialHttpStatus": 502,
+      "directoryHttpStatus": 200,
+      "directoryListingUrls": [
+        "https://whoknowsapro.com/business/salty-waters-marine"
+      ]
+    },
+    {
+      "name": "Retail Fix It",
+      "city": null,
+      "category": null,
+      "domain": "retailfixit.com",
+      "reasons": [
+        "unsupported_residential_service",
+        "intermediary_status"
+      ],
+      "note": "The official locksmith page describes centralized dispatch of a nationwide commercial vendor network for multi-location facilities. The exact public search is empty and the named public profile returns 404.",
+      "sourceUrls": [
+        "https://www.retailfixit.com/services/national-locksmith"
+      ],
+      "officialHttpStatus": 200,
+      "officialTitle": "National Commercial Locksmith Services | Retail Fix It",
+      "directoryHttpStatus": 404,
+      "observedVisible": false,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-24",
+      "publicRecheck": {
+        "profile": {
+          "url": "https://whoknowsapro.com/business/retail-fix-it",
+          "final": "https://whoknowsapro.com/business/retail-fix-it",
+          "status": 404,
+          "checkedAt": "2026-12-22T04:51:36.230515+00:00",
+          "error": "HTTP Error 404: Not Found"
+        },
+        "search": {
+          "url": "https://whoknowsapro.com/api/business-search?q=Retail+Fix+It",
+          "final": "https://whoknowsapro.com/api/business-search?q=Retail+Fix+It",
+          "status": 200,
+          "checkedAt": "2026-12-22T04:51:34.405592+00:00"
+        },
+        "matchingPublicSearchResults": []
+      },
+      "officialCheck": {
+        "url": "https://www.retailfixit.com/services/national-locksmith",
+        "final": "https://www.retailfixit.com/services/national-locksmith",
+        "status": 200,
+        "title": "National Commercial Locksmith Services | Retail Fix It",
+        "checkedAt": "2026-12-21T16:55:59.280493+00:00"
+      },
+      "officialChecks": [
+        {
+          "url": "https://www.retailfixit.com/services/national-locksmith",
+          "final": "https://www.retailfixit.com/services/national-locksmith",
+          "status": 200,
+          "title": "National Commercial Locksmith Services | Retail Fix It",
+          "checkedAt": "2026-12-22T04:50:57.864750+00:00"
+        }
+      ],
+      "latestOfficialCheck": {
+        "url": "https://www.retailfixit.com/services/national-locksmith",
+        "final": "https://www.retailfixit.com/services/national-locksmith",
+        "status": 200,
+        "checkedAt": "2026-12-23T10:56:25.012295+00:00",
+        "title": "National Commercial Locksmith Services | Retail Fix It"
+      },
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/business/retail-fix-it",
+          "checkedAt": "2026-12-25T04:55:58+00:00",
+          "status": 404,
+          "final": "https://whoknowsapro.com/business/retail-fix-it",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://whoknowsapro.com/api/business-search?q=Retail+Fix+It",
+          "checkedAt": "2026-12-25T04:56:00+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/api/business-search?q=Retail+Fix+It",
+          "resultCount": 0
+        }
+      ],
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.retailfixit.com/services/national-locksmith",
+          "checkedAt": "2026-12-25T05:02:32+00:00",
+          "status": 200,
+          "final": "https://www.retailfixit.com/services/national-locksmith",
+          "title": "National Commercial Locksmith Services | Retail Fix It"
+        }
+      ]
+    },
+    {
+      "name": "Command7",
+      "city": null,
+      "category": null,
+      "domain": "command7.com",
+      "reasons": [
+        "unsupported_residential_service",
+        "intermediary_status"
+      ],
+      "note": "The official site describes nationwide facility management for multiple properties and vendor coordination. The exact public search is empty and the named public profile returns 404.",
+      "sourceUrls": [
+        "https://www.command7.com/"
+      ],
+      "officialHttpStatus": 200,
+      "officialTitle": "National Building Maintenance Facility Services | Command7",
+      "directoryHttpStatus": 404,
+      "observedVisible": false,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-24",
+      "publicRecheck": {
+        "profile": {
+          "url": "https://whoknowsapro.com/business/command7",
+          "final": "https://whoknowsapro.com/business/command7",
+          "status": 404,
+          "checkedAt": "2026-12-22T04:51:36.351690+00:00",
+          "error": "HTTP Error 404: Not Found"
+        },
+        "search": {
+          "url": "https://whoknowsapro.com/api/business-search?q=Command7",
+          "final": "https://whoknowsapro.com/api/business-search?q=Command7",
+          "status": 200,
+          "checkedAt": "2026-12-22T04:51:34.516701+00:00"
+        },
+        "matchingPublicSearchResults": []
+      },
+      "officialCheck": {
+        "url": "https://www.command7.com/",
+        "final": "https://www.command7.com/",
+        "status": 200,
+        "title": "National Building Maintenance Facility Services | Command7",
+        "checkedAt": "2026-12-21T16:55:58.850305+00:00"
+      },
+      "officialChecks": [
+        {
+          "url": "https://command7.com/",
+          "final": "https://www.command7.com/",
+          "status": 200,
+          "title": "National Building Maintenance Facility Services | Command7",
+          "checkedAt": "2026-12-22T04:50:59.103523+00:00"
+        }
+      ],
+      "latestOfficialCheck": {
+        "url": "https://www.command7.com/",
+        "final": "https://www.command7.com/",
+        "status": 200,
+        "checkedAt": "2026-12-23T10:56:26.579193+00:00",
+        "title": "National Building Maintenance Facility Services | Command7"
+      },
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/business/command7",
+          "checkedAt": "2026-12-25T04:55:59+00:00",
+          "status": 404,
+          "final": "https://whoknowsapro.com/business/command7",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://whoknowsapro.com/api/business-search?q=Command7",
+          "checkedAt": "2026-12-25T04:56:00+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/api/business-search?q=Command7",
+          "resultCount": 0
+        }
+      ],
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.command7.com/",
+          "checkedAt": "2026-12-25T04:55:58+00:00",
+          "status": 200,
+          "final": "https://www.command7.com/",
+          "title": "National Building Maintenance Facility Services | Command7"
+        }
+      ]
+    }
+  ]
+}
