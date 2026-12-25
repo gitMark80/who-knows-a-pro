@@ -1120,7 +1120,7 @@ function AutomaticDelivery({ d }) {
       {!a.ready ? <p role="alert">Delivery is on hold. Check the saved template, sender and automation settings.</p>
         : paused ? <p role="alert">{a.issue && <strong>{a.issue}. </strong>}
             Delivery is paused. Review delivery history before resuming in Settings.</p>
-        : <p>{dateLabel ? "Next run on " + dateLabel + " at 9 a.m. Central." : "The 9 a.m. Central delivery window is open."}
+        : <p>{dateLabel ? "Next run on " + dateLabel + " at 9 a.m. Central." : "The 9 a.m.–5 p.m. Central delivery window is open."}
           {" "}Monday through Saturday. Sundays are skipped.</p>}
       <p>{a.queued} queued · {a.available} additional website matches</p>
       <p>One free listing invitation per eligible business, starting in Pensacola.
