@@ -2,11 +2,11 @@
   "baselineCommit": "1a4d06d6d050c516ce02f03310fad5253ca6db1c",
   "previousLedger": "reports/pending-candidates-fill1000ic-2026-12-25.json",
   "mergeRule": "Upsert by normalized name, city and category. A screened domain is not a qualified business.",
-  "researchedCandidateIdentities": 35,
-  "candidatePlacementDecisions": 37,
-  "pendingThisRun": 18,
-  "pendingQueue": 424,
-  "checkedDomains": 205,
+  "researchedCandidateIdentities": 41,
+  "candidatePlacementDecisions": 44,
+  "pendingThisRun": 24,
+  "pendingQueue": 427,
+  "checkedDomains": 211,
   "unresolvedScreenedDomains": 35,
   "newHistoricalFlags": 0,
   "recheckedHistoricalFlags": 4,
@@ -581,6 +581,35 @@
       ],
       "baselineNames": [
         "Barnard Bros Electric"
+      ]
+    },
+    "beach2bayappliance.com": {
+      "status": "decision_recorded",
+      "checks": [
+        {
+          "url": "https://beach2bayappliance.com/",
+          "checkedAt": "2026-12-25T23:11:10+00:00",
+          "status": 200,
+          "final": "https://beach2bayappliance.com/",
+          "title": "Appliance Repair in Niceville, FL & Destin | Beach 2 Bay Appliance Services"
+        },
+        {
+          "url": "https://beach2bayappliance.com/service-areas",
+          "checkedAt": "2026-12-25T23:11:24+00:00",
+          "status": 200,
+          "final": "https://beach2bayappliance.com/service-areas",
+          "title": "Appliance Repair Service Areas: Niceville, Destin & 30A | Beach 2 Bay Appliance Services"
+        },
+        {
+          "url": "https://beach2bayappliance.com/appliance-repair/washer",
+          "checkedAt": "2026-12-25T23:11:24+00:00",
+          "status": 200,
+          "final": "https://beach2bayappliance.com/appliance-repair/washer",
+          "title": "Washer Repair in Niceville, FL & Destin | Beach 2 Bay Appliance Services"
+        }
+      ],
+      "baselineNames": [
+        "Beach 2 Bay Appliance Services"
       ]
     },
     "bestpestcfl.com": {
@@ -1508,6 +1537,28 @@
         "Disaster Appliance Master"
       ]
     },
+    "dock-construction.com": {
+      "status": "decision_recorded",
+      "checks": [
+        {
+          "url": "https://www.dock-construction.com/about-marine-construction-in-fort-walton-beach",
+          "checkedAt": "2026-12-25T23:11:10+00:00",
+          "status": 200,
+          "final": "https://www.dock-construction.com/about-marine-construction-in-fort-walton-beach",
+          "title": "About | Decked Out Docks | Marine Construction"
+        },
+        {
+          "url": "https://www.dock-construction.com/",
+          "checkedAt": "2026-12-25T23:11:10+00:00",
+          "status": 200,
+          "final": "https://www.dock-construction.com/",
+          "title": "Decked Out Docks LLC | Marine Construction | Dock Construction"
+        }
+      ],
+      "baselineNames": [
+        "Decked Out Docks LLC"
+      ]
+    },
     "docksmore.com": {
       "status": "pending_domain_review",
       "checks": [
@@ -2407,6 +2458,21 @@
         "Hurricane Air Conditioning of SWFL"
       ]
     },
+    "icdatpestcontrol.com": {
+      "status": "baseline_domain_match",
+      "checks": [
+        {
+          "url": "https://icdatpestcontrol.com/about-us/",
+          "checkedAt": "2026-12-25T23:13:10+00:00",
+          "status": 200,
+          "final": "https://icdatpestcontrol.com/about-us/",
+          "title": "About Us – I Can do All Things Pest Control"
+        }
+      ],
+      "baselineNames": [
+        "I Can Do All Things Pest Control"
+      ]
+    },
     "irrconcepts.com": {
       "status": "pending_domain_review",
       "checks": [
@@ -2655,6 +2721,21 @@
       ],
       "baselineNames": [
         "Legacy Garage Doors"
+      ]
+    },
+    "legendsautobody.com": {
+      "status": "baseline_domain_match",
+      "checks": [
+        {
+          "url": "https://legendsautobody.com/",
+          "checkedAt": "2026-12-25T23:13:47+00:00",
+          "status": 200,
+          "final": "https://legendsautobody.com/",
+          "title": "Homepage - Legends Toggle Menu Scroll to top Scroll to top"
+        }
+      ],
+      "baselineNames": [
+        "Legends Body Shop & Classic Car Restoration"
       ]
     },
     "lisaspaintandbody.com": {
@@ -4096,6 +4177,28 @@
         "Tropical Sun Pools"
       ]
     },
+    "trunorthpest.com": {
+      "status": "decision_recorded",
+      "checks": [
+        {
+          "url": "https://trunorthpest.com/contact-us/",
+          "checkedAt": "2026-12-25T23:13:10+00:00",
+          "status": 406,
+          "final": "https://trunorthpest.com/contact-us/",
+          "error": "HTTP Error 406: Not Acceptable"
+        },
+        {
+          "url": "https://trunorthpest.com/areas-we-serve/",
+          "checkedAt": "2026-12-25T23:13:47+00:00",
+          "status": 406,
+          "final": "https://trunorthpest.com/areas-we-serve/",
+          "error": "HTTP Error 406: Not Acceptable"
+        }
+      ],
+      "baselineNames": [
+        "TruNorth Pest Control"
+      ]
+    },
     "vaughnspools.com": {
       "status": "baseline_domain_match",
       "checks": [
@@ -4303,6 +4406,39 @@
         "Xtreme Plumbing & Septic"
       ]
     },
+    "zapspest.com": {
+      "status": "decision_recorded",
+      "checks": [
+        {
+          "url": "https://zapspest.com/",
+          "checkedAt": "2026-12-25T23:13:10+00:00",
+          "status": 200,
+          "final": "https://zapspest.com/",
+          "title": "ZAPS Pest Control"
+        },
+        {
+          "url": "https://zapspest.com/all-locations/",
+          "checkedAt": "2026-12-25T23:13:27+00:00",
+          "status": 200,
+          "final": "https://zapspest.com/all-locations/",
+          "title": "All Locations – ZAPS Pest Control"
+        },
+        {
+          "url": "https://zapspest.com/services/",
+          "checkedAt": "2026-12-25T23:13:27+00:00",
+          "status": 200,
+          "final": "https://zapspest.com/services/",
+          "title": "Services – ZAPS Pest Control"
+        },
+        {
+          "url": "https://zapspest.com/terms-of-service/",
+          "checkedAt": "2026-12-25T23:13:27+00:00",
+          "status": 200,
+          "final": "https://zapspest.com/terms-of-service/",
+          "title": "Terms of Service – ZAPS Pest Control"
+        }
+      ]
+    },
     "zebwattsseptic.com": {
       "status": "baseline_domain_match",
       "checks": [
@@ -4459,6 +4595,35 @@
       ]
     },
     {
+      "name": "Beach 2 Bay Appliance Services",
+      "city": "crestview-fl",
+      "category": "appliance-repair",
+      "status": "pending_geography",
+      "sourceUrl": "https://beach2bayappliance.com/service-areas",
+      "sourceUrls": [
+        "https://beach2bayappliance.com/service-areas",
+        "https://beach2bayappliance.com/"
+      ],
+      "reason": "The official page names coastal communities in Okaloosa and Walton counties and asks customers to confirm coverage by address. Its named community list omits Crestview. Need explicit official Crestview coverage or evidence that the service area includes all of Okaloosa County.",
+      "checkedAt": "2026-12-25",
+      "officialChecks": [
+        {
+          "url": "https://beach2bayappliance.com/service-areas",
+          "checkedAt": "2026-12-25T23:11:24+00:00",
+          "status": 200,
+          "final": "https://beach2bayappliance.com/service-areas",
+          "title": "Appliance Repair Service Areas: Niceville, Destin & 30A | Beach 2 Bay Appliance Services"
+        },
+        {
+          "url": "https://beach2bayappliance.com/",
+          "checkedAt": "2026-12-25T23:11:10+00:00",
+          "status": 200,
+          "final": "https://beach2bayappliance.com/",
+          "title": "Appliance Repair in Niceville, FL & Destin | Beach 2 Bay Appliance Services"
+        }
+      ]
+    },
+    {
       "name": "Harvey Appliances",
       "city": "crestview-fl",
       "category": "appliance-repair",
@@ -4483,12 +4648,104 @@
       "name": "Hometown Garage Doors Co.",
       "city": "crestview-fl",
       "category": "garage-door-repair",
-      "status": "duplicate_review",
+      "status": "pending_duplicate_review",
       "sourceUrl": "https://hometowngaragedoorsnf.com/",
       "sourceUrls": [
         "https://hometowngaragedoorsnf.com/"
       ],
       "reason": "A residential Crestview page and existing public identity appear to describe the same operator. Check official alternate-domain linkage before treating as a separate business.",
+      "checkedAt": "2026-12-25",
+      "officialChecks": []
+    },
+    {
+      "name": "ZAPS Pest Control",
+      "city": "panama-city-fl",
+      "category": "pest-control",
+      "status": "pending_geography",
+      "sourceUrl": "https://zapspest.com/all-locations/",
+      "sourceUrls": [
+        "https://zapspest.com/all-locations/",
+        "https://zapspest.com/",
+        "https://zapspest.com/services/"
+      ],
+      "reason": "The ZAPS site directly offers household pest treatment and lists the Florida telephone number. Its official operating locations all identify Texas markets. Need working first-party proof of a current Panama City, Florida operation or service area before adding.",
+      "checkedAt": "2026-12-25",
+      "officialChecks": [
+        {
+          "url": "https://zapspest.com/all-locations/",
+          "checkedAt": "2026-12-25T23:13:27+00:00",
+          "status": 200,
+          "final": "https://zapspest.com/all-locations/",
+          "title": "All Locations – ZAPS Pest Control"
+        },
+        {
+          "url": "https://zapspest.com/",
+          "checkedAt": "2026-12-25T23:13:10+00:00",
+          "status": 200,
+          "final": "https://zapspest.com/",
+          "title": "ZAPS Pest Control"
+        },
+        {
+          "url": "https://zapspest.com/services/",
+          "checkedAt": "2026-12-25T23:13:27+00:00",
+          "status": 200,
+          "final": "https://zapspest.com/services/",
+          "title": "Services – ZAPS Pest Control"
+        }
+      ]
+    },
+    {
+      "name": "TruNorth Pest Control",
+      "city": "panama-city-fl",
+      "category": "pest-control",
+      "status": "pending_geography",
+      "sourceUrl": "https://trunorthpest.com/contact-us/",
+      "sourceUrls": [
+        "https://trunorthpest.com/contact-us/",
+        "https://trunorthpest.com/areas-we-serve/"
+      ],
+      "reason": "The existing public profile includes Panama City Beach. The office labeled Panama City uses ZIP 32413. Both official contact and service-area URLs returned HTTP 406 on direct checks. Need explicit verified service in Panama City proper.",
+      "checkedAt": "2026-12-25",
+      "officialChecks": [
+        {
+          "url": "https://trunorthpest.com/contact-us/",
+          "checkedAt": "2026-12-25T23:13:10+00:00",
+          "status": 406,
+          "final": "https://trunorthpest.com/contact-us/",
+          "error": "HTTP Error 406: Not Acceptable"
+        },
+        {
+          "url": "https://trunorthpest.com/areas-we-serve/",
+          "checkedAt": "2026-12-25T23:13:47+00:00",
+          "status": 406,
+          "final": "https://trunorthpest.com/areas-we-serve/",
+          "error": "HTTP Error 406: Not Acceptable"
+        }
+      ]
+    },
+    {
+      "name": "Wreck-A-Mended Collision Center",
+      "city": "panama-city-fl",
+      "category": "auto-body-collision",
+      "status": "pending_official_website",
+      "sourceUrl": null,
+      "sourceUrls": [
+        null
+      ],
+      "reason": "Name discovered during research. No working official website was confirmed. The available address appears under an older Panama Paint & Body identity, so verify whether both names represent one shop.",
+      "checkedAt": "2026-12-25",
+      "officialChecks": []
+    },
+    {
+      "name": "A1 Septic Worx LLC",
+      "city": "panama-city-fl",
+      "category": "septic-services",
+      "status": "pending_official_website",
+      "sourceUrl": null,
+      "sourceUrls": [
+        null
+      ],
+      "reason": "Name discovered during research. No working official website was confirmed for the Fountain operator. Need its own residential septic service and Panama City coverage evidence.",
       "checkedAt": "2026-12-25",
       "officialChecks": []
     },
@@ -4838,7 +5095,7 @@
       "profileUrl": "https://whoknowsapro.com/business/thompson-s-paint-body-shop",
       "officialCheck": {
         "url": "https://thompsonsbodyshop.com/services/auto-body-repair/",
-        "checkedAt": "2026-12-25T23:08:06+00:00",
+        "checkedAt": "2026-12-25T23:13:37+00:00",
         "status": 200,
         "final": "https://thompsonsbodyshop.com/services/auto-body-repair/",
         "title": "Auto Body Repair | Thompson's Paint & Body Shop, Inc"
@@ -4856,7 +5113,7 @@
       "profileUrl": "https://whoknowsapro.com/business/t-j-s-pro-painting",
       "officialCheck": {
         "url": "https://tjspropainting16.wixsite.com/website",
-        "checkedAt": "2026-12-25T23:08:06+00:00",
+        "checkedAt": "2026-12-25T23:13:37+00:00",
         "status": 200,
         "final": "https://tjspropainting16.wixsite.com/website",
         "title": "Home | T&Js Pro Painting"
@@ -4874,7 +5131,7 @@
       "profileUrl": "https://whoknowsapro.com/business/earlybird-electrical-and-hvac",
       "officialCheck": {
         "url": "https://www.earlybirdelectricalandhvac.com/",
-        "checkedAt": "2026-12-25T23:08:06+00:00",
+        "checkedAt": "2026-12-25T23:13:37+00:00",
         "status": 200,
         "final": "https://www.earlybirdelectricalandhvac.com/",
         "title": "Home | EARLYBIRD ELECTRICAL AND HVAC LLC Baton Rouge home services"
@@ -4892,7 +5149,7 @@
       "profileUrl": "https://whoknowsapro.com/business/hookfin-termite-pest-control",
       "officialCheck": {
         "url": "https://hookfinpestcontrol.com/our-services",
-        "checkedAt": "2026-12-25T23:08:06+00:00",
+        "checkedAt": "2026-12-25T23:13:37+00:00",
         "status": 200,
         "final": "https://hookfinpestcontrol.com/our-services",
         "title": "Pest & Termite Control Services in New Orleans | Hookfin Pest Control"
@@ -4910,7 +5167,7 @@
       "profileUrl": "https://whoknowsapro.com/business/clayton-construction-service",
       "officialCheck": {
         "url": "https://www.claytonconstructionservice.com/services/gutters-and-trim/",
-        "checkedAt": "2026-12-25T23:08:06+00:00",
+        "checkedAt": "2026-12-25T23:13:37+00:00",
         "status": 200,
         "final": "https://www.claytonconstructionservice.com/services/gutters-and-trim/",
         "title": "Gutters & Trim New Orleans | Clayton Construction Service"
@@ -4928,7 +5185,7 @@
       "profileUrl": "https://whoknowsapro.com/business/shawn-goodyear-garage-door-service",
       "officialCheck": {
         "url": "https://www.riverviewgaragedoorrepair.com/services/torsion-spring-replacement",
-        "checkedAt": "2026-12-25T23:08:06+00:00",
+        "checkedAt": "2026-12-25T23:13:37+00:00",
         "status": 200,
         "final": "https://www.riverviewgaragedoorrepair.com/services/torsion-spring-replacement",
         "title": "Garage Door Spring Replacement - Riverview & Tampa Bay"
@@ -4946,7 +5203,7 @@
       "profileUrl": "https://whoknowsapro.com/business/algood-heating-cooling",
       "officialCheck": {
         "url": "https://www.algoodheatingcooling.com/services/ac-repair",
-        "checkedAt": "2026-12-25T23:08:06+00:00",
+        "checkedAt": "2026-12-25T23:13:37+00:00",
         "status": 200,
         "final": "https://www.algoodheatingcooling.com/services/ac-repair",
         "title": "AC Repair & 24/7 Emergency Service | Algood Heating & Cooling LLC"
@@ -4964,7 +5221,7 @@
       "profileUrl": "https://whoknowsapro.com/business/southern-power-electric",
       "officialCheck": {
         "url": "https://southernpowerelectric.com/residential/electrical-repairs/",
-        "checkedAt": "2026-12-25T23:08:06+00:00",
+        "checkedAt": "2026-12-25T23:13:37+00:00",
         "status": 200,
         "final": "https://southernpowerelectric.com/residential/electrical-repairs/",
         "title": "Electrical Repairs | Southern Power Electric | Fort Myers, FL"
@@ -4982,7 +5239,7 @@
       "profileUrl": "https://whoknowsapro.com/business/newvillage-plumbing",
       "officialCheck": {
         "url": "https://newvillageplumbing.com/services",
-        "checkedAt": "2026-12-25T23:08:06+00:00",
+        "checkedAt": "2026-12-25T23:13:37+00:00",
         "status": 200,
         "final": "https://newvillageplumbing.com/services",
         "title": "NEWVILLAGE PLUMBING INC - Installation and Repair Services"
@@ -5000,7 +5257,7 @@
       "profileUrl": "https://whoknowsapro.com/business/repairco-plumbing",
       "officialCheck": {
         "url": "https://repaircofl.com/services/",
-        "checkedAt": "2026-12-25T23:08:06+00:00",
+        "checkedAt": "2026-12-25T23:13:37+00:00",
         "status": 200,
         "final": "https://repaircofl.com/services/",
         "title": "Plumbing Services in Orlando | RepairCo Plumbing of Orlando"
@@ -5018,7 +5275,7 @@
       "profileUrl": "https://whoknowsapro.com/business/dali-pools",
       "officialCheck": {
         "url": "https://www.dalipools.com/pool-contractor/tampa-fl",
-        "checkedAt": "2026-12-25T23:08:06+00:00",
+        "checkedAt": "2026-12-25T23:13:37+00:00",
         "status": 200,
         "final": "https://www.dalipools.com/pool-contractor/tampa-fl",
         "title": "Best Pool Contractor | Tampa, FL | Dali Pools A black silhouette of a telephone on a white background."
@@ -5036,7 +5293,7 @@
       "profileUrl": "https://whoknowsapro.com/business/custom-cooling-heating",
       "officialCheck": {
         "url": "https://customcoolinghvac.com/air-conditioning/",
-        "checkedAt": "2026-12-25T23:08:06+00:00",
+        "checkedAt": "2026-12-25T23:13:37+00:00",
         "status": 200,
         "final": "https://customcoolinghvac.com/air-conditioning/",
         "title": "AC Service in Fort Myers | Affordable & Reliable Expertise"
@@ -5054,7 +5311,7 @@
       "profileUrl": "https://whoknowsapro.com/business/opportunity-air-conditioning",
       "officialCheck": {
         "url": "https://opportunityac.com/services/ac-repair/",
-        "checkedAt": "2026-12-25T23:08:06+00:00",
+        "checkedAt": "2026-12-25T23:13:37+00:00",
         "status": 200,
         "final": "https://opportunityac.com/services/ac-repair/",
         "title": "Same-Day AC Repair Service in Sarasota | Opportunity AC"
@@ -5072,7 +5329,7 @@
       "profileUrl": "https://whoknowsapro.com/business/target-electrical-systems",
       "officialCheck": {
         "url": "https://targetelectric.us/",
-        "checkedAt": "2026-12-25T23:08:06+00:00",
+        "checkedAt": "2026-12-25T23:13:37+00:00",
         "status": 200,
         "final": "https://targetelectric.us/",
         "title": "Home - Target Electric"
@@ -5090,7 +5347,7 @@
       "profileUrl": "https://whoknowsapro.com/business/custom-home-remodeling",
       "officialCheck": {
         "url": "https://www.customhome-remodeling.com/services",
-        "checkedAt": "2026-12-25T23:08:06+00:00",
+        "checkedAt": "2026-12-25T23:13:37+00:00",
         "status": 200,
         "final": "https://www.customhome-remodeling.com/services",
         "title": "Services | Renovate Your Space  — Custom Home Remodeling, LLC"
@@ -5108,7 +5365,7 @@
       "profileUrl": "https://whoknowsapro.com/business/anchor-electric",
       "officialCheck": {
         "url": "https://anchorelectricllc.com/services/residential-electrical-services/",
-        "checkedAt": "2026-12-25T23:08:06+00:00",
+        "checkedAt": "2026-12-25T23:13:37+00:00",
         "status": 200,
         "final": "https://anchorelectricllc.com/services/residential-electrical-services/",
         "title": "Residential Electrical Services in Sarasota | Anchor Electric"
@@ -5126,10 +5383,46 @@
       "profileUrl": "https://whoknowsapro.com/business/eee-electrical",
       "officialCheck": {
         "url": "https://www.eeeelectricllc.com/services",
-        "checkedAt": "2026-12-25T23:08:06+00:00",
+        "checkedAt": "2026-12-25T23:13:37+00:00",
         "status": 200,
         "final": "https://www.eeeelectricllc.com/services",
         "title": "SERVICES | EEE Electrical LLC"
+      }
+    },
+    {
+      "name": "Decked Out Docks LLC",
+      "city": "fort-walton-beach-fl",
+      "category": "marine-services",
+      "sourceUrl": "https://www.dock-construction.com/about-marine-construction-in-fort-walton-beach",
+      "status": "live_verified",
+      "reason": "The company’s team builds and repairs residential docks, boat lifts, seawalls and waterfront structures, and explicitly serves homeowners. The official About page and homepage both explicitly name Fort Walton Beach in the residential marine construction service area. The listed office is in Fort Walton Beach.",
+      "checkedAt": "2026-12-25",
+      "businessStatus": "existing",
+      "profileUrl": "https://whoknowsapro.com/business/decked-out-docks-llc",
+      "officialCheck": {
+        "url": "https://www.dock-construction.com/about-marine-construction-in-fort-walton-beach",
+        "checkedAt": "2026-12-25T23:13:37+00:00",
+        "status": 200,
+        "final": "https://www.dock-construction.com/about-marine-construction-in-fort-walton-beach",
+        "title": "About | Decked Out Docks | Marine Construction"
+      }
+    },
+    {
+      "name": "Decked Out Docks LLC",
+      "city": "destin-fl",
+      "category": "marine-services",
+      "sourceUrl": "https://www.dock-construction.com/about-marine-construction-in-fort-walton-beach",
+      "status": "live_verified",
+      "reason": "The company’s team builds and repairs residential docks, boat lifts, seawalls and waterfront structures, and explicitly serves homeowners. The official About page and homepage both explicitly name Destin in the residential marine construction service area. The listed office is in Fort Walton Beach.",
+      "checkedAt": "2026-12-25",
+      "businessStatus": "existing",
+      "profileUrl": "https://whoknowsapro.com/business/decked-out-docks-llc",
+      "officialCheck": {
+        "url": "https://www.dock-construction.com/about-marine-construction-in-fort-walton-beach",
+        "checkedAt": "2026-12-25T23:13:37+00:00",
+        "status": 200,
+        "final": "https://www.dock-construction.com/about-marine-construction-in-fort-walton-beach",
+        "title": "About | Decked Out Docks | Marine Construction"
       }
     }
   ]

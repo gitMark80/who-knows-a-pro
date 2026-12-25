@@ -9,7 +9,7 @@
   },
   "previousCheckpoint": "reports/progress-fill1000ic-2026-12-25.md",
   "runDate": "2026-12-25",
-  "recordedAt": "2026-12-25T23:10:38+00:00",
+  "recordedAt": "2026-12-25T23:14:47+00:00",
   "publicationStatus": "live_verified",
   "releases": [
     {
@@ -30,6 +30,16 @@
       "deploymentId": "dpl_2CarB84re8fkmBDE6Fv1RiCbtcxV",
       "deploymentUrl": "https://vercel.com/restless-faith-media/who-knows-a-pro/2CarB84re8fkmBDE6Fv1RiCbtcxV",
       "actionId": 51861882361,
+      "checkStatus": "success"
+    },
+    {
+      "commit": "db0a5a480ddcd86a7dd94b905a23a3513f5f5676",
+      "tree": "41b66cd217b1290340d1d4af019e3d0e8deebd6b",
+      "parent": "6af7cc103fcfe4d049c3c01323563824ca61042b",
+      "deploymentState": "READY",
+      "deploymentId": "dpl_EosoJj2MEGZXnB1ma6MTHPGLb5dw",
+      "deploymentUrl": "https://vercel.com/restless-faith-media/who-knows-a-pro/EosoJj2MEGZXnB1ma6MTHPGLb5dw",
+      "actionId": 51862474987,
       "checkStatus": "success"
     }
   ],
@@ -53,20 +63,20 @@
       "displayEmpty": 0,
       "displayDeficit": 4940,
       "qualifyingAt20": 0,
-      "qualifyingBelow": 816,
+      "qualifyingBelow": 815,
       "qualifyingEmpty": 1,
       "unknownExact": 1112,
-      "qualifyingMinimumDeficit": 5406
+      "qualifyingMinimumDeficit": 5404
     },
     "exactQualifyingDeficit": null,
     "unattributedDisplayDeltas": []
   },
   "summary": {
-    "researchedCandidateIdentities": 35,
-    "candidatePlacementDecisions": 37,
-    "pendingThisRun": 18,
-    "pendingQueue": 424,
-    "checkedDomains": 205,
+    "researchedCandidateIdentities": 41,
+    "candidatePlacementDecisions": 44,
+    "pendingThisRun": 24,
+    "pendingQueue": 427,
+    "checkedDomains": 211,
     "unresolvedScreenedDomains": 35,
     "newHistoricalFlags": 0,
     "recheckedHistoricalFlags": 4,
@@ -74,12 +84,12 @@
     "newQualifyingExclusions": 0,
     "newBusinessesLiveVerified": 15,
     "newBusinessPlacements": 15,
-    "existingBusinessPlacements": 2,
+    "existingBusinessPlacements": 4,
     "targetNewBusinesses": 1000,
     "shortfall": 985,
-    "committedPlacements": 17,
-    "deployedPlacements": 17,
-    "liveVerifiedPlacements": 17,
+    "committedPlacements": 19,
+    "deployedPlacements": 19,
+    "liveVerifiedPlacements": 19,
     "awaitingDeployment": 0,
     "awaitingLiveVerification": 0,
     "nationalRemovals": 0
@@ -110,6 +120,18 @@
       "exactQualifyingCount": null
     },
     {
+      "city": "destin-fl",
+      "category": "marine-services",
+      "cityLabel": "Destin, FL",
+      "categoryLabel": "Marine services",
+      "displayBefore": 25,
+      "displayAfter": 26,
+      "newBusinessPlacements": 0,
+      "existingBusinessPlacements": 1,
+      "minimumQualifyingDeficit": 0,
+      "exactQualifyingCount": null
+    },
+    {
       "city": "fort-myers-fl",
       "category": "electrical",
       "cityLabel": "Fort Myers, FL",
@@ -131,6 +153,18 @@
       "newBusinessPlacements": 2,
       "existingBusinessPlacements": 0,
       "minimumQualifyingDeficit": 4,
+      "exactQualifyingCount": null
+    },
+    {
+      "city": "fort-walton-beach-fl",
+      "category": "marine-services",
+      "cityLabel": "Fort Walton Beach, FL",
+      "categoryLabel": "Marine services",
+      "displayBefore": 25,
+      "displayAfter": 26,
+      "newBusinessPlacements": 0,
+      "existingBusinessPlacements": 1,
+      "minimumQualifyingDeficit": 1,
       "exactQualifyingCount": null
     },
     {
@@ -484,6 +518,46 @@
       "note": "Elite directly offers residential septic pumping using its equipment. Its service area lists Harrison County, Mississippi. The county development commission and district attorney identify Gulfport as a Harrison County municipality. The directory profile links to the same official operator."
     }
   ],
+  "historicalFlagReasons": {
+    "website_recheck_blocked": 255,
+    "official_website_unconfirmed": 4,
+    "unsupported_geography_for_recheck": 16,
+    "invalid_official_website_identity": 1,
+    "unsupported_business_identity": 1,
+    "geographic_boundary_recheck": 3,
+    "direct_residential_service_unconfirmed": 2,
+    "official_url_recheck_blocked": 5,
+    "national_brand_ownership": 2,
+    "national_brand_operation": 37,
+    "unsupported_geography": 349,
+    "incorrect_category": 121,
+    "unsupported_residential_service": 155,
+    "direct_residential_repair_unconfirmed": 2,
+    "duplicate_identity": 31,
+    "intermediary_status": 6,
+    "national_brand": 2,
+    "provider_identity_unresolved": 1,
+    "residential_and_geographic_evidence_recovered": 1,
+    "invalid_official_website": 39,
+    "official_website_unavailable": 10,
+    "official_link_content_review": 25,
+    "category_match_for_recheck": 3,
+    "national_brand_affiliation": 4,
+    "website_recheck_resolved": 1,
+    "category_match_needs_recheck": 1,
+    "ownership_rebrand_review": 4,
+    "historical_source_url_stale": 2,
+    "duplicate_identity_review": 3,
+    "ownership_review": 8,
+    "national_brand_acquisition": 12,
+    "category_evidence_missing": 1,
+    "brand_affiliation_needs_review": 4,
+    "duplicate_identity_needs_review": 2,
+    "brand_scope_review": 4,
+    "unsupported_category_scope": 1,
+    "incorrect_category_review": 2,
+    "alternate_domain_duplicate_identity": 1
+  },
   "nationalSearchChecks": {
     "https://whoknowsapro.com/api/business-search?q=Retail+Fix+It": {
       "url": "https://whoknowsapro.com/api/business-search?q=Retail+Fix+It",
