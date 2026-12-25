@@ -1,0 +1,439 @@
+{
+  "baselineCommit": "66df1d79c855d4649402c6c79507d12f5692641d",
+  "previousLedger": "reports/historical-flags-fill1000ib-2026-12-25.json",
+  "checkedAt": "2026-12-25T17:09:15+00:00",
+  "mergeRule": "Upsert by normalized business name, city, category and domain. Omitted entries inherit the previous decisions.",
+  "newFlags": 1,
+  "recheckedHistoricalFlags": 2,
+  "flags": [
+    {
+      "name": "Reliable Coatings",
+      "city": "biloxi-ms",
+      "category": "painting",
+      "domain": "reliablecoatingsnh.com",
+      "reasons": [
+        "qualification_verified"
+      ],
+      "note": "The site independently identifies a Vancleave operation and offers interior and exterior painting to homeowners in Biloxi. Its older domain label and the current operating address were reconciled using the official pages.",
+      "sourceUrls": [
+        "https://reliablecoatingsnh.com/residential-painting/",
+        "https://reliablecoatingsnh.com/",
+        "https://reliablecoatingsnh.com/contact/"
+      ],
+      "checkedAt": "2026-12-25",
+      "officialHttpStatus": 200,
+      "latestOfficialChecks": [
+        {
+          "url": "https://reliablecoatingsnh.com/residential-painting/",
+          "checkedAt": "2026-12-25T16:56:38+00:00",
+          "status": 200,
+          "final": "https://reliablecoatingsnh.com/residential-painting/",
+          "title": "Residential Painting - Reliable Coatings"
+        },
+        {
+          "url": "https://reliablecoatingsnh.com/",
+          "checkedAt": "2026-12-25T17:00:35+00:00",
+          "status": 200,
+          "final": "https://reliablecoatingsnh.com/",
+          "title": "Painting Company Serving Vancleave, Biloxi & Gulfport"
+        },
+        {
+          "url": "https://reliablecoatingsnh.com/contact/",
+          "checkedAt": "2026-12-25T17:00:35+00:00",
+          "status": 200,
+          "final": "https://reliablecoatingsnh.com/contact-us/",
+          "title": "Contact Us - Reliable Coatings"
+        }
+      ],
+      "excludeFromQualifyingUpperBound": false,
+      "observedVisible": true,
+      "directoryHttpStatus": 200,
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/biloxi-ms/painting",
+          "checkedAt": "2026-12-25T17:00:35+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/biloxi-ms/painting",
+          "title": "Painting in Biloxi, MS | Who Knows a Pro?"
+        },
+        {
+          "url": "https://whoknowsapro.com/business/reliable-coatings",
+          "checkedAt": "2026-12-25T17:00:35+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/business/reliable-coatings",
+          "title": "Reliable Coatings – Business profile | Who Knows a Pro?"
+        },
+        {
+          "url": "https://reliablecoatingsnh.com/",
+          "checkedAt": "2026-12-25T17:00:35+00:00",
+          "status": 200,
+          "final": "https://reliablecoatingsnh.com/",
+          "title": "Painting Company Serving Vancleave, Biloxi & Gulfport"
+        }
+      ],
+      "directoryListingUrls": [
+        "https://whoknowsapro.com/business/reliable-coatings"
+      ]
+    },
+    {
+      "name": "Reliable Coatings",
+      "city": "gulfport-ms",
+      "category": "painting",
+      "domain": "reliablecoatingsnh.com",
+      "reasons": [
+        "qualification_verified"
+      ],
+      "note": "The site independently identifies a Vancleave operation and offers interior and exterior painting to homeowners in Gulfport. Its older domain label and the current operating address were reconciled using the official pages.",
+      "sourceUrls": [
+        "https://reliablecoatingsnh.com/residential-painting/",
+        "https://reliablecoatingsnh.com/",
+        "https://reliablecoatingsnh.com/contact/"
+      ],
+      "checkedAt": "2026-12-25",
+      "officialHttpStatus": 200,
+      "latestOfficialChecks": [
+        {
+          "url": "https://reliablecoatingsnh.com/residential-painting/",
+          "checkedAt": "2026-12-25T16:56:38+00:00",
+          "status": 200,
+          "final": "https://reliablecoatingsnh.com/residential-painting/",
+          "title": "Residential Painting - Reliable Coatings"
+        },
+        {
+          "url": "https://reliablecoatingsnh.com/",
+          "checkedAt": "2026-12-25T17:00:35+00:00",
+          "status": 200,
+          "final": "https://reliablecoatingsnh.com/",
+          "title": "Painting Company Serving Vancleave, Biloxi & Gulfport"
+        },
+        {
+          "url": "https://reliablecoatingsnh.com/contact/",
+          "checkedAt": "2026-12-25T17:00:35+00:00",
+          "status": 200,
+          "final": "https://reliablecoatingsnh.com/contact-us/",
+          "title": "Contact Us - Reliable Coatings"
+        }
+      ],
+      "excludeFromQualifyingUpperBound": false,
+      "observedVisible": true,
+      "directoryHttpStatus": 200,
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/gulfport-ms/painting",
+          "checkedAt": "2026-12-25T17:00:35+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/gulfport-ms/painting",
+          "title": "Painting in Gulfport, MS | Who Knows a Pro?"
+        },
+        {
+          "url": "https://whoknowsapro.com/business/reliable-coatings",
+          "checkedAt": "2026-12-25T17:00:35+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/business/reliable-coatings",
+          "title": "Reliable Coatings – Business profile | Who Knows a Pro?"
+        },
+        {
+          "url": "https://reliablecoatingsnh.com/",
+          "checkedAt": "2026-12-25T17:00:35+00:00",
+          "status": 200,
+          "final": "https://reliablecoatingsnh.com/",
+          "title": "Painting Company Serving Vancleave, Biloxi & Gulfport"
+        }
+      ],
+      "directoryListingUrls": [
+        "https://whoknowsapro.com/business/reliable-coatings"
+      ]
+    },
+    {
+      "name": "SKS Aquatic & Land Management",
+      "city": "panama-city-beach-fl",
+      "category": "marine-services",
+      "domain": "sksaquatic.com",
+      "reasons": [
+        "qualification_verified"
+      ],
+      "note": "The official Bay County page expressly names Panama City Beach and describes dock work and storm repairs around St. Andrew Bay. The official marine service page documents direct residential dock construction and repair.",
+      "sourceUrls": [
+        "https://sksaquatic.com/service-areas/panama-city-and-panama-city-beach-fl",
+        "https://sksaquatic.com/services/marine-construction",
+        "https://sksaquatic.com/"
+      ],
+      "checkedAt": "2026-12-25",
+      "officialHttpStatus": 200,
+      "latestOfficialChecks": [
+        {
+          "url": "https://sksaquatic.com/service-areas/panama-city-and-panama-city-beach-fl",
+          "checkedAt": "2026-12-25T17:04:14+00:00",
+          "status": 200,
+          "final": "https://sksaquatic.com/service-areas/panama-city-and-panama-city-beach-fl",
+          "title": "Marine & Pond Services in Panama City & PCB, FL | SKS"
+        },
+        {
+          "url": "https://sksaquatic.com/services/marine-construction",
+          "checkedAt": "2026-12-25T16:57:32+00:00",
+          "status": 200,
+          "final": "https://sksaquatic.com/services/marine-construction",
+          "title": "Marine Construction in NW Florida | SKS Aquatic"
+        },
+        {
+          "url": "https://sksaquatic.com/",
+          "checkedAt": "2026-12-25T16:57:29+00:00",
+          "status": 200,
+          "final": "https://sksaquatic.com/",
+          "title": "Marine Construction & Pond Management | SKS Aquatic — Gulf Coast"
+        }
+      ],
+      "excludeFromQualifyingUpperBound": false,
+      "observedVisible": true,
+      "directoryHttpStatus": 200,
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/panama-city-beach-fl/marine-services",
+          "checkedAt": "2026-12-25T17:00:35+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/panama-city-beach-fl/marine-services",
+          "title": "Marine services in Panama City Beach, FL | Who Knows a Pro?"
+        },
+        {
+          "url": "https://whoknowsapro.com/business/sks-aquatic-land-management",
+          "checkedAt": "2026-12-25T17:00:35+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/business/sks-aquatic-land-management",
+          "title": "SKS Aquatic & Land Management – Business profile | Who Knows a Pro?"
+        },
+        {
+          "url": "https://sksaquatic.com/services/marine-construction",
+          "checkedAt": "2026-12-25T16:57:32+00:00",
+          "status": 200,
+          "final": "https://sksaquatic.com/services/marine-construction",
+          "title": "Marine Construction in NW Florida | SKS Aquatic"
+        }
+      ],
+      "directoryListingUrls": [
+        "https://whoknowsapro.com/business/sks-aquatic-land-management"
+      ]
+    },
+    {
+      "name": "Crabtree Automatics",
+      "city": "tallahassee-fl",
+      "category": "garage-door-repair",
+      "domain": "crabtreeautomatics.com",
+      "reasons": [
+        "alternate_domain_duplicate_identity"
+      ],
+      "note": "Both domains present themselves as Crabtree Garage Door Repair and show the same Tallahassee address. One existing public profile was observed. Keep the second domain as an alias candidate and verify ownership before changing the published link.",
+      "sourceUrls": [
+        "https://crabtreeautomatics.com/",
+        "https://www.crabtreegaragedoorrepair.com/"
+      ],
+      "checkedAt": "2026-12-25",
+      "officialHttpStatus": 200,
+      "latestOfficialChecks": [
+        {
+          "url": "https://crabtreeautomatics.com/",
+          "checkedAt": "2026-12-25T16:58:23+00:00",
+          "status": 200,
+          "final": "https://crabtreeautomatics.com/",
+          "title": "Crabtree Garage Door Repair in Tallahassee, FL | Crabtree Garage Door Repair"
+        },
+        {
+          "url": "https://www.crabtreegaragedoorrepair.com/",
+          "checkedAt": "2026-12-25T16:56:41+00:00",
+          "status": 200,
+          "final": "https://www.crabtreegaragedoorrepair.com/",
+          "title": "Crabtree Garage Door Repair | Fast & Reliable Service in Tallahassee, FL"
+        }
+      ],
+      "excludeFromQualifyingUpperBound": false,
+      "observedVisible": true,
+      "directoryHttpStatus": 200,
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/tallahassee-fl/garage-door-repair",
+          "checkedAt": "2026-12-25T17:06:22+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/tallahassee-fl/garage-door-repair",
+          "title": "Garage door repair in Tallahassee, FL | Who Knows a Pro?"
+        },
+        {
+          "url": "https://whoknowsapro.com/business/crabtree-automatics",
+          "checkedAt": "2026-12-25T17:06:22+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/business/crabtree-automatics",
+          "title": "Crabtree Automatics – Business profile | Who Knows a Pro?"
+        }
+      ],
+      "directoryListingUrls": [
+        "https://whoknowsapro.com/business/crabtree-automatics"
+      ]
+    },
+    {
+      "name": "Retail Fix It",
+      "city": null,
+      "category": null,
+      "domain": "retailfixit.com",
+      "reasons": [
+        "unsupported_residential_service",
+        "intermediary_status"
+      ],
+      "note": "The website describes a nationwide technician network dispatching commercial locksmiths for multi-location facilities. The exact public search and named profile showed no verified placement.",
+      "sourceUrls": [
+        "https://www.retailfixit.com/services/national-locksmith"
+      ],
+      "officialHttpStatus": 200,
+      "officialTitle": "National Commercial Locksmith Services | Retail Fix It",
+      "directoryHttpStatus": 404,
+      "observedVisible": false,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-25",
+      "publicRecheck": {
+        "profile": {
+          "url": "https://whoknowsapro.com/business/retail-fix-it",
+          "final": "https://whoknowsapro.com/business/retail-fix-it",
+          "status": 404,
+          "checkedAt": "2026-12-22T04:51:36.230515+00:00",
+          "error": "HTTP Error 404: Not Found"
+        },
+        "search": {
+          "url": "https://whoknowsapro.com/api/business-search?q=Retail+Fix+It",
+          "final": "https://whoknowsapro.com/api/business-search?q=Retail+Fix+It",
+          "status": 200,
+          "checkedAt": "2026-12-22T04:51:34.405592+00:00"
+        },
+        "matchingPublicSearchResults": []
+      },
+      "officialCheck": {
+        "url": "https://www.retailfixit.com/services/national-locksmith",
+        "final": "https://www.retailfixit.com/services/national-locksmith",
+        "status": 200,
+        "title": "National Commercial Locksmith Services | Retail Fix It",
+        "checkedAt": "2026-12-21T16:55:59.280493+00:00"
+      },
+      "officialChecks": [
+        {
+          "url": "https://www.retailfixit.com/services/national-locksmith",
+          "final": "https://www.retailfixit.com/services/national-locksmith",
+          "status": 200,
+          "title": "National Commercial Locksmith Services | Retail Fix It",
+          "checkedAt": "2026-12-22T04:50:57.864750+00:00"
+        }
+      ],
+      "latestOfficialCheck": {
+        "url": "https://www.retailfixit.com/services/national-locksmith",
+        "final": "https://www.retailfixit.com/services/national-locksmith",
+        "status": 200,
+        "checkedAt": "2026-12-23T10:56:25.012295+00:00",
+        "title": "National Commercial Locksmith Services | Retail Fix It"
+      },
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/business/retail-fix-it",
+          "checkedAt": "2026-12-25T16:56:47+00:00",
+          "status": 404,
+          "final": "https://whoknowsapro.com/business/retail-fix-it",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://whoknowsapro.com/api/business-search?q=Retail+Fix+It",
+          "checkedAt": "2026-12-25T16:56:48+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/api/business-search?q=Retail+Fix+It",
+          "resultCount": 0
+        }
+      ],
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.retailfixit.com/services/national-locksmith",
+          "checkedAt": "2026-12-25T16:56:49+00:00",
+          "status": 200,
+          "final": "https://www.retailfixit.com/services/national-locksmith",
+          "title": "National Commercial Locksmith Services | Retail Fix It"
+        }
+      ]
+    },
+    {
+      "name": "Command7",
+      "city": null,
+      "category": null,
+      "domain": "command7.com",
+      "reasons": [
+        "unsupported_residential_service",
+        "intermediary_status"
+      ],
+      "note": "The official company describes national commercial facility management. The exact public search and named profile showed no verified placement.",
+      "sourceUrls": [
+        "https://www.command7.com/"
+      ],
+      "officialHttpStatus": 200,
+      "officialTitle": "National Building Maintenance Facility Services | Command7",
+      "directoryHttpStatus": 404,
+      "observedVisible": false,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-25",
+      "publicRecheck": {
+        "profile": {
+          "url": "https://whoknowsapro.com/business/command7",
+          "final": "https://whoknowsapro.com/business/command7",
+          "status": 404,
+          "checkedAt": "2026-12-22T04:51:36.351690+00:00",
+          "error": "HTTP Error 404: Not Found"
+        },
+        "search": {
+          "url": "https://whoknowsapro.com/api/business-search?q=Command7",
+          "final": "https://whoknowsapro.com/api/business-search?q=Command7",
+          "status": 200,
+          "checkedAt": "2026-12-22T04:51:34.516701+00:00"
+        },
+        "matchingPublicSearchResults": []
+      },
+      "officialCheck": {
+        "url": "https://www.command7.com/",
+        "final": "https://www.command7.com/",
+        "status": 200,
+        "title": "National Building Maintenance Facility Services | Command7",
+        "checkedAt": "2026-12-21T16:55:58.850305+00:00"
+      },
+      "officialChecks": [
+        {
+          "url": "https://command7.com/",
+          "final": "https://www.command7.com/",
+          "status": 200,
+          "title": "National Building Maintenance Facility Services | Command7",
+          "checkedAt": "2026-12-22T04:50:59.103523+00:00"
+        }
+      ],
+      "latestOfficialCheck": {
+        "url": "https://www.command7.com/",
+        "final": "https://www.command7.com/",
+        "status": 200,
+        "checkedAt": "2026-12-23T10:56:26.579193+00:00",
+        "title": "National Building Maintenance Facility Services | Command7"
+      },
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/business/command7",
+          "checkedAt": "2026-12-25T16:56:47+00:00",
+          "status": 404,
+          "final": "https://whoknowsapro.com/business/command7",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://whoknowsapro.com/api/business-search?q=Command7",
+          "checkedAt": "2026-12-25T16:56:49+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/api/business-search?q=Command7",
+          "resultCount": 0
+        }
+      ],
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.command7.com/",
+          "checkedAt": "2026-12-25T16:56:49+00:00",
+          "status": 200,
+          "final": "https://www.command7.com/",
+          "title": "National Building Maintenance Facility Services | Command7"
+        }
+      ]
+    }
+  ]
+}

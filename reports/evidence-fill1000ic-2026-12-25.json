@@ -1,0 +1,484 @@
+{
+  "baselineCommit": "66df1d79c855d4649402c6c79507d12f5692641d",
+  "baselineTree": "8b2e6a71c6c679fd5facf11272a582fc1e95f1e0",
+  "previousCheckpoint": "reports/progress-fill1000ib-2026-12-25.md",
+  "releases": [
+    {
+      "commit": "c62eb7fc6a3c54aaa46810b7fff01db39b86b658",
+      "tree": "fd978ec8c8e214c6e6e7fb4acf496fab1e2a5e23",
+      "parent": "66df1d79c855d4649402c6c79507d12f5692641d",
+      "deploymentState": "READY",
+      "deploymentId": "dpl_5EbSWqPY7rVRrZtssy6o6c3aUUif",
+      "actionId": 51818674767,
+      "checkStatus": "success"
+    },
+    {
+      "commit": "9d1127e117e0ca224adc8b25a3ca4e3952514a6a",
+      "tree": "3dc744c8a60077d86af79e58f5b4702ea136d525",
+      "parent": "c62eb7fc6a3c54aaa46810b7fff01db39b86b658",
+      "deploymentState": "READY",
+      "deploymentId": "dpl_CpsZ7q1eBqaEdL3aSHh6qRvkM44t",
+      "actionId": 51819237541,
+      "checkStatus": "success"
+    }
+  ],
+  "runDate": "2026-12-25",
+  "recordedAt": "2026-12-25T17:09:15+00:00",
+  "publicationStatus": "live_verified",
+  "catalog": {
+    "cities": 40,
+    "visibleCategories": 28,
+    "hiddenCategories": 12
+  },
+  "baselineSeedRows": 19429,
+  "summary": {
+    "researchedCandidateIdentities": 43,
+    "candidatePlacementDecisions": 47,
+    "pendingThisRun": 16,
+    "pendingQueue": 408,
+    "checkedDomains": 271,
+    "unresolvedScreenedDomains": 36,
+    "newHistoricalFlags": 1,
+    "recheckedHistoricalFlags": 2,
+    "newQualifyingExclusions": 0,
+    "newHistoricalQualificationChecks": 3,
+    "newBusinessesLiveVerified": 21,
+    "newBusinessPlacements": 21,
+    "existingBusinessPlacements": 4,
+    "targetNewBusinesses": 1000,
+    "shortfall": 979,
+    "committedPlacements": 25,
+    "deployedPlacements": 25,
+    "liveVerifiedPlacements": 25,
+    "awaitingDeployment": 0,
+    "awaitingLiveVerification": 0,
+    "nationalRemovals": 0
+  },
+  "coverage": {
+    "start": {
+      "publicPages": 1120,
+      "displayAt20": 357,
+      "displayBelow": 763,
+      "displayEmpty": 0,
+      "displayDeficit": 4976,
+      "qualifyingAt20": 0,
+      "qualifyingBelow": 821,
+      "qualifyingEmpty": 1,
+      "unknownExact": 1112,
+      "qualifyingMinimumDeficit": 5448
+    },
+    "current": {
+      "publicPages": 1120,
+      "displayAt20": 360,
+      "displayBelow": 760,
+      "displayEmpty": 0,
+      "displayDeficit": 4956,
+      "qualifyingAt20": 0,
+      "qualifyingBelow": 817,
+      "qualifyingEmpty": 1,
+      "unknownExact": 1112,
+      "qualifyingMinimumDeficit": 5423
+    },
+    "exactQualifyingDeficit": null,
+    "unattributedDisplayDeltas": []
+  },
+  "changedCityCategoryPages": [
+    {
+      "city": "baton-rouge-la",
+      "category": "plumbing",
+      "newBusinessPlacements": 2,
+      "existingBusinessPlacements": 0,
+      "remainingMinimumQualifyingDeficit": 8
+    },
+    {
+      "city": "destin-fl",
+      "category": "marine-services",
+      "newBusinessPlacements": 0,
+      "existingBusinessPlacements": 1,
+      "remainingMinimumQualifyingDeficit": 1
+    },
+    {
+      "city": "fort-myers-fl",
+      "category": "gutters",
+      "newBusinessPlacements": 2,
+      "existingBusinessPlacements": 0,
+      "remainingMinimumQualifyingDeficit": 1
+    },
+    {
+      "city": "fort-walton-beach-fl",
+      "category": "marine-services",
+      "newBusinessPlacements": 0,
+      "existingBusinessPlacements": 1,
+      "remainingMinimumQualifyingDeficit": 2
+    },
+    {
+      "city": "jacksonville-fl",
+      "category": "water-damage-mold-remediation",
+      "newBusinessPlacements": 2,
+      "existingBusinessPlacements": 0,
+      "remainingMinimumQualifyingDeficit": 2
+    },
+    {
+      "city": "miami-fl",
+      "category": "gutters",
+      "newBusinessPlacements": 1,
+      "existingBusinessPlacements": 0,
+      "remainingMinimumQualifyingDeficit": 6
+    },
+    {
+      "city": "miami-fl",
+      "category": "pest-control",
+      "newBusinessPlacements": 1,
+      "existingBusinessPlacements": 0,
+      "remainingMinimumQualifyingDeficit": 6
+    },
+    {
+      "city": "milton-fl",
+      "category": "marine-services",
+      "newBusinessPlacements": 0,
+      "existingBusinessPlacements": 1,
+      "remainingMinimumQualifyingDeficit": 3
+    },
+    {
+      "city": "navarre-fl",
+      "category": "marine-services",
+      "newBusinessPlacements": 0,
+      "existingBusinessPlacements": 1,
+      "remainingMinimumQualifyingDeficit": 0
+    },
+    {
+      "city": "new-orleans-la",
+      "category": "plumbing",
+      "newBusinessPlacements": 3,
+      "existingBusinessPlacements": 0,
+      "remainingMinimumQualifyingDeficit": 7
+    },
+    {
+      "city": "orange-beach-al",
+      "category": "pool-installation",
+      "newBusinessPlacements": 1,
+      "existingBusinessPlacements": 0,
+      "remainingMinimumQualifyingDeficit": 3
+    },
+    {
+      "city": "orlando-fl",
+      "category": "hvac",
+      "newBusinessPlacements": 3,
+      "existingBusinessPlacements": 0,
+      "remainingMinimumQualifyingDeficit": 0
+    },
+    {
+      "city": "panama-city-fl",
+      "category": "marine-services",
+      "newBusinessPlacements": 1,
+      "existingBusinessPlacements": 0,
+      "remainingMinimumQualifyingDeficit": 0
+    },
+    {
+      "city": "sarasota-fl",
+      "category": "garage-door-repair",
+      "newBusinessPlacements": 1,
+      "existingBusinessPlacements": 0,
+      "remainingMinimumQualifyingDeficit": 2
+    },
+    {
+      "city": "sarasota-fl",
+      "category": "water-damage-mold-remediation",
+      "newBusinessPlacements": 2,
+      "existingBusinessPlacements": 0,
+      "remainingMinimumQualifyingDeficit": 3
+    },
+    {
+      "city": "tampa-fl",
+      "category": "gutters",
+      "newBusinessPlacements": 1,
+      "existingBusinessPlacements": 0,
+      "remainingMinimumQualifyingDeficit": 0
+    },
+    {
+      "city": "west-palm-beach-fl",
+      "category": "irrigation-sprinkler-repair",
+      "newBusinessPlacements": 1,
+      "existingBusinessPlacements": 0,
+      "remainingMinimumQualifyingDeficit": 6
+    }
+  ],
+  "priorityCityGaps": {
+    "destin-fl": [
+      {
+        "category": "auto-body-collision",
+        "minimumQualifyingDeficit": 15
+      },
+      {
+        "category": "appliance-repair",
+        "minimumQualifyingDeficit": 6
+      },
+      {
+        "category": "septic-services",
+        "minimumQualifyingDeficit": 4
+      },
+      {
+        "category": "garage-door-repair",
+        "minimumQualifyingDeficit": 3
+      },
+      {
+        "category": "pest-control",
+        "minimumQualifyingDeficit": 2
+      },
+      {
+        "category": "auto-mechanics",
+        "minimumQualifyingDeficit": 1
+      },
+      {
+        "category": "marine-services",
+        "minimumQualifyingDeficit": 1
+      }
+    ],
+    "fort-walton-beach-fl": [
+      {
+        "category": "auto-body-collision",
+        "minimumQualifyingDeficit": 9
+      },
+      {
+        "category": "appliance-repair",
+        "minimumQualifyingDeficit": 8
+      },
+      {
+        "category": "garage-door-repair",
+        "minimumQualifyingDeficit": 4
+      },
+      {
+        "category": "septic-services",
+        "minimumQualifyingDeficit": 4
+      },
+      {
+        "category": "insulation",
+        "minimumQualifyingDeficit": 2
+      },
+      {
+        "category": "marine-services",
+        "minimumQualifyingDeficit": 2
+      },
+      {
+        "category": "pest-control",
+        "minimumQualifyingDeficit": 2
+      }
+    ],
+    "crestview-fl": [
+      {
+        "category": "auto-body-collision",
+        "minimumQualifyingDeficit": 15
+      },
+      {
+        "category": "appliance-repair",
+        "minimumQualifyingDeficit": 14
+      },
+      {
+        "category": "marine-services",
+        "minimumQualifyingDeficit": 13
+      },
+      {
+        "category": "garage-door-repair",
+        "minimumQualifyingDeficit": 6
+      },
+      {
+        "category": "irrigation-sprinkler-repair",
+        "minimumQualifyingDeficit": 5
+      },
+      {
+        "category": "pool-service",
+        "minimumQualifyingDeficit": 3
+      },
+      {
+        "category": "pest-control",
+        "minimumQualifyingDeficit": 2
+      },
+      {
+        "category": "septic-services",
+        "minimumQualifyingDeficit": 2
+      },
+      {
+        "category": "insulation",
+        "minimumQualifyingDeficit": 1
+      },
+      {
+        "category": "pool-installation",
+        "minimumQualifyingDeficit": 1
+      },
+      {
+        "category": "water-damage-mold-remediation",
+        "minimumQualifyingDeficit": 1
+      }
+    ],
+    "panama-city-fl": [
+      {
+        "category": "auto-body-collision",
+        "minimumQualifyingDeficit": 14
+      },
+      {
+        "category": "septic-services",
+        "minimumQualifyingDeficit": 9
+      },
+      {
+        "category": "appliance-repair",
+        "minimumQualifyingDeficit": 7
+      },
+      {
+        "category": "pest-control",
+        "minimumQualifyingDeficit": 7
+      },
+      {
+        "category": "garage-door-repair",
+        "minimumQualifyingDeficit": 4
+      },
+      {
+        "category": "insulation",
+        "minimumQualifyingDeficit": 4
+      },
+      {
+        "category": "irrigation-sprinkler-repair",
+        "minimumQualifyingDeficit": 1
+      }
+    ]
+  },
+  "historicalPlacementVerifications": [
+    {
+      "name": "Reliable Coatings",
+      "city": "biloxi-ms",
+      "category": "painting",
+      "verifiedAt": "2026-12-25",
+      "sources": [
+        "https://reliablecoatingsnh.com/residential-painting/",
+        "https://reliablecoatingsnh.com/",
+        "https://reliablecoatingsnh.com/contact/"
+      ],
+      "liveProfileUrl": "https://whoknowsapro.com/business/reliable-coatings",
+      "liveWebsite": {
+        "url": "https://reliablecoatingsnh.com/",
+        "checkedAt": "2026-12-25T17:00:35+00:00",
+        "status": 200,
+        "final": "https://reliablecoatingsnh.com/",
+        "title": "Painting Company Serving Vancleave, Biloxi & Gulfport"
+      },
+      "evidenceNote": "The site independently identifies a Vancleave operation and offers interior and exterior painting to homeowners in Biloxi. Its older domain label and the current operating address were reconciled using the official pages."
+    },
+    {
+      "name": "Reliable Coatings",
+      "city": "gulfport-ms",
+      "category": "painting",
+      "verifiedAt": "2026-12-25",
+      "sources": [
+        "https://reliablecoatingsnh.com/residential-painting/",
+        "https://reliablecoatingsnh.com/",
+        "https://reliablecoatingsnh.com/contact/"
+      ],
+      "liveProfileUrl": "https://whoknowsapro.com/business/reliable-coatings",
+      "liveWebsite": {
+        "url": "https://reliablecoatingsnh.com/",
+        "checkedAt": "2026-12-25T17:00:35+00:00",
+        "status": 200,
+        "final": "https://reliablecoatingsnh.com/",
+        "title": "Painting Company Serving Vancleave, Biloxi & Gulfport"
+      },
+      "evidenceNote": "The site independently identifies a Vancleave operation and offers interior and exterior painting to homeowners in Gulfport. Its older domain label and the current operating address were reconciled using the official pages."
+    },
+    {
+      "name": "SKS Aquatic & Land Management",
+      "city": "panama-city-beach-fl",
+      "category": "marine-services",
+      "verifiedAt": "2026-12-25",
+      "sources": [
+        "https://sksaquatic.com/service-areas/panama-city-and-panama-city-beach-fl",
+        "https://sksaquatic.com/services/marine-construction",
+        "https://sksaquatic.com/"
+      ],
+      "liveProfileUrl": "https://whoknowsapro.com/business/sks-aquatic-land-management",
+      "liveWebsite": {
+        "url": "https://sksaquatic.com/services/marine-construction",
+        "checkedAt": "2026-12-25T16:57:32+00:00",
+        "status": 200,
+        "final": "https://sksaquatic.com/services/marine-construction",
+        "title": "Marine Construction in NW Florida | SKS Aquatic"
+      },
+      "evidenceNote": "The official Bay County page expressly names Panama City Beach and describes dock work and storm repairs around St. Andrew Bay. The official marine service page documents direct residential dock construction and repair."
+    }
+  ],
+  "nationalSearchChecks": {
+    "https://whoknowsapro.com/api/business-search?q=Retail+Fix+It": {
+      "url": "https://whoknowsapro.com/api/business-search?q=Retail+Fix+It",
+      "checkedAt": "2026-12-25T16:56:48+00:00",
+      "status": 200,
+      "final": "https://whoknowsapro.com/api/business-search?q=Retail+Fix+It",
+      "matchingResults": []
+    },
+    "https://whoknowsapro.com/api/business-search?q=Command7": {
+      "url": "https://whoknowsapro.com/api/business-search?q=Command7",
+      "checkedAt": "2026-12-25T16:56:49+00:00",
+      "status": 200,
+      "final": "https://whoknowsapro.com/api/business-search?q=Command7",
+      "matchingResults": []
+    },
+    "https://whoknowsapro.com/api/business-search?q=Crash+Champions": {
+      "url": "https://whoknowsapro.com/api/business-search?q=Crash+Champions",
+      "checkedAt": "2026-12-25T16:58:30+00:00",
+      "status": 200,
+      "final": "https://whoknowsapro.com/api/business-search?q=Crash+Champions",
+      "matchingResults": []
+    },
+    "https://whoknowsapro.com/api/business-search?q=Classic+Collision": {
+      "url": "https://whoknowsapro.com/api/business-search?q=Classic+Collision",
+      "checkedAt": "2026-12-25T16:58:30+00:00",
+      "status": 200,
+      "final": "https://whoknowsapro.com/api/business-search?q=Classic+Collision",
+      "matchingResults": []
+    },
+    "https://whoknowsapro.com/api/business-search?q=United+Water+Restoration+Group": {
+      "url": "https://whoknowsapro.com/api/business-search?q=United+Water+Restoration+Group",
+      "checkedAt": "2026-12-25T16:58:30+00:00",
+      "status": 200,
+      "final": "https://whoknowsapro.com/api/business-search?q=United+Water+Restoration+Group",
+      "matchingResults": []
+    },
+    "https://whoknowsapro.com/api/business-search?q=Precision+Garage+Door": {
+      "url": "https://whoknowsapro.com/api/business-search?q=Precision+Garage+Door",
+      "checkedAt": "2026-12-25T17:06:22+00:00",
+      "status": 200,
+      "final": "https://whoknowsapro.com/api/business-search?q=Precision+Garage+Door",
+      "matchingResults": []
+    },
+    "https://whoknowsapro.com/api/business-search?q=ProLift+Garage+Doors": {
+      "url": "https://whoknowsapro.com/api/business-search?q=ProLift+Garage+Doors",
+      "checkedAt": "2026-12-25T17:06:22+00:00",
+      "status": 200,
+      "final": "https://whoknowsapro.com/api/business-search?q=ProLift+Garage+Doors",
+      "matchingResults": []
+    },
+    "https://whoknowsapro.com/api/business-search?q=Koala+Insulation": {
+      "url": "https://whoknowsapro.com/api/business-search?q=Koala+Insulation",
+      "checkedAt": "2026-12-25T17:06:22+00:00",
+      "status": 200,
+      "final": "https://whoknowsapro.com/api/business-search?q=Koala+Insulation",
+      "matchingResults": []
+    },
+    "https://whoknowsapro.com/api/business-search?q=Servpro": {
+      "url": "https://whoknowsapro.com/api/business-search?q=Servpro",
+      "checkedAt": "2026-12-25T17:06:22+00:00",
+      "status": 200,
+      "final": "https://whoknowsapro.com/api/business-search?q=Servpro",
+      "matchingResults": []
+    },
+    "https://whoknowsapro.com/api/business-search?q=FP+Property+Restoration": {
+      "url": "https://whoknowsapro.com/api/business-search?q=FP+Property+Restoration",
+      "checkedAt": "2026-12-25T17:06:22+00:00",
+      "status": 200,
+      "final": "https://whoknowsapro.com/api/business-search?q=FP+Property+Restoration",
+      "matchingResults": []
+    }
+  },
+  "sourceFiles": {
+    "live-coverage": "reports/live-coverage-fill1000ic-2026-12-25.csv",
+    "historical-flags": "reports/historical-flags-fill1000ic-2026-12-25.json",
+    "placement-evidence": "reports/placement-evidence-fill1000ic-2026-12-25.json",
+    "pending-candidates": "reports/pending-candidates-fill1000ic-2026-12-25.json"
+  }
+}
