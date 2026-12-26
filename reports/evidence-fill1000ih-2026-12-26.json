@@ -1,0 +1,385 @@
+{
+  "runDate": "2026-12-26",
+  "baselineCommit": "f516dc1354dc740d590215dcce851e94a6f94b62",
+  "baselineTree": "ba8c2ab4ea0ee0ad63214ec07f97ab05cdc026f6",
+  "previousCheckpoint": "fill1000ig-2026-12-26",
+  "recordedAt": "2026-12-26T23:12:18+00:00",
+  "activeCities": 40,
+  "visibleCategories": 28,
+  "hiddenCategories": 12,
+  "baselineDirectoryRecords": 19496,
+  "baseline": {
+    "publicPages": 1120,
+    "displayAt20": 366,
+    "displayBelow": 754,
+    "displayEmpty": 0,
+    "displayDeficit": 4921,
+    "qualifyingAt20": 0,
+    "qualifyingBelow": 814,
+    "qualifyingEmpty": 1,
+    "qualifyingMinimumDeficit": 5380,
+    "unknownExact": 1112,
+    "qualifyingDeficitExact": null
+  },
+  "final": {
+    "publicPages": 1120,
+    "displayAt20": 365,
+    "displayBelow": 755,
+    "displayEmpty": 0,
+    "displayDeficit": 4913,
+    "qualifyingAt20": 0,
+    "qualifyingBelow": 815,
+    "qualifyingEmpty": 1,
+    "qualifyingMinimumDeficit": 5372,
+    "unknownExact": 1112,
+    "qualifyingDeficitExact": null
+  },
+  "baselineLiveDrift": [],
+  "concurrentUnattributedPublicCountDrift": [],
+  "distinctNewBusinessesLiveVerified": 6,
+  "newBusinessPlacementsLiveVerified": 6,
+  "baselineBusinessPlacementsLiveVerified": 4,
+  "nationalPlacementsSuppressedLiveVerified": 2,
+  "target": 1000,
+  "newBusinessShortfall": 994,
+  "publicationReleases": [
+    {
+      "commit": "d719af9751b7a6e0161099a049d915e976926891",
+      "tree": "d9d813fc547da37dc40cf58c541d401275cf9689",
+      "parent": "f516dc1354dc740d590215dcce851e94a6f94b62",
+      "deploymentState": "READY",
+      "deploymentId": "dpl_CMr7Qdbd16dZZy8UsKSFjXNAajMR",
+      "deploymentUrl": "https://vercel.com/restless-faith-media/who-knows-a-pro/CMr7Qdbd16dZZy8UsKSFjXNAajMR",
+      "actionId": 52021575133,
+      "checkStatus": "success",
+      "cumulativePlacements": 0,
+      "nationalSuppression": true
+    },
+    {
+      "commit": "833c186dd504f04b32b8bb14ec0d5e68f26cefec",
+      "tree": "0df72f900bd0abebf67ae45c729268f9ac2404d6",
+      "parent": "d719af9751b7a6e0161099a049d915e976926891",
+      "deploymentState": "READY",
+      "deploymentId": "dpl_24yPJpNvdQ3qBQwJTKbUGZqADCBj",
+      "deploymentUrl": "https://vercel.com/restless-faith-media/who-knows-a-pro/24yPJpNvdQ3qBQwJTKbUGZqADCBj",
+      "actionId": 52021992839,
+      "checkStatus": "success",
+      "cumulativePlacements": 4
+    },
+    {
+      "commit": "626788adc849a7edc66a1499eec90977ba84d9a5",
+      "tree": "b1c708def224cf9530956e43ae4ca6e44012f259",
+      "parent": "833c186dd504f04b32b8bb14ec0d5e68f26cefec",
+      "deploymentState": "READY",
+      "deploymentId": "dpl_9AyLTHT8MEWHaHdGyERALnYaVcet",
+      "deploymentUrl": "https://vercel.com/restless-faith-media/who-knows-a-pro/9AyLTHT8MEWHaHdGyERALnYaVcet",
+      "actionId": 52022847379,
+      "checkStatus": "success",
+      "cumulativePlacements": 10
+    }
+  ],
+  "changesAwaitingProduction": 0,
+  "changesAwaitingLiveVerification": 0,
+  "candidateResearch": {
+    "researchedCandidateIdentities": 69,
+    "placementDecisions": 69,
+    "pendingPlacementDecisions": 26,
+    "queuePending": 485,
+    "screenedOfficialDomains": 225,
+    "unresolvedScreenedDomains": 30
+  },
+  "changedCityCategoryPages": [
+    {
+      "city_slug": "baton-rouge-la",
+      "category_slug": "generator-installation",
+      "baseline_displayed": 19,
+      "current_displayed": 18,
+      "display_deficit": 2,
+      "new_business_placements_live_verified": 0,
+      "baseline_business_placements_live_verified": 0,
+      "national_placements_live_removed": 1,
+      "known_unsupported_displayed_domains": 0,
+      "qualifying_deficit_minimum": 2,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": null,
+      "qualifying_deficit_exact": null,
+      "qualifying_audit_status": "below_20_confirmed_count_unknown",
+      "qualifying_count_lower_bound": 0
+    },
+    {
+      "city_slug": "baton-rouge-la",
+      "category_slug": "roofing",
+      "baseline_displayed": 11,
+      "current_displayed": 13,
+      "display_deficit": 7,
+      "new_business_placements_live_verified": 2,
+      "baseline_business_placements_live_verified": 0,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 0,
+      "qualifying_deficit_minimum": 7,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": null,
+      "qualifying_deficit_exact": null,
+      "qualifying_audit_status": "below_20_confirmed_count_unknown",
+      "qualifying_count_lower_bound": 3
+    },
+    {
+      "city_slug": "crestview-fl",
+      "category_slug": "garage-door-repair",
+      "baseline_displayed": 16,
+      "current_displayed": 17,
+      "display_deficit": 3,
+      "new_business_placements_live_verified": 0,
+      "baseline_business_placements_live_verified": 1,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 2,
+      "qualifying_deficit_minimum": 5,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": null,
+      "qualifying_deficit_exact": null,
+      "qualifying_audit_status": "below_20_confirmed_count_unknown",
+      "qualifying_count_lower_bound": 2
+    },
+    {
+      "city_slug": "mobile-al",
+      "category_slug": "gutters",
+      "baseline_displayed": 14,
+      "current_displayed": 18,
+      "display_deficit": 2,
+      "new_business_placements_live_verified": 1,
+      "baseline_business_placements_live_verified": 3,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 0,
+      "qualifying_deficit_minimum": 2,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": null,
+      "qualifying_deficit_exact": null,
+      "qualifying_audit_status": "below_20_confirmed_count_unknown",
+      "qualifying_count_lower_bound": 4
+    },
+    {
+      "city_slug": "montgomery-al",
+      "category_slug": "gutters",
+      "baseline_displayed": 11,
+      "current_displayed": 13,
+      "display_deficit": 7,
+      "new_business_placements_live_verified": 2,
+      "baseline_business_placements_live_verified": 0,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 0,
+      "qualifying_deficit_minimum": 7,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": null,
+      "qualifying_deficit_exact": null,
+      "qualifying_audit_status": "below_20_confirmed_count_unknown",
+      "qualifying_count_lower_bound": 2
+    },
+    {
+      "city_slug": "new-orleans-la",
+      "category_slug": "generator-installation",
+      "baseline_displayed": 20,
+      "current_displayed": 19,
+      "display_deficit": 1,
+      "new_business_placements_live_verified": 0,
+      "baseline_business_placements_live_verified": 0,
+      "national_placements_live_removed": 1,
+      "known_unsupported_displayed_domains": 0,
+      "qualifying_deficit_minimum": 1,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": null,
+      "qualifying_deficit_exact": null,
+      "qualifying_audit_status": "below_20_confirmed_count_unknown",
+      "qualifying_count_lower_bound": 0
+    },
+    {
+      "city_slug": "new-orleans-la",
+      "category_slug": "gutters",
+      "baseline_displayed": 13,
+      "current_displayed": 14,
+      "display_deficit": 6,
+      "new_business_placements_live_verified": 1,
+      "baseline_business_placements_live_verified": 0,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 0,
+      "qualifying_deficit_minimum": 6,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": null,
+      "qualifying_deficit_exact": null,
+      "qualifying_audit_status": "below_20_confirmed_count_unknown",
+      "qualifying_count_lower_bound": 2
+    }
+  ],
+  "reviewedHistoricalRecords": 26,
+  "newHistoricalFlags": 19,
+  "historicalFlagReasons": {
+    "website_recheck_blocked": 256,
+    "official_website_unconfirmed": 4,
+    "unsupported_geography_for_recheck": 62,
+    "invalid_official_website_identity": 1,
+    "unsupported_business_identity": 1,
+    "geographic_boundary_recheck": 3,
+    "direct_residential_service_unconfirmed": 2,
+    "official_url_recheck_blocked": 5,
+    "national_brand_ownership": 2,
+    "national_brand_operation": 45,
+    "unsupported_geography": 319,
+    "incorrect_category": 121,
+    "unsupported_residential_service": 155,
+    "direct_residential_repair_unconfirmed": 2,
+    "duplicate_identity": 31,
+    "intermediary_status": 6,
+    "national_brand": 2,
+    "invalid_official_website": 39,
+    "official_website_unavailable": 10,
+    "official_link_content_review": 25,
+    "category_match_for_recheck": 10,
+    "national_brand_affiliation": 8,
+    "website_recheck_resolved": 1,
+    "qualification_verified": 11,
+    "category_match_needs_recheck": 1,
+    "ownership_rebrand_review": 4,
+    "historical_source_url_stale": 2,
+    "duplicate_identity_review": 3,
+    "ownership_review": 8,
+    "national_brand_acquisition": 20,
+    "category_evidence_missing": 1,
+    "brand_affiliation_needs_review": 4,
+    "duplicate_identity_needs_review": 2,
+    "brand_scope_review": 4,
+    "unsupported_category_scope": 1,
+    "incorrect_category_review": 2,
+    "alternate_domain_duplicate_identity": 2,
+    "unsupported_residential_service_for_recheck": 7,
+    "potential_duplicate_identity": 5
+  },
+  "priorityCityGaps": {
+    "destin-fl": [
+      {
+        "category": "auto-body-collision",
+        "minimumQualifyingDeficit": 15
+      },
+      {
+        "category": "appliance-repair",
+        "minimumQualifyingDeficit": 6
+      },
+      {
+        "category": "septic-services",
+        "minimumQualifyingDeficit": 4
+      },
+      {
+        "category": "garage-door-repair",
+        "minimumQualifyingDeficit": 3
+      },
+      {
+        "category": "pest-control",
+        "minimumQualifyingDeficit": 2
+      },
+      {
+        "category": "auto-mechanics",
+        "minimumQualifyingDeficit": 1
+      }
+    ],
+    "fort-walton-beach-fl": [
+      {
+        "category": "auto-body-collision",
+        "minimumQualifyingDeficit": 9
+      },
+      {
+        "category": "appliance-repair",
+        "minimumQualifyingDeficit": 8
+      },
+      {
+        "category": "septic-services",
+        "minimumQualifyingDeficit": 4
+      },
+      {
+        "category": "garage-door-repair",
+        "minimumQualifyingDeficit": 3
+      },
+      {
+        "category": "insulation",
+        "minimumQualifyingDeficit": 2
+      },
+      {
+        "category": "pest-control",
+        "minimumQualifyingDeficit": 2
+      }
+    ],
+    "crestview-fl": [
+      {
+        "category": "auto-body-collision",
+        "minimumQualifyingDeficit": 15
+      },
+      {
+        "category": "appliance-repair",
+        "minimumQualifyingDeficit": 14
+      },
+      {
+        "category": "marine-services",
+        "minimumQualifyingDeficit": 12
+      },
+      {
+        "category": "garage-door-repair",
+        "minimumQualifyingDeficit": 5
+      },
+      {
+        "category": "irrigation-sprinkler-repair",
+        "minimumQualifyingDeficit": 5
+      },
+      {
+        "category": "pool-service",
+        "minimumQualifyingDeficit": 3
+      },
+      {
+        "category": "pest-control",
+        "minimumQualifyingDeficit": 2
+      },
+      {
+        "category": "septic-services",
+        "minimumQualifyingDeficit": 2
+      },
+      {
+        "category": "insulation",
+        "minimumQualifyingDeficit": 1
+      },
+      {
+        "category": "pool-installation",
+        "minimumQualifyingDeficit": 1
+      },
+      {
+        "category": "water-damage-mold-remediation",
+        "minimumQualifyingDeficit": 1
+      }
+    ],
+    "panama-city-fl": [
+      {
+        "category": "auto-body-collision",
+        "minimumQualifyingDeficit": 14
+      },
+      {
+        "category": "septic-services",
+        "minimumQualifyingDeficit": 9
+      },
+      {
+        "category": "appliance-repair",
+        "minimumQualifyingDeficit": 7
+      },
+      {
+        "category": "pest-control",
+        "minimumQualifyingDeficit": 7
+      },
+      {
+        "category": "garage-door-repair",
+        "minimumQualifyingDeficit": 4
+      },
+      {
+        "category": "insulation",
+        "minimumQualifyingDeficit": 4
+      },
+      {
+        "category": "irrigation-sprinkler-repair",
+        "minimumQualifyingDeficit": 1
+      }
+    ]
+  }
+}
