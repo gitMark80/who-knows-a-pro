@@ -7,6 +7,9 @@
  * and billing are preserved. Do not add local-branch exceptions for nationals.
  */
 export const excludedWebsiteDomains = [
+  // Bass Pro Shops and Cabela’s operate these boating centers nationally.
+  'bassproboatingcenters.com',
+
   // Duke’s Garage Doors and On Track Doors operate within national On Track Partners.
   'dgdoors.com',
   'ontrackdoorsswfl.com',
