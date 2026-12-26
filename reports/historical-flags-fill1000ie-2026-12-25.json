@@ -1,0 +1,1268 @@
+{
+  "baselineCommit": "212e68dd4c15ba837377047df9e45525ebc63107",
+  "previousLedger": "reports/historical-flags-fill1000id-2026-12-25.json",
+  "checkedAt": "2026-12-26T05:13:38+00:00",
+  "mergeRule": "Upsert by normalized name, city, category and domain. Keep current visibility evidence with each flag.",
+  "newFlags": 8,
+  "recheckedHistoricalFlags": 5,
+  "flags": [
+    {
+      "name": "Retail Fix It",
+      "city": null,
+      "category": null,
+      "domain": "retailfixit.com",
+      "reasons": [
+        "unsupported_residential_service",
+        "intermediary_status"
+      ],
+      "note": "The official locksmith page describes a national commercial service connecting business customers with local vendors. The named profile and exact public search returned no public listing.",
+      "sourceUrls": [
+        "https://www.retailfixit.com/services/national-locksmith"
+      ],
+      "officialHttpStatus": 200,
+      "officialTitle": "National Commercial Locksmith Services | Retail Fix It",
+      "directoryHttpStatus": 404,
+      "observedVisible": false,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-25",
+      "publicRecheck": {
+        "profile": {
+          "url": "https://whoknowsapro.com/business/retail-fix-it",
+          "final": "https://whoknowsapro.com/business/retail-fix-it",
+          "status": 404,
+          "checkedAt": "2026-12-22T04:51:36.230515+00:00",
+          "error": "HTTP Error 404: Not Found"
+        },
+        "search": {
+          "url": "https://whoknowsapro.com/api/business-search?q=Retail+Fix+It",
+          "final": "https://whoknowsapro.com/api/business-search?q=Retail+Fix+It",
+          "status": 200,
+          "checkedAt": "2026-12-22T04:51:34.405592+00:00"
+        },
+        "matchingPublicSearchResults": []
+      },
+      "officialCheck": {
+        "url": "https://www.retailfixit.com/services/national-locksmith",
+        "final": "https://www.retailfixit.com/services/national-locksmith",
+        "status": 200,
+        "title": "National Commercial Locksmith Services | Retail Fix It",
+        "checkedAt": "2026-12-21T16:55:59.280493+00:00"
+      },
+      "officialChecks": [
+        {
+          "url": "https://www.retailfixit.com/services/national-locksmith",
+          "final": "https://www.retailfixit.com/services/national-locksmith",
+          "status": 200,
+          "title": "National Commercial Locksmith Services | Retail Fix It",
+          "checkedAt": "2026-12-22T04:50:57.864750+00:00"
+        }
+      ],
+      "latestOfficialCheck": {
+        "url": "https://www.retailfixit.com/services/national-locksmith",
+        "final": "https://www.retailfixit.com/services/national-locksmith",
+        "status": 200,
+        "checkedAt": "2026-12-23T10:56:25.012295+00:00",
+        "title": "National Commercial Locksmith Services | Retail Fix It"
+      },
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/business/retail-fix-it",
+          "checkedAt": "2026-12-26T04:56:56+00:00",
+          "status": 404,
+          "final": "https://whoknowsapro.com/business/retail-fix-it",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://whoknowsapro.com/api/business-search?q=Retail%20Fix%20It",
+          "checkedAt": "2026-12-26T04:56:57+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/api/business-search?q=Retail%20Fix%20It"
+        }
+      ],
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.retailfixit.com/services/national-locksmith",
+          "checkedAt": "2026-12-26T04:56:56+00:00",
+          "status": 200,
+          "final": "https://www.retailfixit.com/services/national-locksmith",
+          "title": "National Commercial Locksmith Services | Retail Fix It"
+        }
+      ]
+    },
+    {
+      "name": "Command7",
+      "city": null,
+      "category": null,
+      "domain": "command7.com",
+      "reasons": [
+        "unsupported_residential_service",
+        "intermediary_status"
+      ],
+      "note": "The company describes a commercial property-maintenance service using approved provider partners across 50 states. The named profile and exact public search returned no public listing.",
+      "sourceUrls": [
+        "https://www.command7.com/"
+      ],
+      "officialHttpStatus": 200,
+      "officialTitle": "National Building Maintenance Facility Services | Command7",
+      "directoryHttpStatus": 404,
+      "observedVisible": false,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-25",
+      "publicRecheck": {
+        "profile": {
+          "url": "https://whoknowsapro.com/business/command7",
+          "final": "https://whoknowsapro.com/business/command7",
+          "status": 404,
+          "checkedAt": "2026-12-22T04:51:36.351690+00:00",
+          "error": "HTTP Error 404: Not Found"
+        },
+        "search": {
+          "url": "https://whoknowsapro.com/api/business-search?q=Command7",
+          "final": "https://whoknowsapro.com/api/business-search?q=Command7",
+          "status": 200,
+          "checkedAt": "2026-12-22T04:51:34.516701+00:00"
+        },
+        "matchingPublicSearchResults": []
+      },
+      "officialCheck": {
+        "url": "https://www.command7.com/",
+        "final": "https://www.command7.com/",
+        "status": 200,
+        "title": "National Building Maintenance Facility Services | Command7",
+        "checkedAt": "2026-12-21T16:55:58.850305+00:00"
+      },
+      "officialChecks": [
+        {
+          "url": "https://command7.com/",
+          "final": "https://www.command7.com/",
+          "status": 200,
+          "title": "National Building Maintenance Facility Services | Command7",
+          "checkedAt": "2026-12-22T04:50:59.103523+00:00"
+        }
+      ],
+      "latestOfficialCheck": {
+        "url": "https://www.command7.com/",
+        "final": "https://www.command7.com/",
+        "status": 200,
+        "checkedAt": "2026-12-23T10:56:26.579193+00:00",
+        "title": "National Building Maintenance Facility Services | Command7"
+      },
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/business/command7",
+          "checkedAt": "2026-12-26T04:56:57+00:00",
+          "status": 404,
+          "final": "https://whoknowsapro.com/business/command7",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://whoknowsapro.com/api/business-search?q=Command7",
+          "checkedAt": "2026-12-26T04:56:57+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/api/business-search?q=Command7"
+        }
+      ],
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.command7.com/",
+          "checkedAt": "2026-12-26T04:56:56+00:00",
+          "status": 200,
+          "final": "https://www.command7.com/",
+          "title": "National Building Maintenance Facility Services | Command7"
+        }
+      ]
+    },
+    {
+      "name": "R&R Backhoe, Dozier & Septic Services",
+      "city": "dothan-al",
+      "category": "septic-services",
+      "domain": "randrbackhoeseptic.net",
+      "reasons": [
+        "duplicate_identity"
+      ],
+      "note": "Both public Dothan profiles lead to businesses with the same trade name, septic services and direct number 334-618-7464. Deduct one duplicate card across the two profiles when computing the page’s distinct-business upper bound.",
+      "sourceUrls": [
+        "https://www.randrbackhoeseptic.net/contact",
+        "https://www.randrbackhoeseptic.com/backhoe-dozer-service"
+      ],
+      "officialChecks": [
+        {
+          "url": "https://www.randrbackhoeseptic.net/contact",
+          "title": "Contact | R&R Backhoe, Dozier, & Septic Services",
+          "final": "https://www.randrbackhoeseptic.net/contact",
+          "status": 200,
+          "checkedAt": "2026-12-21T23:09:37.982745+00:00"
+        },
+        {
+          "url": "https://www.randrbackhoeseptic.com/backhoe-dozer-service",
+          "title": "Backhoe and Dozer Service in Dothan, AL",
+          "final": "https://www.randrbackhoeseptic.com/backhoe-dozer-service",
+          "status": 200,
+          "checkedAt": "2026-12-21T23:10:58.264515+00:00"
+        }
+      ],
+      "publicPage": "https://whoknowsapro.com/dothan-al/septic-services",
+      "profileUrl": "https://whoknowsapro.com/business/r-r-backhoe-dozier-septic-services?region=dothan-al&trade=septic-services",
+      "directoryHttpStatus": 200,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": true,
+      "checkedAt": "2026-12-25",
+      "publicCategoryCheck": {
+        "url": "https://whoknowsapro.com/dothan-al/septic-services",
+        "final": "https://whoknowsapro.com/dothan-al/septic-services",
+        "status": 200,
+        "title": "Septic services in Dothan, AL | Who Knows a Pro?",
+        "checkedAt": "2026-12-22T17:00:06.830819+00:00"
+      },
+      "directoryListingUrls": [
+        "https://whoknowsapro.com/business/r-r-backhoe-dozier-septic-services"
+      ],
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.randrbackhoeseptic.net/",
+          "checkedAt": "2026-12-26T04:57:37+00:00",
+          "status": 200,
+          "final": "https://www.randrbackhoeseptic.net/",
+          "title": "Septic Services & Excavation | R&R Backhoe, Dozier, & Septic Services | Dothan & Ashford, AL"
+        },
+        {
+          "url": "https://www.randrbackhoeseptic.com/",
+          "checkedAt": "2026-12-26T04:57:37+00:00",
+          "status": 200,
+          "final": "https://www.randrbackhoeseptic.com/",
+          "title": "Septic Tank Installation & Repair | R and R Backhoe, Dozer Septic Services | Dothan, AL"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/dothan-al/septic-services",
+          "checkedAt": "2026-12-26T04:59:16+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/dothan-al/septic-services",
+          "title": "Septic services in Dothan, AL | Who Knows a Pro?"
+        }
+      ]
+    },
+    {
+      "name": "R & R Backhoe, Dozer & Discount Septic Tank Service",
+      "city": "dothan-al",
+      "category": "septic-services",
+      "domain": "randrbackhoeseptic.com",
+      "reasons": [
+        "duplicate_identity"
+      ],
+      "note": "Both public Dothan profiles lead to businesses with the same trade name, septic services and direct number 334-618-7464. Deduct one duplicate card across the two profiles when computing the page’s distinct-business upper bound.",
+      "sourceUrls": [
+        "https://www.randrbackhoeseptic.net/contact",
+        "https://www.randrbackhoeseptic.com/backhoe-dozer-service"
+      ],
+      "officialChecks": [
+        {
+          "url": "https://www.randrbackhoeseptic.net/contact",
+          "title": "Contact | R&R Backhoe, Dozier, & Septic Services",
+          "final": "https://www.randrbackhoeseptic.net/contact",
+          "status": 200,
+          "checkedAt": "2026-12-21T23:09:37.982745+00:00"
+        },
+        {
+          "url": "https://www.randrbackhoeseptic.com/backhoe-dozer-service",
+          "title": "Backhoe and Dozer Service in Dothan, AL",
+          "final": "https://www.randrbackhoeseptic.com/backhoe-dozer-service",
+          "status": 200,
+          "checkedAt": "2026-12-21T23:10:58.264515+00:00"
+        }
+      ],
+      "publicPage": "https://whoknowsapro.com/dothan-al/septic-services",
+      "profileUrl": "https://whoknowsapro.com/business/r-r-backhoe-dozer-discount-septic-tank-service?region=dothan-al&trade=septic-services",
+      "directoryHttpStatus": 200,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-25",
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.randrbackhoeseptic.net/",
+          "checkedAt": "2026-12-26T04:57:37+00:00",
+          "status": 200,
+          "final": "https://www.randrbackhoeseptic.net/",
+          "title": "Septic Services & Excavation | R&R Backhoe, Dozier, & Septic Services | Dothan & Ashford, AL"
+        },
+        {
+          "url": "https://www.randrbackhoeseptic.com/",
+          "checkedAt": "2026-12-26T04:57:37+00:00",
+          "status": 200,
+          "final": "https://www.randrbackhoeseptic.com/",
+          "title": "Septic Tank Installation & Repair | R and R Backhoe, Dozer Septic Services | Dothan, AL"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/dothan-al/septic-services",
+          "checkedAt": "2026-12-26T04:59:16+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/dothan-al/septic-services",
+          "title": "Septic services in Dothan, AL | Who Knows a Pro?"
+        }
+      ]
+    },
+    {
+      "name": "Chandler Appliance Repair",
+      "city": "montgomery-al",
+      "category": "appliance-repair",
+      "domain": "chandlerappliancerepairs.com",
+      "reasons": [
+        "invalid_official_website"
+      ],
+      "note": "The directory profile links to a blank official homepage and the former service page returns 404. The working official business identity is unconfirmed.",
+      "sourceUrls": [
+        "https://chandlerappliancerepairs.com/",
+        "https://chandlerappliancerepairs.com/our-services/"
+      ],
+      "checkedAt": "2026-12-25",
+      "excludeFromQualifyingUpperBound": true,
+      "observedVisible": true,
+      "publicRecheck": {
+        "checkedAt": "2026-12-19",
+        "pageUrl": "https://whoknowsapro.com/montgomery-al/appliance-repair",
+        "pageStatus": "200",
+        "cards": [
+          {
+            "name": "Chandler Appliance Repair",
+            "url": "https://whoknowsapro.com/business/chandler-appliance-repair"
+          }
+        ]
+      },
+      "latestOfficialCheck": {
+        "url": "https://chandlerappliancerepairs.com/",
+        "final": "https://chandlerappliancerepairs.com/",
+        "status": 200,
+        "checkedAt": "2026-12-23T11:04:08.298253+00:00",
+        "title": ""
+      },
+      "latestScopeAssessment": "The root displayed an expired registration notice. The service page returned HTTP 404.",
+      "latestOfficialChecks": [
+        {
+          "url": "https://chandlerappliancerepairs.com/",
+          "checkedAt": "2026-12-26T05:01:26+00:00",
+          "status": 200,
+          "final": "https://chandlerappliancerepairs.com/",
+          "title": ""
+        },
+        {
+          "url": "https://chandlerappliancerepairs.com/our-services/",
+          "checkedAt": "2026-12-26T04:57:36+00:00",
+          "status": 404,
+          "final": "https://chandlerappliancerepairs.com/our-services/",
+          "error": "HTTP Error 404: Not Found"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/business/chandler-appliance-repair",
+          "checkedAt": "2026-12-26T05:12:08+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/business/chandler-appliance-repair",
+          "title": "Chandler Appliance Repair – Business profile | Who Knows a Pro?"
+        },
+        {
+          "url": "https://whoknowsapro.com/montgomery-al/appliance-repair",
+          "checkedAt": "2026-12-26T05:12:00+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/montgomery-al/appliance-repair",
+          "title": "Appliance repair in Montgomery, AL | Who Knows a Pro?"
+        }
+      ]
+    },
+    {
+      "name": "On Track Doors",
+      "city": "fort-myers-fl",
+      "category": "garage-door-repair",
+      "domain": "ontrackdoorsswfl.com",
+      "reasons": [
+        "national_brand_acquisition"
+      ],
+      "excludedSeedSlug": "on-track-doors-fort-myers-fl-garage-door-repair",
+      "directoryListingUrls": [
+        "https://whoknowsapro.com/business/on-track-doors"
+      ],
+      "checkedAt": "2026-12-25",
+      "sourceUrls": [
+        "https://northcurrentpartners.com/portfolio",
+        "https://ontrackpartnersusa.com/who-we-are",
+        "https://www.prnewswire.com/news-releases/on-track-partners-expands-regional-footprint-with-acquisition-of-thomas-garage-door-sales-302323931.html",
+        "https://www.ontrackdoorsswfl.com/"
+      ],
+      "note": "The acquisition and national operating scope are documented by NorthCurrent and On Track Partners. On Track lists both Florida names as active portfolio brands. The existing website-domain public filter is the only change to these records’ public eligibility.",
+      "latestOfficialChecks": [
+        {
+          "url": "https://northcurrentpartners.com/portfolio",
+          "checkedAt": "2026-12-26T05:03:11+00:00",
+          "status": 200,
+          "final": "https://northcurrentpartners.com/portfolio",
+          "title": "Portfolio – NorthCurrent Partners"
+        },
+        {
+          "url": "https://ontrackpartnersusa.com/who-we-are",
+          "checkedAt": "2026-12-26T05:10:02+00:00",
+          "status": 200,
+          "final": "https://ontrackpartnersusa.com/who-we-are",
+          "title": "Who We Are | On Track Partners"
+        },
+        {
+          "url": "https://www.prnewswire.com/news-releases/on-track-partners-expands-regional-footprint-with-acquisition-of-thomas-garage-door-sales-302323931.html",
+          "checkedAt": "2026-12-26T05:10:02+00:00",
+          "status": 200,
+          "final": "https://www.prnewswire.com/news-releases/on-track-partners-expands-regional-footprint-with-acquisition-of-thomas-garage-door-sales-302323931.html",
+          "title": "On Track Partners Expands Regional Footprint with Acquisition of Thomas Garage Door Sales"
+        },
+        {
+          "url": "https://www.ontrackdoorsswfl.com/",
+          "checkedAt": "2026-12-26T05:10:02+00:00",
+          "status": 200,
+          "final": "https://www.ontrackdoorsswfl.com/",
+          "title": "Garage Door Repair Southwest Florida | On Track Doors"
+        }
+      ],
+      "preSuppressionChecks": [
+        {
+          "url": "https://whoknowsapro.com/fort-myers-fl/garage-door-repair",
+          "checkedAt": "2026-12-26T05:10:07+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/fort-myers-fl/garage-door-repair",
+          "title": "Garage door repair in Fort Myers, FL | Who Knows a Pro?"
+        },
+        {
+          "url": "https://whoknowsapro.com/business/on-track-doors",
+          "checkedAt": "2026-12-26T05:10:16+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/business/on-track-doors",
+          "title": "On Track Doors – Business profile | Who Knows a Pro?"
+        }
+      ],
+      "excludeFromQualifyingUpperBound": false,
+      "observedVisible": false,
+      "publicationStatus": "suppressed_live_verified",
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/fort-myers-fl/garage-door-repair",
+          "checkedAt": "2026-12-26T05:12:09+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/fort-myers-fl/garage-door-repair",
+          "title": "Garage door repair in Fort Myers, FL | Who Knows a Pro?"
+        },
+        {
+          "url": "https://whoknowsapro.com/business/on-track-doors",
+          "checkedAt": "2026-12-26T05:12:09+00:00",
+          "status": 404,
+          "final": "https://whoknowsapro.com/business/on-track-doors",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://whoknowsapro.com/api/business-search?q=On+Track+Doors",
+          "checkedAt": "2026-12-26T05:12:09+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/api/business-search?q=On+Track+Doors"
+        }
+      ],
+      "releaseCommit": "f4d93cf736357eb23cf4a772cf97c4e01466ebcf"
+    },
+    {
+      "name": "On Track Doors",
+      "city": "naples-fl",
+      "category": "garage-door-repair",
+      "domain": "ontrackdoorsswfl.com",
+      "reasons": [
+        "national_brand_acquisition"
+      ],
+      "excludedSeedSlug": "on-track-doors-naples-fl-garage-door-repair",
+      "directoryListingUrls": [
+        "https://whoknowsapro.com/business/on-track-doors"
+      ],
+      "checkedAt": "2026-12-25",
+      "sourceUrls": [
+        "https://northcurrentpartners.com/portfolio",
+        "https://ontrackpartnersusa.com/who-we-are",
+        "https://www.prnewswire.com/news-releases/on-track-partners-expands-regional-footprint-with-acquisition-of-thomas-garage-door-sales-302323931.html",
+        "https://www.ontrackdoorsswfl.com/"
+      ],
+      "note": "The acquisition and national operating scope are documented by NorthCurrent and On Track Partners. On Track lists both Florida names as active portfolio brands. The existing website-domain public filter is the only change to these records’ public eligibility.",
+      "latestOfficialChecks": [
+        {
+          "url": "https://northcurrentpartners.com/portfolio",
+          "checkedAt": "2026-12-26T05:03:11+00:00",
+          "status": 200,
+          "final": "https://northcurrentpartners.com/portfolio",
+          "title": "Portfolio – NorthCurrent Partners"
+        },
+        {
+          "url": "https://ontrackpartnersusa.com/who-we-are",
+          "checkedAt": "2026-12-26T05:10:02+00:00",
+          "status": 200,
+          "final": "https://ontrackpartnersusa.com/who-we-are",
+          "title": "Who We Are | On Track Partners"
+        },
+        {
+          "url": "https://www.prnewswire.com/news-releases/on-track-partners-expands-regional-footprint-with-acquisition-of-thomas-garage-door-sales-302323931.html",
+          "checkedAt": "2026-12-26T05:10:02+00:00",
+          "status": 200,
+          "final": "https://www.prnewswire.com/news-releases/on-track-partners-expands-regional-footprint-with-acquisition-of-thomas-garage-door-sales-302323931.html",
+          "title": "On Track Partners Expands Regional Footprint with Acquisition of Thomas Garage Door Sales"
+        },
+        {
+          "url": "https://www.ontrackdoorsswfl.com/",
+          "checkedAt": "2026-12-26T05:10:02+00:00",
+          "status": 200,
+          "final": "https://www.ontrackdoorsswfl.com/",
+          "title": "Garage Door Repair Southwest Florida | On Track Doors"
+        }
+      ],
+      "preSuppressionChecks": [
+        {
+          "url": "https://whoknowsapro.com/naples-fl/garage-door-repair",
+          "checkedAt": "2026-12-26T05:10:07+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/naples-fl/garage-door-repair",
+          "title": "Garage door repair in Naples, FL | Who Knows a Pro?"
+        },
+        {
+          "url": "https://whoknowsapro.com/business/on-track-doors",
+          "checkedAt": "2026-12-26T05:10:16+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/business/on-track-doors",
+          "title": "On Track Doors – Business profile | Who Knows a Pro?"
+        }
+      ],
+      "excludeFromQualifyingUpperBound": false,
+      "observedVisible": false,
+      "publicationStatus": "suppressed_live_verified",
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/naples-fl/garage-door-repair",
+          "checkedAt": "2026-12-26T05:12:09+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/naples-fl/garage-door-repair",
+          "title": "Garage door repair in Naples, FL | Who Knows a Pro?"
+        },
+        {
+          "url": "https://whoknowsapro.com/business/on-track-doors",
+          "checkedAt": "2026-12-26T05:12:09+00:00",
+          "status": 404,
+          "final": "https://whoknowsapro.com/business/on-track-doors",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://whoknowsapro.com/api/business-search?q=On+Track+Doors",
+          "checkedAt": "2026-12-26T05:12:09+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/api/business-search?q=On+Track+Doors"
+        }
+      ],
+      "releaseCommit": "f4d93cf736357eb23cf4a772cf97c4e01466ebcf"
+    },
+    {
+      "name": "Duke’s Garage Doors",
+      "city": "clearwater-fl",
+      "category": "garage-door-repair",
+      "domain": "dgdoors.com",
+      "reasons": [
+        "national_brand_acquisition"
+      ],
+      "excludedSeedSlug": "duke-s-garage-doors-clearwater-fl-garage-door-repair",
+      "directoryListingUrls": [
+        "https://whoknowsapro.com/business/duke-s-garage-doors"
+      ],
+      "checkedAt": "2026-12-25",
+      "sourceUrls": [
+        "https://northcurrentpartners.com/portfolio",
+        "https://ontrackpartnersusa.com/who-we-are",
+        "https://www.prnewswire.com/news-releases/on-track-partners-expands-regional-footprint-with-acquisition-of-thomas-garage-door-sales-302323931.html",
+        "https://www.dgdoors.com/locations"
+      ],
+      "note": "The acquisition and national operating scope are documented by NorthCurrent and On Track Partners. On Track lists both Florida names as active portfolio brands. The existing website-domain public filter is the only change to these records’ public eligibility.",
+      "latestOfficialChecks": [
+        {
+          "url": "https://northcurrentpartners.com/portfolio",
+          "checkedAt": "2026-12-26T05:03:11+00:00",
+          "status": 200,
+          "final": "https://northcurrentpartners.com/portfolio",
+          "title": "Portfolio – NorthCurrent Partners"
+        },
+        {
+          "url": "https://ontrackpartnersusa.com/who-we-are",
+          "checkedAt": "2026-12-26T05:10:02+00:00",
+          "status": 200,
+          "final": "https://ontrackpartnersusa.com/who-we-are",
+          "title": "Who We Are | On Track Partners"
+        },
+        {
+          "url": "https://www.prnewswire.com/news-releases/on-track-partners-expands-regional-footprint-with-acquisition-of-thomas-garage-door-sales-302323931.html",
+          "checkedAt": "2026-12-26T05:10:02+00:00",
+          "status": 200,
+          "final": "https://www.prnewswire.com/news-releases/on-track-partners-expands-regional-footprint-with-acquisition-of-thomas-garage-door-sales-302323931.html",
+          "title": "On Track Partners Expands Regional Footprint with Acquisition of Thomas Garage Door Sales"
+        },
+        {
+          "url": "https://www.dgdoors.com/locations",
+          "checkedAt": "2026-12-26T05:10:02+00:00",
+          "status": 200,
+          "final": "https://www.dgdoors.com/locations",
+          "title": "Garage Door Service Locations in Florida | Duke’s"
+        }
+      ],
+      "preSuppressionChecks": [
+        {
+          "url": "https://whoknowsapro.com/clearwater-fl/garage-door-repair",
+          "checkedAt": "2026-12-26T05:10:12+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/clearwater-fl/garage-door-repair",
+          "title": "Garage door repair in Clearwater, FL | Who Knows a Pro?"
+        },
+        {
+          "url": "https://whoknowsapro.com/business/duke-s-garage-doors",
+          "checkedAt": "2026-12-26T05:10:16+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/business/duke-s-garage-doors",
+          "title": "Duke’s Garage Doors – Business profile | Who Knows a Pro?"
+        }
+      ],
+      "excludeFromQualifyingUpperBound": false,
+      "observedVisible": false,
+      "publicationStatus": "suppressed_live_verified",
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/clearwater-fl/garage-door-repair",
+          "checkedAt": "2026-12-26T05:12:09+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/clearwater-fl/garage-door-repair",
+          "title": "Garage door repair in Clearwater, FL | Who Knows a Pro?"
+        },
+        {
+          "url": "https://whoknowsapro.com/business/duke-s-garage-doors",
+          "checkedAt": "2026-12-26T05:12:09+00:00",
+          "status": 404,
+          "final": "https://whoknowsapro.com/business/duke-s-garage-doors",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://whoknowsapro.com/api/business-search?q=Duke%E2%80%99s+Garage+Doors",
+          "checkedAt": "2026-12-26T05:12:09+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/api/business-search?q=Duke%E2%80%99s+Garage+Doors"
+        }
+      ],
+      "releaseCommit": "f4d93cf736357eb23cf4a772cf97c4e01466ebcf"
+    },
+    {
+      "name": "Duke’s Garage Doors",
+      "city": "st-petersburg-fl",
+      "category": "garage-door-repair",
+      "domain": "dgdoors.com",
+      "reasons": [
+        "national_brand_acquisition"
+      ],
+      "excludedSeedSlug": "duke-s-garage-doors-st-petersburg-fl-garage-door-repair",
+      "directoryListingUrls": [
+        "https://whoknowsapro.com/business/duke-s-garage-doors"
+      ],
+      "checkedAt": "2026-12-25",
+      "sourceUrls": [
+        "https://northcurrentpartners.com/portfolio",
+        "https://ontrackpartnersusa.com/who-we-are",
+        "https://www.prnewswire.com/news-releases/on-track-partners-expands-regional-footprint-with-acquisition-of-thomas-garage-door-sales-302323931.html",
+        "https://www.dgdoors.com/locations"
+      ],
+      "note": "The acquisition and national operating scope are documented by NorthCurrent and On Track Partners. On Track lists both Florida names as active portfolio brands. The existing website-domain public filter is the only change to these records’ public eligibility.",
+      "latestOfficialChecks": [
+        {
+          "url": "https://northcurrentpartners.com/portfolio",
+          "checkedAt": "2026-12-26T05:03:11+00:00",
+          "status": 200,
+          "final": "https://northcurrentpartners.com/portfolio",
+          "title": "Portfolio – NorthCurrent Partners"
+        },
+        {
+          "url": "https://ontrackpartnersusa.com/who-we-are",
+          "checkedAt": "2026-12-26T05:10:02+00:00",
+          "status": 200,
+          "final": "https://ontrackpartnersusa.com/who-we-are",
+          "title": "Who We Are | On Track Partners"
+        },
+        {
+          "url": "https://www.prnewswire.com/news-releases/on-track-partners-expands-regional-footprint-with-acquisition-of-thomas-garage-door-sales-302323931.html",
+          "checkedAt": "2026-12-26T05:10:02+00:00",
+          "status": 200,
+          "final": "https://www.prnewswire.com/news-releases/on-track-partners-expands-regional-footprint-with-acquisition-of-thomas-garage-door-sales-302323931.html",
+          "title": "On Track Partners Expands Regional Footprint with Acquisition of Thomas Garage Door Sales"
+        },
+        {
+          "url": "https://www.dgdoors.com/locations",
+          "checkedAt": "2026-12-26T05:10:02+00:00",
+          "status": 200,
+          "final": "https://www.dgdoors.com/locations",
+          "title": "Garage Door Service Locations in Florida | Duke’s"
+        }
+      ],
+      "preSuppressionChecks": [
+        {
+          "url": "https://whoknowsapro.com/st-petersburg-fl/garage-door-repair",
+          "checkedAt": "2026-12-26T05:10:12+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/st-petersburg-fl/garage-door-repair",
+          "title": "Garage door repair in St. Petersburg, FL | Who Knows a Pro?"
+        },
+        {
+          "url": "https://whoknowsapro.com/business/duke-s-garage-doors",
+          "checkedAt": "2026-12-26T05:10:16+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/business/duke-s-garage-doors",
+          "title": "Duke’s Garage Doors – Business profile | Who Knows a Pro?"
+        }
+      ],
+      "excludeFromQualifyingUpperBound": false,
+      "observedVisible": false,
+      "publicationStatus": "suppressed_live_verified",
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/st-petersburg-fl/garage-door-repair",
+          "checkedAt": "2026-12-26T05:12:09+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/st-petersburg-fl/garage-door-repair",
+          "title": "Garage door repair in St. Petersburg, FL | Who Knows a Pro?"
+        },
+        {
+          "url": "https://whoknowsapro.com/business/duke-s-garage-doors",
+          "checkedAt": "2026-12-26T05:12:09+00:00",
+          "status": 404,
+          "final": "https://whoknowsapro.com/business/duke-s-garage-doors",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://whoknowsapro.com/api/business-search?q=Duke%E2%80%99s+Garage+Doors",
+          "checkedAt": "2026-12-26T05:12:09+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/api/business-search?q=Duke%E2%80%99s+Garage+Doors"
+        }
+      ],
+      "releaseCommit": "f4d93cf736357eb23cf4a772cf97c4e01466ebcf"
+    },
+    {
+      "name": "Duke’s Garage Doors",
+      "city": "tampa-fl",
+      "category": "garage-door-repair",
+      "domain": "dgdoors.com",
+      "reasons": [
+        "national_brand_acquisition"
+      ],
+      "excludedSeedSlug": "duke-s-garage-doors-tampa-fl-garage-door-repair",
+      "directoryListingUrls": [
+        "https://whoknowsapro.com/business/duke-s-garage-doors"
+      ],
+      "checkedAt": "2026-12-25",
+      "sourceUrls": [
+        "https://northcurrentpartners.com/portfolio",
+        "https://ontrackpartnersusa.com/who-we-are",
+        "https://www.prnewswire.com/news-releases/on-track-partners-expands-regional-footprint-with-acquisition-of-thomas-garage-door-sales-302323931.html",
+        "https://www.dgdoors.com/locations"
+      ],
+      "note": "The acquisition and national operating scope are documented by NorthCurrent and On Track Partners. On Track lists both Florida names as active portfolio brands. The existing website-domain public filter is the only change to these records’ public eligibility.",
+      "latestOfficialChecks": [
+        {
+          "url": "https://northcurrentpartners.com/portfolio",
+          "checkedAt": "2026-12-26T05:03:11+00:00",
+          "status": 200,
+          "final": "https://northcurrentpartners.com/portfolio",
+          "title": "Portfolio – NorthCurrent Partners"
+        },
+        {
+          "url": "https://ontrackpartnersusa.com/who-we-are",
+          "checkedAt": "2026-12-26T05:10:02+00:00",
+          "status": 200,
+          "final": "https://ontrackpartnersusa.com/who-we-are",
+          "title": "Who We Are | On Track Partners"
+        },
+        {
+          "url": "https://www.prnewswire.com/news-releases/on-track-partners-expands-regional-footprint-with-acquisition-of-thomas-garage-door-sales-302323931.html",
+          "checkedAt": "2026-12-26T05:10:02+00:00",
+          "status": 200,
+          "final": "https://www.prnewswire.com/news-releases/on-track-partners-expands-regional-footprint-with-acquisition-of-thomas-garage-door-sales-302323931.html",
+          "title": "On Track Partners Expands Regional Footprint with Acquisition of Thomas Garage Door Sales"
+        },
+        {
+          "url": "https://www.dgdoors.com/locations",
+          "checkedAt": "2026-12-26T05:10:02+00:00",
+          "status": 200,
+          "final": "https://www.dgdoors.com/locations",
+          "title": "Garage Door Service Locations in Florida | Duke’s"
+        }
+      ],
+      "preSuppressionChecks": [
+        {
+          "url": "https://whoknowsapro.com/tampa-fl/garage-door-repair",
+          "checkedAt": "2026-12-26T05:10:12+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/tampa-fl/garage-door-repair",
+          "title": "Garage door repair in Tampa, FL | Who Knows a Pro?"
+        },
+        {
+          "url": "https://whoknowsapro.com/business/duke-s-garage-doors",
+          "checkedAt": "2026-12-26T05:10:16+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/business/duke-s-garage-doors",
+          "title": "Duke’s Garage Doors – Business profile | Who Knows a Pro?"
+        }
+      ],
+      "excludeFromQualifyingUpperBound": false,
+      "observedVisible": false,
+      "publicationStatus": "suppressed_live_verified",
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/tampa-fl/garage-door-repair",
+          "checkedAt": "2026-12-26T05:12:09+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/tampa-fl/garage-door-repair",
+          "title": "Garage door repair in Tampa, FL | Who Knows a Pro?"
+        },
+        {
+          "url": "https://whoknowsapro.com/business/duke-s-garage-doors",
+          "checkedAt": "2026-12-26T05:12:09+00:00",
+          "status": 404,
+          "final": "https://whoknowsapro.com/business/duke-s-garage-doors",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://whoknowsapro.com/api/business-search?q=Duke%E2%80%99s+Garage+Doors",
+          "checkedAt": "2026-12-26T05:12:09+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/api/business-search?q=Duke%E2%80%99s+Garage+Doors"
+        }
+      ],
+      "releaseCommit": "f4d93cf736357eb23cf4a772cf97c4e01466ebcf"
+    },
+    {
+      "name": "Duke’s Garage Doors",
+      "city": "jacksonville-fl",
+      "category": "garage-door-repair",
+      "domain": "dgdoors.com",
+      "reasons": [
+        "national_brand_acquisition"
+      ],
+      "excludedSeedSlug": "duke-s-garage-doors-jacksonville-fl-garage-door-repair",
+      "directoryListingUrls": [
+        "https://whoknowsapro.com/business/duke-s-garage-doors"
+      ],
+      "checkedAt": "2026-12-25",
+      "sourceUrls": [
+        "https://northcurrentpartners.com/portfolio",
+        "https://ontrackpartnersusa.com/who-we-are",
+        "https://www.prnewswire.com/news-releases/on-track-partners-expands-regional-footprint-with-acquisition-of-thomas-garage-door-sales-302323931.html",
+        "https://www.dgdoors.com/locations"
+      ],
+      "note": "The acquisition and national operating scope are documented by NorthCurrent and On Track Partners. On Track lists both Florida names as active portfolio brands. The existing website-domain public filter is the only change to these records’ public eligibility.",
+      "latestOfficialChecks": [
+        {
+          "url": "https://northcurrentpartners.com/portfolio",
+          "checkedAt": "2026-12-26T05:03:11+00:00",
+          "status": 200,
+          "final": "https://northcurrentpartners.com/portfolio",
+          "title": "Portfolio – NorthCurrent Partners"
+        },
+        {
+          "url": "https://ontrackpartnersusa.com/who-we-are",
+          "checkedAt": "2026-12-26T05:10:02+00:00",
+          "status": 200,
+          "final": "https://ontrackpartnersusa.com/who-we-are",
+          "title": "Who We Are | On Track Partners"
+        },
+        {
+          "url": "https://www.prnewswire.com/news-releases/on-track-partners-expands-regional-footprint-with-acquisition-of-thomas-garage-door-sales-302323931.html",
+          "checkedAt": "2026-12-26T05:10:02+00:00",
+          "status": 200,
+          "final": "https://www.prnewswire.com/news-releases/on-track-partners-expands-regional-footprint-with-acquisition-of-thomas-garage-door-sales-302323931.html",
+          "title": "On Track Partners Expands Regional Footprint with Acquisition of Thomas Garage Door Sales"
+        },
+        {
+          "url": "https://www.dgdoors.com/locations",
+          "checkedAt": "2026-12-26T05:10:02+00:00",
+          "status": 200,
+          "final": "https://www.dgdoors.com/locations",
+          "title": "Garage Door Service Locations in Florida | Duke’s"
+        }
+      ],
+      "preSuppressionChecks": [
+        {
+          "url": "https://whoknowsapro.com/jacksonville-fl/garage-door-repair",
+          "checkedAt": "2026-12-26T05:10:12+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/jacksonville-fl/garage-door-repair",
+          "title": "Garage door repair in Jacksonville, FL | Who Knows a Pro?"
+        },
+        {
+          "url": "https://whoknowsapro.com/business/duke-s-garage-doors",
+          "checkedAt": "2026-12-26T05:10:16+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/business/duke-s-garage-doors",
+          "title": "Duke’s Garage Doors – Business profile | Who Knows a Pro?"
+        }
+      ],
+      "excludeFromQualifyingUpperBound": false,
+      "observedVisible": false,
+      "publicationStatus": "suppressed_live_verified",
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/jacksonville-fl/garage-door-repair",
+          "checkedAt": "2026-12-26T05:12:09+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/jacksonville-fl/garage-door-repair",
+          "title": "Garage door repair in Jacksonville, FL | Who Knows a Pro?"
+        },
+        {
+          "url": "https://whoknowsapro.com/business/duke-s-garage-doors",
+          "checkedAt": "2026-12-26T05:12:09+00:00",
+          "status": 404,
+          "final": "https://whoknowsapro.com/business/duke-s-garage-doors",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://whoknowsapro.com/api/business-search?q=Duke%E2%80%99s+Garage+Doors",
+          "checkedAt": "2026-12-26T05:12:09+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/api/business-search?q=Duke%E2%80%99s+Garage+Doors"
+        }
+      ],
+      "releaseCommit": "f4d93cf736357eb23cf4a772cf97c4e01466ebcf"
+    },
+    {
+      "name": "Duke’s Garage Doors",
+      "city": "orlando-fl",
+      "category": "garage-door-repair",
+      "domain": "dgdoors.com",
+      "reasons": [
+        "national_brand_acquisition"
+      ],
+      "excludedSeedSlug": "duke-s-garage-doors-orlando-fl-garage-door-repair",
+      "directoryListingUrls": [
+        "https://whoknowsapro.com/business/duke-s-garage-doors"
+      ],
+      "checkedAt": "2026-12-25",
+      "sourceUrls": [
+        "https://northcurrentpartners.com/portfolio",
+        "https://ontrackpartnersusa.com/who-we-are",
+        "https://www.prnewswire.com/news-releases/on-track-partners-expands-regional-footprint-with-acquisition-of-thomas-garage-door-sales-302323931.html",
+        "https://www.dgdoors.com/locations"
+      ],
+      "note": "The acquisition and national operating scope are documented by NorthCurrent and On Track Partners. On Track lists both Florida names as active portfolio brands. The existing website-domain public filter is the only change to these records’ public eligibility.",
+      "latestOfficialChecks": [
+        {
+          "url": "https://northcurrentpartners.com/portfolio",
+          "checkedAt": "2026-12-26T05:03:11+00:00",
+          "status": 200,
+          "final": "https://northcurrentpartners.com/portfolio",
+          "title": "Portfolio – NorthCurrent Partners"
+        },
+        {
+          "url": "https://ontrackpartnersusa.com/who-we-are",
+          "checkedAt": "2026-12-26T05:10:02+00:00",
+          "status": 200,
+          "final": "https://ontrackpartnersusa.com/who-we-are",
+          "title": "Who We Are | On Track Partners"
+        },
+        {
+          "url": "https://www.prnewswire.com/news-releases/on-track-partners-expands-regional-footprint-with-acquisition-of-thomas-garage-door-sales-302323931.html",
+          "checkedAt": "2026-12-26T05:10:02+00:00",
+          "status": 200,
+          "final": "https://www.prnewswire.com/news-releases/on-track-partners-expands-regional-footprint-with-acquisition-of-thomas-garage-door-sales-302323931.html",
+          "title": "On Track Partners Expands Regional Footprint with Acquisition of Thomas Garage Door Sales"
+        },
+        {
+          "url": "https://www.dgdoors.com/locations",
+          "checkedAt": "2026-12-26T05:10:02+00:00",
+          "status": 200,
+          "final": "https://www.dgdoors.com/locations",
+          "title": "Garage Door Service Locations in Florida | Duke’s"
+        }
+      ],
+      "preSuppressionChecks": [
+        {
+          "url": "https://whoknowsapro.com/orlando-fl/garage-door-repair",
+          "checkedAt": "2026-12-26T05:10:15+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/orlando-fl/garage-door-repair",
+          "title": "Garage door repair in Orlando, FL | Who Knows a Pro?"
+        },
+        {
+          "url": "https://whoknowsapro.com/business/duke-s-garage-doors",
+          "checkedAt": "2026-12-26T05:10:16+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/business/duke-s-garage-doors",
+          "title": "Duke’s Garage Doors – Business profile | Who Knows a Pro?"
+        }
+      ],
+      "excludeFromQualifyingUpperBound": false,
+      "observedVisible": false,
+      "publicationStatus": "suppressed_live_verified",
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/orlando-fl/garage-door-repair",
+          "checkedAt": "2026-12-26T05:12:09+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/orlando-fl/garage-door-repair",
+          "title": "Garage door repair in Orlando, FL | Who Knows a Pro?"
+        },
+        {
+          "url": "https://whoknowsapro.com/business/duke-s-garage-doors",
+          "checkedAt": "2026-12-26T05:12:09+00:00",
+          "status": 404,
+          "final": "https://whoknowsapro.com/business/duke-s-garage-doors",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://whoknowsapro.com/api/business-search?q=Duke%E2%80%99s+Garage+Doors",
+          "checkedAt": "2026-12-26T05:12:09+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/api/business-search?q=Duke%E2%80%99s+Garage+Doors"
+        }
+      ],
+      "releaseCommit": "f4d93cf736357eb23cf4a772cf97c4e01466ebcf"
+    },
+    {
+      "name": "Duke’s Garage Doors",
+      "city": "sarasota-fl",
+      "category": "garage-door-repair",
+      "domain": "dgdoors.com",
+      "reasons": [
+        "national_brand_acquisition"
+      ],
+      "excludedSeedSlug": "duke-s-garage-doors-sarasota-fl-garage-door-repair",
+      "directoryListingUrls": [
+        "https://whoknowsapro.com/business/duke-s-garage-doors"
+      ],
+      "checkedAt": "2026-12-25",
+      "sourceUrls": [
+        "https://northcurrentpartners.com/portfolio",
+        "https://ontrackpartnersusa.com/who-we-are",
+        "https://www.prnewswire.com/news-releases/on-track-partners-expands-regional-footprint-with-acquisition-of-thomas-garage-door-sales-302323931.html",
+        "https://www.dgdoors.com/locations"
+      ],
+      "note": "The acquisition and national operating scope are documented by NorthCurrent and On Track Partners. On Track lists both Florida names as active portfolio brands. The existing website-domain public filter is the only change to these records’ public eligibility.",
+      "latestOfficialChecks": [
+        {
+          "url": "https://northcurrentpartners.com/portfolio",
+          "checkedAt": "2026-12-26T05:03:11+00:00",
+          "status": 200,
+          "final": "https://northcurrentpartners.com/portfolio",
+          "title": "Portfolio – NorthCurrent Partners"
+        },
+        {
+          "url": "https://ontrackpartnersusa.com/who-we-are",
+          "checkedAt": "2026-12-26T05:10:02+00:00",
+          "status": 200,
+          "final": "https://ontrackpartnersusa.com/who-we-are",
+          "title": "Who We Are | On Track Partners"
+        },
+        {
+          "url": "https://www.prnewswire.com/news-releases/on-track-partners-expands-regional-footprint-with-acquisition-of-thomas-garage-door-sales-302323931.html",
+          "checkedAt": "2026-12-26T05:10:02+00:00",
+          "status": 200,
+          "final": "https://www.prnewswire.com/news-releases/on-track-partners-expands-regional-footprint-with-acquisition-of-thomas-garage-door-sales-302323931.html",
+          "title": "On Track Partners Expands Regional Footprint with Acquisition of Thomas Garage Door Sales"
+        },
+        {
+          "url": "https://www.dgdoors.com/locations",
+          "checkedAt": "2026-12-26T05:10:02+00:00",
+          "status": 200,
+          "final": "https://www.dgdoors.com/locations",
+          "title": "Garage Door Service Locations in Florida | Duke’s"
+        }
+      ],
+      "preSuppressionChecks": [
+        {
+          "url": "https://whoknowsapro.com/sarasota-fl/garage-door-repair",
+          "checkedAt": "2026-12-26T05:10:16+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/sarasota-fl/garage-door-repair",
+          "title": "Garage door repair in Sarasota, FL | Who Knows a Pro?"
+        },
+        {
+          "url": "https://whoknowsapro.com/business/duke-s-garage-doors",
+          "checkedAt": "2026-12-26T05:10:16+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/business/duke-s-garage-doors",
+          "title": "Duke’s Garage Doors – Business profile | Who Knows a Pro?"
+        }
+      ],
+      "excludeFromQualifyingUpperBound": false,
+      "observedVisible": false,
+      "publicationStatus": "suppressed_live_verified",
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/sarasota-fl/garage-door-repair",
+          "checkedAt": "2026-12-26T05:12:09+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/sarasota-fl/garage-door-repair",
+          "title": "Garage door repair in Sarasota, FL | Who Knows a Pro?"
+        },
+        {
+          "url": "https://whoknowsapro.com/business/duke-s-garage-doors",
+          "checkedAt": "2026-12-26T05:12:09+00:00",
+          "status": 404,
+          "final": "https://whoknowsapro.com/business/duke-s-garage-doors",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://whoknowsapro.com/api/business-search?q=Duke%E2%80%99s+Garage+Doors",
+          "checkedAt": "2026-12-26T05:12:09+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/api/business-search?q=Duke%E2%80%99s+Garage+Doors"
+        }
+      ],
+      "releaseCommit": "f4d93cf736357eb23cf4a772cf97c4e01466ebcf"
+    },
+    {
+      "name": "Hittman Services",
+      "city": "baton-rouge-la",
+      "category": "appliance-repair",
+      "domain": "hittmanservices.com",
+      "checkedAt": "2026-12-25",
+      "reasons": [
+        "qualification_verified"
+      ],
+      "sourceUrls": [
+        "https://www.hittmanservices.com/"
+      ],
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.hittmanservices.com/",
+          "checkedAt": "2026-12-26T04:59:14+00:00",
+          "status": 200,
+          "final": "https://www.hittmanservices.com/",
+          "title": "Hittman Services Appliance Repair | Commercial appliance services"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/baton-rouge-la/appliance-repair",
+          "checkedAt": "2026-12-26T05:00:35+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/baton-rouge-la/appliance-repair",
+          "title": "Appliance repair in Baton Rouge, LA | Who Knows a Pro?"
+        },
+        {
+          "url": "https://whoknowsapro.com/business/hittman-services",
+          "checkedAt": "2026-12-26T05:12:08+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/business/hittman-services",
+          "title": "Hittman Services – Business profile | Who Knows a Pro?"
+        }
+      ],
+      "note": "The official site names Baton Rouge under its residential appliance services and identifies the family-operated repair business. The directory profile links to that official site.",
+      "directoryListingUrls": [
+        "https://whoknowsapro.com/business/hittman-services"
+      ],
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false
+    },
+    {
+      "name": "Hittman Services",
+      "city": "new-orleans-la",
+      "category": "appliance-repair",
+      "domain": "hittmanservices.com",
+      "checkedAt": "2026-12-25",
+      "reasons": [
+        "qualification_verified"
+      ],
+      "sourceUrls": [
+        "https://www.hittmanservices.com/"
+      ],
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.hittmanservices.com/",
+          "checkedAt": "2026-12-26T04:59:14+00:00",
+          "status": 200,
+          "final": "https://www.hittmanservices.com/",
+          "title": "Hittman Services Appliance Repair | Commercial appliance services"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/new-orleans-la/appliance-repair",
+          "checkedAt": "2026-12-26T05:12:00+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/new-orleans-la/appliance-repair",
+          "title": "Appliance repair in New Orleans, LA | Who Knows a Pro?"
+        },
+        {
+          "url": "https://whoknowsapro.com/business/hittman-services",
+          "checkedAt": "2026-12-26T05:12:08+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/business/hittman-services",
+          "title": "Hittman Services – Business profile | Who Knows a Pro?"
+        }
+      ],
+      "note": "The official site names New Orleans under its residential appliance services and identifies the family-operated repair business. The directory profile links to that official site.",
+      "directoryListingUrls": [
+        "https://whoknowsapro.com/business/hittman-services"
+      ],
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false
+    },
+    {
+      "name": "Cook's Pest Control",
+      "city": "panama-city-fl",
+      "category": "pest-control",
+      "domain": "cookspest.com",
+      "checkedAt": "2026-12-25",
+      "reasons": [
+        "qualification_verified"
+      ],
+      "sourceUrls": [
+        "https://cookspest.com/branch/panama-city/",
+        "https://cookspest.com/why-cooks/about-us/",
+        "https://cookspest.com/locations/"
+      ],
+      "latestOfficialChecks": [
+        {
+          "url": "https://cookspest.com/branch/panama-city/",
+          "checkedAt": "2026-12-26T04:56:44+00:00",
+          "status": 200,
+          "final": "https://cookspest.com/branch/panama-city/",
+          "title": "Panama City - Cook's Pest Control"
+        },
+        {
+          "url": "https://cookspest.com/why-cooks/about-us/",
+          "checkedAt": "2026-12-26T04:57:42+00:00",
+          "status": 200,
+          "final": "https://cookspest.com/why-cooks/about-us/",
+          "title": "About Us - Cook's Pest Control"
+        },
+        {
+          "url": "https://cookspest.com/locations/",
+          "checkedAt": "2026-12-26T04:59:16+00:00",
+          "status": 200,
+          "final": "https://cookspest.com/locations/",
+          "title": "Locations - Cook's Pest Control"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/panama-city-fl/pest-control",
+          "checkedAt": "2026-12-26T05:12:00+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/panama-city-fl/pest-control",
+          "title": "Pest control in Panama City, FL | Who Knows a Pro?"
+        },
+        {
+          "url": "https://whoknowsapro.com/business/cook-s-pest-control",
+          "checkedAt": "2026-12-26T05:12:08+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/business/cook-s-pest-control",
+          "title": "Cook's Pest Control – Business profile | Who Knows a Pro?"
+        }
+      ],
+      "note": "The official Panama City branch confirms local residential pest control and a local address. The existing directory profile links to the same Southeastern company through its Pensacola office page.",
+      "directoryListingUrls": [
+        "https://whoknowsapro.com/business/cook-s-pest-control"
+      ],
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false
+    }
+  ]
+}

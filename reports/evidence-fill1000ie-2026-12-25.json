@@ -1,0 +1,667 @@
+{
+  "baselineCommit": "212e68dd4c15ba837377047df9e45525ebc63107",
+  "baselineTree": "80595b119229ae2bbe2a4aec0d5edc3c3c54f664",
+  "baselineSeedRows": 19473,
+  "catalog": {
+    "cities": 40,
+    "visibleCategories": 28,
+    "hiddenCategories": 12
+  },
+  "previousCheckpoint": "reports/progress-fill1000id-2026-12-25.md",
+  "runDate": "2026-12-25",
+  "recordedAt": "2026-12-26T05:13:39+00:00",
+  "publicationStatus": "live_verified",
+  "releases": [
+    {
+      "commit": "18375100c377fa9acbe2923662a81a9a6e876cb0",
+      "tree": "423fcfa58955e6d67a23a88f4fc0fe9bcc11f162",
+      "parent": "212e68dd4c15ba837377047df9e45525ebc63107",
+      "deploymentState": "READY",
+      "deploymentId": "dpl_7cPVxLZZRWa3EhtJ3XEShV86pF3G",
+      "deploymentUrl": "https://vercel.com/restless-faith-media/who-knows-a-pro/7cPVxLZZRWa3EhtJ3XEShV86pF3G",
+      "actionId": 51900321680,
+      "checkStatus": "success",
+      "cumulativePlacements": 7
+    },
+    {
+      "commit": "b158e2155467adae6fb31dbb76d5d9b080af63e5",
+      "tree": "672fff88d1eed9350ca059e3861c634d63809c78",
+      "parent": "18375100c377fa9acbe2923662a81a9a6e876cb0",
+      "deploymentState": "READY",
+      "deploymentId": "dpl_77jhXoJTdTXBkyEDraALzccvg63r",
+      "deploymentUrl": "https://vercel.com/restless-faith-media/who-knows-a-pro/77jhXoJTdTXBkyEDraALzccvg63r",
+      "actionId": 51900860639,
+      "checkStatus": "success",
+      "cumulativePlacements": 15
+    },
+    {
+      "commit": "f4d93cf736357eb23cf4a772cf97c4e01466ebcf",
+      "tree": "36ab7b5485bc94d0f0a4e65138d342c40ecf83a2",
+      "parent": "b158e2155467adae6fb31dbb76d5d9b080af63e5",
+      "deploymentState": "READY",
+      "deploymentId": "dpl_6RbjYNeBtLVLWMbmmD2m5mpjX92a",
+      "deploymentUrl": "https://vercel.com/restless-faith-media/who-knows-a-pro/6RbjYNeBtLVLWMbmmD2m5mpjX92a",
+      "actionId": 51901222587,
+      "checkStatus": "success",
+      "cumulativePlacements": 15
+    }
+  ],
+  "coverage": {
+    "start": {
+      "publicPages": 1120,
+      "displayAt20": 362,
+      "displayBelow": 758,
+      "displayEmpty": 0,
+      "displayDeficit": 4940,
+      "qualifyingAt20": 0,
+      "qualifyingBelow": 815,
+      "qualifyingEmpty": 1,
+      "unknownExact": 1112,
+      "qualifyingMinimumDeficit": 5404
+    },
+    "current": {
+      "publicPages": 1120,
+      "displayAt20": 364,
+      "displayBelow": 756,
+      "displayEmpty": 0,
+      "displayDeficit": 4934,
+      "qualifyingAt20": 0,
+      "qualifyingBelow": 815,
+      "qualifyingEmpty": 1,
+      "unknownExact": 1112,
+      "qualifyingMinimumDeficit": 5397
+    },
+    "exactQualifyingDeficit": null,
+    "unattributedDisplayDeltas": []
+  },
+  "summary": {
+    "researchedCandidateIdentities": 39,
+    "candidatePlacementDecisions": 42,
+    "pendingThisRun": 17,
+    "pendingQueue": 437,
+    "checkedDomains": 250,
+    "unresolvedScreenedDomains": 64,
+    "newHistoricalFlags": 8,
+    "recheckedHistoricalFlags": 5,
+    "newQualifyingExclusions": 0,
+    "newHistoricalQualificationChecks": 3,
+    "newBusinessesLiveVerified": 10,
+    "newBusinessPlacements": 12,
+    "existingBusinessPlacements": 3,
+    "targetNewBusinesses": 1000,
+    "shortfall": 990,
+    "committedPlacements": 15,
+    "deployedPlacements": 15,
+    "liveVerifiedPlacements": 15,
+    "awaitingDeployment": 0,
+    "awaitingLiveVerification": 0,
+    "nationalRemovals": 8
+  },
+  "changedCityCategoryPages": [
+    {
+      "city": "baton-rouge-la",
+      "category": "appliance-repair",
+      "cityLabel": "Baton Rouge, LA",
+      "categoryLabel": "Appliance repair",
+      "displayBefore": 10,
+      "displayAfter": 11,
+      "newBusinessPlacements": 1,
+      "existingBusinessPlacements": 0,
+      "nationalPlacementsSuppressed": 0,
+      "minimumQualifyingDeficit": 9,
+      "exactQualifyingCount": null
+    },
+    {
+      "city": "clearwater-fl",
+      "category": "garage-door-repair",
+      "cityLabel": "Clearwater, FL",
+      "categoryLabel": "Garage door repair",
+      "displayBefore": 13,
+      "displayAfter": 12,
+      "newBusinessPlacements": 0,
+      "existingBusinessPlacements": 0,
+      "nationalPlacementsSuppressed": 1,
+      "minimumQualifyingDeficit": 8,
+      "exactQualifyingCount": null
+    },
+    {
+      "city": "crestview-fl",
+      "category": "marine-services",
+      "cityLabel": "Crestview, FL",
+      "categoryLabel": "Marine services",
+      "displayBefore": 15,
+      "displayAfter": 16,
+      "newBusinessPlacements": 1,
+      "existingBusinessPlacements": 0,
+      "nationalPlacementsSuppressed": 0,
+      "minimumQualifyingDeficit": 12,
+      "exactQualifyingCount": null
+    },
+    {
+      "city": "daphne-al",
+      "category": "auto-body-collision",
+      "cityLabel": "Daphne, AL",
+      "categoryLabel": "Auto body & collision",
+      "displayBefore": 5,
+      "displayAfter": 6,
+      "newBusinessPlacements": 1,
+      "existingBusinessPlacements": 0,
+      "nationalPlacementsSuppressed": 0,
+      "minimumQualifyingDeficit": 15,
+      "exactQualifyingCount": null
+    },
+    {
+      "city": "fairhope-al",
+      "category": "auto-body-collision",
+      "cityLabel": "Fairhope, AL",
+      "categoryLabel": "Auto body & collision",
+      "displayBefore": 3,
+      "displayAfter": 4,
+      "newBusinessPlacements": 1,
+      "existingBusinessPlacements": 0,
+      "nationalPlacementsSuppressed": 0,
+      "minimumQualifyingDeficit": 16,
+      "exactQualifyingCount": 4
+    },
+    {
+      "city": "foley-al",
+      "category": "marine-services",
+      "cityLabel": "Foley, AL",
+      "categoryLabel": "Marine services",
+      "displayBefore": 12,
+      "displayAfter": 13,
+      "newBusinessPlacements": 0,
+      "existingBusinessPlacements": 1,
+      "nationalPlacementsSuppressed": 0,
+      "minimumQualifyingDeficit": 7,
+      "exactQualifyingCount": null
+    },
+    {
+      "city": "fort-myers-fl",
+      "category": "electrical",
+      "cityLabel": "Fort Myers, FL",
+      "categoryLabel": "Electrical",
+      "displayBefore": 18,
+      "displayAfter": 21,
+      "newBusinessPlacements": 3,
+      "existingBusinessPlacements": 0,
+      "nationalPlacementsSuppressed": 0,
+      "minimumQualifyingDeficit": 0,
+      "exactQualifyingCount": null
+    },
+    {
+      "city": "fort-myers-fl",
+      "category": "garage-door-repair",
+      "cityLabel": "Fort Myers, FL",
+      "categoryLabel": "Garage door repair",
+      "displayBefore": 16,
+      "displayAfter": 15,
+      "newBusinessPlacements": 0,
+      "existingBusinessPlacements": 0,
+      "nationalPlacementsSuppressed": 1,
+      "minimumQualifyingDeficit": 6,
+      "exactQualifyingCount": null
+    },
+    {
+      "city": "fort-walton-beach-fl",
+      "category": "garage-door-repair",
+      "cityLabel": "Fort Walton Beach, FL",
+      "categoryLabel": "Garage door repair",
+      "displayBefore": 19,
+      "displayAfter": 20,
+      "newBusinessPlacements": 0,
+      "existingBusinessPlacements": 1,
+      "nationalPlacementsSuppressed": 0,
+      "minimumQualifyingDeficit": 3,
+      "exactQualifyingCount": null
+    },
+    {
+      "city": "fort-walton-beach-fl",
+      "category": "marine-services",
+      "cityLabel": "Fort Walton Beach, FL",
+      "categoryLabel": "Marine services",
+      "displayBefore": 26,
+      "displayAfter": 27,
+      "newBusinessPlacements": 1,
+      "existingBusinessPlacements": 0,
+      "nationalPlacementsSuppressed": 0,
+      "minimumQualifyingDeficit": 0,
+      "exactQualifyingCount": null
+    },
+    {
+      "city": "jacksonville-fl",
+      "category": "garage-door-repair",
+      "cityLabel": "Jacksonville, FL",
+      "categoryLabel": "Garage door repair",
+      "displayBefore": 21,
+      "displayAfter": 20,
+      "newBusinessPlacements": 0,
+      "existingBusinessPlacements": 0,
+      "nationalPlacementsSuppressed": 1,
+      "minimumQualifyingDeficit": 1,
+      "exactQualifyingCount": null
+    },
+    {
+      "city": "jacksonville-fl",
+      "category": "water-damage-mold-remediation",
+      "cityLabel": "Jacksonville, FL",
+      "categoryLabel": "Water damage & mold remediation",
+      "displayBefore": 20,
+      "displayAfter": 21,
+      "newBusinessPlacements": 1,
+      "existingBusinessPlacements": 0,
+      "nationalPlacementsSuppressed": 0,
+      "minimumQualifyingDeficit": 1,
+      "exactQualifyingCount": null
+    },
+    {
+      "city": "milton-fl",
+      "category": "marine-services",
+      "cityLabel": "Milton, FL",
+      "categoryLabel": "Marine services",
+      "displayBefore": 17,
+      "displayAfter": 18,
+      "newBusinessPlacements": 0,
+      "existingBusinessPlacements": 1,
+      "nationalPlacementsSuppressed": 0,
+      "minimumQualifyingDeficit": 2,
+      "exactQualifyingCount": null
+    },
+    {
+      "city": "naples-fl",
+      "category": "garage-door-repair",
+      "cityLabel": "Naples, FL",
+      "categoryLabel": "Garage door repair",
+      "displayBefore": 17,
+      "displayAfter": 16,
+      "newBusinessPlacements": 0,
+      "existingBusinessPlacements": 0,
+      "nationalPlacementsSuppressed": 1,
+      "minimumQualifyingDeficit": 5,
+      "exactQualifyingCount": null
+    },
+    {
+      "city": "orlando-fl",
+      "category": "garage-door-repair",
+      "cityLabel": "Orlando, FL",
+      "categoryLabel": "Garage door repair",
+      "displayBefore": 21,
+      "displayAfter": 20,
+      "newBusinessPlacements": 0,
+      "existingBusinessPlacements": 0,
+      "nationalPlacementsSuppressed": 1,
+      "minimumQualifyingDeficit": 1,
+      "exactQualifyingCount": null
+    },
+    {
+      "city": "sarasota-fl",
+      "category": "garage-door-repair",
+      "cityLabel": "Sarasota, FL",
+      "categoryLabel": "Garage door repair",
+      "displayBefore": 18,
+      "displayAfter": 18,
+      "newBusinessPlacements": 1,
+      "existingBusinessPlacements": 0,
+      "nationalPlacementsSuppressed": 1,
+      "minimumQualifyingDeficit": 2,
+      "exactQualifyingCount": null
+    },
+    {
+      "city": "st-petersburg-fl",
+      "category": "garage-door-repair",
+      "cityLabel": "St. Petersburg, FL",
+      "categoryLabel": "Garage door repair",
+      "displayBefore": 11,
+      "displayAfter": 10,
+      "newBusinessPlacements": 0,
+      "existingBusinessPlacements": 0,
+      "nationalPlacementsSuppressed": 1,
+      "minimumQualifyingDeficit": 10,
+      "exactQualifyingCount": null
+    },
+    {
+      "city": "tampa-fl",
+      "category": "garage-door-repair",
+      "cityLabel": "Tampa, FL",
+      "categoryLabel": "Garage door repair",
+      "displayBefore": 18,
+      "displayAfter": 19,
+      "newBusinessPlacements": 2,
+      "existingBusinessPlacements": 0,
+      "nationalPlacementsSuppressed": 1,
+      "minimumQualifyingDeficit": 2,
+      "exactQualifyingCount": null
+    }
+  ],
+  "priorityCityGaps": {
+    "destin-fl": [
+      {
+        "category": "auto-body-collision",
+        "categoryLabel": "Auto body & collision",
+        "minimumQualifyingDeficit": 15
+      },
+      {
+        "category": "appliance-repair",
+        "categoryLabel": "Appliance repair",
+        "minimumQualifyingDeficit": 6
+      },
+      {
+        "category": "septic-services",
+        "categoryLabel": "Septic services",
+        "minimumQualifyingDeficit": 4
+      },
+      {
+        "category": "garage-door-repair",
+        "categoryLabel": "Garage door repair",
+        "minimumQualifyingDeficit": 3
+      }
+    ],
+    "fort-walton-beach-fl": [
+      {
+        "category": "auto-body-collision",
+        "categoryLabel": "Auto body & collision",
+        "minimumQualifyingDeficit": 9
+      },
+      {
+        "category": "appliance-repair",
+        "categoryLabel": "Appliance repair",
+        "minimumQualifyingDeficit": 8
+      },
+      {
+        "category": "septic-services",
+        "categoryLabel": "Septic services",
+        "minimumQualifyingDeficit": 4
+      },
+      {
+        "category": "garage-door-repair",
+        "categoryLabel": "Garage door repair",
+        "minimumQualifyingDeficit": 3
+      }
+    ],
+    "crestview-fl": [
+      {
+        "category": "auto-body-collision",
+        "categoryLabel": "Auto body & collision",
+        "minimumQualifyingDeficit": 15
+      },
+      {
+        "category": "appliance-repair",
+        "categoryLabel": "Appliance repair",
+        "minimumQualifyingDeficit": 14
+      },
+      {
+        "category": "marine-services",
+        "categoryLabel": "Marine services",
+        "minimumQualifyingDeficit": 12
+      },
+      {
+        "category": "garage-door-repair",
+        "categoryLabel": "Garage door repair",
+        "minimumQualifyingDeficit": 6
+      }
+    ],
+    "panama-city-fl": [
+      {
+        "category": "auto-body-collision",
+        "categoryLabel": "Auto body & collision",
+        "minimumQualifyingDeficit": 14
+      },
+      {
+        "category": "septic-services",
+        "categoryLabel": "Septic services",
+        "minimumQualifyingDeficit": 9
+      },
+      {
+        "category": "appliance-repair",
+        "categoryLabel": "Appliance repair",
+        "minimumQualifyingDeficit": 7
+      },
+      {
+        "category": "pest-control",
+        "categoryLabel": "Pest control",
+        "minimumQualifyingDeficit": 7
+      }
+    ]
+  },
+  "historicalFlagReasons": {
+    "website_recheck_blocked": 255,
+    "official_website_unconfirmed": 4,
+    "unsupported_geography_for_recheck": 16,
+    "invalid_official_website_identity": 1,
+    "unsupported_business_identity": 1,
+    "geographic_boundary_recheck": 3,
+    "direct_residential_service_unconfirmed": 2,
+    "official_url_recheck_blocked": 5,
+    "national_brand_ownership": 2,
+    "national_brand_operation": 37,
+    "unsupported_geography": 349,
+    "incorrect_category": 121,
+    "unsupported_residential_service": 155,
+    "direct_residential_repair_unconfirmed": 2,
+    "duplicate_identity": 31,
+    "intermediary_status": 6,
+    "national_brand": 2,
+    "provider_identity_unresolved": 1,
+    "residential_and_geographic_evidence_recovered": 1,
+    "invalid_official_website": 39,
+    "official_website_unavailable": 10,
+    "official_link_content_review": 25,
+    "category_match_for_recheck": 3,
+    "national_brand_affiliation": 4,
+    "website_recheck_resolved": 1,
+    "category_match_needs_recheck": 1,
+    "ownership_rebrand_review": 4,
+    "historical_source_url_stale": 2,
+    "duplicate_identity_review": 3,
+    "ownership_review": 8,
+    "national_brand_acquisition": 20,
+    "category_evidence_missing": 1,
+    "brand_affiliation_needs_review": 4,
+    "duplicate_identity_needs_review": 2,
+    "brand_scope_review": 4,
+    "unsupported_category_scope": 1,
+    "incorrect_category_review": 2,
+    "alternate_domain_duplicate_identity": 1
+  },
+  "historicalPlacementVerifications": [
+    {
+      "name": "Hittman Services",
+      "city": "baton-rouge-la",
+      "category": "appliance-repair",
+      "domain": "hittmanservices.com",
+      "checkedAt": "2026-12-25",
+      "reasons": [
+        "qualification_verified"
+      ],
+      "sourceUrls": [
+        "https://www.hittmanservices.com/"
+      ],
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.hittmanservices.com/",
+          "checkedAt": "2026-12-26T04:59:14+00:00",
+          "status": 200,
+          "final": "https://www.hittmanservices.com/",
+          "title": "Hittman Services Appliance Repair | Commercial appliance services"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/baton-rouge-la/appliance-repair",
+          "checkedAt": "2026-12-26T05:00:35+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/baton-rouge-la/appliance-repair",
+          "title": "Appliance repair in Baton Rouge, LA | Who Knows a Pro?"
+        },
+        {
+          "url": "https://whoknowsapro.com/business/hittman-services",
+          "checkedAt": "2026-12-26T05:12:08+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/business/hittman-services",
+          "title": "Hittman Services – Business profile | Who Knows a Pro?"
+        }
+      ],
+      "note": "The official site names Baton Rouge under its residential appliance services and identifies the family-operated repair business. The directory profile links to that official site.",
+      "directoryListingUrls": [
+        "https://whoknowsapro.com/business/hittman-services"
+      ],
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false
+    },
+    {
+      "name": "Hittman Services",
+      "city": "new-orleans-la",
+      "category": "appliance-repair",
+      "domain": "hittmanservices.com",
+      "checkedAt": "2026-12-25",
+      "reasons": [
+        "qualification_verified"
+      ],
+      "sourceUrls": [
+        "https://www.hittmanservices.com/"
+      ],
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.hittmanservices.com/",
+          "checkedAt": "2026-12-26T04:59:14+00:00",
+          "status": 200,
+          "final": "https://www.hittmanservices.com/",
+          "title": "Hittman Services Appliance Repair | Commercial appliance services"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/new-orleans-la/appliance-repair",
+          "checkedAt": "2026-12-26T05:12:00+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/new-orleans-la/appliance-repair",
+          "title": "Appliance repair in New Orleans, LA | Who Knows a Pro?"
+        },
+        {
+          "url": "https://whoknowsapro.com/business/hittman-services",
+          "checkedAt": "2026-12-26T05:12:08+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/business/hittman-services",
+          "title": "Hittman Services – Business profile | Who Knows a Pro?"
+        }
+      ],
+      "note": "The official site names New Orleans under its residential appliance services and identifies the family-operated repair business. The directory profile links to that official site.",
+      "directoryListingUrls": [
+        "https://whoknowsapro.com/business/hittman-services"
+      ],
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false
+    },
+    {
+      "name": "Cook's Pest Control",
+      "city": "panama-city-fl",
+      "category": "pest-control",
+      "domain": "cookspest.com",
+      "checkedAt": "2026-12-25",
+      "reasons": [
+        "qualification_verified"
+      ],
+      "sourceUrls": [
+        "https://cookspest.com/branch/panama-city/",
+        "https://cookspest.com/why-cooks/about-us/",
+        "https://cookspest.com/locations/"
+      ],
+      "latestOfficialChecks": [
+        {
+          "url": "https://cookspest.com/branch/panama-city/",
+          "checkedAt": "2026-12-26T04:56:44+00:00",
+          "status": 200,
+          "final": "https://cookspest.com/branch/panama-city/",
+          "title": "Panama City - Cook's Pest Control"
+        },
+        {
+          "url": "https://cookspest.com/why-cooks/about-us/",
+          "checkedAt": "2026-12-26T04:57:42+00:00",
+          "status": 200,
+          "final": "https://cookspest.com/why-cooks/about-us/",
+          "title": "About Us - Cook's Pest Control"
+        },
+        {
+          "url": "https://cookspest.com/locations/",
+          "checkedAt": "2026-12-26T04:59:16+00:00",
+          "status": 200,
+          "final": "https://cookspest.com/locations/",
+          "title": "Locations - Cook's Pest Control"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/panama-city-fl/pest-control",
+          "checkedAt": "2026-12-26T05:12:00+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/panama-city-fl/pest-control",
+          "title": "Pest control in Panama City, FL | Who Knows a Pro?"
+        },
+        {
+          "url": "https://whoknowsapro.com/business/cook-s-pest-control",
+          "checkedAt": "2026-12-26T05:12:08+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/business/cook-s-pest-control",
+          "title": "Cook's Pest Control – Business profile | Who Knows a Pro?"
+        }
+      ],
+      "note": "The official Panama City branch confirms local residential pest control and a local address. The existing directory profile links to the same Southeastern company through its Pensacola office page.",
+      "directoryListingUrls": [
+        "https://whoknowsapro.com/business/cook-s-pest-control"
+      ],
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false
+    }
+  ],
+  "nationalSearchChecks": {
+    "https://whoknowsapro.com/api/business-search?q=Retail%20Fix%20It": {
+      "url": "https://whoknowsapro.com/api/business-search?q=Retail%20Fix%20It",
+      "checkedAt": "2026-12-26T04:56:57+00:00",
+      "status": 200,
+      "final": "https://whoknowsapro.com/api/business-search?q=Retail%20Fix%20It",
+      "matchingResults": []
+    },
+    "https://whoknowsapro.com/api/business-search?q=Command7": {
+      "url": "https://whoknowsapro.com/api/business-search?q=Command7",
+      "checkedAt": "2026-12-26T04:56:57+00:00",
+      "status": 200,
+      "final": "https://whoknowsapro.com/api/business-search?q=Command7",
+      "matchingResults": []
+    },
+    "https://whoknowsapro.com/api/business-search?q=Davis%20Exterminators": {
+      "url": "https://whoknowsapro.com/api/business-search?q=Davis%20Exterminators",
+      "checkedAt": "2026-12-26T04:56:57+00:00",
+      "status": 200,
+      "final": "https://whoknowsapro.com/api/business-search?q=Davis%20Exterminators",
+      "matchingResults": []
+    },
+    "https://whoknowsapro.com/api/business-search?q=Bodewell": {
+      "url": "https://whoknowsapro.com/api/business-search?q=Bodewell",
+      "checkedAt": "2026-12-26T04:56:57+00:00",
+      "status": 200,
+      "final": "https://whoknowsapro.com/api/business-search?q=Bodewell",
+      "matchingResults": []
+    },
+    "https://whoknowsapro.com/api/business-search?q=Precision%20Garage%20Door": {
+      "url": "https://whoknowsapro.com/api/business-search?q=Precision%20Garage%20Door",
+      "checkedAt": "2026-12-26T04:56:59+00:00",
+      "status": 200,
+      "final": "https://whoknowsapro.com/api/business-search?q=Precision%20Garage%20Door",
+      "matchingResults": []
+    },
+    "https://whoknowsapro.com/api/business-search?q=Gerber%20Collision": {
+      "url": "https://whoknowsapro.com/api/business-search?q=Gerber%20Collision",
+      "checkedAt": "2026-12-26T04:56:59+00:00",
+      "status": 200,
+      "final": "https://whoknowsapro.com/api/business-search?q=Gerber%20Collision",
+      "matchingResults": []
+    }
+  },
+  "sourceFiles": [
+    "reports/placement-evidence-fill1000ie-2026-12-25.json",
+    "reports/national-visibility-fill1000ie-2026-12-25.json",
+    "reports/historical-flags-fill1000ie-2026-12-25.json",
+    "reports/pending-candidates-fill1000ie-2026-12-25.json",
+    "reports/live-coverage-fill1000ie-2026-12-25.csv"
+  ]
+}
