@@ -7,7 +7,7 @@ export async function GET(_req,{params}) {
   try {
     const { id } = await params;
     if (id.length > 300) return unavailable();
-    const snapshot = await adminDraft(id);
-    return snapshot ? new Response(renderPreview(snapshot),{headers:privateHeaders}) : unavailable();
+    const snapshot = await adminDraft(id,true);
+    return snapshot ? new Response(renderPreview(snapshot,snapshot.heroImage),{headers:privateHeaders}) : unavailable();
   } catch { return unavailable(); }
 }

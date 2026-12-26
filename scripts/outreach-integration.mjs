@@ -15,6 +15,8 @@ try {
     mkdirSync(tmp + "/" + dir);
   for (const file of [
     "lib/website-studio/core.mjs",
+    "lib/website-studio/designs.mjs",
+    "lib/website-studio/images.mjs",
     "lib/website-studio/server.mjs",
     "db/runtime.ts",
     "db/setup.ts",
