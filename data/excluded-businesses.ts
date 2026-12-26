@@ -11,6 +11,8 @@ export const excludedWebsiteDomains = [
   'bassproboatingcenters.com',
   'bugdoctor911.com',
   'graystree.com',
+  'optimizeegs.com',
+  'optimizegp.com',
 
   // Duke’s Garage Doors and On Track Doors operate within national On Track Partners.
   'dgdoors.com',
