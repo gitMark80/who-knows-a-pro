@@ -16,7 +16,7 @@
       "https://www.hns-partners.com/news/grays-tree-service-transaction"
     ],
     "note": "Canopy Service Partners identifies Gray’s Tree Service as part of its North American operating network across multiple regions. The transaction advisor independently confirms the platform deal.",
-    "observedVisible": true,
+    "observedVisible": false,
     "excludeFromQualifyingUpperBound": false,
     "directoryListingUrls": [
       "https://whoknowsapro.com/business/gray-s-tree-service"
@@ -24,17 +24,23 @@
     "latestPublicChecks": [
       {
         "url": "https://whoknowsapro.com/birmingham-al/tree-service",
-        "checkedAt": "2026-12-26T17:07:05+00:00",
+        "checkedAt": "2026-12-26T17:09:21+00:00",
         "status": 200,
         "final": "https://whoknowsapro.com/birmingham-al/tree-service",
         "title": "Tree service in Birmingham, AL | Who Knows a Pro?"
       },
       {
         "url": "https://whoknowsapro.com/business/gray-s-tree-service",
-        "checkedAt": "2026-12-26T17:07:05+00:00",
-        "status": 200,
+        "checkedAt": "2026-12-26T17:09:21+00:00",
+        "status": 404,
         "final": "https://whoknowsapro.com/business/gray-s-tree-service",
-        "title": "Gray's Tree Service – Business profile | Who Knows a Pro?"
+        "error": "HTTP Error 404: Not Found"
+      },
+      {
+        "url": "https://whoknowsapro.com/api/business-search?q=Gray%27s+Tree+Service",
+        "checkedAt": "2026-12-26T17:09:21+00:00",
+        "status": 200,
+        "final": "https://whoknowsapro.com/api/business-search?q=Gray%27s+Tree+Service"
       }
     ],
     "latestOfficialChecks": [
@@ -60,7 +66,7 @@
         "title": "HNS Announces Gray’s Tree Service Transaction — HNS Partners"
       }
     ],
-    "publicationStatus": "validated_pending_production"
+    "publicationStatus": "suppressed_live_verified"
   },
   {
     "name": "The Bug Doctor",
@@ -79,7 +85,7 @@
       "https://www.bugdoctor911.com/pest-control-service-huntsville--al"
     ],
     "note": "Fairway Corp’s August 2026 terms list The Bug Doctor and bugdoctor911.com among brands that constitute Fairway. The same terms identify service eligibility across fifteen states. The partner directory names the Huntsville business. The Fairway terms and partner directory were verified from the official indexed pages; direct requests returned 403.",
-    "observedVisible": true,
+    "observedVisible": false,
     "excludeFromQualifyingUpperBound": false,
     "directoryListingUrls": [
       "https://whoknowsapro.com/business/the-bug-doctor"
@@ -87,17 +93,23 @@
     "latestPublicChecks": [
       {
         "url": "https://whoknowsapro.com/huntsville-al/pest-control",
-        "checkedAt": "2026-12-26T17:07:05+00:00",
+        "checkedAt": "2026-12-26T17:09:21+00:00",
         "status": 200,
         "final": "https://whoknowsapro.com/huntsville-al/pest-control",
         "title": "Pest control in Huntsville, AL | Who Knows a Pro?"
       },
       {
         "url": "https://whoknowsapro.com/business/the-bug-doctor",
-        "checkedAt": "2026-12-26T17:07:05+00:00",
-        "status": 200,
+        "checkedAt": "2026-12-26T17:09:21+00:00",
+        "status": 404,
         "final": "https://whoknowsapro.com/business/the-bug-doctor",
-        "title": "The Bug Doctor – Business profile | Who Knows a Pro?"
+        "error": "HTTP Error 404: Not Found"
+      },
+      {
+        "url": "https://whoknowsapro.com/api/business-search?q=The+Bug+Doctor",
+        "checkedAt": "2026-12-26T17:09:21+00:00",
+        "status": 200,
+        "final": "https://whoknowsapro.com/api/business-search?q=The+Bug+Doctor"
       }
     ],
     "latestOfficialChecks": [
@@ -123,6 +135,6 @@
         "title": "Pest Control Services | Huntsville, AL"
       }
     ],
-    "publicationStatus": "validated_pending_production"
+    "publicationStatus": "suppressed_live_verified"
   }
 ]

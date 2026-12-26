@@ -1,0 +1,399 @@
+{
+  "runDate": "2026-12-26",
+  "recordedAt": "2026-12-26T17:09:50+00:00",
+  "baselineCommit": "f7082292deae5255ecf1db9f26b9b4401891e88b",
+  "baselineTree": "e5d17e18dbc2294d28c5f62af5a1a9ce7d3bf683",
+  "previousCheckpoint": "fill1000if-2026-12-26",
+  "activeCities": 40,
+  "visibleCategories": 28,
+  "hiddenCategories": 12,
+  "baselineDirectoryRecords": 19489,
+  "baseline": {
+    "publicPages": 1120,
+    "displayAt20": 365,
+    "displayBelow": 755,
+    "displayEmpty": 0,
+    "displayDeficit": 4926,
+    "qualifyingAt20": 0,
+    "qualifyingBelow": 815,
+    "qualifyingEmpty": 1,
+    "qualifyingMinimumDeficit": 5387,
+    "unknownExact": 1112,
+    "qualifyingDeficitExact": null
+  },
+  "final": {
+    "publicPages": 1120,
+    "displayAt20": 366,
+    "displayBelow": 754,
+    "displayEmpty": 0,
+    "displayDeficit": 4921,
+    "qualifyingAt20": 0,
+    "qualifyingBelow": 814,
+    "qualifyingEmpty": 1,
+    "qualifyingMinimumDeficit": 5380,
+    "unknownExact": 1112,
+    "qualifyingDeficitExact": null
+  },
+  "baselineLiveDrift": [],
+  "concurrentUnattributedPublicCountDrift": [],
+  "distinctNewBusinessesLiveVerified": 9,
+  "newBusinessPlacementsLiveVerified": 9,
+  "baselineBusinessPlacementsLiveVerified": 0,
+  "nationalPlacementsSuppressedLiveVerified": 2,
+  "target": 1000,
+  "newBusinessShortfall": 991,
+  "publicationReleases": [
+    {
+      "commit": "6ec1ba844b1828226a107c3e0c56e91f46ba2698",
+      "tree": "5c088147a4d7c7ac15f0646f267c31b46c2e5ff8",
+      "parent": "f7082292deae5255ecf1db9f26b9b4401891e88b",
+      "deploymentState": "READY",
+      "deploymentId": "dpl_D3mH46SvuAJ1Hc4H98cLTmBB6Tnm",
+      "deploymentUrl": "https://vercel.com/restless-faith-media/who-knows-a-pro/D3mH46SvuAJ1Hc4H98cLTmBB6Tnm",
+      "actionId": 51978862361,
+      "checkStatus": "success",
+      "cumulativePlacements": 5
+    },
+    {
+      "commit": "7a0daa64a2b5edb6a791ccf41cc1ec721e628a75",
+      "tree": "faea3519fde133e3bca5cdc6fd3bc930e02ceceb",
+      "parent": "6ec1ba844b1828226a107c3e0c56e91f46ba2698",
+      "deploymentState": "READY",
+      "deploymentId": "dpl_Ast9mqX5CzRo3WEL9uQuvujDWvBo",
+      "deploymentUrl": "https://vercel.com/restless-faith-media/who-knows-a-pro/Ast9mqX5CzRo3WEL9uQuvujDWvBo",
+      "actionId": 51979737945,
+      "checkStatus": "success",
+      "cumulativePlacements": 7
+    },
+    {
+      "commit": "ec4e4c8b9594d0239612c2a386de9017c7d31be4",
+      "tree": "b7365ec05caa85af9d622bfb73fde93017fbf14c",
+      "parent": "7a0daa64a2b5edb6a791ccf41cc1ec721e628a75",
+      "deploymentState": "READY",
+      "deploymentId": "dpl_8QNaYXcapKNcTfT6QsKnayrtG26q",
+      "deploymentUrl": "https://vercel.com/restless-faith-media/who-knows-a-pro/8QNaYXcapKNcTfT6QsKnayrtG26q",
+      "actionId": 51980252788,
+      "checkStatus": "in_progress",
+      "cumulativePlacements": 9
+    }
+  ],
+  "changesAwaitingProduction": 0,
+  "changesAwaitingLiveVerification": 0,
+  "candidateResearch": {
+    "researchedCandidateIdentities": 43,
+    "placementDecisions": 45,
+    "pendingPlacementDecisions": 22,
+    "queuePending": 463,
+    "screenedOfficialDomains": 229,
+    "unresolvedScreenedDomains": 32
+  },
+  "changedCityCategoryPages": [
+    {
+      "city_slug": "baton-rouge-la",
+      "category_slug": "appliance-repair",
+      "baseline_displayed": 11,
+      "current_displayed": 12,
+      "display_deficit": 8,
+      "new_business_placements_live_verified": 1,
+      "baseline_business_placements_live_verified": 0,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 0,
+      "qualifying_deficit_minimum": 8,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": null,
+      "qualifying_deficit_exact": null,
+      "qualifying_audit_status": "below_20_confirmed_count_unknown",
+      "qualifying_count_lower_bound": 4
+    },
+    {
+      "city_slug": "birmingham-al",
+      "category_slug": "garage-door-repair",
+      "baseline_displayed": 12,
+      "current_displayed": 14,
+      "display_deficit": 6,
+      "new_business_placements_live_verified": 2,
+      "baseline_business_placements_live_verified": 0,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 1,
+      "qualifying_deficit_minimum": 7,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": null,
+      "qualifying_deficit_exact": null,
+      "qualifying_audit_status": "below_20_confirmed_count_unknown",
+      "qualifying_count_lower_bound": 2
+    },
+    {
+      "city_slug": "birmingham-al",
+      "category_slug": "tree-service",
+      "baseline_displayed": 12,
+      "current_displayed": 11,
+      "display_deficit": 9,
+      "new_business_placements_live_verified": 0,
+      "baseline_business_placements_live_verified": 0,
+      "national_placements_live_removed": 1,
+      "known_unsupported_displayed_domains": 0,
+      "qualifying_deficit_minimum": 9,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": null,
+      "qualifying_deficit_exact": null,
+      "qualifying_audit_status": "below_20_confirmed_count_unknown",
+      "qualifying_count_lower_bound": 0
+    },
+    {
+      "city_slug": "daphne-al",
+      "category_slug": "gutters",
+      "baseline_displayed": 15,
+      "current_displayed": 16,
+      "display_deficit": 4,
+      "new_business_placements_live_verified": 1,
+      "baseline_business_placements_live_verified": 0,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 0,
+      "qualifying_deficit_minimum": 4,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": null,
+      "qualifying_deficit_exact": null,
+      "qualifying_audit_status": "below_20_confirmed_count_unknown",
+      "qualifying_count_lower_bound": 4
+    },
+    {
+      "city_slug": "huntsville-al",
+      "category_slug": "pest-control",
+      "baseline_displayed": 10,
+      "current_displayed": 9,
+      "display_deficit": 11,
+      "new_business_placements_live_verified": 0,
+      "baseline_business_placements_live_verified": 0,
+      "national_placements_live_removed": 1,
+      "known_unsupported_displayed_domains": 0,
+      "qualifying_deficit_minimum": 11,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": null,
+      "qualifying_deficit_exact": null,
+      "qualifying_audit_status": "below_20_confirmed_count_unknown",
+      "qualifying_count_lower_bound": 0
+    },
+    {
+      "city_slug": "jacksonville-fl",
+      "category_slug": "garage-door-repair",
+      "baseline_displayed": 20,
+      "current_displayed": 21,
+      "display_deficit": 0,
+      "new_business_placements_live_verified": 1,
+      "baseline_business_placements_live_verified": 0,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 1,
+      "qualifying_deficit_minimum": 0,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": null,
+      "qualifying_deficit_exact": null,
+      "qualifying_audit_status": "unknown",
+      "qualifying_count_lower_bound": 2
+    },
+    {
+      "city_slug": "panama-city-beach-fl",
+      "category_slug": "marine-services",
+      "baseline_displayed": 19,
+      "current_displayed": 21,
+      "display_deficit": 0,
+      "new_business_placements_live_verified": 2,
+      "baseline_business_placements_live_verified": 0,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 3,
+      "qualifying_deficit_minimum": 2,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": null,
+      "qualifying_deficit_exact": null,
+      "qualifying_audit_status": "below_20_confirmed_count_unknown",
+      "qualifying_count_lower_bound": 3
+    },
+    {
+      "city_slug": "sarasota-fl",
+      "category_slug": "septic-services",
+      "baseline_displayed": 13,
+      "current_displayed": 15,
+      "display_deficit": 5,
+      "new_business_placements_live_verified": 2,
+      "baseline_business_placements_live_verified": 0,
+      "national_placements_live_removed": 0,
+      "known_unsupported_displayed_domains": 0,
+      "qualifying_deficit_minimum": 5,
+      "qualifying_deficit_minimum_recent_audit": "",
+      "qualifying_count_exact": null,
+      "qualifying_deficit_exact": null,
+      "qualifying_audit_status": "below_20_confirmed_count_unknown",
+      "qualifying_count_lower_bound": 2
+    }
+  ],
+  "reviewedHistoricalRecords": 63,
+  "newHistoricalFlags": 1,
+  "historicalFlagReasons": {
+    "website_recheck_blocked": 256,
+    "official_website_unconfirmed": 4,
+    "unsupported_geography_for_recheck": 48,
+    "invalid_official_website_identity": 1,
+    "unsupported_business_identity": 1,
+    "geographic_boundary_recheck": 3,
+    "direct_residential_service_unconfirmed": 2,
+    "official_url_recheck_blocked": 5,
+    "national_brand_ownership": 2,
+    "national_brand_operation": 43,
+    "unsupported_geography": 319,
+    "incorrect_category": 121,
+    "unsupported_residential_service": 155,
+    "direct_residential_repair_unconfirmed": 2,
+    "duplicate_identity": 31,
+    "intermediary_status": 6,
+    "national_brand": 2,
+    "invalid_official_website": 39,
+    "official_website_unavailable": 10,
+    "official_link_content_review": 25,
+    "category_match_for_recheck": 3,
+    "national_brand_affiliation": 6,
+    "website_recheck_resolved": 1,
+    "qualification_verified": 11,
+    "category_match_needs_recheck": 1,
+    "ownership_rebrand_review": 4,
+    "historical_source_url_stale": 2,
+    "duplicate_identity_review": 3,
+    "ownership_review": 8,
+    "national_brand_acquisition": 20,
+    "category_evidence_missing": 1,
+    "brand_affiliation_needs_review": 4,
+    "duplicate_identity_needs_review": 2,
+    "brand_scope_review": 4,
+    "unsupported_category_scope": 1,
+    "incorrect_category_review": 2,
+    "alternate_domain_duplicate_identity": 2
+  },
+  "priorityCityGaps": {
+    "destin-fl": [
+      {
+        "category": "auto-body-collision",
+        "minimumQualifyingDeficit": 15
+      },
+      {
+        "category": "appliance-repair",
+        "minimumQualifyingDeficit": 6
+      },
+      {
+        "category": "septic-services",
+        "minimumQualifyingDeficit": 4
+      },
+      {
+        "category": "garage-door-repair",
+        "minimumQualifyingDeficit": 3
+      },
+      {
+        "category": "pest-control",
+        "minimumQualifyingDeficit": 2
+      },
+      {
+        "category": "auto-mechanics",
+        "minimumQualifyingDeficit": 1
+      }
+    ],
+    "fort-walton-beach-fl": [
+      {
+        "category": "auto-body-collision",
+        "minimumQualifyingDeficit": 9
+      },
+      {
+        "category": "appliance-repair",
+        "minimumQualifyingDeficit": 8
+      },
+      {
+        "category": "septic-services",
+        "minimumQualifyingDeficit": 4
+      },
+      {
+        "category": "garage-door-repair",
+        "minimumQualifyingDeficit": 3
+      },
+      {
+        "category": "insulation",
+        "minimumQualifyingDeficit": 2
+      },
+      {
+        "category": "pest-control",
+        "minimumQualifyingDeficit": 2
+      }
+    ],
+    "crestview-fl": [
+      {
+        "category": "auto-body-collision",
+        "minimumQualifyingDeficit": 15
+      },
+      {
+        "category": "appliance-repair",
+        "minimumQualifyingDeficit": 14
+      },
+      {
+        "category": "marine-services",
+        "minimumQualifyingDeficit": 12
+      },
+      {
+        "category": "garage-door-repair",
+        "minimumQualifyingDeficit": 6
+      },
+      {
+        "category": "irrigation-sprinkler-repair",
+        "minimumQualifyingDeficit": 5
+      },
+      {
+        "category": "pool-service",
+        "minimumQualifyingDeficit": 3
+      },
+      {
+        "category": "pest-control",
+        "minimumQualifyingDeficit": 2
+      },
+      {
+        "category": "septic-services",
+        "minimumQualifyingDeficit": 2
+      },
+      {
+        "category": "insulation",
+        "minimumQualifyingDeficit": 1
+      },
+      {
+        "category": "pool-installation",
+        "minimumQualifyingDeficit": 1
+      },
+      {
+        "category": "water-damage-mold-remediation",
+        "minimumQualifyingDeficit": 1
+      }
+    ],
+    "panama-city-fl": [
+      {
+        "category": "auto-body-collision",
+        "minimumQualifyingDeficit": 14
+      },
+      {
+        "category": "septic-services",
+        "minimumQualifyingDeficit": 9
+      },
+      {
+        "category": "appliance-repair",
+        "minimumQualifyingDeficit": 7
+      },
+      {
+        "category": "pest-control",
+        "minimumQualifyingDeficit": 7
+      },
+      {
+        "category": "garage-door-repair",
+        "minimumQualifyingDeficit": 4
+      },
+      {
+        "category": "insulation",
+        "minimumQualifyingDeficit": 4
+      },
+      {
+        "category": "irrigation-sprinkler-repair",
+        "minimumQualifyingDeficit": 1
+      }
+    ]
+  }
+}
