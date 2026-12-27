@@ -1,5 +1,6 @@
 "use client";
 import Link from "next/link";
+import { useState } from "react";
 const stamp = n => n ? new Date(n).toLocaleString("en-US",{
   timeZone:"America/Chicago",month:"short",day:"numeric",hour:"numeric",minute:"2-digit"
 })+" CT" : "Not recorded";
@@ -11,6 +12,7 @@ const resultLabel = row => ["bounced","complained","failed","unsubscribe","reply
       reply:"Replied",suppressed:"Blocked"}[row.state])
   : row.delivered ? "Delivery confirmed" : "Accepted by email service";
 export default function SimpleOutreach({d,busy,run,refresh,openAdvanced}) {
+  const [health,setHealth]=useState(null);
   const a=d.automation;
   const paused=d.cfg.paused;
   const on=!!a?.ready && !paused && !d.readOnly;
@@ -41,8 +43,10 @@ export default function SimpleOutreach({d,busy,run,refresh,openAdvanced}) {
           {on && <button className="stop" disabled={busy} onClick={()=>run({op:"stop"})}>Pause automatic sending</button>}
           {canResume && <button className="primary" disabled={busy} onClick={()=>run({op:"resumeAutomatic",confirm:true})}>Resume automatic sending</button>}
           {!on && !canResume && !d.readOnly && <button className="primary" onClick={()=>openAdvanced(8)}>Review email setup</button>}
-          <button disabled={busy} onClick={refresh}>Refresh status</button>
+          <button disabled={busy} onClick={()=>{setHealth(null);refresh();}}>Refresh status</button>
+          {!d.readOnly && <button disabled={busy} onClick={()=>{setHealth(null);run({op:"checkAutomaticHealth"},setHealth);}}>Check email connection</button>}
         </div>
+        {health && <p role="status">{health.message}</p>}
         <small>Monday–Saturday · 9 a.m.–5 p.m. Central · No daily approvals</small>
         <small>Shortfall notices: 5:15 p.m., backup check 5:35 p.m. Central</small>
       </article>

@@ -325,6 +325,9 @@ test("simple controls resume only a safe manual pause and never send directly",a
   const before=submitted.length;
   await act({op:"stop"});
   assert.equal((await dashboard({f:firstMarket})).automation.resumeBlocked,null);
+  assert.equal((await act({op:"checkAutomaticHealth"})).ok,true);
+  assert.equal(submitted.length,before);
+  assert.equal((await settings()).paused,true);
   await assert.rejects(act({op:"resumeAutomatic",confirm:false}),/paused or configured/);
   await act({op:"resumeAutomatic",confirm:true});
   assert.equal((await settings()).paused,false);
@@ -336,6 +339,7 @@ test("simple controls resume only a safe manual pause and never send directly",a
   await record(jobs[0],"complained","simple-safety");
   await act({op:"stop"});
   assert.match((await dashboard({f:firstMarket})).automation.resumeBlocked,/safety issue/);
+  assert.equal((await act({op:"checkAutomaticHealth"})).ok,false);
   await assert.rejects(act({op:"resumeAutomatic",confirm:true}),/safety issue/);
   assert.equal((await settings()).paused,true);
   db.close();

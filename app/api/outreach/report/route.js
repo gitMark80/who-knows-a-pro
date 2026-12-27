@@ -58,6 +58,11 @@ export async function GET(req) {
       noEligible: activity.empty > 0, planned: activity.planned,
       incomplete: open.n, windows: activity.windows,
     });
+    console.info("outreach daily result",JSON.stringify({
+      date:clock.date,accepted:counts.accepted,delivered:signals.delivered,
+      issues:signals.issues,paused:cfg.paused,waiting:open.n,
+      windows:activity.windows,websiteChecks:activity.checked
+    }));
     if (!report) return Response.json({ status: "target-met" }, { headers });
     const admin = config("ADMIN_EMAIL");
     if (!validEmail(admin)) throw new Error("Admin notification recipient not configured");
@@ -85,6 +90,7 @@ export async function GET(req) {
       return Response.json({ status: "alert-failed" }, { status: 502, headers });
     }
     await batch([log("scheduler","Daily outreach alert accepted","","Administrator notice accepted by transport","","",claimId+"-accepted")]);
+    console.info("outreach shortfall alert accepted",JSON.stringify({date:clock.date}));
     return Response.json({ status: "alert-accepted" }, { headers });
   } catch {
     console.error("Daily outreach report unavailable");
