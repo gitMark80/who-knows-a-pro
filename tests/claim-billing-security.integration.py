@@ -230,6 +230,32 @@ status, funnel, _ = call('/admin/funnel', cookie='admin_session=admin-flows', or
 assert status == 200 and 'Conversion dashboard' in funnel and 'Claim records by day' in funnel
 assert call('/admin/funnel', origin=None)[0] in (303, 307, 308), 'funnel requires admin'
 
+# Claimed business report: ownership, not request count. No test profiles or private emails.
+assert call('/api/admin/claimed-businesses', origin=None)[0] == 403
+assert call('/admin/claimed-businesses', origin=None)[0] in (303, 307, 308)
+admin_cookie='admin_session=admin-flows'
+status, report_text, _=call('/api/admin/claimed-businesses', cookie=admin_cookie, origin=None)
+assert status==200, report_text
+before=body(report_text)
+assert before['total']>=1 and before['last30']>=1, before
+assert 'pat@gulf-test-plumbing.example' not in report_text
+# Duplicate another owned placement under the same canonical business; the total stays unchanged.
+db.execute("""INSERT INTO businesses(id,name,slug,main_slug,region,trade,location,website,owner_email,tier,approved,is_test,updated_at)
+ SELECT 'claim-report-duplicate',name,'claim-report-duplicate',main_slug,'pace-fl','plumbing','Pace, FL',website,owner_email,tier,1,0,updated_at FROM businesses WHERE id=?""",(business_id,))
+db.execute("""INSERT INTO businesses(id,name,slug,main_slug,region,trade,location,website,owner_email,tier,approved,is_test,updated_at)
+ SELECT 'claim-report-private','Report Private Fixture','claim-report-private','claim-report-private',region,trade,location,website,owner_email,tier,1,1,updated_at FROM businesses WHERE id=?""",(business_id,))
+db.execute("""INSERT INTO businesses(id,name,slug,main_slug,region,trade,location,website,owner_email,tier,approved,is_test,updated_at)
+ SELECT 'claim-report-pending','Report Unapproved Fixture','claim-report-pending','claim-report-pending',region,trade,location,website,owner_email,tier,0,0,updated_at FROM businesses WHERE id=?""",(business_id,))
+db.commit()
+status, report_text, _=call('/api/admin/claimed-businesses',cookie=admin_cookie,origin=None)
+assert status==200 and body(report_text)['total']==before['total'],report_text
+status, report_page, _=call('/admin/claimed-businesses',cookie=admin_cookie,origin=None)
+assert status==200 and 'Claimed businesses' in report_page and 'Gulf Test Plumbing' in report_page and 'Pace, FL' in report_page and 'Plumbing' in report_page
+assert 'Report Private Fixture' not in report_page and 'Report Unapproved Fixture' not in report_page
+assert 'pat@gulf-test-plumbing.example' not in report_page
+db.execute("DELETE FROM businesses WHERE id IN ('claim-report-duplicate','claim-report-private','claim-report-pending')")
+db.commit()
+
 print('PASS: origin checks, honeypots, timing, rate limits, scanner-safe single-use verification, duplicate and takeover prevention,'
       ' returning-owner sign-in, quote handling, signed/idempotent webhooks, Featured hold/restore/release, checkout guard,'
       ' server-confirmed events with attribution, robots/sitemap/noindex rules, and admin funnel access.')
