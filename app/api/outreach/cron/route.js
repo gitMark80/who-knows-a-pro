@@ -23,8 +23,10 @@ export async function GET(req) {
       process.env.VERCEL_ENV === "production") {
     await sqlBatch([log("scheduler","Delivery gate blocked","","Live release selector is missing","","","fl-gate-"+clock.date+"-selector")]);
   }
-  return Response.json(
-    { accepted: clock.dispatch && release ? await work() : 0 },
-    { headers: { "Cache-Control": "no-store" } },
-  );
+  const accepted = clock.dispatch && release ? await work() : 0;
+  // Aggregate operational evidence only; never log recipients or credentials.
+  if (clock.dispatch) console.info("outreach dispatch", JSON.stringify({
+    date:clock.date,slot:clock.slot,accepted,releaseConfigured:!!release
+  }));
+  return Response.json({accepted}, {headers:{"Cache-Control":"no-store"}});
 }

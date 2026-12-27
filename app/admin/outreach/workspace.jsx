@@ -1,5 +1,6 @@
 "use client";
 import Preparation from "./preparation";
+import SimpleOutreach from "./simple";
 import { useEffect, useState, useRef } from "react";
 import Link from "next/link";
 import {
@@ -1263,7 +1264,8 @@ export default function Workspace({ openSettings = false, openProspects = false 
     [selected, select] = useState(""),
     [rev, reload] = useState(0),
     [error, warn] = useState(""),
-    [busy, wait] = useState(false);
+    [busy, wait] = useState(false),
+    [advanced, showAdvanced] = useState(openSettings || openProspects);
   useEffect(() => {
     let current = true;
     const fetchData = () =>
@@ -1312,9 +1314,11 @@ export default function Workspace({ openSettings = false, openProspects = false 
         <Link href="/admin">
           WHO KNOWS A PRO<span>?</span>
         </Link>
-        <small>SALES WORKSPACE</small>
+        <small>EMAIL & SALES</small>
         <nav>
-          {pages.map((p, i) => (
+          <button className={!advanced ? "active" : ""} onClick={() => { showAdvanced(false); select(""); filter(initial); paginate(0); warn(""); }}>Email home</button>
+          <button className={advanced ? "active" : ""} onClick={() => showAdvanced(!advanced)}>{advanced ? "Hide advanced tools" : "Advanced tools"}</button>
+          {advanced && pages.map((p, i) => (
             <button
               key={p}
               className={tab === i ? "active" : ""}
@@ -1339,8 +1343,8 @@ export default function Workspace({ openSettings = false, openProspects = false 
       </aside>
       <section>
         <div className="o-row">
-          <h1>{pages[tab]}</h1>
-          {d && (
+          <h1>{advanced ? pages[tab] : "Automatic emails"}</h1>
+          {d && advanced && (
             <>
               <b>
                 {d.automation ? (d.automation.ready ? "Automatic introductions" : "Automatic delivery on hold") :
@@ -1369,8 +1373,10 @@ export default function Workspace({ openSettings = false, openProspects = false 
           </article>
         )}
         {error && <p role="alert">{error}</p>}
-        {!d && !error && <p>Loading directory…</p>}
-        {d && (
+        {!d && !error && <p>Checking your email status…</p>}
+        {d && !advanced && <SimpleOutreach d={d} busy={busy} run={run}
+          refresh={() => reload(n=>n+1)} openAdvanced={(i=8) => { showAdvanced(true); go(i); select(""); filter(initial); paginate(0); }} />}
+        {d && advanced && (
           <fieldset disabled={busy}>
             {d.automation && [0,2,8,9].includes(tab) && <AutomaticDelivery d={d} />}
             {[0,2,9].includes(tab) && d.reports.filter(k=>k.firstBatch).map(k=>
