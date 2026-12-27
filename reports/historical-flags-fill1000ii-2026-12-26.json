@@ -1,0 +1,1201 @@
+{
+  "baselineCommit": "7885bb486087489422a23f7c71467229d7511b1f",
+  "checkedAt": "2026-12-26",
+  "previousLedger": "reports/historical-flags-fill1000ih-2026-12-26.json",
+  "mergeRule": "Upsert by normalized name, city, category and domain.",
+  "flags": [
+    {
+      "name": "Retail Fix It",
+      "city": null,
+      "category": null,
+      "domain": "retailfixit.com",
+      "checkedAt": "2026-12-26",
+      "observedVisible": false,
+      "excludeFromQualifyingUpperBound": false,
+      "reasons": [
+        "unsupported_residential_service",
+        "unsupported_geography",
+        "intermediary_status"
+      ],
+      "sourceUrls": [
+        "https://retailfixit.com/"
+      ],
+      "note": "First-party material describes commercial facility maintenance. The baseline has no corresponding public seed placements. The public profile and search were queried without altering visibility.",
+      "latestOfficialChecks": [
+        {
+          "url": "https://retailfixit.com/",
+          "checkedAt": "2026-12-27T04:52:45+00:00",
+          "status": 200,
+          "final": "https://retailfixit.com/",
+          "title": "Retail Fix It | Facility Maintenance"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/business/retail-fix-it",
+          "checkedAt": "2026-12-27T04:52:45+00:00",
+          "status": 404,
+          "final": "https://whoknowsapro.com/business/retail-fix-it",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://whoknowsapro.com/api/business-search?q=Retail+Fix+It",
+          "checkedAt": "2026-12-27T04:52:45+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/api/business-search?q=Retail+Fix+It",
+          "resultCount": 0
+        }
+      ]
+    },
+    {
+      "name": "Command7",
+      "city": null,
+      "category": null,
+      "domain": "command7.com",
+      "checkedAt": "2026-12-26",
+      "observedVisible": false,
+      "excludeFromQualifyingUpperBound": false,
+      "reasons": [
+        "unsupported_residential_service",
+        "unsupported_geography",
+        "intermediary_status"
+      ],
+      "sourceUrls": [
+        "https://command7.com/"
+      ],
+      "note": "First-party material describes commercial facility maintenance. The baseline has no corresponding public seed placements. The public profile and search were queried without altering visibility.",
+      "latestOfficialChecks": [
+        {
+          "url": "https://command7.com/",
+          "checkedAt": "2026-12-27T04:52:45+00:00",
+          "status": 200,
+          "final": "https://www.command7.com/",
+          "title": "National Building Maintenance Facility Services | Command7"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/business/command7",
+          "checkedAt": "2026-12-27T04:52:45+00:00",
+          "status": 404,
+          "final": "https://whoknowsapro.com/business/command7",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://whoknowsapro.com/api/business-search?q=Command7",
+          "checkedAt": "2026-12-27T04:52:46+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/api/business-search?q=Command7",
+          "resultCount": 0
+        }
+      ]
+    },
+    {
+      "name": "Doorways",
+      "city": "biloxi-ms",
+      "category": "garage-door-repair",
+      "domain": "msdoorways.com",
+      "checkedAt": "2026-12-26",
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": true,
+      "sourceUrls": [
+        "https://www.msdoorways.com/about-us/",
+        "https://patrickallen.com/about/our-locations/garage-door-repair-gulfport/"
+      ],
+      "reasons": [
+        "duplicate_identity",
+        "alternate_domain_duplicate_identity"
+      ],
+      "note": "The Doorways website redirects to Patrick Allen Companies. Its own about page identifies a shared founder and residential service operation. Both brands display on this page. Count the operation at most once.",
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.msdoorways.com/about-us/",
+          "checkedAt": "2026-12-27T04:58:08+00:00",
+          "status": 200,
+          "final": "https://patrickallen.com/about/",
+          "title": "About - Patrick Allen Companies"
+        },
+        {
+          "url": "https://patrickallen.com/about/our-locations/garage-door-repair-gulfport/",
+          "checkedAt": "2026-12-27T04:58:08+00:00",
+          "status": 200,
+          "final": "https://patrickallen.com/about/our-locations/garage-door-repair-gulfport/",
+          "title": "Garage Door Repair Gulfport, MS - Patrick Allen Companies"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/biloxi-ms/garage-door-repair",
+          "checkedAt": "2026-12-27T05:04:00+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/biloxi-ms/garage-door-repair",
+          "title": "Garage door repair in Biloxi, MS | Who Knows a Pro?"
+        }
+      ]
+    },
+    {
+      "name": "Doorways",
+      "city": "gulfport-ms",
+      "category": "garage-door-repair",
+      "domain": "msdoorways.com",
+      "checkedAt": "2026-12-26",
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": true,
+      "sourceUrls": [
+        "https://www.msdoorways.com/about-us/",
+        "https://patrickallen.com/about/our-locations/garage-door-repair-gulfport/"
+      ],
+      "reasons": [
+        "duplicate_identity",
+        "alternate_domain_duplicate_identity"
+      ],
+      "note": "The Doorways website redirects to Patrick Allen Companies. Its own about page identifies a shared founder and residential service operation. Both brands display on this page. Count the operation at most once.",
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.msdoorways.com/about-us/",
+          "checkedAt": "2026-12-27T04:58:08+00:00",
+          "status": 200,
+          "final": "https://patrickallen.com/about/",
+          "title": "About - Patrick Allen Companies"
+        },
+        {
+          "url": "https://patrickallen.com/about/our-locations/garage-door-repair-gulfport/",
+          "checkedAt": "2026-12-27T04:58:08+00:00",
+          "status": 200,
+          "final": "https://patrickallen.com/about/our-locations/garage-door-repair-gulfport/",
+          "title": "Garage Door Repair Gulfport, MS - Patrick Allen Companies"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/gulfport-ms/garage-door-repair",
+          "checkedAt": "2026-12-27T05:04:00+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/gulfport-ms/garage-door-repair",
+          "title": "Garage door repair in Gulfport, MS | Who Knows a Pro?"
+        }
+      ]
+    },
+    {
+      "name": "Seffens Mobile Mechanic LLC",
+      "city": "crestview-fl",
+      "category": "marine-services",
+      "domain": "seffensmobilemechanic.com",
+      "checkedAt": "2026-12-26",
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": true,
+      "sourceUrls": [
+        "https://seffensmobilemechanic.com/",
+        "https://seffensmobilemechanic.com/services",
+        "https://seffensmobilemechanic.com/locations"
+      ],
+      "reasons": [
+        "incorrect_category",
+        "unsupported_geography_for_recheck"
+      ],
+      "note": "The linked business now describes vehicle diagnostics, engine and transmission work at homes and on roadsides around Pensacola. The official site identifies Seffens Automotive Mobile Mechanic LLC and provides no residential marine service evidence on the reviewed pages.",
+      "latestOfficialChecks": [
+        {
+          "url": "https://seffensmobilemechanic.com/",
+          "checkedAt": "2026-12-27T05:01:47+00:00",
+          "status": 200,
+          "final": "https://seffensmobilemechanic.com/",
+          "title": "Champion Mobile Mechanics"
+        },
+        {
+          "url": "https://seffensmobilemechanic.com/services",
+          "checkedAt": "2026-12-27T05:04:00+00:00",
+          "status": 200,
+          "final": "https://seffensmobilemechanic.com/services",
+          "title": "Services Index | Champion Mobile Mechanics"
+        },
+        {
+          "url": "https://seffensmobilemechanic.com/locations",
+          "checkedAt": "2026-12-27T05:04:00+00:00",
+          "status": 200,
+          "final": "https://seffensmobilemechanic.com/locations",
+          "title": "Locations Index | Champion Mobile Mechanics"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/crestview-fl/marine-services",
+          "checkedAt": "2026-12-27T05:04:00+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/crestview-fl/marine-services",
+          "title": "Marine services in Crestview, FL | Who Knows a Pro?"
+        }
+      ]
+    },
+    {
+      "name": "Jon Diesel Marine",
+      "city": "crestview-fl",
+      "category": "marine-services",
+      "domain": "jondieselmarine.com",
+      "checkedAt": "2026-12-26",
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": true,
+      "sourceUrls": [
+        "https://www.jondieselmarine.com/"
+      ],
+      "reasons": [
+        "unsupported_geography"
+      ],
+      "note": "The official marine repair site serves Sarasota and Manatee counties with surrounding Southwest Florida service. Its stated geography does not establish Crestview service.",
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.jondieselmarine.com/",
+          "checkedAt": "2026-12-27T04:54:51+00:00",
+          "status": 200,
+          "final": "https://www.jondieselmarine.com/",
+          "title": "Marine Diesel Service and Engine Surveys | Jon Diesel Marine"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/crestview-fl/marine-services",
+          "checkedAt": "2026-12-27T05:04:00+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/crestview-fl/marine-services",
+          "title": "Marine services in Crestview, FL | Who Knows a Pro?"
+        }
+      ]
+    },
+    {
+      "name": "Focco Construction & Design Corp",
+      "city": "crestview-fl",
+      "category": "marine-services",
+      "domain": "foccocd.com",
+      "checkedAt": "2026-12-26",
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": true,
+      "sourceUrls": [
+        "https://www.foccocd.com/",
+        "https://www.foccocd.com/contact/"
+      ],
+      "reasons": [
+        "unsupported_geography_for_recheck"
+      ],
+      "note": "The official company site identifies Miami and Orlando operations and a seawall credential, but the reviewed contact and corporate pages do not establish a Crestview residential marine operation.",
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.foccocd.com/",
+          "checkedAt": "2026-12-27T04:54:51+00:00",
+          "status": 200,
+          "final": "https://www.foccocd.com/",
+          "title": "Focco Construction & Design Corp – Excellence in High-End Construction & Remodeling"
+        },
+        {
+          "url": "https://www.foccocd.com/contact/",
+          "checkedAt": "2026-12-27T05:04:00+00:00",
+          "status": 200,
+          "final": "https://www.foccocd.com/contact/",
+          "title": "Contact – Focco Construction & Design Corp"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/crestview-fl/marine-services",
+          "checkedAt": "2026-12-27T05:04:00+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/crestview-fl/marine-services",
+          "title": "Marine services in Crestview, FL | Who Knows a Pro?"
+        }
+      ]
+    },
+    {
+      "name": "Brothers Construction",
+      "city": "crestview-fl",
+      "category": "marine-services",
+      "domain": "brothersconstructionfl.com",
+      "checkedAt": "2026-12-26",
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": true,
+      "sourceUrls": [
+        "https://www.brothersconstructionfl.com/",
+        "https://www.brothersconstructionfl.com/contact/"
+      ],
+      "reasons": [
+        "unsupported_geography_for_recheck",
+        "unsupported_residential_service_for_recheck"
+      ],
+      "note": "Official material emphasizes statewide heavy civil infrastructure and waterfront construction. The reviewed evidence does not establish a residential marine service for Crestview.",
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.brothersconstructionfl.com/",
+          "checkedAt": "2026-12-27T04:54:51+00:00",
+          "status": 200,
+          "final": "https://www.brothersconstructionfl.com/",
+          "title": "Brothers’ Construction"
+        },
+        {
+          "url": "https://www.brothersconstructionfl.com/contact/",
+          "checkedAt": "2026-12-27T05:04:00+00:00",
+          "status": 200,
+          "final": "https://www.brothersconstructionfl.com/contact/",
+          "title": "Contact - Brothers’ Construction"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/crestview-fl/marine-services",
+          "checkedAt": "2026-12-27T05:04:00+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/crestview-fl/marine-services",
+          "title": "Marine services in Crestview, FL | Who Knows a Pro?"
+        }
+      ]
+    },
+    {
+      "name": "Express Marine Repair",
+      "city": "crestview-fl",
+      "category": "marine-services",
+      "domain": "expressmarinerepair.com",
+      "checkedAt": "2026-12-26",
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": true,
+      "sourceUrls": [
+        "https://expressmarinerepair.com/",
+        "https://expressmarinerepair.com/contact"
+      ],
+      "reasons": [
+        "unsupported_geography_for_recheck"
+      ],
+      "note": "The official site describes boat and yacht work, but a statewide claim without a Crestview operation or specifically covered area does not support the placement.",
+      "latestOfficialChecks": [
+        {
+          "url": "https://expressmarinerepair.com/",
+          "checkedAt": "2026-12-27T04:54:51+00:00",
+          "status": 200,
+          "final": "https://expressmarinerepair.com/",
+          "title": "Yacht Repair Services | Fiberglass, Detailing & Painting"
+        },
+        {
+          "url": "https://expressmarinerepair.com/contact",
+          "checkedAt": "2026-12-27T05:04:00+00:00",
+          "status": 200,
+          "final": "https://expressmarinerepair.com/contact",
+          "title": "Expert Marine Repair Services for Boats and Yachts"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/crestview-fl/marine-services",
+          "checkedAt": "2026-12-27T05:04:00+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/crestview-fl/marine-services",
+          "title": "Marine services in Crestview, FL | Who Knows a Pro?"
+        }
+      ]
+    },
+    {
+      "name": "Rogan's Pro Appliance Repair",
+      "city": "panama-city-fl",
+      "category": "pool-service",
+      "domain": "rogansproappliance.com",
+      "checkedAt": "2026-12-26",
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": true,
+      "sourceUrls": [
+        "https://www.rogansproappliance.com/panama-city-appliance-repair"
+      ],
+      "reasons": [
+        "incorrect_category",
+        "unsupported_residential_service_for_recheck"
+      ],
+      "note": "The official Panama City page offers residential appliance repair. No pool maintenance, pool equipment work or cleaning is shown in the reviewed service content.",
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.rogansproappliance.com/panama-city-appliance-repair",
+          "checkedAt": "2026-12-27T04:55:24+00:00",
+          "status": 200,
+          "final": "https://www.rogansproappliance.com/panama-city-appliance-repair",
+          "title": "Panama City, FL Appliance Repair | Rogan's Pro Appliance Repair"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/panama-city-fl/pool-service",
+          "checkedAt": "2026-12-27T05:06:39+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/panama-city-fl/pool-service",
+          "title": "Pool service in Panama City, FL | Who Knows a Pro?"
+        }
+      ]
+    },
+    {
+      "name": "McNorton Mechanical",
+      "city": "pensacola-fl",
+      "category": "generator-installation",
+      "domain": "mcnortonhvac.com",
+      "checkedAt": "2026-12-26",
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "sourceUrls": [
+        "https://happyhiller.com/press/hiller-expands-in-florida-with-mcnorton-mechanical/",
+        "https://www.mcnortonhvac.com/generators/"
+      ],
+      "reasons": [
+        "ownership_rebrand_review"
+      ],
+      "note": "Hiller announced acquisition and continued service under the Hiller brand. The McNorton generator website still loads. Review canonical identity, site links and location-specific generator evidence with the related Hiller regional records.",
+      "latestOfficialChecks": [
+        {
+          "url": "https://happyhiller.com/press/hiller-expands-in-florida-with-mcnorton-mechanical/",
+          "checkedAt": "2026-12-27T05:00:19+00:00",
+          "status": 200,
+          "final": "https://happyhiller.com/press/hiller-expands-in-florida-with-mcnorton-mechanical/",
+          "title": "Hiller Expands in Florida with McNorton Mechanical - Happy Hiller"
+        },
+        {
+          "url": "https://www.mcnortonhvac.com/generators/",
+          "checkedAt": "2026-12-27T05:00:19+00:00",
+          "status": 200,
+          "final": "https://www.mcnortonhvac.com/generators/",
+          "title": "Whole Home Generators Installation Pensacola, FL | McNorton Mechanical"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/pensacola-fl/generator-installation",
+          "checkedAt": "2026-12-27T05:04:00+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/pensacola-fl/generator-installation",
+          "title": "Generator installation in Pensacola, FL | Who Knows a Pro?"
+        }
+      ]
+    },
+    {
+      "name": "McNorton Mechanical",
+      "city": "gulf-breeze-fl",
+      "category": "generator-installation",
+      "domain": "mcnortonhvac.com",
+      "checkedAt": "2026-12-26",
+      "observedVisible": null,
+      "excludeFromQualifyingUpperBound": false,
+      "sourceUrls": [
+        "https://happyhiller.com/press/hiller-expands-in-florida-with-mcnorton-mechanical/",
+        "https://www.mcnortonhvac.com/generators/"
+      ],
+      "reasons": [
+        "ownership_rebrand_review"
+      ],
+      "note": "Hiller announced acquisition and continued service under the Hiller brand. The McNorton generator website still loads. Review canonical identity, site links and location-specific generator evidence with the related Hiller regional records.",
+      "latestOfficialChecks": [
+        {
+          "url": "https://happyhiller.com/press/hiller-expands-in-florida-with-mcnorton-mechanical/",
+          "checkedAt": "2026-12-27T05:00:19+00:00",
+          "status": 200,
+          "final": "https://happyhiller.com/press/hiller-expands-in-florida-with-mcnorton-mechanical/",
+          "title": "Hiller Expands in Florida with McNorton Mechanical - Happy Hiller"
+        },
+        {
+          "url": "https://www.mcnortonhvac.com/generators/",
+          "checkedAt": "2026-12-27T05:00:19+00:00",
+          "status": 200,
+          "final": "https://www.mcnortonhvac.com/generators/",
+          "title": "Whole Home Generators Installation Pensacola, FL | McNorton Mechanical"
+        }
+      ],
+      "latestPublicChecks": []
+    },
+    {
+      "name": "McNorton Mechanical",
+      "city": "navarre-fl",
+      "category": "generator-installation",
+      "domain": "mcnortonhvac.com",
+      "checkedAt": "2026-12-26",
+      "observedVisible": null,
+      "excludeFromQualifyingUpperBound": false,
+      "sourceUrls": [
+        "https://happyhiller.com/press/hiller-expands-in-florida-with-mcnorton-mechanical/",
+        "https://www.mcnortonhvac.com/generators/"
+      ],
+      "reasons": [
+        "ownership_rebrand_review"
+      ],
+      "note": "Hiller announced acquisition and continued service under the Hiller brand. The McNorton generator website still loads. Review canonical identity, site links and location-specific generator evidence with the related Hiller regional records.",
+      "latestOfficialChecks": [
+        {
+          "url": "https://happyhiller.com/press/hiller-expands-in-florida-with-mcnorton-mechanical/",
+          "checkedAt": "2026-12-27T05:00:19+00:00",
+          "status": 200,
+          "final": "https://happyhiller.com/press/hiller-expands-in-florida-with-mcnorton-mechanical/",
+          "title": "Hiller Expands in Florida with McNorton Mechanical - Happy Hiller"
+        },
+        {
+          "url": "https://www.mcnortonhvac.com/generators/",
+          "checkedAt": "2026-12-27T05:00:19+00:00",
+          "status": 200,
+          "final": "https://www.mcnortonhvac.com/generators/",
+          "title": "Whole Home Generators Installation Pensacola, FL | McNorton Mechanical"
+        }
+      ],
+      "latestPublicChecks": []
+    },
+    {
+      "name": "McNorton Mechanical",
+      "city": "perdido-key-fl",
+      "category": "generator-installation",
+      "domain": "mcnortonhvac.com",
+      "checkedAt": "2026-12-26",
+      "observedVisible": null,
+      "excludeFromQualifyingUpperBound": false,
+      "sourceUrls": [
+        "https://happyhiller.com/press/hiller-expands-in-florida-with-mcnorton-mechanical/",
+        "https://www.mcnortonhvac.com/generators/"
+      ],
+      "reasons": [
+        "ownership_rebrand_review"
+      ],
+      "note": "Hiller announced acquisition and continued service under the Hiller brand. The McNorton generator website still loads. Review canonical identity, site links and location-specific generator evidence with the related Hiller regional records.",
+      "latestOfficialChecks": [
+        {
+          "url": "https://happyhiller.com/press/hiller-expands-in-florida-with-mcnorton-mechanical/",
+          "checkedAt": "2026-12-27T05:00:19+00:00",
+          "status": 200,
+          "final": "https://happyhiller.com/press/hiller-expands-in-florida-with-mcnorton-mechanical/",
+          "title": "Hiller Expands in Florida with McNorton Mechanical - Happy Hiller"
+        },
+        {
+          "url": "https://www.mcnortonhvac.com/generators/",
+          "checkedAt": "2026-12-27T05:00:19+00:00",
+          "status": 200,
+          "final": "https://www.mcnortonhvac.com/generators/",
+          "title": "Whole Home Generators Installation Pensacola, FL | McNorton Mechanical"
+        }
+      ],
+      "latestPublicChecks": []
+    },
+    {
+      "name": "Soundside Mobile Marine",
+      "city": "milton-fl",
+      "category": "marine-services",
+      "domain": "soundsidemobilemarine.com",
+      "checkedAt": "2026-12-26",
+      "observedVisible": null,
+      "excludeFromQualifyingUpperBound": false,
+      "reasons": [
+        "official_website_identity_for_recheck"
+      ],
+      "sourceUrls": [
+        "https://soundsidemobilemarine.com/",
+        "https://soundsidemobilemarine.com/contact",
+        "https://www.soundsidemarineservices.com/contact"
+      ],
+      "latestOfficialChecks": [
+        {
+          "url": "https://soundsidemobilemarine.com/",
+          "checkedAt": "2026-12-27T05:07:26+00:00",
+          "status": 200,
+          "final": "https://soundsidemobilemarine.com/",
+          "title": "Soundside Mobile Marine | Mobile Outboard Service | Navarre, FL"
+        },
+        {
+          "url": "https://soundsidemobilemarine.com/contact",
+          "checkedAt": "2026-12-27T05:07:51+00:00",
+          "status": 404,
+          "final": "https://soundsidemobilemarine.com/contact",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://www.soundsidemarineservices.com/contact",
+          "checkedAt": "2026-12-27T05:07:51+00:00",
+          "status": 200,
+          "final": "https://www.soundsidemarineservices.com/contact",
+          "title": "Contact | Soundside Marine Electronics Milton, FL"
+        }
+      ],
+      "note": "The reviewed public site shows an unfilled telephone placeholder and its contact path returned 404. It uses a distinct legal name from Soundside Marine Electronics. Verify the real operating contact and ownership before treating these as a duplicate or certifying the identity."
+    },
+    {
+      "name": "Soundside Mobile Marine",
+      "city": "gulf-breeze-fl",
+      "category": "marine-services",
+      "domain": "soundsidemobilemarine.com",
+      "checkedAt": "2026-12-26",
+      "observedVisible": null,
+      "excludeFromQualifyingUpperBound": false,
+      "reasons": [
+        "official_website_identity_for_recheck"
+      ],
+      "sourceUrls": [
+        "https://soundsidemobilemarine.com/",
+        "https://soundsidemobilemarine.com/contact",
+        "https://www.soundsidemarineservices.com/contact"
+      ],
+      "latestOfficialChecks": [
+        {
+          "url": "https://soundsidemobilemarine.com/",
+          "checkedAt": "2026-12-27T05:07:26+00:00",
+          "status": 200,
+          "final": "https://soundsidemobilemarine.com/",
+          "title": "Soundside Mobile Marine | Mobile Outboard Service | Navarre, FL"
+        },
+        {
+          "url": "https://soundsidemobilemarine.com/contact",
+          "checkedAt": "2026-12-27T05:07:51+00:00",
+          "status": 404,
+          "final": "https://soundsidemobilemarine.com/contact",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://www.soundsidemarineservices.com/contact",
+          "checkedAt": "2026-12-27T05:07:51+00:00",
+          "status": 200,
+          "final": "https://www.soundsidemarineservices.com/contact",
+          "title": "Contact | Soundside Marine Electronics Milton, FL"
+        }
+      ],
+      "note": "The reviewed public site shows an unfilled telephone placeholder and its contact path returned 404. It uses a distinct legal name from Soundside Marine Electronics. Verify the real operating contact and ownership before treating these as a duplicate or certifying the identity."
+    },
+    {
+      "name": "Soundside Mobile Marine",
+      "city": "navarre-fl",
+      "category": "marine-services",
+      "domain": "soundsidemobilemarine.com",
+      "checkedAt": "2026-12-26",
+      "observedVisible": null,
+      "excludeFromQualifyingUpperBound": false,
+      "reasons": [
+        "official_website_identity_for_recheck"
+      ],
+      "sourceUrls": [
+        "https://soundsidemobilemarine.com/",
+        "https://soundsidemobilemarine.com/contact",
+        "https://www.soundsidemarineservices.com/contact"
+      ],
+      "latestOfficialChecks": [
+        {
+          "url": "https://soundsidemobilemarine.com/",
+          "checkedAt": "2026-12-27T05:07:26+00:00",
+          "status": 200,
+          "final": "https://soundsidemobilemarine.com/",
+          "title": "Soundside Mobile Marine | Mobile Outboard Service | Navarre, FL"
+        },
+        {
+          "url": "https://soundsidemobilemarine.com/contact",
+          "checkedAt": "2026-12-27T05:07:51+00:00",
+          "status": 404,
+          "final": "https://soundsidemobilemarine.com/contact",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://www.soundsidemarineservices.com/contact",
+          "checkedAt": "2026-12-27T05:07:51+00:00",
+          "status": 200,
+          "final": "https://www.soundsidemarineservices.com/contact",
+          "title": "Contact | Soundside Marine Electronics Milton, FL"
+        }
+      ],
+      "note": "The reviewed public site shows an unfilled telephone placeholder and its contact path returned 404. It uses a distinct legal name from Soundside Marine Electronics. Verify the real operating contact and ownership before treating these as a duplicate or certifying the identity."
+    },
+    {
+      "name": "Soundside Mobile Marine",
+      "city": "pensacola-fl",
+      "category": "marine-services",
+      "domain": "soundsidemobilemarine.com",
+      "checkedAt": "2026-12-26",
+      "observedVisible": null,
+      "excludeFromQualifyingUpperBound": false,
+      "reasons": [
+        "official_website_identity_for_recheck"
+      ],
+      "sourceUrls": [
+        "https://soundsidemobilemarine.com/",
+        "https://soundsidemobilemarine.com/contact",
+        "https://www.soundsidemarineservices.com/contact"
+      ],
+      "latestOfficialChecks": [
+        {
+          "url": "https://soundsidemobilemarine.com/",
+          "checkedAt": "2026-12-27T05:07:26+00:00",
+          "status": 200,
+          "final": "https://soundsidemobilemarine.com/",
+          "title": "Soundside Mobile Marine | Mobile Outboard Service | Navarre, FL"
+        },
+        {
+          "url": "https://soundsidemobilemarine.com/contact",
+          "checkedAt": "2026-12-27T05:07:51+00:00",
+          "status": 404,
+          "final": "https://soundsidemobilemarine.com/contact",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://www.soundsidemarineservices.com/contact",
+          "checkedAt": "2026-12-27T05:07:51+00:00",
+          "status": 200,
+          "final": "https://www.soundsidemarineservices.com/contact",
+          "title": "Contact | Soundside Marine Electronics Milton, FL"
+        }
+      ],
+      "note": "The reviewed public site shows an unfilled telephone placeholder and its contact path returned 404. It uses a distinct legal name from Soundside Marine Electronics. Verify the real operating contact and ownership before treating these as a duplicate or certifying the identity."
+    },
+    {
+      "name": "Soundside Mobile Marine",
+      "city": "destin-fl",
+      "category": "marine-services",
+      "domain": "soundsidemobilemarine.com",
+      "checkedAt": "2026-12-26",
+      "observedVisible": null,
+      "excludeFromQualifyingUpperBound": false,
+      "reasons": [
+        "official_website_identity_for_recheck"
+      ],
+      "sourceUrls": [
+        "https://soundsidemobilemarine.com/",
+        "https://soundsidemobilemarine.com/contact",
+        "https://www.soundsidemarineservices.com/contact"
+      ],
+      "latestOfficialChecks": [
+        {
+          "url": "https://soundsidemobilemarine.com/",
+          "checkedAt": "2026-12-27T05:07:26+00:00",
+          "status": 200,
+          "final": "https://soundsidemobilemarine.com/",
+          "title": "Soundside Mobile Marine | Mobile Outboard Service | Navarre, FL"
+        },
+        {
+          "url": "https://soundsidemobilemarine.com/contact",
+          "checkedAt": "2026-12-27T05:07:51+00:00",
+          "status": 404,
+          "final": "https://soundsidemobilemarine.com/contact",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://www.soundsidemarineservices.com/contact",
+          "checkedAt": "2026-12-27T05:07:51+00:00",
+          "status": 200,
+          "final": "https://www.soundsidemarineservices.com/contact",
+          "title": "Contact | Soundside Marine Electronics Milton, FL"
+        }
+      ],
+      "note": "The reviewed public site shows an unfilled telephone placeholder and its contact path returned 404. It uses a distinct legal name from Soundside Marine Electronics. Verify the real operating contact and ownership before treating these as a duplicate or certifying the identity."
+    },
+    {
+      "name": "Soundside Mobile Marine",
+      "city": "fort-walton-beach-fl",
+      "category": "marine-services",
+      "domain": "soundsidemobilemarine.com",
+      "checkedAt": "2026-12-26",
+      "observedVisible": null,
+      "excludeFromQualifyingUpperBound": false,
+      "reasons": [
+        "official_website_identity_for_recheck"
+      ],
+      "sourceUrls": [
+        "https://soundsidemobilemarine.com/",
+        "https://soundsidemobilemarine.com/contact",
+        "https://www.soundsidemarineservices.com/contact"
+      ],
+      "latestOfficialChecks": [
+        {
+          "url": "https://soundsidemobilemarine.com/",
+          "checkedAt": "2026-12-27T05:07:26+00:00",
+          "status": 200,
+          "final": "https://soundsidemobilemarine.com/",
+          "title": "Soundside Mobile Marine | Mobile Outboard Service | Navarre, FL"
+        },
+        {
+          "url": "https://soundsidemobilemarine.com/contact",
+          "checkedAt": "2026-12-27T05:07:51+00:00",
+          "status": 404,
+          "final": "https://soundsidemobilemarine.com/contact",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://www.soundsidemarineservices.com/contact",
+          "checkedAt": "2026-12-27T05:07:51+00:00",
+          "status": 200,
+          "final": "https://www.soundsidemarineservices.com/contact",
+          "title": "Contact | Soundside Marine Electronics Milton, FL"
+        }
+      ],
+      "note": "The reviewed public site shows an unfilled telephone placeholder and its contact path returned 404. It uses a distinct legal name from Soundside Marine Electronics. Verify the real operating contact and ownership before treating these as a duplicate or certifying the identity."
+    },
+    {
+      "name": "Southeastern Overhead Door",
+      "domain": "seohd.com",
+      "city": "biloxi-ms",
+      "category": "garage-door-repair",
+      "checkedAt": "2026-12-26",
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": true,
+      "note": "The operating site and acquisition announcement identify the same Baton Rouge business. Halle Capital announced that PassCo acquired it in June 2026. The buyer describes its platform as serving commercial customers nationwide.",
+      "sourceUrls": [
+        "https://www.seohd.com/service-areas/",
+        "https://hallecapital.com/article/764/",
+        "https://hallecapital.com/news/",
+        "https://www.streetinsider.com/Business%2BWire/Halle%2BCapital-backed%2BPassCo%2BAnnounces%2BAcquisitions%2Bof%2BSoutheastern%2BOverhead%2BDoor%2C%2BFairborn%2BNortheast%2C%2Band%2BCommunication%2BConcepts/26632742.html"
+      ],
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.seohd.com/service-areas/",
+          "checkedAt": "2026-12-27T05:00:19+00:00",
+          "status": 200,
+          "final": "https://www.seohd.com/service-areas/",
+          "title": "Service Areas - Southeastern Overhead Door"
+        },
+        {
+          "url": "https://hallecapital.com/news/",
+          "checkedAt": "2026-12-27T05:00:19+00:00",
+          "status": 200,
+          "final": "https://hallecapital.com/news/",
+          "title": "In the News - Halle Capital"
+        },
+        {
+          "url": "https://www.streetinsider.com/Business%2BWire/Halle%2BCapital-backed%2BPassCo%2BAnnounces%2BAcquisitions%2Bof%2BSoutheastern%2BOverhead%2BDoor%2C%2BFairborn%2BNortheast%2C%2Band%2BCommunication%2BConcepts/26632742.html",
+          "checkedAt": "2026-12-27T05:00:19+00:00",
+          "status": 403,
+          "final": "https://www.streetinsider.com/Business%2BWire/Halle%2BCapital-backed%2BPassCo%2BAnnounces%2BAcquisitions%2Bof%2BSoutheastern%2BOverhead%2BDoor%2C%2BFairborn%2BNortheast%2C%2Band%2BCommunication%2BConcepts/26632742.html",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://hallecapital.com/article/764/",
+          "checkedAt": "2026-12-27T05:01:47+00:00",
+          "status": 200,
+          "final": "https://hallecapital.com/article/764/",
+          "title": "Halle Capital-Backed PassCo Makes Three Add-Ons - Halle Capital"
+        }
+      ],
+      "prePublicationCheck": {
+        "page": {
+          "url": "https://whoknowsapro.com/biloxi-ms/garage-door-repair",
+          "checkedAt": "2026-12-27T05:00:19+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/biloxi-ms/garage-door-repair",
+          "title": "Garage door repair in Biloxi, MS | Who Knows a Pro?"
+        },
+        "profile": {
+          "url": "https://whoknowsapro.com/business/southeastern-overhead-door",
+          "checkedAt": "2026-12-27T05:00:19+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/business/southeastern-overhead-door",
+          "title": "Southeastern Overhead Door – Business profile | Who Knows a Pro?"
+        },
+        "search": {
+          "url": "https://whoknowsapro.com/api/business-search?q=Southeastern+Overhead+Door",
+          "checkedAt": "2026-12-27T05:00:19+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/api/business-search?q=Southeastern+Overhead+Door"
+        }
+      },
+      "reasons": [
+        "national_brand_acquisition",
+        "national_brand_operation"
+      ],
+      "publicationStatus": "suppressed_live_verified",
+      "livePublicPage": {
+        "url": "https://whoknowsapro.com/biloxi-ms/garage-door-repair",
+        "checkedAt": "2026-12-27T05:05:22+00:00",
+        "status": 200,
+        "final": "https://whoknowsapro.com/biloxi-ms/garage-door-repair",
+        "title": "Garage door repair in Biloxi, MS | Who Knows a Pro?"
+      },
+      "liveProfile": {
+        "url": "https://whoknowsapro.com/business/southeastern-overhead-door",
+        "checkedAt": "2026-12-27T05:05:22+00:00",
+        "status": 404,
+        "final": "https://whoknowsapro.com/business/southeastern-overhead-door",
+        "error": "HTTP Error 404: Not Found"
+      },
+      "livePublicSearch": {
+        "url": "https://whoknowsapro.com/api/business-search?q=Southeastern+Overhead+Door",
+        "checkedAt": "2026-12-27T05:05:22+00:00",
+        "status": 200,
+        "final": "https://whoknowsapro.com/api/business-search?q=Southeastern+Overhead+Door",
+        "matchedNames": []
+      },
+      "liveCardCount": 9,
+      "releaseCommit": "982312a4a906d13ed4662c52c52949d0bc1fa805"
+    },
+    {
+      "name": "Southeastern Overhead Door",
+      "domain": "seohd.com",
+      "city": "gulfport-ms",
+      "category": "garage-door-repair",
+      "checkedAt": "2026-12-26",
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": true,
+      "note": "The operating site and acquisition announcement identify the same Baton Rouge business. Halle Capital announced that PassCo acquired it in June 2026. The buyer describes its platform as serving commercial customers nationwide.",
+      "sourceUrls": [
+        "https://www.seohd.com/service-areas/",
+        "https://hallecapital.com/article/764/",
+        "https://hallecapital.com/news/",
+        "https://www.streetinsider.com/Business%2BWire/Halle%2BCapital-backed%2BPassCo%2BAnnounces%2BAcquisitions%2Bof%2BSoutheastern%2BOverhead%2BDoor%2C%2BFairborn%2BNortheast%2C%2Band%2BCommunication%2BConcepts/26632742.html"
+      ],
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.seohd.com/service-areas/",
+          "checkedAt": "2026-12-27T05:00:19+00:00",
+          "status": 200,
+          "final": "https://www.seohd.com/service-areas/",
+          "title": "Service Areas - Southeastern Overhead Door"
+        },
+        {
+          "url": "https://hallecapital.com/news/",
+          "checkedAt": "2026-12-27T05:00:19+00:00",
+          "status": 200,
+          "final": "https://hallecapital.com/news/",
+          "title": "In the News - Halle Capital"
+        },
+        {
+          "url": "https://www.streetinsider.com/Business%2BWire/Halle%2BCapital-backed%2BPassCo%2BAnnounces%2BAcquisitions%2Bof%2BSoutheastern%2BOverhead%2BDoor%2C%2BFairborn%2BNortheast%2C%2Band%2BCommunication%2BConcepts/26632742.html",
+          "checkedAt": "2026-12-27T05:00:19+00:00",
+          "status": 403,
+          "final": "https://www.streetinsider.com/Business%2BWire/Halle%2BCapital-backed%2BPassCo%2BAnnounces%2BAcquisitions%2Bof%2BSoutheastern%2BOverhead%2BDoor%2C%2BFairborn%2BNortheast%2C%2Band%2BCommunication%2BConcepts/26632742.html",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://hallecapital.com/article/764/",
+          "checkedAt": "2026-12-27T05:01:47+00:00",
+          "status": 200,
+          "final": "https://hallecapital.com/article/764/",
+          "title": "Halle Capital-Backed PassCo Makes Three Add-Ons - Halle Capital"
+        }
+      ],
+      "prePublicationCheck": {
+        "page": {
+          "url": "https://whoknowsapro.com/gulfport-ms/garage-door-repair",
+          "checkedAt": "2026-12-27T05:00:19+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/gulfport-ms/garage-door-repair",
+          "title": "Garage door repair in Gulfport, MS | Who Knows a Pro?"
+        },
+        "profile": {
+          "url": "https://whoknowsapro.com/business/southeastern-overhead-door",
+          "checkedAt": "2026-12-27T05:00:19+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/business/southeastern-overhead-door",
+          "title": "Southeastern Overhead Door – Business profile | Who Knows a Pro?"
+        },
+        "search": {
+          "url": "https://whoknowsapro.com/api/business-search?q=Southeastern+Overhead+Door",
+          "checkedAt": "2026-12-27T05:00:19+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/api/business-search?q=Southeastern+Overhead+Door"
+        }
+      },
+      "reasons": [
+        "national_brand_acquisition",
+        "national_brand_operation"
+      ],
+      "publicationStatus": "suppressed_live_verified",
+      "livePublicPage": {
+        "url": "https://whoknowsapro.com/gulfport-ms/garage-door-repair",
+        "checkedAt": "2026-12-27T05:05:22+00:00",
+        "status": 200,
+        "final": "https://whoknowsapro.com/gulfport-ms/garage-door-repair",
+        "title": "Garage door repair in Gulfport, MS | Who Knows a Pro?"
+      },
+      "liveProfile": {
+        "url": "https://whoknowsapro.com/business/southeastern-overhead-door",
+        "checkedAt": "2026-12-27T05:05:22+00:00",
+        "status": 404,
+        "final": "https://whoknowsapro.com/business/southeastern-overhead-door",
+        "error": "HTTP Error 404: Not Found"
+      },
+      "livePublicSearch": {
+        "url": "https://whoknowsapro.com/api/business-search?q=Southeastern+Overhead+Door",
+        "checkedAt": "2026-12-27T05:05:22+00:00",
+        "status": 200,
+        "final": "https://whoknowsapro.com/api/business-search?q=Southeastern+Overhead+Door",
+        "matchedNames": []
+      },
+      "liveCardCount": 10,
+      "releaseCommit": "982312a4a906d13ed4662c52c52949d0bc1fa805"
+    },
+    {
+      "name": "Southeastern Overhead Door",
+      "domain": "seohd.com",
+      "city": "new-orleans-la",
+      "category": "garage-door-repair",
+      "checkedAt": "2026-12-26",
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": true,
+      "note": "The operating site and acquisition announcement identify the same Baton Rouge business. Halle Capital announced that PassCo acquired it in June 2026. The buyer describes its platform as serving commercial customers nationwide.",
+      "sourceUrls": [
+        "https://www.seohd.com/service-areas/",
+        "https://hallecapital.com/article/764/",
+        "https://hallecapital.com/news/",
+        "https://www.streetinsider.com/Business%2BWire/Halle%2BCapital-backed%2BPassCo%2BAnnounces%2BAcquisitions%2Bof%2BSoutheastern%2BOverhead%2BDoor%2C%2BFairborn%2BNortheast%2C%2Band%2BCommunication%2BConcepts/26632742.html"
+      ],
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.seohd.com/service-areas/",
+          "checkedAt": "2026-12-27T05:00:19+00:00",
+          "status": 200,
+          "final": "https://www.seohd.com/service-areas/",
+          "title": "Service Areas - Southeastern Overhead Door"
+        },
+        {
+          "url": "https://hallecapital.com/news/",
+          "checkedAt": "2026-12-27T05:00:19+00:00",
+          "status": 200,
+          "final": "https://hallecapital.com/news/",
+          "title": "In the News - Halle Capital"
+        },
+        {
+          "url": "https://www.streetinsider.com/Business%2BWire/Halle%2BCapital-backed%2BPassCo%2BAnnounces%2BAcquisitions%2Bof%2BSoutheastern%2BOverhead%2BDoor%2C%2BFairborn%2BNortheast%2C%2Band%2BCommunication%2BConcepts/26632742.html",
+          "checkedAt": "2026-12-27T05:00:19+00:00",
+          "status": 403,
+          "final": "https://www.streetinsider.com/Business%2BWire/Halle%2BCapital-backed%2BPassCo%2BAnnounces%2BAcquisitions%2Bof%2BSoutheastern%2BOverhead%2BDoor%2C%2BFairborn%2BNortheast%2C%2Band%2BCommunication%2BConcepts/26632742.html",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://hallecapital.com/article/764/",
+          "checkedAt": "2026-12-27T05:01:47+00:00",
+          "status": 200,
+          "final": "https://hallecapital.com/article/764/",
+          "title": "Halle Capital-Backed PassCo Makes Three Add-Ons - Halle Capital"
+        }
+      ],
+      "prePublicationCheck": {
+        "page": {
+          "url": "https://whoknowsapro.com/new-orleans-la/garage-door-repair",
+          "checkedAt": "2026-12-27T05:00:19+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/new-orleans-la/garage-door-repair",
+          "title": "Garage door repair in New Orleans, LA | Who Knows a Pro?"
+        },
+        "profile": {
+          "url": "https://whoknowsapro.com/business/southeastern-overhead-door",
+          "checkedAt": "2026-12-27T05:00:19+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/business/southeastern-overhead-door",
+          "title": "Southeastern Overhead Door – Business profile | Who Knows a Pro?"
+        },
+        "search": {
+          "url": "https://whoknowsapro.com/api/business-search?q=Southeastern+Overhead+Door",
+          "checkedAt": "2026-12-27T05:00:19+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/api/business-search?q=Southeastern+Overhead+Door"
+        }
+      },
+      "reasons": [
+        "national_brand_acquisition",
+        "national_brand_operation"
+      ],
+      "publicationStatus": "suppressed_live_verified",
+      "livePublicPage": {
+        "url": "https://whoknowsapro.com/new-orleans-la/garage-door-repair",
+        "checkedAt": "2026-12-27T05:05:22+00:00",
+        "status": 200,
+        "final": "https://whoknowsapro.com/new-orleans-la/garage-door-repair",
+        "title": "Garage door repair in New Orleans, LA | Who Knows a Pro?"
+      },
+      "liveProfile": {
+        "url": "https://whoknowsapro.com/business/southeastern-overhead-door",
+        "checkedAt": "2026-12-27T05:05:22+00:00",
+        "status": 404,
+        "final": "https://whoknowsapro.com/business/southeastern-overhead-door",
+        "error": "HTTP Error 404: Not Found"
+      },
+      "livePublicSearch": {
+        "url": "https://whoknowsapro.com/api/business-search?q=Southeastern+Overhead+Door",
+        "checkedAt": "2026-12-27T05:05:22+00:00",
+        "status": 200,
+        "final": "https://whoknowsapro.com/api/business-search?q=Southeastern+Overhead+Door",
+        "matchedNames": []
+      },
+      "liveCardCount": 9,
+      "releaseCommit": "982312a4a906d13ed4662c52c52949d0bc1fa805"
+    },
+    {
+      "name": "Southeastern Overhead Door",
+      "domain": "seohd.com",
+      "city": "baton-rouge-la",
+      "category": "garage-door-repair",
+      "checkedAt": "2026-12-26",
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": true,
+      "note": "The operating site and acquisition announcement identify the same Baton Rouge business. Halle Capital announced that PassCo acquired it in June 2026. The buyer describes its platform as serving commercial customers nationwide.",
+      "sourceUrls": [
+        "https://www.seohd.com/service-areas/",
+        "https://hallecapital.com/article/764/",
+        "https://hallecapital.com/news/",
+        "https://www.streetinsider.com/Business%2BWire/Halle%2BCapital-backed%2BPassCo%2BAnnounces%2BAcquisitions%2Bof%2BSoutheastern%2BOverhead%2BDoor%2C%2BFairborn%2BNortheast%2C%2Band%2BCommunication%2BConcepts/26632742.html"
+      ],
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.seohd.com/service-areas/",
+          "checkedAt": "2026-12-27T05:00:19+00:00",
+          "status": 200,
+          "final": "https://www.seohd.com/service-areas/",
+          "title": "Service Areas - Southeastern Overhead Door"
+        },
+        {
+          "url": "https://hallecapital.com/news/",
+          "checkedAt": "2026-12-27T05:00:19+00:00",
+          "status": 200,
+          "final": "https://hallecapital.com/news/",
+          "title": "In the News - Halle Capital"
+        },
+        {
+          "url": "https://www.streetinsider.com/Business%2BWire/Halle%2BCapital-backed%2BPassCo%2BAnnounces%2BAcquisitions%2Bof%2BSoutheastern%2BOverhead%2BDoor%2C%2BFairborn%2BNortheast%2C%2Band%2BCommunication%2BConcepts/26632742.html",
+          "checkedAt": "2026-12-27T05:00:19+00:00",
+          "status": 403,
+          "final": "https://www.streetinsider.com/Business%2BWire/Halle%2BCapital-backed%2BPassCo%2BAnnounces%2BAcquisitions%2Bof%2BSoutheastern%2BOverhead%2BDoor%2C%2BFairborn%2BNortheast%2C%2Band%2BCommunication%2BConcepts/26632742.html",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://hallecapital.com/article/764/",
+          "checkedAt": "2026-12-27T05:01:47+00:00",
+          "status": 200,
+          "final": "https://hallecapital.com/article/764/",
+          "title": "Halle Capital-Backed PassCo Makes Three Add-Ons - Halle Capital"
+        }
+      ],
+      "prePublicationCheck": {
+        "page": {
+          "url": "https://whoknowsapro.com/baton-rouge-la/garage-door-repair",
+          "checkedAt": "2026-12-27T05:00:19+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/baton-rouge-la/garage-door-repair",
+          "title": "Garage door repair in Baton Rouge, LA | Who Knows a Pro?"
+        },
+        "profile": {
+          "url": "https://whoknowsapro.com/business/southeastern-overhead-door",
+          "checkedAt": "2026-12-27T05:00:19+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/business/southeastern-overhead-door",
+          "title": "Southeastern Overhead Door – Business profile | Who Knows a Pro?"
+        },
+        "search": {
+          "url": "https://whoknowsapro.com/api/business-search?q=Southeastern+Overhead+Door",
+          "checkedAt": "2026-12-27T05:00:19+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/api/business-search?q=Southeastern+Overhead+Door"
+        }
+      },
+      "reasons": [
+        "national_brand_acquisition",
+        "national_brand_operation"
+      ],
+      "publicationStatus": "suppressed_live_verified",
+      "livePublicPage": {
+        "url": "https://whoknowsapro.com/baton-rouge-la/garage-door-repair",
+        "checkedAt": "2026-12-27T05:05:22+00:00",
+        "status": 200,
+        "final": "https://whoknowsapro.com/baton-rouge-la/garage-door-repair",
+        "title": "Garage door repair in Baton Rouge, LA | Who Knows a Pro?"
+      },
+      "liveProfile": {
+        "url": "https://whoknowsapro.com/business/southeastern-overhead-door",
+        "checkedAt": "2026-12-27T05:05:22+00:00",
+        "status": 404,
+        "final": "https://whoknowsapro.com/business/southeastern-overhead-door",
+        "error": "HTTP Error 404: Not Found"
+      },
+      "livePublicSearch": {
+        "url": "https://whoknowsapro.com/api/business-search?q=Southeastern+Overhead+Door",
+        "checkedAt": "2026-12-27T05:05:22+00:00",
+        "status": 200,
+        "final": "https://whoknowsapro.com/api/business-search?q=Southeastern+Overhead+Door",
+        "matchedNames": []
+      },
+      "liveCardCount": 11,
+      "releaseCommit": "982312a4a906d13ed4662c52c52949d0bc1fa805"
+    }
+  ]
+}
