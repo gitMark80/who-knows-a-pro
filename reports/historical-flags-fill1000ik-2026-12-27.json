@@ -1,0 +1,410 @@
+{
+  "baselineCommit": "4b477b3e25b7075b91848984c919ef4d2576c74d",
+  "checkedAt": "2026-12-27",
+  "previousLedger": "reports/historical-flags-fill1000ij-2026-12-27.json",
+  "mergeRule": "Upsert by normalized name, city, category and domain.",
+  "flags": [
+    {
+      "name": "Retail Fix It",
+      "city": null,
+      "category": null,
+      "domain": "retailfixit.com",
+      "checkedAt": "2026-12-27",
+      "observedVisible": false,
+      "excludeFromQualifyingUpperBound": false,
+      "reasons": [
+        "unsupported_residential_service",
+        "incorrect_category",
+        "unsupported_geography",
+        "intermediary_status"
+      ],
+      "sourceUrls": [
+        "https://retailfixit.com/"
+      ],
+      "note": "Official site describes retail facility repair and a nationwide contractor service model. Existing public checks returned 404 on the profile and zero exact matches in search.",
+      "latestOfficialChecks": [
+        {
+          "url": "https://retailfixit.com/",
+          "checkedAt": "2026-12-27T16:50:14+00:00",
+          "status": 200,
+          "final": "https://retailfixit.com/",
+          "title": "Retail Fix It | Facility Maintenance"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/business/retail-fix-it",
+          "checkedAt": "2026-12-27T16:50:14+00:00",
+          "status": 404,
+          "final": "https://whoknowsapro.com/business/retail-fix-it",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://whoknowsapro.com/api/business-search?q=Retail+Fix+It",
+          "checkedAt": "2026-12-27T16:50:14+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/api/business-search?q=Retail+Fix+It"
+        }
+      ]
+    },
+    {
+      "name": "Command7",
+      "city": null,
+      "category": null,
+      "domain": "command7.com",
+      "checkedAt": "2026-12-27",
+      "observedVisible": false,
+      "excludeFromQualifyingUpperBound": false,
+      "reasons": [
+        "unsupported_residential_service",
+        "unsupported_geography",
+        "intermediary_status"
+      ],
+      "sourceUrls": [
+        "https://command7.com/"
+      ],
+      "note": "Official site promotes commercial property maintenance and its service-provider network. Existing public checks showed no matching profile and no exact public search result.",
+      "latestOfficialChecks": [
+        {
+          "url": "https://command7.com/",
+          "checkedAt": "2026-12-27T16:50:14+00:00",
+          "status": 200,
+          "final": "https://www.command7.com/",
+          "title": "National Building Maintenance Facility Services | Command7"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/business/command7",
+          "checkedAt": "2026-12-27T16:50:14+00:00",
+          "status": 404,
+          "final": "https://whoknowsapro.com/business/command7",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://whoknowsapro.com/api/business-search?q=Command7",
+          "checkedAt": "2026-12-27T16:50:16+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/api/business-search?q=Command7"
+        }
+      ]
+    },
+    {
+      "name": "Davis Exterminators",
+      "city": "panama-city-fl",
+      "category": "pest-control",
+      "domain": "davisextinc.com",
+      "checkedAt": "2026-12-27",
+      "observedVisible": false,
+      "excludeFromQualifyingUpperBound": false,
+      "reasons": [
+        "national_brand_acquisition",
+        "official_website_unavailable"
+      ],
+      "sourceUrls": [
+        "https://www.arrowexterminators.com/why-arrow/news/arrow-exterminators-acquires-davis-exterminators-in-panama-city-fl",
+        "https://davisextinc.com/"
+      ],
+      "note": "Arrow Exterminators identifies its acquisition of Davis Exterminators. The old domain is already excluded by the directory’s brand policy and returned 503 during this check.",
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.arrowexterminators.com/why-arrow/news/arrow-exterminators-acquires-davis-exterminators-in-panama-city-fl",
+          "checkedAt": "2026-12-27T17:01:31+00:00",
+          "status": 200,
+          "final": "https://www.arrowexterminators.com/why-arrow/news/arrow-exterminators-acquires-davis-exterminators-in-panama-city-fl",
+          "title": "Arrow Exterminators acquires Davis Exterminators in Panama City, FL"
+        },
+        {
+          "url": "https://davisextinc.com/",
+          "checkedAt": "2026-12-27T17:01:31+00:00",
+          "status": 503,
+          "final": "https://davisextinc.com/",
+          "error": "HTTP Error 503: Service Unavailable"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/business/davis-exterminators",
+          "checkedAt": "2026-12-27T17:01:31+00:00",
+          "status": 404,
+          "final": "https://whoknowsapro.com/business/davis-exterminators",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://whoknowsapro.com/api/business-search?q=Davis+Exterminators",
+          "checkedAt": "2026-12-27T17:01:31+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/api/business-search?q=Davis+Exterminators"
+        }
+      ]
+    },
+    {
+      "name": "TMaso Restoration",
+      "city": "fort-walton-beach-fl",
+      "category": "flooring",
+      "domain": "tmasorestoration.com",
+      "checkedAt": "2026-12-27",
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "reasons": [
+        "website_recheck_blocked",
+        "geography_and_category_recheck"
+      ],
+      "sourceUrls": [
+        "https://tmasorestoration.com/",
+        "https://tmasorestoration.com/construction.html"
+      ],
+      "note": "The listed domain and the saved construction evidence page returned 503. This check could not substantiate the official destination, residential flooring scope or the individual city coverage.",
+      "latestOfficialChecks": [
+        {
+          "url": "https://tmasorestoration.com/",
+          "checkedAt": "2026-12-27T16:56:29+00:00",
+          "status": 503,
+          "final": "https://tmasorestoration.com/",
+          "error": "HTTP Error 503: Service Unavailable"
+        },
+        {
+          "url": "https://tmasorestoration.com/construction.html",
+          "checkedAt": "2026-12-27T16:56:29+00:00",
+          "status": 503,
+          "final": "https://tmasorestoration.com/construction.html",
+          "error": "HTTP Error 503: Service Unavailable"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/fort-walton-beach-fl/flooring",
+          "checkedAt": "2026-12-27T16:56:29+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/fort-walton-beach-fl/flooring",
+          "title": "Flooring in Fort Walton Beach, FL | Who Knows a Pro?"
+        },
+        {
+          "url": "https://whoknowsapro.com/business/tmaso-restoration",
+          "checkedAt": "2026-12-27T16:56:29+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/business/tmaso-restoration",
+          "title": "TMaso Restoration – Business profile | Who Knows a Pro?"
+        }
+      ]
+    },
+    {
+      "name": "TMaso Restoration",
+      "city": "crestview-fl",
+      "category": "flooring",
+      "domain": "tmasorestoration.com",
+      "checkedAt": "2026-12-27",
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "reasons": [
+        "website_recheck_blocked",
+        "geography_and_category_recheck"
+      ],
+      "sourceUrls": [
+        "https://tmasorestoration.com/",
+        "https://tmasorestoration.com/construction.html"
+      ],
+      "note": "The listed domain and the saved construction evidence page returned 503. This check could not substantiate the official destination, residential flooring scope or the individual city coverage.",
+      "latestOfficialChecks": [
+        {
+          "url": "https://tmasorestoration.com/",
+          "checkedAt": "2026-12-27T16:56:29+00:00",
+          "status": 503,
+          "final": "https://tmasorestoration.com/",
+          "error": "HTTP Error 503: Service Unavailable"
+        },
+        {
+          "url": "https://tmasorestoration.com/construction.html",
+          "checkedAt": "2026-12-27T16:56:29+00:00",
+          "status": 503,
+          "final": "https://tmasorestoration.com/construction.html",
+          "error": "HTTP Error 503: Service Unavailable"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/crestview-fl/flooring",
+          "checkedAt": "2026-12-27T16:56:29+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/crestview-fl/flooring",
+          "title": "Flooring in Crestview, FL | Who Knows a Pro?"
+        },
+        {
+          "url": "https://whoknowsapro.com/business/tmaso-restoration",
+          "checkedAt": "2026-12-27T16:56:29+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/business/tmaso-restoration",
+          "title": "TMaso Restoration – Business profile | Who Knows a Pro?"
+        }
+      ]
+    },
+    {
+      "name": "TMaso Restoration",
+      "city": "orlando-fl",
+      "category": "flooring",
+      "domain": "tmasorestoration.com",
+      "checkedAt": "2026-12-27",
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "reasons": [
+        "website_recheck_blocked",
+        "geography_and_category_recheck"
+      ],
+      "sourceUrls": [
+        "https://tmasorestoration.com/",
+        "https://tmasorestoration.com/construction.html"
+      ],
+      "note": "The listed domain and the saved construction evidence page returned 503. This check could not substantiate the official destination, residential flooring scope or the individual city coverage.",
+      "latestOfficialChecks": [
+        {
+          "url": "https://tmasorestoration.com/",
+          "checkedAt": "2026-12-27T16:56:29+00:00",
+          "status": 503,
+          "final": "https://tmasorestoration.com/",
+          "error": "HTTP Error 503: Service Unavailable"
+        },
+        {
+          "url": "https://tmasorestoration.com/construction.html",
+          "checkedAt": "2026-12-27T16:56:29+00:00",
+          "status": 503,
+          "final": "https://tmasorestoration.com/construction.html",
+          "error": "HTTP Error 503: Service Unavailable"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/orlando-fl/flooring",
+          "checkedAt": "2026-12-27T16:56:29+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/orlando-fl/flooring",
+          "title": "Flooring in Orlando, FL | Who Knows a Pro?"
+        },
+        {
+          "url": "https://whoknowsapro.com/business/tmaso-restoration",
+          "checkedAt": "2026-12-27T16:56:29+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/business/tmaso-restoration",
+          "title": "TMaso Restoration – Business profile | Who Knows a Pro?"
+        }
+      ]
+    },
+    {
+      "name": "TMaso Restoration",
+      "city": "jacksonville-fl",
+      "category": "flooring",
+      "domain": "tmasorestoration.com",
+      "checkedAt": "2026-12-27",
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "reasons": [
+        "website_recheck_blocked",
+        "geography_and_category_recheck"
+      ],
+      "sourceUrls": [
+        "https://tmasorestoration.com/",
+        "https://tmasorestoration.com/construction.html"
+      ],
+      "note": "The listed domain and the saved construction evidence page returned 503. This check could not substantiate the official destination, residential flooring scope or the individual city coverage.",
+      "latestOfficialChecks": [
+        {
+          "url": "https://tmasorestoration.com/",
+          "checkedAt": "2026-12-27T16:56:29+00:00",
+          "status": 503,
+          "final": "https://tmasorestoration.com/",
+          "error": "HTTP Error 503: Service Unavailable"
+        },
+        {
+          "url": "https://tmasorestoration.com/construction.html",
+          "checkedAt": "2026-12-27T16:56:29+00:00",
+          "status": 503,
+          "final": "https://tmasorestoration.com/construction.html",
+          "error": "HTTP Error 503: Service Unavailable"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/jacksonville-fl/flooring",
+          "checkedAt": "2026-12-27T16:56:29+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/jacksonville-fl/flooring",
+          "title": "Flooring in Jacksonville, FL | Who Knows a Pro?"
+        },
+        {
+          "url": "https://whoknowsapro.com/business/tmaso-restoration",
+          "checkedAt": "2026-12-27T16:56:29+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/business/tmaso-restoration",
+          "title": "TMaso Restoration – Business profile | Who Knows a Pro?"
+        }
+      ]
+    },
+    {
+      "name": "Creighton Pools",
+      "city": "orange-beach-al",
+      "category": "pool-service",
+      "domain": "creightonpools.com",
+      "checkedAt": "2026-12-27",
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": true,
+      "reasons": [
+        "unsupported_geography"
+      ],
+      "sourceUrls": [
+        "https://creightonpools.com/"
+      ],
+      "note": "The official site names Fairhope, Daphne and Spanish Fort for pool cleaning. This city is outside the area stated on that site, and no separate evidence for it was found.",
+      "latestOfficialChecks": [
+        {
+          "url": "https://creightonpools.com/",
+          "checkedAt": "2026-12-27T16:55:58+00:00",
+          "status": 200,
+          "final": "https://creightonpools.com/",
+          "title": "Creighton Pools – A Pool Cleaning Company"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/orange-beach-al/pool-service",
+          "checkedAt": "2026-12-27T17:02:49+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/orange-beach-al/pool-service",
+          "title": "Pool service in Orange Beach, AL | Who Knows a Pro?"
+        }
+      ]
+    },
+    {
+      "name": "Creighton Pools",
+      "city": "mobile-al",
+      "category": "pool-service",
+      "domain": "creightonpools.com",
+      "checkedAt": "2026-12-27",
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": true,
+      "reasons": [
+        "unsupported_geography"
+      ],
+      "sourceUrls": [
+        "https://creightonpools.com/"
+      ],
+      "note": "The official site names Fairhope, Daphne and Spanish Fort for pool cleaning. This city is outside the area stated on that site, and no separate evidence for it was found.",
+      "latestOfficialChecks": [
+        {
+          "url": "https://creightonpools.com/",
+          "checkedAt": "2026-12-27T16:55:58+00:00",
+          "status": 200,
+          "final": "https://creightonpools.com/",
+          "title": "Creighton Pools – A Pool Cleaning Company"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/mobile-al/pool-service",
+          "checkedAt": "2026-12-27T17:02:49+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/mobile-al/pool-service",
+          "title": "Pool service in Mobile, AL | Who Knows a Pro?"
+        }
+      ]
+    }
+  ]
+}
