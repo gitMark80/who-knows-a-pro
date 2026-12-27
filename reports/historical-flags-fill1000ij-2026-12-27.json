@@ -1,0 +1,405 @@
+{
+  "baselineCommit": "66b698d666ee07b1cd57af264e6013c31c3f9141",
+  "checkedAt": "2026-12-27",
+  "previousLedger": "reports/historical-flags-fill1000ii-2026-12-26.json",
+  "mergeRule": "Upsert by normalized name, city, category and domain.",
+  "flags": [
+    {
+      "name": "Retail Fix It",
+      "city": null,
+      "category": null,
+      "domain": "retailfixit.com",
+      "checkedAt": "2026-12-27",
+      "observedVisible": false,
+      "excludeFromQualifyingUpperBound": false,
+      "reasons": [
+        "unsupported_residential_service",
+        "unsupported_geography",
+        "incorrect_category",
+        "intermediary_status"
+      ],
+      "sourceUrls": [
+        "https://retailfixit.com/",
+        "https://www.retailfixit.com/commercial-hvac-refrigeration-services"
+      ],
+      "note": "The official site describes retail facility maintenance and a network of service providers across the country. It supplies no evidence for local residential locksmith service. The checked profile returned 404 and the exact public search returned no match.",
+      "latestOfficialChecks": [
+        {
+          "url": "https://retailfixit.com/",
+          "checkedAt": "2026-12-27T10:52:55+00:00",
+          "status": 200,
+          "final": "https://retailfixit.com/",
+          "title": "Retail Fix It | Facility Maintenance"
+        },
+        {
+          "url": "https://www.retailfixit.com/commercial-hvac-refrigeration-services",
+          "checkedAt": "2026-12-27T10:58:10+00:00",
+          "status": 200,
+          "final": "https://www.retailfixit.com/commercial-hvac-refrigeration-services",
+          "title": "Commercial HVAC & Refrigeration Services | Retail Fix It"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/business/retail-fix-it",
+          "checkedAt": "2026-12-27T10:52:56+00:00",
+          "status": 404,
+          "final": "https://whoknowsapro.com/business/retail-fix-it",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://whoknowsapro.com/api/business-search?q=Retail+Fix+It",
+          "checkedAt": "2026-12-27T10:52:57+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/api/business-search?q=Retail+Fix+It"
+        }
+      ]
+    },
+    {
+      "name": "Command7",
+      "city": null,
+      "category": null,
+      "domain": "command7.com",
+      "checkedAt": "2026-12-27",
+      "observedVisible": false,
+      "excludeFromQualifyingUpperBound": false,
+      "reasons": [
+        "unsupported_residential_service",
+        "unsupported_geography",
+        "intermediary_status"
+      ],
+      "sourceUrls": [
+        "https://command7.com/"
+      ],
+      "note": "The official site describes national commercial property services delivered through a managed network. The checked profile returned 404 and the exact public search returned no match.",
+      "latestOfficialChecks": [
+        {
+          "url": "https://command7.com/",
+          "checkedAt": "2026-12-27T10:52:55+00:00",
+          "status": 200,
+          "final": "https://www.command7.com/",
+          "title": "National Building Maintenance Facility Services | Command7"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/business/command7",
+          "checkedAt": "2026-12-27T10:52:57+00:00",
+          "status": 404,
+          "final": "https://whoknowsapro.com/business/command7",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://whoknowsapro.com/api/business-search?q=Command7",
+          "checkedAt": "2026-12-27T10:52:57+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/api/business-search?q=Command7"
+        }
+      ]
+    },
+    {
+      "name": "Standard Insulation",
+      "city": "milton-fl",
+      "category": "insulation",
+      "domain": "standard-insulation.com",
+      "checkedAt": "2026-12-27",
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": true,
+      "reasons": [
+        "unsupported_geography",
+        "prior_evidence_url_unavailable"
+      ],
+      "sourceUrls": [
+        "https://standard-insulation.com/",
+        "https://standard-insulation.com/locations/santa-rosa-county/milton/residential-insulation/"
+      ],
+      "note": "The listed domain resolves to a South Florida insulation business. The previous Milton evidence URL now returns 410 and the current first-party service content does not support this Panhandle placement.",
+      "latestOfficialChecks": [
+        {
+          "url": "https://standard-insulation.com/",
+          "checkedAt": "2026-12-27T11:03:18+00:00",
+          "status": 200,
+          "final": "https://standard-insulation.com/",
+          "title": "Insulation Contractor Boca Raton, Delray Beach & Hollywood FL"
+        },
+        {
+          "url": "https://standard-insulation.com/locations/santa-rosa-county/milton/residential-insulation/",
+          "checkedAt": "2026-12-27T11:00:51+00:00",
+          "status": 410,
+          "final": "https://standard-insulation.com/locations/santa-rosa-county/milton/residential-insulation/",
+          "error": "HTTP Error 410: Gone"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/milton-fl/insulation",
+          "checkedAt": "2026-12-27T11:03:18+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/milton-fl/insulation",
+          "title": "Insulation in Milton, FL | Who Knows a Pro?"
+        },
+        {
+          "url": "https://whoknowsapro.com/business/standard-insulation",
+          "checkedAt": "2026-12-27T11:03:18+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/business/standard-insulation",
+          "title": "Standard Insulation – Business profile | Who Knows a Pro?"
+        }
+      ]
+    },
+    {
+      "name": "Standard Insulation",
+      "city": "crestview-fl",
+      "category": "insulation",
+      "domain": "standard-insulation.com",
+      "checkedAt": "2026-12-27",
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": true,
+      "reasons": [
+        "unsupported_geography",
+        "prior_evidence_url_unavailable"
+      ],
+      "sourceUrls": [
+        "https://standard-insulation.com/",
+        "https://standard-insulation.com/locations/santa-rosa-county/milton/residential-insulation/"
+      ],
+      "note": "The listed domain resolves to a South Florida insulation business. The previous Milton evidence URL now returns 410 and the current first-party service content does not support this Panhandle placement.",
+      "latestOfficialChecks": [
+        {
+          "url": "https://standard-insulation.com/",
+          "checkedAt": "2026-12-27T11:03:18+00:00",
+          "status": 200,
+          "final": "https://standard-insulation.com/",
+          "title": "Insulation Contractor Boca Raton, Delray Beach & Hollywood FL"
+        },
+        {
+          "url": "https://standard-insulation.com/locations/santa-rosa-county/milton/residential-insulation/",
+          "checkedAt": "2026-12-27T11:00:51+00:00",
+          "status": 410,
+          "final": "https://standard-insulation.com/locations/santa-rosa-county/milton/residential-insulation/",
+          "error": "HTTP Error 410: Gone"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/crestview-fl/insulation",
+          "checkedAt": "2026-12-27T11:03:18+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/crestview-fl/insulation",
+          "title": "Insulation in Crestview, FL | Who Knows a Pro?"
+        },
+        {
+          "url": "https://whoknowsapro.com/business/standard-insulation",
+          "checkedAt": "2026-12-27T11:03:18+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/business/standard-insulation",
+          "title": "Standard Insulation – Business profile | Who Knows a Pro?"
+        }
+      ]
+    },
+    {
+      "name": "Cockrell's Body Shop",
+      "city": "gulf-shores-al",
+      "category": "auto-body-collision",
+      "domain": "cockrellsbodyshop.com",
+      "checkedAt": "2026-12-27",
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "reasons": [
+        "unsupported_geography",
+        "ownership_unresolved"
+      ],
+      "sourceUrls": [
+        "https://cockrellsbodyshop.com/",
+        "https://cockrellsbodyshop.com/contact-us/",
+        "https://classiccollision.com/news/classic-collision-acquires-location-in-alabama/"
+      ],
+      "note": "The current domain describes a Daphne shop. The national buyer identifies Bay Minette and Robertsdale as the locations acquired. Neither source establishes national ownership of the Daphne operation or the separately listed city coverage.",
+      "latestOfficialChecks": [
+        {
+          "url": "https://cockrellsbodyshop.com/",
+          "checkedAt": "2026-12-27T10:58:10+00:00",
+          "status": 200,
+          "final": "https://cockrellsbodyshop.com/",
+          "title": "Cockrell's Body Shop – Specializing in Major and Minor Repairs"
+        },
+        {
+          "url": "https://cockrellsbodyshop.com/contact-us/",
+          "checkedAt": "2026-12-27T10:58:10+00:00",
+          "status": 200,
+          "final": "https://cockrellsbodyshop.com/contact-us/",
+          "title": "Contact Us - Cockrell's Auto Body"
+        },
+        {
+          "url": "https://classiccollision.com/news/classic-collision-acquires-location-in-alabama/",
+          "checkedAt": "2026-12-27T10:58:10+00:00",
+          "status": 200,
+          "final": "https://classiccollision.com/news/classic-collision-acquires-location-in-alabama/",
+          "title": "Classic Collision Acquires Location in Alabama - Classic Collision"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/gulf-shores-al/auto-body-collision",
+          "checkedAt": "2026-12-27T10:58:59+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/gulf-shores-al/auto-body-collision",
+          "title": "Auto body & collision in Gulf Shores, AL | Who Knows a Pro?"
+        }
+      ]
+    },
+    {
+      "name": "Cockrell's Body Shop",
+      "city": "orange-beach-al",
+      "category": "auto-body-collision",
+      "domain": "cockrellsbodyshop.com",
+      "checkedAt": "2026-12-27",
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "reasons": [
+        "unsupported_geography",
+        "ownership_unresolved"
+      ],
+      "sourceUrls": [
+        "https://cockrellsbodyshop.com/",
+        "https://cockrellsbodyshop.com/contact-us/",
+        "https://classiccollision.com/news/classic-collision-acquires-location-in-alabama/"
+      ],
+      "note": "The current domain describes a Daphne shop. The national buyer identifies Bay Minette and Robertsdale as the locations acquired. Neither source establishes national ownership of the Daphne operation or the separately listed city coverage.",
+      "latestOfficialChecks": [
+        {
+          "url": "https://cockrellsbodyshop.com/",
+          "checkedAt": "2026-12-27T10:58:10+00:00",
+          "status": 200,
+          "final": "https://cockrellsbodyshop.com/",
+          "title": "Cockrell's Body Shop – Specializing in Major and Minor Repairs"
+        },
+        {
+          "url": "https://cockrellsbodyshop.com/contact-us/",
+          "checkedAt": "2026-12-27T10:58:10+00:00",
+          "status": 200,
+          "final": "https://cockrellsbodyshop.com/contact-us/",
+          "title": "Contact Us - Cockrell's Auto Body"
+        },
+        {
+          "url": "https://classiccollision.com/news/classic-collision-acquires-location-in-alabama/",
+          "checkedAt": "2026-12-27T10:58:10+00:00",
+          "status": 200,
+          "final": "https://classiccollision.com/news/classic-collision-acquires-location-in-alabama/",
+          "title": "Classic Collision Acquires Location in Alabama - Classic Collision"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/orange-beach-al/auto-body-collision",
+          "checkedAt": "2026-12-27T10:58:59+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/orange-beach-al/auto-body-collision",
+          "title": "Auto body & collision in Orange Beach, AL | Who Knows a Pro?"
+        }
+      ]
+    },
+    {
+      "name": "Cockrell's Body Shop",
+      "city": "foley-al",
+      "category": "auto-body-collision",
+      "domain": "cockrellsbodyshop.com",
+      "checkedAt": "2026-12-27",
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "reasons": [
+        "unsupported_geography",
+        "ownership_unresolved"
+      ],
+      "sourceUrls": [
+        "https://cockrellsbodyshop.com/",
+        "https://cockrellsbodyshop.com/contact-us/",
+        "https://classiccollision.com/news/classic-collision-acquires-location-in-alabama/"
+      ],
+      "note": "The current domain describes a Daphne shop. The national buyer identifies Bay Minette and Robertsdale as the locations acquired. Neither source establishes national ownership of the Daphne operation or the separately listed city coverage.",
+      "latestOfficialChecks": [
+        {
+          "url": "https://cockrellsbodyshop.com/",
+          "checkedAt": "2026-12-27T10:58:10+00:00",
+          "status": 200,
+          "final": "https://cockrellsbodyshop.com/",
+          "title": "Cockrell's Body Shop – Specializing in Major and Minor Repairs"
+        },
+        {
+          "url": "https://cockrellsbodyshop.com/contact-us/",
+          "checkedAt": "2026-12-27T10:58:10+00:00",
+          "status": 200,
+          "final": "https://cockrellsbodyshop.com/contact-us/",
+          "title": "Contact Us - Cockrell's Auto Body"
+        },
+        {
+          "url": "https://classiccollision.com/news/classic-collision-acquires-location-in-alabama/",
+          "checkedAt": "2026-12-27T10:58:10+00:00",
+          "status": 200,
+          "final": "https://classiccollision.com/news/classic-collision-acquires-location-in-alabama/",
+          "title": "Classic Collision Acquires Location in Alabama - Classic Collision"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/foley-al/auto-body-collision",
+          "checkedAt": "2026-12-27T10:58:59+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/foley-al/auto-body-collision",
+          "title": "Auto body & collision in Foley, AL | Who Knows a Pro?"
+        }
+      ]
+    },
+    {
+      "name": "Cockrell's Body Shop",
+      "city": "fairhope-al",
+      "category": "auto-body-collision",
+      "domain": "cockrellsbodyshop.com",
+      "checkedAt": "2026-12-27",
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "reasons": [
+        "unsupported_geography",
+        "ownership_unresolved"
+      ],
+      "sourceUrls": [
+        "https://cockrellsbodyshop.com/",
+        "https://cockrellsbodyshop.com/contact-us/",
+        "https://classiccollision.com/news/classic-collision-acquires-location-in-alabama/"
+      ],
+      "note": "The current domain describes a Daphne shop. The national buyer identifies Bay Minette and Robertsdale as the locations acquired. Neither source establishes national ownership of the Daphne operation or the separately listed city coverage.",
+      "latestOfficialChecks": [
+        {
+          "url": "https://cockrellsbodyshop.com/",
+          "checkedAt": "2026-12-27T10:58:10+00:00",
+          "status": 200,
+          "final": "https://cockrellsbodyshop.com/",
+          "title": "Cockrell's Body Shop – Specializing in Major and Minor Repairs"
+        },
+        {
+          "url": "https://cockrellsbodyshop.com/contact-us/",
+          "checkedAt": "2026-12-27T10:58:10+00:00",
+          "status": 200,
+          "final": "https://cockrellsbodyshop.com/contact-us/",
+          "title": "Contact Us - Cockrell's Auto Body"
+        },
+        {
+          "url": "https://classiccollision.com/news/classic-collision-acquires-location-in-alabama/",
+          "checkedAt": "2026-12-27T10:58:10+00:00",
+          "status": 200,
+          "final": "https://classiccollision.com/news/classic-collision-acquires-location-in-alabama/",
+          "title": "Classic Collision Acquires Location in Alabama - Classic Collision"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/fairhope-al/auto-body-collision",
+          "checkedAt": "2026-12-27T10:58:59+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/fairhope-al/auto-body-collision",
+          "title": "Auto body & collision in Fairhope, AL | Who Knows a Pro?"
+        }
+      ]
+    }
+  ]
+}
