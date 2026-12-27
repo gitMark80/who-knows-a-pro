@@ -14,6 +14,9 @@ export const excludedWebsiteDomains = [
   'optimizeegs.com',
   'optimizegp.com',
 
+  // Southeastern Overhead Door is part of PassCo’s national perimeter security platform.
+  'seohd.com',
+
   // Duke’s Garage Doors and On Track Doors operate within national On Track Partners.
   'dgdoors.com',
   'ontrackdoorsswfl.com',
