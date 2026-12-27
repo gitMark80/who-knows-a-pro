@@ -318,6 +318,29 @@ test("holds unapproved pilot, rechecks edits, declines and opt-outs and respects
   db.close();
 });
 
+test("simple controls resume only a safe manual pause and never send directly",async t=>{
+  const {work,submitted,set,act,settings,dashboard,record}=await scheduleTest(t);
+  set(saturday);
+  await work();
+  const before=submitted.length;
+  await act({op:"stop"});
+  assert.equal((await dashboard({f:firstMarket})).automation.resumeBlocked,null);
+  await assert.rejects(act({op:"resumeAutomatic",confirm:false}),/paused or configured/);
+  await act({op:"resumeAutomatic",confirm:true});
+  assert.equal((await settings()).paused,false);
+  assert.equal(submitted.length,before);
+  set(saturday+600000);
+  await work();
+  assert.ok(submitted.length>before);
+  const jobs=sqlAll("SELECT * FROM crm_job WHERE sent IS NOT NULL");
+  await record(jobs[0],"complained","simple-safety");
+  await act({op:"stop"});
+  assert.match((await dashboard({f:firstMarket})).automation.resumeBlocked,/safety issue/);
+  await assert.rejects(act({op:"resumeAutomatic",confirm:true}),/safety issue/);
+  assert.equal((await settings()).paused,true);
+  db.close();
+});
+
 test("no retry after uncertain handoff and automatic pause on complaints or repeated bounces",async t=>{
   const {work,submitted,set,options,settings,record}=await scheduleTest(t);
   set(saturday);
