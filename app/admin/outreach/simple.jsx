@@ -1,5 +1,6 @@
 "use client";
 import Link from "next/link";
+import ClaimsSummary from "./claims-summary";
 import { useState } from "react";
 const stamp = n => n ? new Date(n).toLocaleString("en-US",{
   timeZone:"America/Chicago",month:"short",day:"numeric",hour:"numeric",minute:"2-digit"
@@ -50,6 +51,7 @@ export default function SimpleOutreach({d,busy,run,refresh,openAdvanced}) {
         <small>Monday–Saturday · 9 a.m.–5 p.m. Central · No daily approvals</small>
         <small>Shortfall notices: 5:15 p.m., backup check 5:35 p.m. Central</small>
       </article>
+      <ClaimsSummary/>
       {a && <article>
         <h2>Today&apos;s progress</h2>
         <div className="o-grid">

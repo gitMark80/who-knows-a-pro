@@ -1338,6 +1338,7 @@ export default function Workspace({ openSettings = false, openProspects = false 
               {p}
             </button>
           ))}
+          <Link href="/admin/claimed-businesses" className="o-studio-link">Claimed businesses ↗</Link>
           <Link href="/admin/website-studio" className="o-studio-link">Website Studio ↗</Link>
         </nav>
       </aside>
