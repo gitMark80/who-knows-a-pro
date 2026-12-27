@@ -47,7 +47,7 @@ export default function SimpleOutreach({d,busy,run,refresh,openAdvanced}) {
         <small>Shortfall notices: 5:15 p.m., backup check 5:35 p.m. Central</small>
       </article>
       {a && <article>
-        <h2>Today's progress</h2>
+        <h2>Today&apos;s progress</h2>
         <div className="o-grid">
           <article><small>Delivery confirmations</small><strong>{a.confirmed}</strong></article>
           <article><small>Waiting to send</small><strong>{a.queued}</strong></article>
