@@ -1,0 +1,259 @@
+{
+  "baselineCommit": "db45eb12880dbd03e9979f04923784bd59c3e691",
+  "checkedAt": "2026-12-27",
+  "previousLedger": "reports/historical-flags-fill1000ik-2026-12-27.json",
+  "mergeRule": "Upsert by normalized name, city, category and domain.",
+  "flags": [
+    {
+      "name": "Retail Fix It",
+      "city": null,
+      "category": null,
+      "domain": "retailfixit.com",
+      "checkedAt": "2026-12-27",
+      "observedVisible": false,
+      "excludeFromQualifyingUpperBound": false,
+      "reasons": [
+        "unsupported_residential_service",
+        "incorrect_category",
+        "unsupported_geography",
+        "intermediary_status"
+      ],
+      "sourceUrls": [
+        "https://retailfixit.com/"
+      ],
+      "note": "The official website describes retail facility maintenance delivered through a service-provider network. The locksmith qualification remains unsupported. The public profile returned 404 and search had zero results.",
+      "latestOfficialChecks": [
+        {
+          "url": "https://retailfixit.com/",
+          "checkedAt": "2026-12-27T22:48:12+00:00",
+          "status": 200,
+          "final": "https://retailfixit.com/",
+          "title": "Retail Fix It | Facility Maintenance"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/business/retail-fix-it",
+          "checkedAt": "2026-12-27T22:56:29+00:00",
+          "status": 404,
+          "final": "https://whoknowsapro.com/business/retail-fix-it",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://whoknowsapro.com/api/business-search?q=Retail+Fix+It",
+          "checkedAt": "2026-12-27T22:48:12+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/api/business-search?q=Retail+Fix+It"
+        }
+      ]
+    },
+    {
+      "name": "Command7",
+      "city": null,
+      "category": null,
+      "domain": "command7.com",
+      "checkedAt": "2026-12-27",
+      "observedVisible": false,
+      "excludeFromQualifyingUpperBound": false,
+      "reasons": [
+        "unsupported_residential_service",
+        "unsupported_geography",
+        "intermediary_status"
+      ],
+      "sourceUrls": [
+        "https://command7.com/"
+      ],
+      "note": "The company describes a national building and property maintenance network. The public profile returned 404 and the exact directory search had zero results.",
+      "latestOfficialChecks": [
+        {
+          "url": "https://command7.com/",
+          "checkedAt": "2026-12-27T22:48:12+00:00",
+          "status": 200,
+          "final": "https://www.command7.com/",
+          "title": "National Building Maintenance Facility Services | Command7"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/business/command7",
+          "checkedAt": "2026-12-27T22:56:29+00:00",
+          "status": 404,
+          "final": "https://whoknowsapro.com/business/command7",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://whoknowsapro.com/api/business-search?q=Command7",
+          "checkedAt": "2026-12-27T22:48:12+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/api/business-search?q=Command7"
+        }
+      ]
+    },
+    {
+      "name": "Rettig Auto Body",
+      "city": "daphne-al",
+      "category": "auto-body-collision",
+      "domain": "rettigautobody.com",
+      "checkedAt": "2026-12-27",
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": true,
+      "reasons": [
+        "duplicate_identity"
+      ],
+      "sourceUrls": [
+        "https://www.rettigautobody.com/",
+        "https://rettigcollision.com/daphne",
+        "https://rettigcollision.com/about"
+      ],
+      "note": "Both brands appeared as separate public cards for the same city. The Rettig Auto Body domain redirects to Rettig Collision Pros, whose matching city location identifies the same shop. Exclude the duplicate from distinct-business counts.",
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.rettigautobody.com/",
+          "checkedAt": "2026-12-27T22:56:29+00:00",
+          "status": 200,
+          "final": "https://rettigcollision.com/",
+          "title": "Rettig Collision Pros | Get Your Vehicle Repaired Today"
+        },
+        {
+          "url": "https://rettigcollision.com/daphne",
+          "checkedAt": "2026-12-27T22:50:17+00:00",
+          "status": 200,
+          "final": "https://rettigcollision.com/daphne",
+          "title": "Rettig Collision Pros - Daphne | Trusted Collision Repair  — Rettig Collision Pros"
+        },
+        {
+          "url": "https://rettigcollision.com/about",
+          "checkedAt": "2026-12-27T22:49:18+00:00",
+          "status": 200,
+          "final": "https://rettigcollision.com/about",
+          "title": "About | Trusted Auto Repair - Book Your Service — Rettig Collision Pros"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/daphne-al/auto-body-collision",
+          "checkedAt": "2026-12-27T22:50:17+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/daphne-al/auto-body-collision",
+          "title": "Auto body & collision in Daphne, AL | Who Knows a Pro?"
+        }
+      ]
+    },
+    {
+      "name": "Rettig Auto Body",
+      "city": "mobile-al",
+      "category": "auto-body-collision",
+      "domain": "rettigautobody.com",
+      "checkedAt": "2026-12-27",
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": true,
+      "reasons": [
+        "duplicate_identity"
+      ],
+      "sourceUrls": [
+        "https://www.rettigautobody.com/",
+        "https://rettigcollision.com/mobile",
+        "https://rettigcollision.com/about"
+      ],
+      "note": "Both brands appeared as separate public cards for the same city. The Rettig Auto Body domain redirects to Rettig Collision Pros, whose matching city location identifies the same shop. Exclude the duplicate from distinct-business counts.",
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.rettigautobody.com/",
+          "checkedAt": "2026-12-27T22:56:29+00:00",
+          "status": 200,
+          "final": "https://rettigcollision.com/",
+          "title": "Rettig Collision Pros | Get Your Vehicle Repaired Today"
+        },
+        {
+          "url": "https://rettigcollision.com/mobile",
+          "checkedAt": "2026-12-27T22:50:17+00:00",
+          "status": 200,
+          "final": "https://rettigcollision.com/mobile",
+          "title": "Rettig Collision Pros - Mobile | Trusted Collision Repair  — Rettig Collision Pros"
+        },
+        {
+          "url": "https://rettigcollision.com/about",
+          "checkedAt": "2026-12-27T22:49:18+00:00",
+          "status": 200,
+          "final": "https://rettigcollision.com/about",
+          "title": "About | Trusted Auto Repair - Book Your Service — Rettig Collision Pros"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/mobile-al/auto-body-collision",
+          "checkedAt": "2026-12-27T22:50:17+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/mobile-al/auto-body-collision",
+          "title": "Auto body & collision in Mobile, AL | Who Knows a Pro?"
+        }
+      ]
+    },
+    {
+      "name": "Dothan Overhead Door",
+      "city": "dothan-al",
+      "category": "garage-door-repair",
+      "domain": "dothanoverheaddoor.com",
+      "checkedAt": "2026-12-27",
+      "observedVisible": false,
+      "excludeFromQualifyingUpperBound": false,
+      "reasons": [
+        "existing_brand_policy_exclusion"
+      ],
+      "sourceUrls": [
+        "https://www.dothanoverheaddoor.com/"
+      ],
+      "note": "The domain is already explicitly excluded by the directory brand policy. It was omitted from this run’s eligible candidates.",
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.dothanoverheaddoor.com/",
+          "checkedAt": "2026-12-27T22:56:43+00:00",
+          "status": 200,
+          "final": "https://www.dothanoverheaddoor.com/",
+          "title": "Dothan Overhead Door, LLC | Garage Doors | Dothan, AL"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/business/dothan-overhead-door",
+          "checkedAt": "2026-12-27T23:02:46+00:00",
+          "status": 404,
+          "final": "https://whoknowsapro.com/business/dothan-overhead-door",
+          "error": "HTTP Error 404: Not Found"
+        }
+      ]
+    },
+    {
+      "name": "Wren’s Collision Centers",
+      "city": "gulf-breeze-fl",
+      "category": "auto-body-collision",
+      "domain": "wrenscollisioncenters.com",
+      "checkedAt": "2026-12-27",
+      "observedVisible": null,
+      "excludeFromQualifyingUpperBound": false,
+      "reasons": [],
+      "sourceUrls": [
+        "https://www.wrenscollisioncenters.com/",
+        "https://www.wrenscollisioncenters.com/gulf-breeze"
+      ],
+      "note": "Official brand information describes 18 locations across Alabama, Florida and Georgia and identifies the Gulf Breeze body shop. Evidence reviewed supports a regional brand.",
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.wrenscollisioncenters.com/",
+          "checkedAt": "2026-12-27T22:56:29+00:00",
+          "status": 200,
+          "final": "https://www.wrenscollisioncenters.com/",
+          "title": "Collision Repair | Wren's Collision Centers | Atlanta Metro"
+        },
+        {
+          "url": "https://www.wrenscollisioncenters.com/gulf-breeze",
+          "checkedAt": "2026-12-27T22:49:10+00:00",
+          "status": 200,
+          "final": "https://www.wrenscollisioncenters.com/gulf-breeze",
+          "title": "Collision Repair | Wren's Collision Centers | Gulf Breeze, FL"
+        }
+      ],
+      "latestPublicChecks": []
+    }
+  ]
+}
