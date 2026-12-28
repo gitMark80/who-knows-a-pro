@@ -91,6 +91,19 @@ export const leads = sqliteTable("leads", {
   index("idx_leads_routed_business").on(t.routedBusinessSlug, t.createdAt),
 ]);
 
+export const quoteNotices = sqliteTable('quote_notices', {
+  id: text('id').primaryKey(),
+  leadId: text('lead_id').notNull(),
+  businessSlug: text('business_slug').notNull(),
+  listingSlug: text('listing_slug').notNull(),
+  kind: text('kind').notNull(),
+  sentAt: integer('sent_at'),
+  clickedAt: integer('clicked_at'),
+}, (t) => [
+  uniqueIndex('idx_notice_recipient').on(t.leadId, t.businessSlug),
+  index('idx_notice_inbox').on(t.businessSlug, t.sentAt),
+]);
+
 export const featuredSlots = sqliteTable("featured_slots", {
   id: text("id").primaryKey(),
   region: text("region").notNull(),

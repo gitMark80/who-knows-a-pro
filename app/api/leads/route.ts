@@ -1,11 +1,14 @@
-import { NextResponse } from 'next/server';
+import { after, NextResponse } from 'next/server';
 import { activeRegions, visibleTrades as trades } from '@/data/catalog';
-import { config, getBusiness, isPublicDirectoryBusiness, sqlOne, sqlRun } from '@/db/runtime';
+import { config, getBusiness, isPublicDirectoryBusiness, listBusinesses, sqlOne, sqlRun } from '@/db/runtime';
+import { notifyListings } from '@/lib/quote-notices';
 import { getActiveFeaturedSlot } from '@/db/revenue';
 import { emailConfigured, escapeHtml, sendEmail } from '@/lib/email';
 import { PUBLIC_SITE_URL } from '@/lib/site-url';
 import { recordEvent } from '@/lib/analytics';
 import { clientIp, DAY, overLimit, requestCountry, sameOrigin, submittedTooFast, verifyTurnstile } from '@/lib/security';
+
+export const maxDuration = 120;
 
 const contactMethods = new Set(['email', 'phone', 'either']);
 
@@ -61,6 +64,8 @@ export async function POST(request: Request) {
     const slot = await getActiveFeaturedSlot(region, trade);
     const featuredBusiness = slot ? await getBusiness(slot.business_id) : null;
     const routed = Boolean(slot && featuredBusiness?.owner_email && isPublicDirectoryBusiness(featuredBusiness));
+    const listings = slot ? [] : await listBusinesses(region, trade);
+    if (!slot && !listings.length) return NextResponse.json({ error: 'This page has no listed businesses.' }, { status: 400 });
     const createdAt = Date.now();
     const leadId = crypto.randomUUID();
     const siteUrl = (config('SITE_URL') || PUBLIC_SITE_URL).replace(/\/$/, '');
@@ -105,6 +110,12 @@ export async function POST(request: Request) {
           }),
       );
     }
+    if (!slot) {
+      const notify = () => notifyListings(leadId, regionName, tradeName, listings)
+        .catch(() => { console.error('Quote notices unavailable for saved request', leadId); });
+      if (config('VERCEL_ENV') === 'production') after(notify);
+      else emailTasks.push(notify());
+    }
     await Promise.all(emailTasks);
     await recordEvent('quote_submitted', { region, trade, businessSlug: routed ? featuredBusiness?.main_slug || featuredBusiness?.slug || null : null, detail: routed ? 'routed' : 'unrouted', country });
     return NextResponse.json({ message: confirmation(routed), routed });
@@ -118,7 +129,7 @@ export async function POST(request: Request) {
 function confirmation(routed: boolean) {
   return routed
     ? 'Your request was sent to the featured business immediately. They can contact you using your preferred method; allow one to two business days, although a response is not guaranteed.'
-    : 'Your request is saved in the Who Knows a Pro admin queue because this page does not currently have a featured business. We will review it before any referral; response times vary.';
+    : 'We saved your request. Listed local businesses may respond once they verify their profiles. A response is not guaranteed.';
 }
 
 type LeadEmailInput = {

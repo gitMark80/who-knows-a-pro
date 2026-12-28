@@ -20,7 +20,7 @@ export default function PrivacyPage() {
         <p>Who Knows a Pro (“we,” “us”) is a local business directory operated by Restless Faith Media LLC. This policy explains what information we collect and how we use it.</p>
 
         <h2 className="text-xl font-black text-[#142c4c]">Information from people requesting quotes</h2>
-        <p>When you submit a quote request, we collect your name, email, phone number, ZIP code, a description of the job, and your preferred contact method. We share this information only with the Featured business on the page you submitted from, if one is active. If no Featured business is active, the request is held by us and is not sent to any other business. We do not sell your information and we do not send it to third-party lead networks.</p>
+        <p>When you submit a quote request, we collect your name, email, phone number, ZIP code, a description of the job, and your preferred contact method. An active Featured business receives the request directly. Otherwise we keep it in our admin queue and may notify multiple businesses on that page at verified public addresses. Notices contain the city and category only. Only notified businesses with a verified claim can view your details in their private dashboard. We record notice sends and visits through claim links. We do not sell your information and we do not send it to third-party lead networks.</p>
 
         <h2 className="text-xl font-black text-[#142c4c]">Information from business owners</h2>
         <p>When a business claims a profile or subscribes to a plan, we collect the contact details and profile content you provide, such as business name, description, logo, and photos. Payments are handled by Stripe. We never see or store your full card number.</p>

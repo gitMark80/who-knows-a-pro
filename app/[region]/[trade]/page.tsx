@@ -146,7 +146,7 @@ export default async function DirectoryPage({ params }: { params: Promise<{ regi
         </div>
       </section>
 
-      {featured ? <section className="mx-auto max-w-7xl px-5 pt-10 sm:px-8 sm:pt-12">
+      {businesses.length > 0 || featured ? <section className="mx-auto max-w-7xl px-5 pt-10 sm:px-8 sm:pt-12">
         <QuoteRequestForm region={region.slug} regionName={region.name} trade={trade.slug} tradeName={trade.name}/>
       </section> : null}
 
