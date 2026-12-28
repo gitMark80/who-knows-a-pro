@@ -1,5 +1,7 @@
 import { createClient, type Client, type InValue } from '@libsql/client';
 import { directorySeed } from '@/data/directory';
+import evidence from '@/data/profile-evidence.json';
+import { inProfilePilot } from '@/data/profile-pilot';
 import { additiveColumns, schemaStatements } from '@/db/setup';
 import { isExcludedWebsite } from '@/data/excluded-businesses';
 
@@ -51,13 +53,18 @@ export function isPublicDirectoryBusiness(business: Pick<Business, 'approved' | 
   return !isExcludedWebsite(business.website, business.trade);
 }
 
+type SourcedValue = { value: string; url: string };
+const details: Record<string, { website: string; phone?: SourcedValue; address?: SourcedValue; service_area?: SourcedValue }> = evidence;
+
 function publicBusiness(seed: (typeof directorySeed)[number]): Business {
+  const row = inProfilePilot(seed) ? details[seed.mainSlug] : undefined;
+  const verified = row?.website === seed.website ? row : undefined;
   return {
     ...seed,
     main_slug: seed.mainSlug,
-    phone: null,
-    address: null,
-    service_area: null,
+    phone: verified?.phone?.value ?? null,
+    address: verified?.address?.value ?? null,
+    service_area: verified?.service_area?.value ?? null,
     hours: null,
     specialties: null,
     year_founded: null,
@@ -187,6 +194,10 @@ function canonicalSlug(business: Pick<Business, 'main_slug' | 'slug'>) {
 function mergeBusiness(base: Business, override?: Business | null): Business {
   if (!override) return base;
   const merged = { ...base };
+  // Owner-managed blanks are deliberate. Never reattach old evidence to a different website.
+  if (override.owner_email || override.website !== base.website) {
+    merged.phone = merged.address = merged.service_area = null;
+  }
   for (const key of overlayKeys) {
     const value = override[key];
     if (value !== null && value !== undefined) {
