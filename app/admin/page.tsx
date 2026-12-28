@@ -52,7 +52,30 @@ export default async function AdminPage({ searchParams }: { searchParams: Promis
       <div className="mt-6 overflow-x-auto"><table className="min-w-[1000px] w-full text-left text-sm"><thead><tr className="border-b text-xs uppercase tracking-wider text-slate-500"><th className="px-3 py-3">Submitted</th><th className="px-3 py-3">Customer</th><th className="px-3 py-3">Page</th><th className="px-3 py-3">Job</th><th className="px-3 py-3">Routing</th></tr></thead><tbody>{leads.map((lead) => <tr key={lead.id} className="border-b border-slate-100 align-top"><td className="px-3 py-4 whitespace-nowrap">{new Date(lead.created_at).toLocaleString()}</td><td className="px-3 py-4"><strong>{lead.name}</strong><br/><a className="text-blue-700 underline" href={`mailto:${lead.email}`}>{lead.email}</a><br/><a className="text-blue-700 underline" href={`tel:${lead.phone}`}>{lead.phone}</a><br/>ZIP {lead.zip} · {lead.preferred_contact_method}</td><td className="px-3 py-4">{tradeName(lead.trade)}<br/>{regionName(lead.region)}</td><td className="max-w-sm px-3 py-4 whitespace-pre-wrap">{lead.job_description}</td><td className="px-3 py-4">{lead.routed ? <span className="font-bold text-emerald-700">Routed to {lead.routed_business_slug}</span> : <span className="font-bold text-amber-700">Unsold</span>}<br/><span className="text-xs text-slate-500">Owner email: {lead.owner_notification_status}<br/>Business email: {lead.business_notification_status}</span></td></tr>)}{!leads.length ? <tr><td colSpan={5} className="px-3 py-8 text-center text-slate-500">No leads match these filters.</td></tr> : null}</tbody></table></div>
     </section>
 
-    <section className="mt-8 rounded-3xl border border-slate-200 bg-white p-6"><h2 className="text-xl font-black">Lead volume by page — last 30 days</h2><div className="mt-5 grid gap-3 md:grid-cols-2 lg:grid-cols-3">{pageCounts.map((item) => <div key={`${item.region}|${item.trade}`} className="rounded-xl border border-slate-200 p-4"><p className="font-extrabold text-[#142c4c]">{tradeName(item.trade)} in {regionName(item.region)}</p><p className="mt-2 text-sm text-slate-600">{item.count} total · {item.unsold_count} unsold</p></div>)}{!pageCounts.length ? <p className="text-sm text-slate-500">No quote requests in the last 30 days.</p> : null}</div></section>
+    <section className="mt-8 rounded-3xl border border-slate-200 bg-white p-6">
+      <h2 className="text-xl font-black">Quote demand by page · last 30 days</h2>
+      <p className="mt-2 text-sm text-slate-600">Open spots appear first, ranked by requests. Held spots are reserved for checkout or payment recovery.</p>
+      <div className="mt-5 overflow-x-auto">
+        <table className="w-full min-w-[740px] text-right text-sm tabular-nums">
+          <caption className="sr-only">Pages with requests in the last 30 days and current Featured status</caption>
+          <thead><tr className="border-b text-slate-600">
+            <th scope="col" className="py-3 text-left">City and category</th>
+            <th scope="col">Requests</th><th scope="col">Unrouted</th><th scope="col">Featured now</th>
+            <th scope="col">Notices sent</th><th scope="col">Clicked</th>
+          </tr></thead>
+          <tbody className="divide-y divide-slate-100">{pageCounts.map(item =>
+            <tr key={item.region + '|' + item.trade}>
+              <th scope="row" className="py-3 text-left"><a className="text-[#142c4c] underline underline-offset-4" href={`/admin?region=${encodeURIComponent(item.region)}&trade=${encodeURIComponent(item.trade)}`}>{regionName(item.region)} · {tradeName(item.trade)}</a></th>
+              <td>{item.count}</td><td>{item.unsold_count}</td>
+              <td className={item.featured === 'Open' ? 'font-bold text-emerald-800' : ''}>{item.featured}</td>
+              <td>{item.sent}</td><td>{item.clicked}</td>
+            </tr>)}
+            {!pageCounts.length && <tr><td colSpan={6} className="py-6 text-center text-slate-500">No quote requests in the last 30 days.</td></tr>}
+          </tbody>
+        </table>
+      </div>
+      <p className="mt-4 text-xs leading-5 text-slate-500">Sent counts claim notices accepted by the email provider for these requests. Clicked counts each notice once when its claim link is visited. Automated visits may be included. Select a page to filter the lead list.</p>
+    </section>
 
     <section id="claim-reviews" className="mt-8"><h2 className="text-2xl font-black text-[#142c4c]">Business claims awaiting review</h2><div className="mt-5 space-y-4">{claims.length ? claims.map((claim) => <article key={claim.id} className="rounded-2xl border border-slate-200 bg-white p-5"><h3 className="text-lg font-black">{claim.business_name}</h3><p className="mt-1 text-sm">{claim.contact_name} · {claim.email}</p><a className="mt-2 block text-sm text-blue-700 underline" href={claim.website} target="_blank" rel="noopener noreferrer">{claim.website}</a><p className="mt-3 text-sm text-slate-600">{claim.note || 'No note supplied.'}</p><form action={`/api/admin/claims/${claim.id}/approve`} method="post"><button className="mt-4 rounded-lg bg-[#142c4c] px-4 py-2 font-bold text-white">Approve and email access link</button></form></article>) : <p className="rounded-xl bg-white p-5 text-slate-500">No claims need review.</p>}</div></section>
   </div></main><Footer/></>;

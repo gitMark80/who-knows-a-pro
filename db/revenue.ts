@@ -313,13 +313,31 @@ export async function countPageLeadsLast30Days(region: string, trade: string) {
   return Number(row?.count ?? 0);
 }
 
-export async function listLeadPageCountsLast30Days() {
-  return sqlAll<{ region: string; trade: string; count: number; unsold_count: number }>(
-    `SELECT region,trade,COUNT(*) AS count,
-       SUM(CASE WHEN routed = 0 THEN 1 ELSE 0 END) AS unsold_count
-     FROM leads WHERE created_at >= ?
-     GROUP BY region,trade ORDER BY count DESC,region,trade`,
-    [Date.now() - 30 * 86_400_000],
+export async function listLeadPageCountsLast30Days(now = Date.now()) {
+  // Aggregate notices per request first. An email fan-out must never multiply demand.
+  return sqlAll<{
+    region: string; trade: string; count: number; unsold_count: number;
+    featured: 'Active' | 'Held' | 'Open'; sent: number; clicked: number;
+  }>(
+    `WITH recent AS (
+       SELECT id, region, trade, routed FROM leads WHERE created_at BETWEEN ? AND ?
+     ), notices AS (
+       SELECT n.lead_id, COUNT(*) AS sent, COUNT(n.clicked_at) AS clicked
+       FROM recent r JOIN quote_notices n ON n.lead_id=r.id
+       WHERE n.kind='claim' AND n.sent_at IS NOT NULL
+       GROUP BY n.lead_id
+     )
+     SELECT r.region, r.trade, COUNT(*) AS count, SUM(1-r.routed) AS unsold_count,
+       CASE WHEN f.status='active' THEN 'Active'
+         WHEN f.status='past_due' OR (f.status='pending' AND
+           (f.stripe_checkout_session_id IS NOT NULL OR f.reserved_until>?)) THEN 'Held'
+         ELSE 'Open' END AS featured,
+       COALESCE(SUM(n.sent),0) AS sent, COALESCE(SUM(n.clicked),0) AS clicked
+     FROM recent r LEFT JOIN notices n ON n.lead_id=r.id
+       LEFT JOIN featured_slots f ON f.region=r.region AND f.trade=r.trade
+     GROUP BY r.region,r.trade
+     ORDER BY (featured='Open') DESC, count DESC, clicked DESC, r.region, r.trade`,
+    [now - 30 * 86_400_000, now, now],
   );
 }
 
