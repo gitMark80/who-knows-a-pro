@@ -88,7 +88,7 @@ export default async function BusinessPage({ params, searchParams }: PageProps) 
 
   return <>
     <ProfileViewTracker slug={business.main_slug}/>
-    <JsonLd id="business-profile" data={businessStructuredJsonLd(business)}/>
+    {isBusinessProfileIndexable(business) && <JsonLd id="business-profile" data={businessStructuredJsonLd(business)}/>}
     <JsonLd id="business-breadcrumbs" data={breadcrumbJsonLd}/>
     <Header/>
     <main className="bg-[#f5f7fa]">

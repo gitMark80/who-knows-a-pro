@@ -1,3 +1,4 @@
+import { isBusinessProfileIndexable } from '@/lib/business-profile';
 import { createClient, type Client, type InValue } from '@libsql/client';
 import { directorySeed } from '@/data/directory';
 import evidence from '@/data/profile-evidence.json';
@@ -352,33 +353,27 @@ export async function listBusinessSlugs(): Promise<{ slug: string; updated_at: n
   return [...slugs].map(([slug, updated_at]) => ({ slug, updated_at })).sort((a, b) => a.slug.localeCompare(b.slug));
 }
 
-/**
- * Business profiles with real, owner-supplied detail. Unclaimed seed listings carry only a name and
- * website, so their profile pages are near-empty and stay out of the sitemap (and are noindexed)
- * until an owner adds details. Mirrors isBusinessProfileIndexable in lib/business-profile.ts.
- */
+// Group once to apply the same placement merge and indexability test as the profile page.
 export async function listIndexableBusinessSlugs(): Promise<{ slug: string; updated_at: number }[]> {
-  const slugs = new Map<string, number>();
-  for (const business of publicDirectory) {
-    if (business.summary.trim()) slugs.set(canonicalSlug(business), STATIC_UPDATED_AT);
+  const groups = new Map<string, { seeds: Business[]; rows: Business[] }>();
+  function add(business: Business, type: 'seeds' | 'rows') {
+    if (!isPublicDirectoryBusiness(business)) return;
+    const slug = canonicalSlug(business);
+    const group = groups.get(slug) ?? { seeds: [], rows: [] };
+    group[type].push(business);
+    groups.set(slug, group);
   }
-  if (!databaseConfigured()) return [...slugs].map(([slug, updated_at]) => ({ slug, updated_at }));
-  const rows = await sqlAll<{ slug: string; website: string; trade: string; updated_at: number }>(
-    `SELECT COALESCE(main_slug, slug) AS slug, website, trade, MAX(updated_at) AS updated_at
-     FROM businesses
-     WHERE approved = 1 AND is_test = 0 AND (
-       TRIM(COALESCE(summary,'')) <> '' OR TRIM(COALESCE(phone,'')) <> '' OR TRIM(COALESCE(address,'')) <> ''
-       OR TRIM(COALESCE(service_area,'')) <> '' OR TRIM(COALESCE(hours,'')) <> '' OR TRIM(COALESCE(specialties,'')) <> ''
-       OR year_founded IS NOT NULL OR TRIM(COALESCE(license_number,'')) <> '' OR TRIM(COALESCE(logo_url,'')) <> ''
-       OR COALESCE(photo_urls,'[]') NOT IN ('','[]')
-     )
-     GROUP BY COALESCE(main_slug, slug), website, trade
-     ORDER BY slug`,
-  );
-  for (const row of rows) {
-    if (!isExcludedWebsite(row.website, row.trade)) slugs.set(row.slug, Math.max(slugs.get(row.slug) ?? 0, row.updated_at));
+  for (const seed of publicDirectory) add(seed, 'seeds');
+  if (databaseConfigured()) {
+    const rows = await sqlAll<Business>('SELECT * FROM businesses WHERE approved = 1 AND is_test = 0 ORDER BY owner_email IS NOT NULL DESC, updated_at DESC');
+    for (const row of rows) add(row, 'rows');
   }
-  return [...slugs].map(([slug, updated_at]) => ({ slug, updated_at })).sort((a, b) => a.slug.localeCompare(b.slug));
+  const result = [];
+  for (const [slug, { seeds, rows }] of groups) {
+    const profile = combineProfile(slug, seeds, rows);
+    if (profile && isBusinessProfileIndexable(profile)) result.push({ slug, updated_at: profile.updated_at });
+  }
+  return result.sort((a, b) => a.slug.localeCompare(b.slug));
 }
 
 export async function listDirectoryPairCounts(): Promise<{ region: string; trade: string; count: number }[]> {
@@ -541,6 +536,13 @@ export async function getBusinessProfile(slug: string, options: { includeExclude
     try { databaseRows = await sqlAll<Business>('SELECT * FROM businesses WHERE COALESCE(main_slug,slug) = ? ORDER BY owner_email IS NOT NULL DESC, updated_at DESC', [mainSlug]); } catch {}
   }
   if (!options.includeExcluded) databaseRows = databaseRows.filter(isPublicDirectoryBusiness);
+  const profile = combineProfile(mainSlug, staticPlacements, databaseRows);
+  if (!profile) return null;
+  const legacy = direct.slug === slug && mainSlug !== slug;
+  return { profile: (await withFounding([profile]))[0], legacy };
+}
+
+function combineProfile(mainSlug: string, staticPlacements: Business[], databaseRows: Business[]) {
   const override = bestOverride(databaseRows);
   const placements = staticPlacements.map((business) => mergeBusiness(business, override));
   for (const row of databaseRows) {
@@ -574,8 +576,7 @@ export async function getBusinessProfile(slug: string, options: { includeExclude
     trades: [...new Set(placements.map((business) => business.trade))],
     placements,
   };
-  const legacy = direct.slug === slug && mainSlug !== slug;
-  return { profile: (await withFounding([profile]))[0], legacy };
+  return profile;
 }
 
 export async function sha256(text: string): Promise<string> {
