@@ -1,0 +1,395 @@
+{
+  "baselineCommit": "7d7f76212945f0ebe9199cd3c2f0623bd1a6b899",
+  "checkedAt": "2026-12-28T05:05:31+00:00",
+  "previousLedger": "historical-flags-fill1000il-2026-12-27.json",
+  "mergeRule": "Merge by normalized business name, city, category and domain; use the most recent supported observations.",
+  "flags": [
+    {
+      "name": "Retail Fix It",
+      "city": null,
+      "category": null,
+      "domain": "retailfixit.com",
+      "checkedAt": "2026-12-27",
+      "observedVisible": false,
+      "excludeFromQualifyingUpperBound": false,
+      "newFlag": false,
+      "reasons": [
+        "unsupported_residential_service",
+        "incorrect_category",
+        "unsupported_geography",
+        "intermediary_status"
+      ],
+      "sourceUrls": [
+        "https://retailfixit.com/"
+      ],
+      "note": "The official site describes facility maintenance through a provider network. No qualifying local residential locksmith service was established. Tested profile returned 404 and exact public directory search was empty.",
+      "latestOfficialChecks": [
+        {
+          "url": "https://retailfixit.com/",
+          "checkedAt": "2026-12-28T04:48:03+00:00",
+          "status": 200,
+          "final": "https://retailfixit.com/",
+          "title": "Retail Fix It | Facility Maintenance"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/business/retail-fix-it",
+          "checkedAt": "2026-12-28T04:55:52+00:00",
+          "status": 404,
+          "final": "https://whoknowsapro.com/business/retail-fix-it",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://whoknowsapro.com/api/business-search?q=Retail+Fix+It",
+          "checkedAt": "2026-12-28T04:55:52+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/api/business-search?q=Retail+Fix+It"
+        }
+      ]
+    },
+    {
+      "name": "Command7",
+      "city": null,
+      "category": null,
+      "domain": "command7.com",
+      "checkedAt": "2026-12-27",
+      "observedVisible": false,
+      "excludeFromQualifyingUpperBound": false,
+      "newFlag": false,
+      "reasons": [
+        "unsupported_residential_service",
+        "incorrect_category",
+        "unsupported_geography",
+        "intermediary_status"
+      ],
+      "sourceUrls": [
+        "https://command7.com/"
+      ],
+      "note": "The official site describes facility maintenance through a provider network. No qualifying local residential locksmith service was established. Tested profile returned 404 and exact public directory search was empty.",
+      "latestOfficialChecks": [
+        {
+          "url": "https://command7.com/",
+          "checkedAt": "2026-12-28T04:48:03+00:00",
+          "status": 200,
+          "final": "https://www.command7.com/",
+          "title": "National Building Maintenance Facility Services | Command7"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/business/command7",
+          "checkedAt": "2026-12-28T04:48:03+00:00",
+          "status": 404,
+          "final": "https://whoknowsapro.com/business/command7",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://whoknowsapro.com/api/business-search?q=Command7",
+          "checkedAt": "2026-12-28T04:48:03+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/api/business-search?q=Command7"
+        }
+      ]
+    },
+    {
+      "name": "Birmingham Elite Concrete",
+      "city": "birmingham-al",
+      "category": "concrete",
+      "domain": "birminghameliteconcrete.com",
+      "checkedAt": "2026-12-27",
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "newFlag": true,
+      "reasons": [
+        "website_recheck_blocked"
+      ],
+      "sourceUrls": [
+        "https://www.birminghameliteconcrete.com/"
+      ],
+      "note": "The official web origin returned HTTP 503 in repeated checks.",
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.birminghameliteconcrete.com/",
+          "checkedAt": "2026-12-28T04:55:52+00:00",
+          "status": 503,
+          "final": "https://www.birminghameliteconcrete.com/",
+          "error": "HTTP Error 503: Service Unavailable"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/birmingham-al/concrete",
+          "checkedAt": "2026-12-28T04:59:29+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/birmingham-al/concrete",
+          "title": "Concrete & driveways in Birmingham, AL | Who Knows a Pro?"
+        }
+      ]
+    },
+    {
+      "name": "Purvis Appliance Repair LLC",
+      "city": "crestview-fl",
+      "category": "appliance-repair",
+      "domain": "purvisappliancerepair.com",
+      "checkedAt": "2026-12-27",
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": true,
+      "newFlag": true,
+      "reasons": [
+        "invalid_official_website"
+      ],
+      "sourceUrls": [
+        "https://purvisappliancerepair.com/",
+        "https://purvisappliancerepair.com/lander"
+      ],
+      "note": "The listed domain redirects in-page to /lander, which loads a domain-parking application and contains no business content. A valid replacement has not been verified.",
+      "latestOfficialChecks": [
+        {
+          "url": "https://purvisappliancerepair.com/",
+          "checkedAt": "2026-12-28T04:56:37+00:00",
+          "status": 200,
+          "final": "https://purvisappliancerepair.com/",
+          "title": ""
+        },
+        {
+          "url": "https://purvisappliancerepair.com/lander",
+          "checkedAt": "2026-12-28T05:04:22+00:00",
+          "status": 200,
+          "final": "https://purvisappliancerepair.com/lander",
+          "title": ""
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/crestview-fl/appliance-repair",
+          "checkedAt": "2026-12-28T04:59:29+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/crestview-fl/appliance-repair",
+          "title": "Appliance repair in Crestview, FL | Who Knows a Pro?"
+        }
+      ]
+    },
+    {
+      "name": "Rainbow Rain Gutters",
+      "city": "biloxi-ms",
+      "category": "gutters",
+      "domain": "rainbowraingutters.com",
+      "checkedAt": "2026-12-27",
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": true,
+      "newFlag": false,
+      "reasons": [
+        "invalid_official_website"
+      ],
+      "sourceUrls": [
+        "https://www.rainbowraingutters.com/",
+        "https://www.rainbowraingutters.com/about"
+      ],
+      "note": "The root and about page on the baseline website returned HTTP 404, and no current official replacement was identified. Cached text from an earlier crawl does not resolve the current link failure.",
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.rainbowraingutters.com/",
+          "checkedAt": "2026-12-28T05:02:19+00:00",
+          "status": 404,
+          "final": "https://www.rainbowraingutters.com/",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://www.rainbowraingutters.com/about",
+          "checkedAt": "2026-12-28T05:00:39+00:00",
+          "status": 404,
+          "final": "https://www.rainbowraingutters.com/about",
+          "error": "HTTP Error 404: Not Found"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/biloxi-ms/gutters",
+          "checkedAt": "2026-12-28T05:02:19+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/biloxi-ms/gutters",
+          "title": "Gutters in Biloxi, MS | Who Knows a Pro?"
+        }
+      ]
+    },
+    {
+      "name": "Rainbow Rain Gutters",
+      "city": "biloxi-ms",
+      "category": "screen-enclosures-pool-cages",
+      "domain": "rainbowraingutters.com",
+      "checkedAt": "2026-12-27",
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": true,
+      "newFlag": true,
+      "reasons": [
+        "invalid_official_website"
+      ],
+      "sourceUrls": [
+        "https://www.rainbowraingutters.com/",
+        "https://www.rainbowraingutters.com/about"
+      ],
+      "note": "The root and about page on the baseline website returned HTTP 404, and no current official replacement was identified. Cached text from an earlier crawl does not resolve the current link failure.",
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.rainbowraingutters.com/",
+          "checkedAt": "2026-12-28T05:02:19+00:00",
+          "status": 404,
+          "final": "https://www.rainbowraingutters.com/",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://www.rainbowraingutters.com/about",
+          "checkedAt": "2026-12-28T05:00:39+00:00",
+          "status": 404,
+          "final": "https://www.rainbowraingutters.com/about",
+          "error": "HTTP Error 404: Not Found"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/biloxi-ms/screen-enclosures-pool-cages",
+          "checkedAt": "2026-12-28T05:02:19+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/biloxi-ms/screen-enclosures-pool-cages",
+          "title": "Screen enclosures & pool cages in Biloxi, MS | Who Knows a Pro?"
+        }
+      ]
+    },
+    {
+      "name": "Rainbow Rain Gutters",
+      "city": "gulfport-ms",
+      "category": "gutters",
+      "domain": "rainbowraingutters.com",
+      "checkedAt": "2026-12-27",
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": true,
+      "newFlag": false,
+      "reasons": [
+        "invalid_official_website"
+      ],
+      "sourceUrls": [
+        "https://www.rainbowraingutters.com/",
+        "https://www.rainbowraingutters.com/about"
+      ],
+      "note": "The root and about page on the baseline website returned HTTP 404, and no current official replacement was identified. Cached text from an earlier crawl does not resolve the current link failure.",
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.rainbowraingutters.com/",
+          "checkedAt": "2026-12-28T05:02:19+00:00",
+          "status": 404,
+          "final": "https://www.rainbowraingutters.com/",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://www.rainbowraingutters.com/about",
+          "checkedAt": "2026-12-28T05:00:39+00:00",
+          "status": 404,
+          "final": "https://www.rainbowraingutters.com/about",
+          "error": "HTTP Error 404: Not Found"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/gulfport-ms/gutters",
+          "checkedAt": "2026-12-28T05:02:19+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/gulfport-ms/gutters",
+          "title": "Gutters in Gulfport, MS | Who Knows a Pro?"
+        }
+      ]
+    },
+    {
+      "name": "Rainbow Rain Gutters",
+      "city": "gulfport-ms",
+      "category": "screen-enclosures-pool-cages",
+      "domain": "rainbowraingutters.com",
+      "checkedAt": "2026-12-27",
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": true,
+      "newFlag": true,
+      "reasons": [
+        "invalid_official_website"
+      ],
+      "sourceUrls": [
+        "https://www.rainbowraingutters.com/",
+        "https://www.rainbowraingutters.com/about"
+      ],
+      "note": "The root and about page on the baseline website returned HTTP 404, and no current official replacement was identified. Cached text from an earlier crawl does not resolve the current link failure.",
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.rainbowraingutters.com/",
+          "checkedAt": "2026-12-28T05:02:19+00:00",
+          "status": 404,
+          "final": "https://www.rainbowraingutters.com/",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://www.rainbowraingutters.com/about",
+          "checkedAt": "2026-12-28T05:00:39+00:00",
+          "status": 404,
+          "final": "https://www.rainbowraingutters.com/about",
+          "error": "HTTP Error 404: Not Found"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/gulfport-ms/screen-enclosures-pool-cages",
+          "checkedAt": "2026-12-28T05:02:19+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/gulfport-ms/screen-enclosures-pool-cages",
+          "title": "Screen enclosures & pool cages in Gulfport, MS | Who Knows a Pro?"
+        }
+      ]
+    },
+    {
+      "name": "Rogan’s Pro Appliance Repair",
+      "city": "panama-city-fl",
+      "category": "pool-service",
+      "domain": "rogansproappliance.com",
+      "checkedAt": "2026-12-27",
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "newFlag": false,
+      "reasons": [
+        "service_availability_pending"
+      ],
+      "sourceUrls": [
+        "https://www.rogansproappliance.com/",
+        "https://www.rogansproappliance.com/pool-launch-list"
+      ],
+      "note": "The pool-specific page advertises weekly and biweekly home pool cleaning and explicitly names Panama City. It still solicits a launch-list signup and gives an undated July start. Confirm current route availability before counting the historical placement.",
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.rogansproappliance.com/",
+          "checkedAt": "2026-12-28T04:55:52+00:00",
+          "status": 200,
+          "final": "https://www.rogansproappliance.com/",
+          "title": "Appliance Repair in the Florida Panhandle."
+        },
+        {
+          "url": "https://www.rogansproappliance.com/pool-launch-list",
+          "checkedAt": "2026-12-28T04:56:31+00:00",
+          "status": 200,
+          "final": "https://www.rogansproappliance.com/pool-launch-list",
+          "title": "Pool Launch List! | Rogan's Pro Appliance Repair"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/panama-city-fl/pool-service",
+          "checkedAt": "2026-12-28T04:55:52+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/panama-city-fl/pool-service",
+          "title": "Pool service in Panama City, FL | Who Knows a Pro?"
+        },
+        {
+          "url": "https://whoknowsapro.com/api/business-search?q=Rogan%27s+Pro+Appliance+Repair",
+          "checkedAt": "2026-12-28T04:55:52+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/api/business-search?q=Rogan%27s+Pro+Appliance+Repair"
+        }
+      ]
+    }
+  ]
+}
