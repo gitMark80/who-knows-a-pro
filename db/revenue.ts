@@ -83,6 +83,23 @@ export async function pageHasUnavailableFeaturedSlot(region: string, trade: stri
   return Boolean(slot);
 }
 
+// Subscription history survives slot release. A checkout that expired before
+// activation does not use up the offer. Check again while holding the page lock.
+export async function firstFeaturedOnPage(region: string, trade: string) {
+  const prior = await sqlOne<{ id: string }>(
+    `SELECT id FROM subscriptions WHERE plan = 'featured'
+       AND featured_region = ? AND featured_trade = ?
+       AND status NOT IN ('incomplete', 'incomplete_expired') LIMIT 1`,
+    [region, trade],
+  );
+  return !prior;
+}
+
+export async function featuredAvailability(region: string, trade: string) {
+  if (await pageHasUnavailableFeaturedSlot(region, trade)) return 'taken';
+  return await firstFeaturedOnPage(region, trade) ? 'founding' : 'standard';
+}
+
 export async function reserveFeaturedSlot(input: { region: string; trade: string; businessId: string; businessSlug: string }) {
   const now = Date.now();
   const id = crypto.randomUUID();
