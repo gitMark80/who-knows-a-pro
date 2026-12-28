@@ -1,0 +1,436 @@
+{
+  "baselineCommit": "7c54903e56ebf12ae64354758a7c3c0687db1bf0",
+  "checkedAt": "2026-12-28T23:10:26+00:00",
+  "previousLedger": "historical-flags-fill1000io-2026-12-28.json",
+  "mergeRule": "Merge by normalized business name, city, category and official domain. Keep the latest evidence and visibility observation.",
+  "flags": [
+    {
+      "name": "Retail Fix It",
+      "city": null,
+      "category": null,
+      "domain": "retailfixit.com",
+      "reasons": [
+        "unsupported_residential_service",
+        "incorrect_category",
+        "unsupported_geography",
+        "intermediary_status"
+      ],
+      "note": "The official website markets national facilities maintenance for multi-location businesses. It does not support a local household locksmith placement.",
+      "checkedAt": "2026-12-28",
+      "newFlag": false,
+      "observedVisible": false,
+      "excludeFromQualifyingUpperBound": false,
+      "sourceUrls": [
+        "https://retailfixit.com/"
+      ],
+      "latestOfficialChecks": [
+        {
+          "url": "https://retailfixit.com/",
+          "checkedAt": "2026-12-28T22:55:53+00:00",
+          "status": 200,
+          "final": "https://retailfixit.com/",
+          "title": "Retail Fix It | Facility Maintenance"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/business/retail-fix-it",
+          "checkedAt": "2026-12-28T22:55:53+00:00",
+          "status": 404,
+          "final": "https://whoknowsapro.com/business/retail-fix-it",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://whoknowsapro.com/api/business-search?q=Retail+Fix+It",
+          "checkedAt": "2026-12-28T22:55:53+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/api/business-search?q=Retail+Fix+It",
+          "name": "Retail Fix It",
+          "exactMatches": []
+        }
+      ]
+    },
+    {
+      "name": "Command7",
+      "city": null,
+      "category": null,
+      "domain": "command7.com",
+      "reasons": [
+        "unsupported_residential_service",
+        "incorrect_category",
+        "unsupported_geography",
+        "intermediary_status"
+      ],
+      "note": "The official website markets national facilities maintenance for multi-location businesses. It does not support a local household locksmith placement.",
+      "checkedAt": "2026-12-28",
+      "newFlag": false,
+      "observedVisible": false,
+      "excludeFromQualifyingUpperBound": false,
+      "sourceUrls": [
+        "https://www.command7.com/"
+      ],
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.command7.com/",
+          "checkedAt": "2026-12-28T22:55:53+00:00",
+          "status": 200,
+          "final": "https://www.command7.com/",
+          "title": "National Building Maintenance Facility Services | Command7"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/business/command7",
+          "checkedAt": "2026-12-28T22:55:53+00:00",
+          "status": 404,
+          "final": "https://whoknowsapro.com/business/command7",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://whoknowsapro.com/api/business-search?q=Command7",
+          "checkedAt": "2026-12-28T22:55:53+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/api/business-search?q=Command7",
+          "name": "Command7",
+          "exactMatches": []
+        }
+      ]
+    },
+    {
+      "name": "C&D Industrial Maintenance",
+      "city": "atlanta-ga",
+      "category": "garage-door-repair",
+      "domain": "cdindmaint.com",
+      "checkedAt": "2026-12-28",
+      "newFlag": false,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "reasons": [
+        "unsupported_geography"
+      ],
+      "note": "The operator describes actual home garage door work and Florida residential projects. The broad multi-state list on its official site specifically describes industrial facilities. This check did not identify city-specific homeowner coverage for this placement.",
+      "sourceUrls": [
+        "https://www.cdindmaint.com/residential-garage-doors",
+        "https://www.cdindmaint.com/areas-served"
+      ],
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.cdindmaint.com/residential-garage-doors",
+          "checkedAt": "2026-12-28T23:01:15+00:00",
+          "status": 200,
+          "final": "https://www.cdindmaint.com/residential-garage-doors",
+          "title": "Residential Garage Door Repair & Installation | C&D Industrial Maintenance"
+        },
+        {
+          "url": "https://www.cdindmaint.com/areas-served",
+          "checkedAt": "2026-12-28T23:00:47+00:00",
+          "status": 200,
+          "final": "https://www.cdindmaint.com/areas-served",
+          "title": "Our Service Areas in AL, FL, GA, NC, USA | C&D Industrial Maintenance"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/atlanta-ga/garage-door-repair",
+          "checkedAt": "2026-12-28T23:00:47+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/atlanta-ga/garage-door-repair",
+          "title": "Garage door repair in Atlanta, GA | Who Knows a Pro?"
+        },
+        {
+          "url": "https://whoknowsapro.com/business/c-d-industrial-maintenance?region=atlanta-ga&trade=garage-door-repair",
+          "name": "C&D Industrial Maintenance"
+        }
+      ]
+    },
+    {
+      "name": "C&D Industrial Maintenance",
+      "city": "mobile-al",
+      "category": "garage-door-repair",
+      "domain": "cdindmaint.com",
+      "checkedAt": "2026-12-28",
+      "newFlag": false,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "reasons": [
+        "unsupported_geography"
+      ],
+      "note": "The operator describes actual home garage door work and Florida residential projects. The broad multi-state list on its official site specifically describes industrial facilities. This check did not identify city-specific homeowner coverage for this placement.",
+      "sourceUrls": [
+        "https://www.cdindmaint.com/residential-garage-doors",
+        "https://www.cdindmaint.com/areas-served"
+      ],
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.cdindmaint.com/residential-garage-doors",
+          "checkedAt": "2026-12-28T23:01:15+00:00",
+          "status": 200,
+          "final": "https://www.cdindmaint.com/residential-garage-doors",
+          "title": "Residential Garage Door Repair & Installation | C&D Industrial Maintenance"
+        },
+        {
+          "url": "https://www.cdindmaint.com/areas-served",
+          "checkedAt": "2026-12-28T23:00:47+00:00",
+          "status": 200,
+          "final": "https://www.cdindmaint.com/areas-served",
+          "title": "Our Service Areas in AL, FL, GA, NC, USA | C&D Industrial Maintenance"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/mobile-al/garage-door-repair",
+          "checkedAt": "2026-12-28T23:00:47+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/mobile-al/garage-door-repair",
+          "title": "Garage door repair in Mobile, AL | Who Knows a Pro?"
+        },
+        {
+          "url": "https://whoknowsapro.com/business/c-d-industrial-maintenance?region=mobile-al&trade=garage-door-repair",
+          "name": "C&D Industrial Maintenance"
+        }
+      ]
+    },
+    {
+      "name": "C&D Industrial Maintenance",
+      "city": "tallahassee-fl",
+      "category": "garage-door-repair",
+      "domain": "cdindmaint.com",
+      "checkedAt": "2026-12-28",
+      "newFlag": false,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "reasons": [
+        "unsupported_geography"
+      ],
+      "note": "The operator describes actual home garage door work and Florida residential projects. The broad multi-state list on its official site specifically describes industrial facilities. This check did not identify city-specific homeowner coverage for this placement.",
+      "sourceUrls": [
+        "https://www.cdindmaint.com/residential-garage-doors",
+        "https://www.cdindmaint.com/areas-served"
+      ],
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.cdindmaint.com/residential-garage-doors",
+          "checkedAt": "2026-12-28T23:01:15+00:00",
+          "status": 200,
+          "final": "https://www.cdindmaint.com/residential-garage-doors",
+          "title": "Residential Garage Door Repair & Installation | C&D Industrial Maintenance"
+        },
+        {
+          "url": "https://www.cdindmaint.com/areas-served",
+          "checkedAt": "2026-12-28T23:00:47+00:00",
+          "status": 200,
+          "final": "https://www.cdindmaint.com/areas-served",
+          "title": "Our Service Areas in AL, FL, GA, NC, USA | C&D Industrial Maintenance"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/tallahassee-fl/garage-door-repair",
+          "checkedAt": "2026-12-28T23:00:47+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/tallahassee-fl/garage-door-repair",
+          "title": "Garage door repair in Tallahassee, FL | Who Knows a Pro?"
+        },
+        {
+          "url": "https://whoknowsapro.com/business/c-d-industrial-maintenance?region=tallahassee-fl&trade=garage-door-repair",
+          "name": "C&D Industrial Maintenance"
+        }
+      ]
+    },
+    {
+      "name": "Purvis Appliance Repair LLC",
+      "city": "crestview-fl",
+      "category": "appliance-repair",
+      "domain": "purvisappliancerepair.com",
+      "checkedAt": "2026-12-28",
+      "newFlag": false,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": true,
+      "reasons": [
+        "invalid_official_website"
+      ],
+      "note": "The public website response still contained no identifiable business or service content.",
+      "sourceUrls": [
+        "https://purvisappliancerepair.com/"
+      ],
+      "latestOfficialChecks": [
+        {
+          "url": "https://purvisappliancerepair.com/",
+          "checkedAt": "2026-12-28T23:09:46+00:00",
+          "status": 200,
+          "final": "https://purvisappliancerepair.com/",
+          "title": ""
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/crestview-fl/appliance-repair",
+          "checkedAt": "2026-12-28T23:09:46+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/crestview-fl/appliance-repair",
+          "title": "Appliance repair in Crestview, FL | Who Knows a Pro?"
+        },
+        {
+          "url": "https://whoknowsapro.com/business/purvis-appliance-repair-llc?region=crestview-fl&trade=appliance-repair",
+          "name": "Purvis Appliance Repair LLC"
+        }
+      ]
+    },
+    {
+      "name": "RD Service Pros",
+      "city": "navarre-fl",
+      "category": "appliance-repair",
+      "domain": "rdservicepros.com",
+      "checkedAt": "2026-12-28",
+      "newFlag": false,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "reasons": [
+        "website_recheck_blocked"
+      ],
+      "note": "The official website returned HTTP 503 again. Current identity and household repair content were unavailable.",
+      "sourceUrls": [
+        "https://rdservicepros.com/"
+      ],
+      "latestOfficialChecks": [
+        {
+          "url": "https://rdservicepros.com/",
+          "checkedAt": "2026-12-28T23:09:46+00:00",
+          "status": 503,
+          "final": "https://rdservicepros.com/",
+          "error": "HTTP Error 503: Service Unavailable"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/navarre-fl/appliance-repair",
+          "checkedAt": "2026-12-28T23:09:46+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/navarre-fl/appliance-repair",
+          "title": "Appliance repair in Navarre, FL | Who Knows a Pro?"
+        },
+        {
+          "url": "https://whoknowsapro.com/business/rd-service-pros?region=navarre-fl&trade=appliance-repair",
+          "name": "RD Service Pros"
+        }
+      ]
+    },
+    {
+      "name": "RD Service Pros",
+      "city": "gulf-breeze-fl",
+      "category": "appliance-repair",
+      "domain": "rdservicepros.com",
+      "checkedAt": "2026-12-28",
+      "newFlag": false,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "reasons": [
+        "website_recheck_blocked"
+      ],
+      "note": "The official website returned HTTP 503 again. Current identity and household repair content were unavailable.",
+      "sourceUrls": [
+        "https://rdservicepros.com/"
+      ],
+      "latestOfficialChecks": [
+        {
+          "url": "https://rdservicepros.com/",
+          "checkedAt": "2026-12-28T23:09:46+00:00",
+          "status": 503,
+          "final": "https://rdservicepros.com/",
+          "error": "HTTP Error 503: Service Unavailable"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/gulf-breeze-fl/appliance-repair",
+          "checkedAt": "2026-12-28T23:09:46+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/gulf-breeze-fl/appliance-repair",
+          "title": "Appliance repair in Gulf Breeze, FL | Who Knows a Pro?"
+        },
+        {
+          "url": "https://whoknowsapro.com/business/rd-service-pros?region=gulf-breeze-fl&trade=appliance-repair",
+          "name": "RD Service Pros"
+        }
+      ]
+    },
+    {
+      "name": "Noble Builders",
+      "city": "gulfport-ms",
+      "category": "septic-services",
+      "domain": "noblebuildersinc.com",
+      "checkedAt": "2026-12-28",
+      "newFlag": false,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "reasons": [
+        "website_recheck_blocked"
+      ],
+      "note": "The official septic services page still returned HTTP 403.",
+      "sourceUrls": [
+        "https://noblebuildersinc.com/services/septic-systems/"
+      ],
+      "latestOfficialChecks": [
+        {
+          "url": "https://noblebuildersinc.com/services/septic-systems/",
+          "checkedAt": "2026-12-28T23:09:46+00:00",
+          "status": 403,
+          "final": "https://noblebuildersinc.com/services/septic-systems/",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/gulfport-ms/septic-services",
+          "checkedAt": "2026-12-28T23:09:46+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/gulfport-ms/septic-services",
+          "title": "Septic services in Gulfport, MS | Who Knows a Pro?"
+        },
+        {
+          "url": "https://whoknowsapro.com/business/noble-builders?region=gulfport-ms&trade=septic-services",
+          "name": "Noble Builders"
+        }
+      ]
+    },
+    {
+      "name": "Lamey Electric Inc.",
+      "city": "biloxi-ms",
+      "category": "electrical",
+      "domain": "lameyelectric.com",
+      "checkedAt": "2026-12-28",
+      "newFlag": false,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "reasons": [
+        "unsupported_residential_service"
+      ],
+      "note": "The official site emphasizes municipal and commercial work and uses a general Residential label without specific homeowner electrical service evidence.",
+      "sourceUrls": [
+        "https://lameyelectric.com/"
+      ],
+      "latestOfficialChecks": [
+        {
+          "url": "https://lameyelectric.com/",
+          "checkedAt": "2026-12-28T23:09:46+00:00",
+          "status": 200,
+          "final": "https://lameyelectric.com/",
+          "title": "Lamey Electric | Electrical Contractor in Biloxi, MS | Traffic Signals & Lighting"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/biloxi-ms/electrical",
+          "checkedAt": "2026-12-28T23:09:46+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/biloxi-ms/electrical",
+          "title": "Electrical in Biloxi, MS | Who Knows a Pro?"
+        },
+        {
+          "url": "https://whoknowsapro.com/business/lamey-electric-inc?region=biloxi-ms&trade=electrical",
+          "name": "Lamey Electric Inc."
+        }
+      ]
+    }
+  ]
+}
