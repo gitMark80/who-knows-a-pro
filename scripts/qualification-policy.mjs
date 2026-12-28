@@ -39,6 +39,9 @@ export function validateQualifyingCandidate(candidate, { catalog, finalUrl } = {
   const disclaimsContractorRole = /\b(?:we do not hold a contractor licen[cs]e|(?:we|this site|this website) (?:are|is) not (?:a|an) (?:licensed )?(?:[a-z]+ ){0,3}contractor)\b/i.test(combined);
   const assignsAllProjectsToUnaffiliatedContractors = /\ball (?:projects|jobs|work) (?:are|is) (?:performed|carried out) by independent,? third[- ]party contractors\b/i.test(combined);
   assert(!(disclaimsContractorRole && assignsAllProjectsToUnaffiliatedContractors), `Site disclaims contractor role and sends all projects to independent third parties for ${label}`);
+  const forwardsRequestsToIndependentProviders = /\brequests? (?:submitted through (?:this |the )?(?:site|website) )?(?:may|will|can) be forwarded to independent(?: local)? (?:[a-z]+ ){0,3}(?:service providers?|contractors?|companies)\b/i.test(combined);
+  const disclaimsPerformingTrade = /\b(?:does not|do not|don't) perform (?:[a-z]+ ){0,4}(?:repair or installation services|installation or repair services|the requested work)\b/i.test(combined);
+  assert(!(forwardsRequestsToIndependentProviders && disclaimsPerformingTrade), `Site forwards requests to independent providers and disclaims performing the trade for ${label}`);
   const refersQuotationsToPartners = /\bpartner companies to fulfill some or all of the services\b/i.test(combined);
   const forwardsCallsToIndependentContractor = /\bcalls? (?:may|can|will) be forwarded to an independent (?:electrical |plumbing |service )?contractor\b/i.test(combined);
   const contractorQuotesAndPerformsOwnWork = /\bquotes and performs (?:its|their) own work\b/i.test(combined);
