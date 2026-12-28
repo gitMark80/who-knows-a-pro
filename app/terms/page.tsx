@@ -24,7 +24,7 @@ export default function TermsPage() {
         <p>Listings are informational and are not endorsements or recommendations. We do not verify licensing, insurance, pricing, or availability. Confirm these directly with any business before hiring. We are not a party to any agreement between you and a listed business, and we are not responsible for the work, quality, or conduct of any business.</p>
 
         <h2 className="text-xl font-black text-[#142c4c]">Quote requests</h2>
-        <p>Submitting a quote request allows us and the Featured business on that page, if any, to contact you about your request. Provide accurate information and do not submit requests for any unlawful purpose.</p>
+        <p>Submitting a request authorizes us to contact you and share it with the Featured business or, if none is active, with multiple notified local businesses listed on that page once they verify ownership. Those businesses may contact you about this request only. They may not resell the request, forward it or add you to marketing lists. Provide accurate information and do not submit requests for any unlawful purpose.</p>
 
         <h2 className="text-xl font-black text-[#142c4c]">Claiming a profile</h2>
         <p>You may claim a profile only if you are authorized to act for that business. Content you add must be accurate, must not infringe anyone’s rights, and must not be misleading. We may edit or remove content or profiles at our discretion.</p>

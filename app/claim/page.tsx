@@ -5,6 +5,9 @@ import { PageEvent } from '@/components/site/analytics-client';
 import { Footer } from '@/components/site/footer';
 import { Header } from '@/components/site/header';
 import { activeRegions, visibleTrades as trades } from '@/data/catalog';
+import { headers } from 'next/headers';
+import { isAutomatedUserAgent } from '@/lib/security';
+import { trackClaimVisit } from '@/lib/quote-notices';
 import { getBusiness } from '@/db/runtime';
 import { BusinessFinder } from './business-finder';
 import { ClaimForm } from './claim-form';
@@ -17,7 +20,7 @@ export const metadata: Metadata = {
   robots: { index: false, follow: true },
 };
 
-export default async function ClaimPage({ searchParams }: { searchParams: Promise<{ business?: string | string[]; region?: string | string[]; trade?: string | string[]; plan?: string | string[]; error?: string | string[] }> }) {
+export default async function ClaimPage({ searchParams }: { searchParams: Promise<{ notice?: string; business?: string | string[]; region?: string | string[]; trade?: string | string[]; plan?: string | string[]; error?: string | string[] }> }) {
   const query = await searchParams;
   const businessId = typeof query.business === 'string' ? query.business : '';
   const requestedRegion = typeof query.region === 'string' && activeRegions.some((region) => region.slug === query.region) ? query.region : undefined;
@@ -27,6 +30,12 @@ export default async function ClaimPage({ searchParams }: { searchParams: Promis
   let business = null;
   if (businessId) {
     try { business = await getBusiness(businessId); } catch {}
+  }
+  if (business && typeof query.notice === 'string') {
+    const incoming = await headers();
+    if (!isAutomatedUserAgent(incoming.get('user-agent')) && !incoming.has('next-router-prefetch') && incoming.get('purpose') !== 'prefetch') {
+      await trackClaimVisit(query.notice, business.slug).catch(() => {});
+    }
   }
   const quizParams = new URLSearchParams();
   if (business && !business.is_test) quizParams.set('business', business.id);

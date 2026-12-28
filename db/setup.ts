@@ -88,6 +88,12 @@ export const schemaStatements = [
   `CREATE INDEX IF NOT EXISTS idx_leads_region_trade_created ON leads (region, trade, created_at)`,
   `CREATE INDEX IF NOT EXISTS idx_leads_ip_created ON leads (ip_address, created_at)`,
   `CREATE INDEX IF NOT EXISTS idx_leads_routed_business ON leads (routed_business_slug, created_at)`,
+  `CREATE TABLE IF NOT EXISTS quote_notices (
+    id TEXT PRIMARY KEY, lead_id TEXT NOT NULL, business_slug TEXT NOT NULL,
+    listing_slug TEXT NOT NULL, kind TEXT NOT NULL, sent_at INTEGER, clicked_at INTEGER
+  )`,
+  `CREATE UNIQUE INDEX IF NOT EXISTS idx_notice_recipient ON quote_notices (lead_id, business_slug)`,
+  `CREATE INDEX IF NOT EXISTS idx_notice_inbox ON quote_notices (business_slug, sent_at)`,
   `CREATE TABLE IF NOT EXISTS featured_slots (
     id TEXT PRIMARY KEY NOT NULL,
     region TEXT NOT NULL,
