@@ -14,7 +14,7 @@ import { nearbyRegionSlugs } from '@/data/nearby-regions';
 import { categoryFaqs, categoryIntro, relatedTradeSlugs } from '@/data/seo-content';
 import { MIN_INDEXABLE_LISTINGS } from '@/data/directory-config';
 import { listBusinesses, listListedDirectoryPairs } from '@/db/runtime';
-import { getFeaturedBusiness } from '@/db/revenue';
+import { featuredAvailability, getFeaturedBusiness } from '@/db/revenue';
 import { SITE_URL } from '@/lib/business-profile';
 import { lowerCategory } from '@/lib/utils';
 
@@ -74,6 +74,7 @@ export default async function DirectoryPage({ params }: { params: Promise<{ regi
     loadListedPairs(),
     loadFeatured(region.slug, trade.slug),
   ]);
+  const availability = featured ? 'taken' : await featuredAvailability(region.slug, trade.slug).catch(() => 'unknown');
   const featuredSlug = featured?.business.main_slug || featured?.business.slug;
   const regularBusinesses = featuredSlug
     ? businesses.filter((business) => (business.main_slug || business.slug) !== featuredSlug)
@@ -159,8 +160,9 @@ export default async function DirectoryPage({ params }: { params: Promise<{ regi
           {featured ? <div>
             <p className="mb-3 text-xs font-black uppercase tracking-[.16em] text-[#9b4917]">Exclusive featured business</p>
             <div className="max-w-2xl"><ListingCard business={featured.business} featured context={{ region: region.slug, trade: trade.slug }}/></div>
-          </div> : <a href={`/pricing?plan=featured&region=${encodeURIComponent(region.slug)}&trade=${encodeURIComponent(trade.slug)}`} rel="nofollow" className="group block rounded-2xl border-2 border-dashed border-[#ec7d2c]/50 bg-[#fff7f0] p-6 hover:border-[#ec7d2c]">
-            <p className="text-xs font-black uppercase tracking-[.16em] text-[#9b4917]">Featured spot available</p>
+          </div> : availability === 'taken' ? null : <a href={`/pricing?plan=featured&region=${encodeURIComponent(region.slug)}&trade=${encodeURIComponent(trade.slug)}`} rel="nofollow" className="group block rounded-2xl border-2 border-dashed border-[#ec7d2c]/50 bg-[#fff7f0] p-6 hover:border-[#ec7d2c]">
+            <p className="text-xs font-black uppercase tracking-[.16em] text-[#9b4917]">{availability === 'unknown' ? 'Check Featured availability' : 'Featured spot available'}</p>
+            {availability === 'founding' && <p className="mt-2 text-base font-bold text-[#142c4c]">Founding business offer · Be the first Featured business on this page. Get 60 days free, then $99/month. Card required. Cancel anytime.</p>}
             <h3 className="mt-2 text-xl font-black text-[#142c4c]">Feature your business at the top of this page</h3>
             <p className="mt-2 text-sm leading-6 text-slate-600">One business gets the exclusive featured position, plus this page’s incoming quote requests.</p>
             <span className="mt-4 inline-flex items-center gap-1 font-extrabold text-[#d96c20]">See the Featured plan <ArrowRight className="size-4 transition group-hover:translate-x-1"/></span>

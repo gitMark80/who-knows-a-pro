@@ -6,7 +6,7 @@ import { Footer } from '@/components/site/footer';
 import { Header } from '@/components/site/header';
 import { activeRegions, visibleTrades as trades } from '@/data/catalog';
 import { currentBusiness } from '@/db/auth';
-import { countPageLeadsLast30Days, pageHasUnavailableFeaturedSlot } from '@/db/revenue';
+import { countPageLeadsLast30Days, featuredAvailability } from '@/db/revenue';
 
 export const dynamic = 'force-dynamic';
 export const metadata: Metadata = {
@@ -21,13 +21,14 @@ export default async function PricingPage({ searchParams }: { searchParams: Prom
   const trade = trades.find((item) => item.slug === input.trade);
   let business = null;
   try { business = await currentBusiness(); } catch {}
-  let featuredUnavailable = false;
+  let availability: 'founding' | 'standard' | 'taken' | 'unknown' = 'unknown';
   let pageLeads: number | null = null;
   if (region && trade) {
-    try { featuredUnavailable = await pageHasUnavailableFeaturedSlot(region.slug, trade.slug); } catch {}
+    try { availability = await featuredAvailability(region.slug, trade.slug); } catch {}
     try { pageLeads = await countPageLeadsLast30Days(region.slug, trade.slug); } catch {}
   }
 
+  const featuredUnavailable = availability === 'taken';
   const quizParams = new URLSearchParams();
   if (region) quizParams.set('region', region.slug);
   if (trade) quizParams.set('trade', trade.slug);
@@ -46,8 +47,9 @@ export default async function PricingPage({ searchParams }: { searchParams: Prom
         <p className="eyebrow">For local businesses</p>
         <h1 className="mt-3 text-4xl font-black tracking-[-.05em] text-[#142c4c] sm:text-6xl">Upgrade for maximum visibility</h1>
         <p className="mx-auto mt-5 max-w-2xl text-lg leading-8 text-slate-600">Claim your listing at no cost to keep your details accurate. Enhanced and Featured add visibility on the city and category pages where customers compare local pros. Monthly, no contract, cancel anytime.</p>
+        {(!region || !trade || availability === 'founding') && <p className="mx-auto mt-6 max-w-2xl rounded-2xl border border-orange-200 bg-orange-50 p-5 text-[#142c4c]"><strong>Founding business offer</strong> · Be the first Featured business on a city and category page. Get 60 days free, then pay $99/month automatically. Card required. Cancel anytime before the trial ends to avoid the first charge.</p>}
         <Link href={quizHref} className="mt-6 inline-flex rounded-xl bg-[#142c4c] px-5 py-3 font-extrabold text-white">Not sure which plan? Find your fit</Link>
-        {region && trade ? <div className="mx-auto mt-5 max-w-2xl rounded-xl border border-[#bed0df] bg-white px-4 py-3 text-sm text-[#142c4c]"><p className="font-bold">Selected page: {trade.name} in {region.name}</p><p className="mt-1 text-slate-600">{featuredUnavailable ? 'The Featured spot on this page is taken. Enhanced is available.' : 'The Featured spot on this page is open.'}{pageLeads !== null && pageLeads > 0 ? ` ${pageLeads} quote ${pageLeads === 1 ? 'request was' : 'requests were'} submitted on this page in the last 30 days.` : ''}</p></div> : null}
+        {region && trade ? <div className="mx-auto mt-5 max-w-2xl rounded-xl border border-[#bed0df] bg-white px-4 py-3 text-sm text-[#142c4c]"><p className="font-bold">Selected page: {trade.name} in {region.name}</p><p className="mt-1 text-slate-600">{featuredUnavailable ? 'The Featured spot on this page is taken. Enhanced is available.' : availability === 'unknown' ? 'Check availability at checkout.' : 'The Featured spot on this page is open.'}{pageLeads !== null && pageLeads > 0 ? ` ${pageLeads} quote ${pageLeads === 1 ? 'request was' : 'requests were'} submitted on this page in the last 30 days.` : ''}</p></div> : null}
       </div>
     </section>
     <section className="mx-auto grid max-w-6xl gap-6 px-5 py-14 sm:px-8 lg:grid-cols-3">

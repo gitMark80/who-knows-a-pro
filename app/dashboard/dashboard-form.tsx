@@ -135,7 +135,7 @@ export function DashboardForm({ business, pageOptions, stats, requestedPlan, req
   }
 
   return <div className="space-y-7">
-    {checkoutState === 'success' ? <div className="rounded-2xl border border-emerald-200 bg-emerald-50 p-5 font-semibold text-emerald-900">Payment received. Your plan activates as soon as Stripe confirms it — usually within a minute. Refresh this page if it still shows Free.</div> : null}
+    {checkoutState === 'success' ? <div className="rounded-2xl border border-emerald-200 bg-emerald-50 p-5 font-semibold text-emerald-900">Checkout complete. Your plan activates as soon as Stripe confirms it — usually within a minute. Refresh this page if it still shows Free.</div> : null}
     {checkoutState === 'cancelled' ? <div className="rounded-2xl border border-amber-200 bg-amber-50 p-5 font-semibold text-amber-900">Checkout was cancelled and no plan change was made.</div> : null}
 
     <section className="rounded-3xl border border-slate-200 bg-white p-6 sm:p-8">
@@ -189,12 +189,15 @@ export function DashboardForm({ business, pageOptions, stats, requestedPlan, req
           ? <p className="mt-1">Your last payment did not go through. Use Manage billing to update your card. {subscription.plan === 'featured' ? 'Your Featured page is held for you, but it is hidden and does not receive quote requests until payment succeeds.' : ''}</p>
           : subscription.cancelAtPeriodEnd
             ? <p className="mt-1">Canceled — your plan stays active{periodEnd ? ` until ${periodEnd}` : ' until the end of the paid period'}. You can resume it from Manage billing.</p>
-            : <p className="mt-1">Active{periodEnd ? ` · renews ${periodEnd}` : ''}. Change your card, view invoices, or cancel anytime from Manage billing. To switch between Enhanced and Featured, email hello@whoknowsapro.com.</p>}
+            : subscription.status === 'trialing'
+              ? <p className="mt-1">Free trial{periodEnd ? ` until ${periodEnd}` : ''}. Cancel before the trial ends to avoid the first charge.</p>
+              : <p className="mt-1">Active{periodEnd ? ` · renews ${periodEnd}` : ''}. Change your card, view invoices, or cancel anytime from Manage billing. To switch between Enhanced and Featured, email hello@whoknowsapro.com.</p>}
       </div> : null}
       {!hasLivePlan && !hasPaymentIssue ? <div className="mt-6 grid gap-4 md:grid-cols-2">
         <Plan name="Enhanced" price="$29/month" items={['Full profile details', 'Logo and photo gallery', 'Placement above free listings']} action={() => checkout('enhanced')} busy={checkoutPlan === 'enhanced'} selected={requestedPlan === 'enhanced'}/>
         {!business.is_test ? <div>
           <Plan name="Featured" price="$99/month" items={['Everything in Enhanced', 'Exclusive top spot on one page', 'That page’s incoming leads']} action={() => checkout('featured')} busy={checkoutPlan === 'featured'} selected={requestedPlan === 'featured'} featured/>
+          <p className="mt-3 text-sm text-slate-600">Only the first Featured business per page gets 60 days free, then $99/month. Card required. Cancel anytime. Confirm your trial and first billing date in Stripe.</p>
           <Label htmlFor="featuredPage" className="mt-4 block">Featured city/category page</Label>
           <select id="featuredPage" value={selectedPage} onChange={(event) => setSelectedPage(event.target.value)} className="mt-2 h-12 w-full rounded-md border border-input bg-transparent px-3 text-sm">
             {pageOptions.map((option) => <option key={`${option.region}|${option.trade}`} value={`${option.region}|${option.trade}`}>{option.label}</option>)}

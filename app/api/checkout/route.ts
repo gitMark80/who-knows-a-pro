@@ -4,6 +4,7 @@ import { currentBusiness } from '@/db/auth';
 import { getBusinessProfile } from '@/db/runtime';
 import {
   attachCheckoutToFeaturedSlot,
+  firstFeaturedOnPage,
   getBlockingSubscriptionForBusiness,
   releaseFeaturedReservation,
   reserveFeaturedSlot,
@@ -89,6 +90,8 @@ export async function POST(request: Request) {
     const origin = requestOrigin(request);
     const client = stripe();
     const price = priceForPlan(plan);
+    const founding = Boolean(reservationId && featuredRegion && featuredTrade
+      && await firstFeaturedOnPage(featuredRegion, featuredTrade));
     checkoutCreationStarted = true;
     const session = await client.checkout.sessions.create({
       mode: 'subscription',
@@ -99,7 +102,10 @@ export async function POST(request: Request) {
       client_reference_id: business.id,
       customer: business.stripe_customer_id || undefined,
       customer_email: business.stripe_customer_id ? undefined : business.owner_email,
-      allow_promotion_codes: true,
+      ...(founding ? {
+        payment_method_collection: 'always' as const,
+        payment_method_types: ['card' as const],
+      } : { allow_promotion_codes: true }),
       automatic_tax: { enabled: stripeTaxEnabled() },
       metadata: {
         business_id: business.id,
@@ -110,6 +116,7 @@ export async function POST(request: Request) {
         ...attributionMetadata,
       },
       subscription_data: {
+        ...(founding ? { trial_period_days: 60 } : {}),
         metadata: {
           business_id: business.id,
           business_slug: businessSlug,
