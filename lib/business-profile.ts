@@ -63,26 +63,22 @@ export function businessMetaDescription(business: Business, category: string, ci
   const description = business.summary.trim();
   if (description) return description.slice(0, 158);
   const details = [
-    business.service_area ? `Service area: ${business.service_area}.` : '',
+    business.service_area?.trim() ? `Service area: ${business.service_area}.` : '',
     business.phone ? `Phone: ${business.phone}.` : '',
   ].filter(Boolean).join(' ');
   return `${business.name} is listed for ${category.toLowerCase()} in ${city}. ${details || 'View available contact information and the official website.'}`.slice(0, 160);
 }
 
 export function isBusinessProfileIndexable(business: Business) {
-  let hasPhotos = false;
-  try { hasPhotos = (JSON.parse(business.photo_urls || '[]') as unknown[]).length > 0; } catch {}
+  const description = business.summary.trim().toLowerCase();
+  const descriptiveWords = new Set(description.match(/[a-z]{2,}/g));
   return Boolean(
-    business.summary.trim()
-    || business.phone?.trim()
-    || business.address
-    || business.service_area
-    || business.hours
-    || business.specialties
-    || business.year_founded
-    || business.license_number
-    || business.logo_url
-    || hasPhotos
+    !business.is_test && business.approved === 1 &&
+    (business.phone?.replace(/\D/g, '').length ?? 0) >= 10 &&
+    (business.address?.trim() || business.service_area?.trim()) &&
+    descriptiveWords.size >= 5 && description !== business.name.trim().toLowerCase() &&
+    !/^(?:coming soon|description coming soon|this business is listed|lorem ipsum|https?:\/\/)/.test(description) &&
+    !description.startsWith(business.name.toLowerCase() + ' is listed for ')
   );
 }
 
@@ -91,16 +87,14 @@ export function businessStructuredJsonLd(business: Business) {
   const openingHoursSpecification = openingHoursSpecifications(business.hours);
   return {
     '@context': 'https://schema.org',
-    // Google requires a real physical address for LocalBusiness rich results.
-    // Addressless service businesses remain valid Organization entities until
-    // the owner supplies an address; no address is ever inferred or invented.
-    '@type': business.address ? 'LocalBusiness' : 'Organization',
+    '@type': 'LocalBusiness',
+    description: business.summary.trim(),
     name: business.name,
     url: `${SITE_URL}/business/${business.main_slug || business.slug}`,
     ...(business.website ? { sameAs: business.website } : {}),
     ...(business.phone ? { telephone: business.phone } : {}),
-    ...(business.address ? { address: { '@type': 'PostalAddress', streetAddress: business.address } } : {}),
-    ...(business.service_area ? { areaServed: business.service_area } : {}),
-    ...(business.address && openingHours ? { openingHours, openingHoursSpecification } : {}),
+    ...(business.address?.trim() ? { address: { '@type': 'PostalAddress', streetAddress: business.address } } : {}),
+    ...(business.service_area?.trim() ? { areaServed: business.service_area } : {}),
+    ...(openingHours ? { openingHours, openingHoursSpecification } : {}),
   };
 }
