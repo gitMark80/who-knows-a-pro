@@ -1,0 +1,337 @@
+{
+  "baselineCommit": "731722b94d5aeb29ec5be34f8d5f9fed7605cd49",
+  "checkedAt": "2026-12-28T17:14:35+00:00",
+  "previousLedger": "historical-flags-fill1000in-2026-12-28.json",
+  "mergeRule": "Merge by normalized business name, city, category and official domain. Keep the latest evidence and visibility observation.",
+  "flags": [
+    {
+      "name": "Retail Fix It",
+      "city": null,
+      "category": null,
+      "domain": "retailfixit.com",
+      "reasons": [
+        "unsupported_residential_service",
+        "incorrect_category",
+        "unsupported_geography",
+        "intermediary_status"
+      ],
+      "note": "The official site describes facility maintenance and vendor networks, with no qualifying local residential locksmith evidence.",
+      "checkedAt": "2026-12-28",
+      "newFlag": false,
+      "observedVisible": false,
+      "excludeFromQualifyingUpperBound": false,
+      "sourceUrls": [
+        "https://retailfixit.com/"
+      ],
+      "latestOfficialChecks": [
+        {
+          "url": "https://retailfixit.com/",
+          "checkedAt": "2026-12-28T16:56:21+00:00",
+          "status": 200,
+          "final": "https://retailfixit.com/",
+          "title": "Retail Fix It | Facility Maintenance"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/business/retail-fix-it",
+          "checkedAt": "2026-12-28T16:56:21+00:00",
+          "status": 404,
+          "final": "https://whoknowsapro.com/business/retail-fix-it",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://whoknowsapro.com/api/business-search?q=Retail+Fix+It",
+          "checkedAt": "2026-12-28T16:56:21+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/api/business-search?q=Retail+Fix+It",
+          "exactMatches": []
+        }
+      ]
+    },
+    {
+      "name": "Command7",
+      "city": null,
+      "category": null,
+      "domain": "command7.com",
+      "reasons": [
+        "unsupported_residential_service",
+        "incorrect_category",
+        "unsupported_geography",
+        "intermediary_status"
+      ],
+      "note": "The official site describes facility maintenance and vendor networks, with no qualifying local residential locksmith evidence.",
+      "checkedAt": "2026-12-28",
+      "newFlag": false,
+      "observedVisible": false,
+      "excludeFromQualifyingUpperBound": false,
+      "sourceUrls": [
+        "https://www.command7.com/"
+      ],
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.command7.com/",
+          "checkedAt": "2026-12-28T16:56:21+00:00",
+          "status": 200,
+          "final": "https://www.command7.com/",
+          "title": "National Building Maintenance Facility Services | Command7"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/business/command7",
+          "checkedAt": "2026-12-28T16:56:21+00:00",
+          "status": 404,
+          "final": "https://whoknowsapro.com/business/command7",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://whoknowsapro.com/api/business-search?q=Command7",
+          "checkedAt": "2026-12-28T16:56:21+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/api/business-search?q=Command7",
+          "exactMatches": []
+        }
+      ]
+    },
+    {
+      "name": "RD Service Pros",
+      "city": "navarre-fl",
+      "category": "appliance-repair",
+      "domain": "rdservicepros.com",
+      "checkedAt": "2026-12-28",
+      "reasons": [
+        "website_recheck_blocked"
+      ],
+      "note": "The listed official website did not provide a working business destination in this check. Treat its prior household repair evidence as pending a successful current website check.",
+      "newFlag": true,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "sourceUrls": [
+        "https://rdservicepros.com/",
+        "https://rdservicepros.com/appliance-repair"
+      ],
+      "latestOfficialChecks": [
+        {
+          "url": "https://rdservicepros.com/",
+          "checkedAt": "2026-12-28T17:06:23+00:00",
+          "status": 503,
+          "final": "https://rdservicepros.com/",
+          "error": "HTTP Error 503: Service Unavailable"
+        },
+        {
+          "url": "https://rdservicepros.com/appliance-repair",
+          "checkedAt": "2026-12-28T17:07:56+00:00",
+          "status": 503,
+          "final": "https://rdservicepros.com/appliance-repair",
+          "error": "HTTP Error 503: Service Unavailable"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/navarre-fl/appliance-repair",
+          "checkedAt": "2026-12-28T17:06:23+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/navarre-fl/appliance-repair",
+          "title": "Appliance repair in Navarre, FL | Who Knows a Pro?"
+        },
+        {
+          "url": "https://whoknowsapro.com/business/rd-service-pros?region=navarre-fl&trade=appliance-repair",
+          "checkedAt": "2026-12-28T17:07:56+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/business/rd-service-pros?region=navarre-fl&trade=appliance-repair",
+          "title": "RD Service Pros – Appliance repair serving Navarre, FL | Who Knows a Pro?"
+        }
+      ]
+    },
+    {
+      "name": "RD Service Pros",
+      "city": "gulf-breeze-fl",
+      "category": "appliance-repair",
+      "domain": "rdservicepros.com",
+      "checkedAt": "2026-12-28",
+      "reasons": [
+        "website_recheck_blocked"
+      ],
+      "note": "The listed official website did not provide a working business destination in this check. Treat its prior household repair evidence as pending a successful current website check.",
+      "newFlag": true,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "sourceUrls": [
+        "https://rdservicepros.com/",
+        "https://rdservicepros.com/appliance-repair"
+      ],
+      "latestOfficialChecks": [
+        {
+          "url": "https://rdservicepros.com/",
+          "checkedAt": "2026-12-28T17:06:23+00:00",
+          "status": 503,
+          "final": "https://rdservicepros.com/",
+          "error": "HTTP Error 503: Service Unavailable"
+        },
+        {
+          "url": "https://rdservicepros.com/appliance-repair",
+          "checkedAt": "2026-12-28T17:07:56+00:00",
+          "status": 503,
+          "final": "https://rdservicepros.com/appliance-repair",
+          "error": "HTTP Error 503: Service Unavailable"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/gulf-breeze-fl/appliance-repair",
+          "checkedAt": "2026-12-28T17:06:23+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/gulf-breeze-fl/appliance-repair",
+          "title": "Appliance repair in Gulf Breeze, FL | Who Knows a Pro?"
+        },
+        {
+          "url": "https://whoknowsapro.com/business/rd-service-pros?region=gulf-breeze-fl&trade=appliance-repair",
+          "checkedAt": "2026-12-28T17:07:56+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/business/rd-service-pros?region=gulf-breeze-fl&trade=appliance-repair",
+          "title": "RD Service Pros – Appliance repair serving Gulf Breeze, FL | Who Knows a Pro?"
+        }
+      ]
+    },
+    {
+      "name": "Noble Builders",
+      "city": "gulfport-ms",
+      "category": "septic-services",
+      "domain": "noblebuildersinc.com",
+      "checkedAt": "2026-12-28",
+      "reasons": [
+        "website_recheck_blocked"
+      ],
+      "note": "The official septic services link returned an access error in this audit. Its current residential septic service could not be verified through that link.",
+      "newFlag": true,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "sourceUrls": [
+        "https://noblebuildersinc.com/services/septic-systems/",
+        "https://noblebuildersinc.com/"
+      ],
+      "latestOfficialChecks": [
+        {
+          "url": "https://noblebuildersinc.com/services/septic-systems/",
+          "checkedAt": "2026-12-28T17:07:56+00:00",
+          "status": 403,
+          "final": "https://noblebuildersinc.com/services/septic-systems/",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://noblebuildersinc.com/",
+          "checkedAt": "2026-12-28T17:06:23+00:00",
+          "status": 403,
+          "final": "https://noblebuildersinc.com/",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/gulfport-ms/septic-services",
+          "checkedAt": "2026-12-28T17:06:23+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/gulfport-ms/septic-services",
+          "title": "Septic services in Gulfport, MS | Who Knows a Pro?"
+        },
+        {
+          "url": "https://whoknowsapro.com/business/noble-builders?region=gulfport-ms&trade=septic-services",
+          "checkedAt": "2026-12-28T17:07:56+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/business/noble-builders?region=gulfport-ms&trade=septic-services",
+          "title": "Noble Builders – Septic services serving Gulfport, MS | Who Knows a Pro?"
+        }
+      ]
+    },
+    {
+      "name": "Purvis Appliance Repair LLC",
+      "city": "crestview-fl",
+      "category": "appliance-repair",
+      "domain": "purvisappliancerepair.com",
+      "checkedAt": "2026-12-28",
+      "reasons": [
+        "invalid_official_website"
+      ],
+      "note": "The previously flagged parking destination continues to provide no official business content.",
+      "newFlag": false,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": true,
+      "sourceUrls": [
+        "https://purvisappliancerepair.com/lander"
+      ],
+      "latestOfficialChecks": [
+        {
+          "url": "https://purvisappliancerepair.com/lander",
+          "checkedAt": "2026-12-28T17:06:23+00:00",
+          "status": 200,
+          "final": "https://purvisappliancerepair.com/lander",
+          "title": ""
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/crestview-fl/appliance-repair",
+          "checkedAt": "2026-12-28T17:06:23+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/crestview-fl/appliance-repair",
+          "title": "Appliance repair in Crestview, FL | Who Knows a Pro?"
+        },
+        {
+          "url": "https://whoknowsapro.com/business/purvis-appliance-repair-llc?region=crestview-fl&trade=appliance-repair",
+          "status": null
+        }
+      ]
+    },
+    {
+      "name": "Lamey Electric Inc.",
+      "city": "biloxi-ms",
+      "category": "electrical",
+      "domain": "lameyelectric.com",
+      "checkedAt": "2026-12-28",
+      "reasons": [
+        "unsupported_residential_service"
+      ],
+      "note": "The site emphasizes municipal and commercial work and includes a general Residential label. Specific household electrical work was not substantiated in this check.",
+      "newFlag": true,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "sourceUrls": [
+        "https://lameyelectric.com/",
+        "https://lameyelectric.com/about/"
+      ],
+      "latestOfficialChecks": [
+        {
+          "url": "https://lameyelectric.com/",
+          "checkedAt": "2026-12-28T17:05:52+00:00",
+          "status": 200,
+          "final": "https://lameyelectric.com/",
+          "title": "Lamey Electric | Electrical Contractor in Biloxi, MS | Traffic Signals & Lighting"
+        },
+        {
+          "url": "https://lameyelectric.com/about/",
+          "checkedAt": "2026-12-28T17:06:23+00:00",
+          "status": 200,
+          "final": "https://lameyelectric.com/about/",
+          "title": "About | Lamey Electric Inc | Biloxi, MS"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/biloxi-ms/electrical",
+          "checkedAt": "2026-12-28T17:06:23+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/biloxi-ms/electrical",
+          "title": "Electrical in Biloxi, MS | Who Knows a Pro?"
+        },
+        {
+          "url": "https://whoknowsapro.com/business/lamey-electric-inc?region=biloxi-ms&trade=electrical",
+          "checkedAt": "2026-12-28T17:07:56+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/business/lamey-electric-inc?region=biloxi-ms&trade=electrical",
+          "title": "Lamey Electric Inc. – Electrical serving Biloxi, MS | Who Knows a Pro?"
+        }
+      ]
+    }
+  ]
+}
