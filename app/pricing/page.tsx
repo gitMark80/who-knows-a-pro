@@ -45,7 +45,7 @@ export default async function PricingPage({ searchParams }: { searchParams: Prom
       <div className="mx-auto max-w-5xl px-5 py-14 text-center sm:px-8 sm:py-20">
         <p className="eyebrow">For local businesses</p>
         <h1 className="mt-3 text-4xl font-black tracking-[-.05em] text-[#142c4c] sm:text-6xl">Upgrade for maximum visibility</h1>
-        <p className="mx-auto mt-5 max-w-2xl text-lg leading-8 text-slate-600">Claim your listing at no cost to keep your details accurate. Enhanced and Featured add visibility on the city and category pages where customers compare local pros. Monthly, no contract, cancel anytime.</p>
+        <p className="mx-auto mt-5 max-w-2xl text-lg leading-8 text-slate-600">Free is $0 a month. No card required. Enhanced and Featured add visibility on the city and category pages where customers compare local pros. Monthly, no contract, cancel anytime.</p>
         <Link href={quizHref} className="mt-6 inline-flex rounded-xl bg-[#142c4c] px-5 py-3 font-extrabold text-white">Not sure which plan? Find your fit</Link>
         {region && trade ? <div className="mx-auto mt-5 max-w-2xl rounded-xl border border-[#bed0df] bg-white px-4 py-3 text-sm text-[#142c4c]"><p className="font-bold">Selected page: {trade.name} in {region.name}</p><p className="mt-1 text-slate-600">{featuredUnavailable ? 'The Featured spot on this page is taken. Enhanced is available.' : 'The Featured spot on this page is open.'}{pageLeads !== null && pageLeads > 0 ? ` ${pageLeads} quote ${pageLeads === 1 ? 'request was' : 'requests were'} submitted on this page in the last 30 days.` : ''}</p></div> : null}
       </div>
@@ -74,16 +74,17 @@ export default async function PricingPage({ searchParams }: { searchParams: Prom
         icon={Crown}
         name="Featured"
         price="$99/month"
-        description="Hold the one exclusive top spot on a city and category page. That page’s quote form appears only while it has a Featured business, and its requests are emailed to you."
-        items={['Everything in Enhanced', 'One exclusive spot per city/category page', 'Highlighted at the top of that page', 'Quote requests from that page sent to you']}
+        description="Hold the one exclusive top spot on a city and category page. New requests from that page go directly to you by email and appear in your dashboard."
+        items={['Everything in Enhanced', 'One exclusive spot per city/category page', 'Highlighted at the top of that page', 'Exclusive delivery of new quote requests']}
         href={featuredUnavailable ? destination('enhanced') : destination('featured')}
         action={featuredUnavailable ? 'Featured taken — choose Enhanced' : 'Choose Featured'}
         featured
       />
-      <div className="lg:col-span-3 flex items-start gap-3 rounded-2xl border border-slate-200 bg-white p-5 text-sm leading-6 text-slate-600"><ShieldCheck className="mt-0.5 size-5 shrink-0 text-[#27715c]"/><p>Paid plans require a claimed listing first (free, takes a minute). Payments use Stripe Checkout; Who Knows a Pro never sees or stores card details. Featured availability is checked again before checkout so two businesses cannot buy the same page. Cancel anytime from your dashboard; your plan runs to the end of the period you paid for.</p></div>
+      <div className="lg:col-span-3 flex items-start gap-3 rounded-2xl border border-slate-200 bg-white p-5 text-sm leading-6 text-slate-600"><ShieldCheck className="mt-0.5 size-5 shrink-0 text-[#27715c]"/><p>Paid plans require a claimed listing first (free, takes a minute). Payments use Stripe Checkout; Who Knows a Pro never sees or stores card details. Featured availability is checked again before checkout so two businesses cannot buy the same page. Cancel anytime from your dashboard. Check the effective date in Stripe before confirming.</p></div>
     </section>
     <section className="mx-auto max-w-5xl px-5 pb-6 sm:px-8">
       <h2 className="text-2xl font-black text-[#142c4c]">Compare plans</h2>
+      <p className="mt-3 leading-7 text-slate-700">On each city and category page, the Featured business appears first, followed by Enhanced listings, then free listings. Featured includes Enhanced placement on the business’s other pages.</p>
       <div className="mt-5 overflow-x-auto rounded-2xl border border-slate-200 bg-white">
         <table className="w-full min-w-[34rem] text-left text-sm">
           <thead className="bg-[#eef3f8] text-[#142c4c]"><tr><th className="p-4">&nbsp;</th><th className="p-4">Free</th><th className="p-4">Enhanced · $29/mo</th><th className="p-4">Featured · $99/mo</th></tr></thead>
@@ -109,15 +110,16 @@ const comparison = [
   ['Logo and photo gallery', '—', 'Yes', 'Yes'],
   ['Placed above non-paying listings', '—', 'Yes', 'Yes'],
   ['Exclusive top spot on one page', '—', '—', 'Yes'],
-  ['Receives that page’s quote requests', '—', '—', 'Yes'],
-  ['Price', 'Free', '$29/month', '$99/month'],
+  ['Exclusive quote routing for one page', '—', '—', 'Yes'],
+  ['Price', '$0', '$29/month', '$99/month'],
 ];
 
 const faqs = [
   ['Do I need to claim my listing first?', 'Yes. Claiming is free and confirms you represent the business. With an email address on your business website’s domain it takes about a minute; other addresses are reviewed by a person, usually within one business day.'],
   ['How does billing work?', 'Plans are billed monthly through Stripe Checkout and renew until you cancel. No contract and no setup fee.'],
-  ['Can I cancel anytime?', 'Yes. Cancel from your business dashboard. Your plan stays active through the end of the period you already paid for.'],
-  ['How do quote requests reach me?', 'Consumers submit a quote request on a city and category page. While you hold the Featured spot on that page, the request is sent to you. Pages without a Featured business do not show the quote form.'],
+  ['How do you count views and clicks?', 'Opening your profile counts as a view. We count at most one view per profile from the same browser and IP address in each clock hour. Seeing your listing in search results does not count as a profile view.\n\nWe count website and phone clicks separately. Each action counts once per business, browser and IP address in each 10-minute window across listing cards and profiles. We filter known bots and respect analytics opt-outs. A click does not confirm a completed call, visit or job.'],
+  ['What happens if I cancel?', 'Open Manage billing in your dashboard. Your Featured spot stays reserved until the subscription ends on the date Stripe shows. It then opens to another business and your claimed listing stays free. We do not refund or prorate unused time unless required by law.'],
+  ['How do quote requests reach me?', 'While you hold a page’s Featured spot, new requests from that page go to your verified email and your business dashboard. Without a Featured business, a request may reach several listed businesses after they claim their profiles.'],
   ['What does “exclusive” mean?', 'Only one business can be Featured on a given city and category page. Availability is checked again before checkout.'],
   ['Are results guaranteed?', 'No. We cannot promise a number of views, leads, or customers.'],
 ];
