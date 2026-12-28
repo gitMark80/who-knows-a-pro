@@ -197,6 +197,9 @@ export default async function DirectoryPage({ params }: { params: Promise<{ regi
         <div className="mt-7 space-y-4">{faqs.map((faq) => <details key={faq.question} className="group rounded-2xl border border-slate-200 bg-white p-5 open:shadow-[0_8px_30px_rgba(15,35,60,.06)]">
           <summary className="cursor-pointer list-none pr-6 font-extrabold text-[#142c4c] marker:hidden">{faq.question}</summary>
           <p className="mt-3 text-sm leading-7 text-slate-600"><FaqAnswer answer={faq.answer}/></p>
+          {faq.sources && <ul aria-label="Official sources" className="mt-3 flex flex-wrap gap-x-5 gap-y-2 text-sm">
+            {faq.sources.map(([label, url]) => <li key={url}><a className="font-semibold text-[#99450d] underline underline-offset-4" href={url}>{label}</a></li>)}
+          </ul>}
         </details>)}</div>
       </section>
     </main>

@@ -1,3 +1,4 @@
+import { localGuide } from './local-guides';
 import { hiddenTradeSlugs, type Region, type TradeSlug } from './catalog';
 
 type CategoryContent = {
@@ -9,7 +10,7 @@ type CategoryContent = {
   related: readonly TradeSlug[];
 };
 
-export type DirectoryFaq = { question: string; answer: string };
+export type DirectoryFaq = { question: string; answer: string; sources?: readonly (readonly [string, string])[] };
 
 export const categoryContent = {
   hvac: { providers: 'HVAC companies', scope: 'heating and cooling service, repair, or installation', compare: 'service availability, equipment experience, and written estimates', costFactors: 'the system type, equipment, access, diagnosis, and project scope', timelineFactors: 'the diagnosis, parts or equipment availability, permitting, and project scope', related: ['plumbing', 'electrical', 'insulation', 'generator-installation', 'appliance-repair'] },
@@ -74,6 +75,8 @@ const regionIntroVariant: Partial<Record<Region['slug'], number>> = {
 };
 
 export function categoryIntro(trade: TradeSlug, region: Region, count: number) {
+  const guide = localGuide(trade, region);
+  if (guide) return guide.intro;
   const content = categoryContent[trade];
   const city = cityOnly(region);
   const listingText = `${count} ${count === 1 ? 'listed business' : 'listed businesses'}`;
@@ -117,6 +120,8 @@ function localConditionsFaq(trade: TradeSlug, region: Region, city: string): Dir
 }
 
 export function categoryFaqs(trade: TradeSlug, region: Region): DirectoryFaq[] {
+  const guide = localGuide(trade, region);
+  if (guide) return guide.faqs;
   const content = categoryContent[trade];
   const city = cityOnly(region);
   const stateName = stateNames[region.state] || region.state;
