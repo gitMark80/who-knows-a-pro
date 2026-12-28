@@ -212,6 +212,20 @@ assert count("SELECT COUNT(*) FROM analytics_events WHERE event='claim_started' 
 # --- SEO --------------------------------------------------------------------------------------
 status, robots, _ = call('/robots.txt', origin=None)
 assert 'Disallow: /claim?' in robots and 'Disallow: /pricing?' in robots and 'Disallow: /api/' in robots
+# The initial claim only has a service area. Complete the profile through the owner API.
+status, thin_sitemap, _ = call('/sitemap.xml', origin=None)
+assert status == 200 and f'/business/{main_slug}<' not in thin_sitemap
+status, thin, _ = call(f'/business/{main_slug}', origin=None, follow=True)
+assert status == 200 and 'noindex' in thin and 'id="business-profile"' not in thin
+status, saved, _ = call('/api/business', {
+    'name': 'Gulf Test Plumbing', 'website': 'https://gulf-test-plumbing.example',
+    'phone': '850-555-0100', 'location': 'Pensacola, FL', 'serviceArea': 'Pensacola, FL',
+    'summary': 'We fix leaking faucets and install water heaters in residential kitchens.',
+}, cookie=session_cookie, method='PATCH')
+assert status == 200, saved
+status, complete, _ = call(f'/business/{main_slug}', origin=None, follow=True)
+assert status == 200 and 'id="business-profile"' in complete and '"@type":"LocalBusiness"' in complete
+assert not re.search(r'<meta name="robots" content="noindex', complete)
 status, sitemap, _ = call('/sitemap.xml', origin=None)
 assert status == 200 and f'/business/{main_slug}<' in sitemap and '/pensacola-fl/plumbing<' in sitemap
 assert '/claim' not in sitemap and '/dashboard' not in sitemap
