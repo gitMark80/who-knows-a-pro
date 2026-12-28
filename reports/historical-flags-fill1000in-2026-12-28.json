@@ -1,0 +1,525 @@
+{
+  "baselineCommit": "1c604497f0ba80a48643e284ab47d76210943194",
+  "checkedAt": "2026-12-28T11:06:06+00:00",
+  "previousLedger": "historical-flags-fill1000im-2026-12-27.json",
+  "mergeRule": "Merge by normalized name, city, category and official domain. Keep the latest evidence and visibility observation.",
+  "flags": [
+    {
+      "name": "Retail Fix It",
+      "city": null,
+      "category": null,
+      "domain": "retailfixit.com",
+      "reasons": [
+        "unsupported_residential_service",
+        "incorrect_category",
+        "unsupported_geography",
+        "intermediary_status"
+      ],
+      "note": "The official site describes facility maintenance through a service network. Residential locksmith service and local coverage are unsupported. The tested public profile returned 404 and exact directory search was empty.",
+      "checkedAt": "2026-12-28",
+      "newFlag": false,
+      "observedVisible": false,
+      "excludeFromQualifyingUpperBound": false,
+      "sourceUrls": [
+        "https://retailfixit.com/"
+      ],
+      "latestOfficialChecks": [
+        {
+          "url": "https://retailfixit.com/",
+          "checkedAt": "2026-12-28T10:49:08+00:00",
+          "status": 200,
+          "final": "https://retailfixit.com/",
+          "title": "Retail Fix It | Facility Maintenance"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/business/retail-fix-it",
+          "checkedAt": "2026-12-28T10:49:08+00:00",
+          "status": 404,
+          "final": "https://whoknowsapro.com/business/retail-fix-it",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://whoknowsapro.com/api/business-search?q=Retail+Fix+It",
+          "checkedAt": "2026-12-28T10:49:08+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/api/business-search?q=Retail+Fix+It",
+          "exactMatches": []
+        }
+      ]
+    },
+    {
+      "name": "Command7",
+      "city": null,
+      "category": null,
+      "domain": "command7.com",
+      "reasons": [
+        "unsupported_residential_service",
+        "incorrect_category",
+        "unsupported_geography",
+        "intermediary_status"
+      ],
+      "note": "The official site describes facility maintenance through a service network. Residential locksmith service and local coverage are unsupported. The tested public profile returned 404 and exact directory search was empty.",
+      "checkedAt": "2026-12-28",
+      "newFlag": false,
+      "observedVisible": false,
+      "excludeFromQualifyingUpperBound": false,
+      "sourceUrls": [
+        "https://www.command7.com/"
+      ],
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.command7.com/",
+          "checkedAt": "2026-12-28T10:49:08+00:00",
+          "status": 200,
+          "final": "https://www.command7.com/",
+          "title": "National Building Maintenance Facility Services | Command7"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/business/command7",
+          "checkedAt": "2026-12-28T10:49:08+00:00",
+          "status": 404,
+          "final": "https://whoknowsapro.com/business/command7",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://whoknowsapro.com/api/business-search?q=Command7",
+          "checkedAt": "2026-12-28T10:49:08+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/api/business-search?q=Command7",
+          "exactMatches": []
+        }
+      ]
+    },
+    {
+      "name": "All Pro Paint and Body",
+      "city": "crestview-fl",
+      "category": "auto-body-collision",
+      "domain": "allpropaintandbody.com",
+      "checkedAt": "2026-12-28",
+      "sourceUrls": [
+        "https://allpropaintandbody.com/"
+      ],
+      "reasons": [
+        "unsupported_geography_for_recheck"
+      ],
+      "note": "The working business site verifies direct personal-vehicle collision and refinishing in Fort Walton Beach. Its visible official service content does not establish Crestview coverage.",
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "newFlag": false,
+      "latestOfficialChecks": [
+        {
+          "url": "https://allpropaintandbody.com/",
+          "checkedAt": "2026-12-28T10:58:31+00:00",
+          "status": 200,
+          "final": "https://allpropaintandbody.com/",
+          "title": "All Pro Paint and Body - Fort Walton Beach, FL"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/business/all-pro-paint-and-body?region=crestview-fl&trade=auto-body-collision",
+          "checkedAt": "2026-12-28T11:01:08+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/business/all-pro-paint-and-body?region=crestview-fl&trade=auto-body-collision",
+          "title": "All Pro Paint and Body – Auto body & collision serving Crestview, FL | Who Knows a Pro?"
+        }
+      ]
+    },
+    {
+      "name": "All Pro Paint and Body",
+      "city": "destin-fl",
+      "category": "auto-body-collision",
+      "domain": "allpropaintandbody.com",
+      "checkedAt": "2026-12-28",
+      "sourceUrls": [
+        "https://allpropaintandbody.com/"
+      ],
+      "reasons": [
+        "unsupported_geography_for_recheck"
+      ],
+      "note": "The working business site confirms collision repair in Fort Walton Beach. Destin placement still needs specific service evidence.",
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "newFlag": true,
+      "latestOfficialChecks": [
+        {
+          "url": "https://allpropaintandbody.com/",
+          "checkedAt": "2026-12-28T10:58:31+00:00",
+          "status": 200,
+          "final": "https://allpropaintandbody.com/",
+          "title": "All Pro Paint and Body - Fort Walton Beach, FL"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/business/all-pro-paint-and-body?region=destin-fl&trade=auto-body-collision",
+          "checkedAt": "2026-12-28T11:01:08+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/business/all-pro-paint-and-body?region=destin-fl&trade=auto-body-collision",
+          "title": "All Pro Paint and Body – Auto body & collision serving Destin, FL | Who Knows a Pro?"
+        }
+      ]
+    }
+  ],
+  "verifiedHistorical": [
+    {
+      "name": "A1 Collision Repair",
+      "city": "crestview-fl",
+      "category": "auto-body-collision",
+      "domain": "a1collisionshop.com",
+      "checkedAt": "2026-12-28",
+      "sourceUrls": [
+        "https://a1collisionshop.com/collision-repair-crestview-fl",
+        "https://a1collisionshop.com/collision-repair-navarre-fl"
+      ],
+      "reasons": [
+        "qualification_verified"
+      ],
+      "note": "The official Crestview page describes collision, paint, and dent repairs for Crestview drivers and discloses its Fort Walton Beach shop. The live official link resolves to the same company.",
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "newFlag": false,
+      "latestOfficialChecks": [
+        {
+          "url": "https://a1collisionshop.com/collision-repair-crestview-fl",
+          "checkedAt": "2026-12-28T10:58:31+00:00",
+          "status": 200,
+          "final": "https://a1collisionshop.com/collision-repair-crestview-fl",
+          "title": "Collision Repair near Crestview, FL | A1 Collision Repair"
+        },
+        {
+          "url": "https://a1collisionshop.com/collision-repair-navarre-fl",
+          "checkedAt": "2026-12-28T11:01:38+00:00",
+          "status": 200,
+          "final": "https://a1collisionshop.com/collision-repair-navarre-fl",
+          "title": "Collision Repair near Navarre, FL | A1 Collision Repair"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/business/a1-collision-repair?region=crestview-fl&trade=auto-body-collision",
+          "checkedAt": "2026-12-28T11:01:08+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/business/a1-collision-repair?region=crestview-fl&trade=auto-body-collision",
+          "title": "A1 Collision Repair – Auto body & collision serving Crestview, FL | Who Knows a Pro?"
+        }
+      ]
+    },
+    {
+      "name": "Crestview Paint & Body",
+      "city": "crestview-fl",
+      "category": "auto-body-collision",
+      "domain": "crestviewpaintandbody.com",
+      "checkedAt": "2026-12-28",
+      "sourceUrls": [
+        "https://crestviewpaintandbody.com/"
+      ],
+      "reasons": [
+        "qualification_verified"
+      ],
+      "note": "The verified official website describes locally operated personal-vehicle collision repair at its Crestview shop. This resolves the prior candidate queue’s missing-site finding.",
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "newFlag": false,
+      "latestOfficialChecks": [
+        {
+          "url": "https://crestviewpaintandbody.com/",
+          "checkedAt": "2026-12-28T10:58:31+00:00",
+          "status": 200,
+          "final": "https://crestviewpaintandbody.com/",
+          "title": "Auto Body & Towing in Crestview, FL | Crestview Paint & Body"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/business/crestview-paint-body?region=crestview-fl&trade=auto-body-collision",
+          "checkedAt": "2026-12-28T11:01:08+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/business/crestview-paint-body?region=crestview-fl&trade=auto-body-collision",
+          "title": "Crestview Paint & Body – Auto body & collision serving Crestview, FL | Who Knows a Pro?"
+        }
+      ]
+    },
+    {
+      "name": "Transcendent Paintless Dent Removal",
+      "city": "crestview-fl",
+      "category": "auto-body-collision",
+      "domain": "pensacoladentrepair.com",
+      "checkedAt": "2026-12-28",
+      "sourceUrls": [
+        "https://pensacoladentrepair.com/"
+      ],
+      "reasons": [
+        "qualification_verified"
+      ],
+      "note": "The official site offers its own mobile paintless dent repair at personal residences or offices, and names Crestview as a service city.",
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "newFlag": false,
+      "latestOfficialChecks": [
+        {
+          "url": "https://pensacoladentrepair.com/",
+          "checkedAt": "2026-12-28T10:58:31+00:00",
+          "status": 200,
+          "final": "https://pensacoladentrepair.com/",
+          "title": "Paintless Dent Repair in Pensacola | Transcendent PDR"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/business/transcendent-paintless-dent-removal?region=crestview-fl&trade=auto-body-collision",
+          "checkedAt": "2026-12-28T11:01:08+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/business/transcendent-paintless-dent-removal?region=crestview-fl&trade=auto-body-collision",
+          "title": "Transcendent Paintless Dent Removal – Auto body & collision serving Crestview, FL | Who Knows a Pro?"
+        }
+      ]
+    },
+    {
+      "name": "Mullins Auto Body",
+      "city": "destin-fl",
+      "category": "auto-body-collision",
+      "domain": "mullinsautobody850.com",
+      "checkedAt": "2026-12-28",
+      "sourceUrls": [
+        "https://www.mullinsautobody850.com/",
+        "https://www.mullinsautobody850.com/services"
+      ],
+      "reasons": [
+        "qualification_verified"
+      ],
+      "note": "The official services page identifies a family-operated Niceville shop doing collision repair for Destin drivers. Its website responds and names Destin in the service area.",
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "newFlag": false,
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.mullinsautobody850.com/",
+          "checkedAt": "2026-12-28T10:58:31+00:00",
+          "status": 200,
+          "final": "https://www.mullinsautobody850.com/",
+          "title": "HOME | Mullins Auto Body"
+        },
+        {
+          "url": "https://www.mullinsautobody850.com/services",
+          "checkedAt": "2026-12-28T10:58:31+00:00",
+          "status": 200,
+          "final": "https://www.mullinsautobody850.com/services",
+          "title": "Services | Mullins Auto Body"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/business/mullins-auto-body?region=destin-fl&trade=auto-body-collision",
+          "checkedAt": "2026-12-28T11:01:08+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/business/mullins-auto-body?region=destin-fl&trade=auto-body-collision",
+          "title": "Mullins Auto Body – Auto body & collision serving Destin, FL | Who Knows a Pro?"
+        }
+      ]
+    },
+    {
+      "name": "Gross & Son Paint & Body Shop",
+      "city": "destin-fl",
+      "category": "auto-body-collision",
+      "domain": "grossandson.net",
+      "checkedAt": "2026-12-28",
+      "sourceUrls": [
+        "https://grossandson.net/"
+      ],
+      "reasons": [
+        "qualification_verified"
+      ],
+      "note": "The working site identifies a local Pensacola operator and explicitly names the city in its extended service area for collision repair.",
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "newFlag": false,
+      "latestOfficialChecks": [
+        {
+          "url": "https://grossandson.net/",
+          "checkedAt": "2026-12-28T10:58:31+00:00",
+          "status": 200,
+          "final": "https://grossandson.net/",
+          "title": "Auto Body Shop in Pensacola, FL: Collision Repair, Towing"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/business/gross-son-paint-body-shop?region=destin-fl&trade=auto-body-collision",
+          "checkedAt": "2026-12-28T11:01:08+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/business/gross-son-paint-body-shop?region=destin-fl&trade=auto-body-collision",
+          "title": "Gross & Son Paint & Body Shop – Auto body & collision serving Destin, FL | Who Knows a Pro?"
+        }
+      ]
+    },
+    {
+      "name": "Gross & Son Paint & Body Shop",
+      "city": "fort-walton-beach-fl",
+      "category": "auto-body-collision",
+      "domain": "grossandson.net",
+      "checkedAt": "2026-12-28",
+      "sourceUrls": [
+        "https://grossandson.net/"
+      ],
+      "reasons": [
+        "qualification_verified"
+      ],
+      "note": "The working site identifies a local Pensacola operator and explicitly names the city in its extended service area for collision repair.",
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "newFlag": false,
+      "latestOfficialChecks": [
+        {
+          "url": "https://grossandson.net/",
+          "checkedAt": "2026-12-28T10:58:31+00:00",
+          "status": 200,
+          "final": "https://grossandson.net/",
+          "title": "Auto Body Shop in Pensacola, FL: Collision Repair, Towing"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/business/gross-son-paint-body-shop?region=fort-walton-beach-fl&trade=auto-body-collision",
+          "checkedAt": "2026-12-28T11:01:08+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/business/gross-son-paint-body-shop?region=fort-walton-beach-fl&trade=auto-body-collision",
+          "title": "Gross & Son Paint & Body Shop – Auto body & collision serving Fort Walton Beach, FL | Who Knows a Pro?"
+        }
+      ]
+    },
+    {
+      "name": "Williams Paint & Body Shop",
+      "city": "crestview-fl",
+      "category": "auto-body-collision",
+      "domain": "williamspaintandbodyshop.com",
+      "checkedAt": "2026-12-28",
+      "sourceUrls": [
+        "https://www.williamspaintandbodyshop.com/",
+        "https://www.williamspaintandbodyshop.com/service-areas/crestview-fl"
+      ],
+      "reasons": [
+        "qualification_verified"
+      ],
+      "note": "The official shop serves personal vehicles and publishes a city-specific collision repair page. Its workshop address is in Marianna.",
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "newFlag": false,
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.williamspaintandbodyshop.com/",
+          "checkedAt": "2026-12-28T10:58:31+00:00",
+          "status": 200,
+          "final": "https://www.williamspaintandbodyshop.com/",
+          "title": "Auto Body Shop in Marianna, FL | Williams Paint & Body"
+        },
+        {
+          "url": "https://www.williamspaintandbodyshop.com/service-areas/crestview-fl",
+          "checkedAt": "2026-12-28T11:01:38+00:00",
+          "status": 200,
+          "final": "https://www.williamspaintandbodyshop.com/service-areas/crestview-fl",
+          "title": "Body Shop Near Crestview, FL | Williams Paint & Body Shop"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/business/williams-paint-body-shop?region=crestview-fl&trade=auto-body-collision",
+          "checkedAt": "2026-12-28T11:01:08+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/business/williams-paint-body-shop?region=crestview-fl&trade=auto-body-collision",
+          "title": "Williams Paint & Body Shop – Auto body & collision serving Crestview, FL | Who Knows a Pro?"
+        }
+      ]
+    },
+    {
+      "name": "Williams Paint & Body Shop",
+      "city": "fort-walton-beach-fl",
+      "category": "auto-body-collision",
+      "domain": "williamspaintandbodyshop.com",
+      "checkedAt": "2026-12-28",
+      "sourceUrls": [
+        "https://www.williamspaintandbodyshop.com/",
+        "https://www.williamspaintandbodyshop.com/service-areas/fort-walton-beach-fl"
+      ],
+      "reasons": [
+        "qualification_verified"
+      ],
+      "note": "The official shop serves personal vehicles and publishes a city-specific collision repair page. Its workshop address is in Marianna.",
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "newFlag": false,
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.williamspaintandbodyshop.com/",
+          "checkedAt": "2026-12-28T10:58:31+00:00",
+          "status": 200,
+          "final": "https://www.williamspaintandbodyshop.com/",
+          "title": "Auto Body Shop in Marianna, FL | Williams Paint & Body"
+        },
+        {
+          "url": "https://www.williamspaintandbodyshop.com/service-areas/fort-walton-beach-fl",
+          "checkedAt": "2026-12-28T11:01:38+00:00",
+          "status": 200,
+          "final": "https://www.williamspaintandbodyshop.com/service-areas/fort-walton-beach-fl",
+          "title": "Body Shop Near Fort Walton Beach, FL | Williams Paint & Body Shop"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/business/williams-paint-body-shop?region=fort-walton-beach-fl&trade=auto-body-collision",
+          "checkedAt": "2026-12-28T11:01:08+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/business/williams-paint-body-shop?region=fort-walton-beach-fl&trade=auto-body-collision",
+          "title": "Williams Paint & Body Shop – Auto body & collision serving Fort Walton Beach, FL | Who Knows a Pro?"
+        }
+      ]
+    },
+    {
+      "name": "Williams Paint & Body Shop",
+      "city": "panama-city-fl",
+      "category": "auto-body-collision",
+      "domain": "williamspaintandbodyshop.com",
+      "checkedAt": "2026-12-28",
+      "sourceUrls": [
+        "https://www.williamspaintandbodyshop.com/",
+        "https://www.williamspaintandbodyshop.com/service-areas/panama-city-fl"
+      ],
+      "reasons": [
+        "qualification_verified"
+      ],
+      "note": "The official shop serves personal vehicles and publishes a city-specific collision repair page. Its workshop address is in Marianna.",
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "newFlag": false,
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.williamspaintandbodyshop.com/",
+          "checkedAt": "2026-12-28T10:58:31+00:00",
+          "status": 200,
+          "final": "https://www.williamspaintandbodyshop.com/",
+          "title": "Auto Body Shop in Marianna, FL | Williams Paint & Body"
+        },
+        {
+          "url": "https://www.williamspaintandbodyshop.com/service-areas/panama-city-fl",
+          "checkedAt": "2026-12-28T11:01:38+00:00",
+          "status": 200,
+          "final": "https://www.williamspaintandbodyshop.com/service-areas/panama-city-fl",
+          "title": "Body Shop Near Panama City, FL | Williams Paint & Body Shop"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/business/williams-paint-body-shop?region=panama-city-fl&trade=auto-body-collision",
+          "checkedAt": "2026-12-28T11:01:08+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/business/williams-paint-body-shop?region=panama-city-fl&trade=auto-body-collision",
+          "title": "Williams Paint & Body Shop – Auto body & collision serving Panama City, FL | Who Knows a Pro?"
+        }
+      ]
+    }
+  ]
+}
