@@ -34,7 +34,7 @@ The exact qualifying deficit remains unknown. The CSV reports the evidence bound
 | Orange Beach, AL | HVAC | 1 | 0 | 2 |
 | Sarasota, FL | Pool service | 1 | 0 | 3 |
 
-Screened 344 domains and recorded decisions on 32 named businesses. 10 named placements remain pending and 106 additional domains require identity or qualification review. Common blockers included duplicate identities, ambiguous city coverage and insufficient evidence of home service or a genuine provider. Priority pages with at least 20 displayed records can require a complete placement audit before another slot is confirmed. The searches did not establish a market-wide shortage.
+Screened 345 domains and recorded decisions on 35 named businesses. 10 named placements remain pending and 106 additional domains require identity or qualification review. Common blockers included duplicate identities, ambiguous city coverage and insufficient evidence of home service or a genuine provider. Priority pages with at least 20 displayed records can require a complete placement audit before another slot is confirmed. The searches did not establish a market-wide shortage.
 
 The audit logged 1 new historical flag and linked the previous ledger. Retail Fix It and Command7 had no exact public search results. No additional national brand removal was confirmed.
 
