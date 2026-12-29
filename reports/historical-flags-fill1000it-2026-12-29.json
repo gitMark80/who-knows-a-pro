@@ -1,0 +1,120 @@
+{
+  "baselineCommit": "c0fd246ecb7b24c3dbd6853baf53c7e1ab037e72",
+  "checkedAt": "2026-12-29T22:54:20+00:00",
+  "previousLedger": "historical-flags-fill1000is-2026-12-29.json",
+  "flags": [
+    {
+      "name": "Primetime Concrete Mobile",
+      "city": "daphne-al",
+      "category": "concrete",
+      "domain": "primetimeconcretemobile.com",
+      "newFlag": true,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": true,
+      "checkedAt": "2026-12-29",
+      "reasons": [
+        "intermediary_status",
+        "unverified_provider_identity"
+      ],
+      "note": "The site markets its own concrete work. The official terms say partners may fulfill some or all services and disclaim the quality of the professionals who may contact customers. No independently verified direct contractor for this placement was identified.",
+      "sourceUrls": [
+        "https://primetimeconcretemobile.com/terms"
+      ],
+      "latestOfficialChecks": [
+        {
+          "url": "https://primetimeconcretemobile.com/terms",
+          "checkedAt": "2026-12-29T22:50:33+00:00",
+          "status": 200,
+          "final": "https://primetimeconcretemobile.com/terms/",
+          "title": "Terms of Use | Primetime Concrete Mobile"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/daphne-al/concrete",
+          "checkedAt": "2026-12-29T22:52:12+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/daphne-al/concrete",
+          "title": "Concrete & driveways in Daphne, AL | Who Knows a Pro?"
+        }
+      ]
+    },
+    {
+      "name": "Retail Fix It",
+      "city": null,
+      "category": null,
+      "domain": "retailfixit.com",
+      "newFlag": false,
+      "observedVisible": false,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-29",
+      "reasons": [
+        "unsupported_residential_service",
+        "incorrect_category",
+        "unsupported_geography",
+        "intermediary_status"
+      ],
+      "note": "The official website markets commercial facility maintenance across broad markets. It does not establish local homeowner locksmith work.",
+      "sourceUrls": [
+        "https://retailfixit.com/"
+      ],
+      "latestOfficialChecks": [
+        {
+          "url": "https://retailfixit.com/",
+          "checkedAt": "2026-12-29T22:49:01+00:00",
+          "status": 200,
+          "final": "https://retailfixit.com/",
+          "title": "Retail Fix It | Facility Maintenance"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/api/business-search?q=Retail+Fix+It",
+          "checkedAt": "2026-12-29T22:49:02+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/api/business-search?q=Retail+Fix+It",
+          "exactMatches": []
+        }
+      ]
+    },
+    {
+      "name": "Command7",
+      "city": null,
+      "category": null,
+      "domain": "command7.com",
+      "newFlag": false,
+      "observedVisible": false,
+      "excludeFromQualifyingUpperBound": false,
+      "checkedAt": "2026-12-29",
+      "reasons": [
+        "unsupported_residential_service",
+        "incorrect_category",
+        "unsupported_geography",
+        "intermediary_status"
+      ],
+      "note": "The official website markets commercial facility maintenance across broad markets. It does not establish local homeowner locksmith work.",
+      "sourceUrls": [
+        "https://www.command7.com/"
+      ],
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.command7.com/",
+          "checkedAt": "2026-12-29T22:49:01+00:00",
+          "status": 200,
+          "final": "https://www.command7.com/",
+          "title": "National Building Maintenance Facility Services | Command7"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/api/business-search?q=Command7",
+          "checkedAt": "2026-12-29T22:49:02+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/api/business-search?q=Command7",
+          "exactMatches": []
+        }
+      ]
+    }
+  ],
+  "nationalSuppression": []
+}
