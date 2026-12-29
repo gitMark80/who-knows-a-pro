@@ -1,0 +1,616 @@
+{
+  "baselineCommit": "a55d7b60e7a2003d3403a76f6cf8ee0381ba2c90",
+  "priorPendingLedger": "pending-candidates-fill1000iq-2026-12-28.json",
+  "checkedAt": "2026-12-29T11:09:45+00:00",
+  "decisions": [
+    {
+      "name": "Green’s Appliance",
+      "city": "panama-city-beach-fl",
+      "category": "appliance-repair",
+      "status": "pending",
+      "limitation": "Homepage names Panama City Beach, but the current contact service-area list describes the Columbus operation and lists GA/AL communities. Confirm a current Florida homeowner service operation.",
+      "sourceUrls": [
+        "https://greens-appliance.com/",
+        "https://greens-appliance.com/contact/"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://greens-appliance.com/",
+          "checkedAt": "2026-12-29T10:56:29+00:00",
+          "status": 200,
+          "final": "https://greens-appliance.com/",
+          "title": "Green's Appliance – Servicing All Major Home Appliances"
+        },
+        {
+          "url": "https://greens-appliance.com/contact/",
+          "checkedAt": "2026-12-29T10:57:12+00:00",
+          "status": 200,
+          "final": "https://greens-appliance.com/contact/",
+          "title": "Contact Us – Green's Appliance"
+        }
+      ]
+    },
+    {
+      "name": "MZ Flooring",
+      "city": "destin-fl",
+      "category": "flooring",
+      "status": "no_confirmed_gap",
+      "limitation": "First-party pages support direct residential floor installation in Destin. The page displayed 23 and qualification review did not establish an available slot.",
+      "sourceUrls": [
+        "https://www.mzflooringllc.com/",
+        "https://www.mzflooringllc.com/about"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.mzflooringllc.com/",
+          "checkedAt": "2026-12-29T11:01:22+00:00",
+          "status": 200,
+          "final": "https://www.mzflooringllc.com/",
+          "title": "MZ Flooring LLC | Get Expert Flooring Solutions Today"
+        },
+        {
+          "url": "https://www.mzflooringllc.com/about",
+          "checkedAt": "2026-12-29T11:02:25+00:00",
+          "status": 200,
+          "final": "https://www.mzflooringllc.com/about",
+          "title": "About | Explore Expert Flooring Solutions — MZ Flooring LLC"
+        }
+      ]
+    },
+    {
+      "name": "MZ Flooring",
+      "city": "fort-walton-beach-fl",
+      "category": "flooring",
+      "status": "pending",
+      "limitation": "Official coverage wording has a likely spelling error. The page displayed 23 and has no confirmed slot.",
+      "sourceUrls": [
+        "https://www.mzflooringllc.com/about"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.mzflooringllc.com/about",
+          "checkedAt": "2026-12-29T11:02:25+00:00",
+          "status": 200,
+          "final": "https://www.mzflooringllc.com/about",
+          "title": "About | Explore Expert Flooring Solutions — MZ Flooring LLC"
+        }
+      ]
+    },
+    {
+      "name": "Recovery Room Awning & Shade",
+      "city": "panama-city-beach-fl",
+      "category": "hurricane-shutters-impact-windows",
+      "status": "no_confirmed_gap",
+      "limitation": "Local operation, residential hurricane shutters and PCB service supported. The page displayed 21 and has no confirmed slot.",
+      "sourceUrls": [
+        "https://recoveryroomofpcb.com/contact/",
+        "https://recoveryroomofpcb.com/custom-bahama-shutters/"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://recoveryroomofpcb.com/contact/",
+          "checkedAt": "2026-12-29T11:05:24+00:00",
+          "status": 200,
+          "final": "https://recoveryroomofpcb.com/contact/",
+          "title": "Get a Free Estimate | Recovery Room Awning & Shade"
+        },
+        {
+          "url": "https://recoveryroomofpcb.com/custom-bahama-shutters/",
+          "checkedAt": "2026-12-29T11:04:43+00:00",
+          "status": 200,
+          "final": "https://recoveryroomofpcb.com/custom-bahama-shutters/",
+          "title": "Custom Bahama Shutters | Recovery Room Awning & Shade"
+        }
+      ]
+    },
+    {
+      "name": "Bortl Construction Services",
+      "city": "panama-city-beach-fl",
+      "category": "hurricane-shutters-impact-windows",
+      "status": "pending",
+      "limitation": "Official About page confirms local residential window and door installation. Confirm impact rating for the specific service scope. The page has no confirmed slot.",
+      "sourceUrls": [
+        "https://bortl.com/about-bortl-construction-services/"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://bortl.com/about-bortl-construction-services/",
+          "checkedAt": "2026-12-29T11:04:43+00:00",
+          "status": 200,
+          "final": "https://bortl.com/about-bortl-construction-services/",
+          "title": "about Bortl Construction Services windows + doors"
+        }
+      ]
+    },
+    {
+      "name": "Economy Appliance Heat & Air",
+      "city": "gulf-shores-al",
+      "category": "appliance-repair",
+      "status": "pending",
+      "limitation": "Current official service-area page omits Gulf Shores while the older same-brand page names it. Check a current direct service source.",
+      "sourceUrls": [
+        "https://economyapplianceheatandair.com/service-area",
+        "https://economyaha.weebly.com/"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://economyapplianceheatandair.com/service-area",
+          "checkedAt": "2026-12-29T11:05:46+00:00",
+          "status": 200,
+          "final": "https://economyapplianceheatandair.com/service-area",
+          "title": "Our Service Area | Economy Appliance Heat & Air | Pensacola, FL"
+        },
+        {
+          "url": "https://economyaha.weebly.com/",
+          "checkedAt": "2026-12-29T11:04:47+00:00",
+          "status": 200,
+          "final": "https://economyaha.weebly.com/",
+          "title": "Home"
+        }
+      ]
+    },
+    {
+      "name": "Economy Appliance Heat & Air",
+      "city": "foley-al",
+      "category": "appliance-repair",
+      "status": "pending",
+      "limitation": "Current official service-area page omits Foley while the older same-brand page names it. Check a current direct service source.",
+      "sourceUrls": [
+        "https://economyapplianceheatandair.com/service-area",
+        "https://economyaha.weebly.com/"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://economyapplianceheatandair.com/service-area",
+          "checkedAt": "2026-12-29T11:05:46+00:00",
+          "status": 200,
+          "final": "https://economyapplianceheatandair.com/service-area",
+          "title": "Our Service Area | Economy Appliance Heat & Air | Pensacola, FL"
+        },
+        {
+          "url": "https://economyaha.weebly.com/",
+          "checkedAt": "2026-12-29T11:04:47+00:00",
+          "status": 200,
+          "final": "https://economyaha.weebly.com/",
+          "title": "Home"
+        }
+      ]
+    },
+    {
+      "name": "Lain’s Concrete & Land Management",
+      "city": "milton-fl",
+      "category": "concrete",
+      "status": "no_confirmed_gap",
+      "limitation": "Official website supports driveway construction for Milton homeowners. Live page displayed 21, with no confirmed gap.",
+      "sourceUrls": [
+        "https://lainsconcreteandlandmanagement.com/"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://lainsconcreteandlandmanagement.com/",
+          "checkedAt": "2026-12-29T11:02:16+00:00",
+          "status": 200,
+          "final": "https://lainsconcreteandlandmanagement.com/",
+          "title": "Lain’s Concrete & Land Management | Concrete Foundations, Driveways & Site Prep in Milton FL"
+        }
+      ]
+    },
+    {
+      "name": "M3 Air Conditioning",
+      "city": "crestview-fl",
+      "category": "hvac",
+      "status": "no_confirmed_gap",
+      "limitation": "Official city service and family ownership are confirmed; the page displayed 23 and has no confirmed slot.",
+      "sourceUrls": [
+        "https://www.m3airconditioning.com/service-areas/crestview-fl/",
+        "https://www.m3airconditioning.com/about/"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.m3airconditioning.com/service-areas/crestview-fl/",
+          "checkedAt": "2026-12-29T11:04:51+00:00",
+          "status": 200,
+          "final": "https://www.m3airconditioning.com/service-areas/crestview-fl/",
+          "title": "HVAC Service in Crestview, FL | M3 Air Conditioning"
+        },
+        {
+          "url": "https://www.m3airconditioning.com/about/",
+          "checkedAt": "2026-12-29T11:03:32+00:00",
+          "status": 200,
+          "final": "https://www.m3airconditioning.com/about/",
+          "title": "M3 Air Conditioning: Pensacola’s Family-Owned HVAC Company"
+        }
+      ]
+    },
+    {
+      "name": "M3 Air Conditioning",
+      "city": "milton-fl",
+      "category": "hvac",
+      "status": "no_confirmed_gap",
+      "limitation": "Official city service and family ownership are confirmed; the page displayed 21 and has no confirmed slot.",
+      "sourceUrls": [
+        "https://www.m3airconditioning.com/service-areas/milton-fl/",
+        "https://www.m3airconditioning.com/about/"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.m3airconditioning.com/service-areas/milton-fl/",
+          "checkedAt": "2026-12-29T11:02:16+00:00",
+          "status": 200,
+          "final": "https://www.m3airconditioning.com/service-areas/milton-fl/",
+          "title": "HVAC & AC Repair in Milton, FL | M3 Air Conditioning"
+        },
+        {
+          "url": "https://www.m3airconditioning.com/about/",
+          "checkedAt": "2026-12-29T11:03:32+00:00",
+          "status": 200,
+          "final": "https://www.m3airconditioning.com/about/",
+          "title": "M3 Air Conditioning: Pensacola’s Family-Owned HVAC Company"
+        }
+      ]
+    },
+    {
+      "name": "JC Irrigation Service",
+      "city": "naples-fl",
+      "category": "irrigation-sprinkler-repair",
+      "status": "pending",
+      "limitation": "The title names Naples and the site provides residential sprinkler work. Business location is Lehigh Acres and specific Naples coverage is not stated in the service or contact copy.",
+      "sourceUrls": [
+        "https://jcirrigationservice.com/",
+        "https://jcirrigationservice.com/contact"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://jcirrigationservice.com/",
+          "checkedAt": "2026-12-29T11:02:22+00:00",
+          "status": 200,
+          "final": "https://jcirrigationservice.com/",
+          "title": "Sprinkler Installation, Irrigation System, Well Pump, Instalacion De Aspersores, Sistema De Irrigacion, Instalacion De Bombas. - JCIRRIGATIONSERVICE.COM - Naples, Florida"
+        },
+        {
+          "url": "https://jcirrigationservice.com/contact",
+          "checkedAt": "2026-12-29T11:03:32+00:00",
+          "status": 200,
+          "final": "https://jcirrigationservice.com/contact",
+          "title": "JCIRRIGATIONSERVICE.COM - Irrigation, Sprinkler"
+        }
+      ]
+    },
+    {
+      "name": "Marko Garage Doors",
+      "city": "west-palm-beach-fl",
+      "category": "garage-door-repair",
+      "status": "pending",
+      "limitation": "Residential repair and independent dealer identity are verified. Its service page names other Palm Beach County cities, while the homepage uses a broad Greater West Palm Beach County phrase. Seek specific West Palm Beach homeowner coverage.",
+      "sourceUrls": [
+        "https://www.markogaragedoors.com/",
+        "https://www.markogaragedoors.com/residential-garage-doors"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.markogaragedoors.com/",
+          "checkedAt": "2026-12-29T11:00:44+00:00",
+          "status": 200,
+          "final": "https://www.markogaragedoors.com/",
+          "title": "Home | MARKO GARAGE DOORS INC"
+        },
+        {
+          "url": "https://www.markogaragedoors.com/residential-garage-doors",
+          "checkedAt": "2026-12-29T11:03:32+00:00",
+          "status": 200,
+          "final": "https://www.markogaragedoors.com/residential-garage-doors",
+          "title": "Residential | MARKO GARAGE DOORS INC"
+        }
+      ]
+    },
+    {
+      "name": "Uplift Doors",
+      "city": "west-palm-beach-fl",
+      "category": "garage-door-repair",
+      "status": "pending",
+      "limitation": "Official site offers garage door service in South Florida generally. Seek specific local homeowner coverage.",
+      "sourceUrls": [
+        "https://upliftdoors.com/"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://upliftdoors.com/",
+          "checkedAt": "2026-12-29T11:00:42+00:00",
+          "status": 200,
+          "final": "https://upliftdoors.com/",
+          "title": "Uplift Doors"
+        }
+      ]
+    },
+    {
+      "name": "The Bug Man",
+      "city": "baton-rouge-la",
+      "category": "pest-control",
+      "status": "pending",
+      "limitation": "Official evidence supports Louisiana regional family-owned residential service. Existing Florida and Alabama businesses have very similar names. Preserve canonical identities and reconcile the matching names before import.",
+      "sourceUrls": [
+        "https://bugmanonline.com/about/",
+        "https://bugmanonline.com/pest-control-services/residential-services/"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://bugmanonline.com/about/",
+          "checkedAt": "2026-12-29T10:58:53+00:00",
+          "status": 200,
+          "final": "https://bugmanonline.com/about/",
+          "title": "About Us | The Bug Man Pest Control | Louisiana"
+        },
+        {
+          "url": "https://bugmanonline.com/pest-control-services/residential-services/",
+          "checkedAt": "2026-12-29T10:59:25+00:00",
+          "status": 200,
+          "final": "https://bugmanonline.com/pest-control-services/residential-services/",
+          "title": "Residential Services | The Bug Man Pest Control | Louisiana"
+        }
+      ]
+    },
+    {
+      "name": "Southern Mississippi Spray Foam Company",
+      "city": "gulfport-ms",
+      "category": "insulation",
+      "status": "pending",
+      "limitation": "Site claims residential work and Gulfport coverage. Verify the operator’s direct contractor identity under a generic regional brand before import.",
+      "sourceUrls": [
+        "https://www.sprayfoaminsulationmississippi.com/",
+        "https://www.sprayfoaminsulationmississippi.com/contact"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.sprayfoaminsulationmississippi.com/",
+          "checkedAt": "2026-12-29T10:58:54+00:00",
+          "status": 200,
+          "final": "https://www.sprayfoaminsulationmississippi.com/",
+          "title": "Spray Foam Insulation Southern, MS | Homes, Commercial"
+        },
+        {
+          "url": "https://www.sprayfoaminsulationmississippi.com/contact",
+          "checkedAt": "2026-12-29T10:59:25+00:00",
+          "status": 200,
+          "final": "https://www.sprayfoaminsulationmississippi.com/contact",
+          "title": "Contact Us | Southern Mississippi Spray Foam Company"
+        }
+      ]
+    },
+    {
+      "name": "Lakes Region Septic",
+      "city": "biloxi-ms",
+      "category": "septic-services",
+      "status": "ineligible",
+      "limitation": "The contractor identifies itself as nationwide and based in New Hampshire. The Biloxi-specific landing page is insufficient for the local/regional brand rule, and exact public search found no matching existing record.",
+      "sourceUrls": [
+        "https://lakesregionseptic.com/about/",
+        "https://lakesregionseptic.com/service-areas/mississippi/biloxi/"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://lakesregionseptic.com/about/",
+          "checkedAt": "2026-12-29T10:59:25+00:00",
+          "status": 200,
+          "final": "https://lakesregionseptic.com/about/",
+          "title": "About - Lakes Region Septic"
+        },
+        {
+          "url": "https://lakesregionseptic.com/service-areas/mississippi/biloxi/",
+          "checkedAt": "2026-12-29T10:57:46+00:00",
+          "status": 200,
+          "final": "https://lakesregionseptic.com/service-areas/mississippi/biloxi/",
+          "title": "Biloxi MS Septic System Service - Lakes Region Septic"
+        }
+      ]
+    },
+    {
+      "name": "Pacific Lawn Sprinklers",
+      "city": "clearwater-fl",
+      "category": "irrigation-sprinkler-repair",
+      "status": "ineligible",
+      "limitation": "The company describes a franchise network. Public exact-name lookup found no matching existing record.",
+      "sourceUrls": [
+        "https://www.pacificlawnsprinklers.com/about/",
+        "https://www.pacificlawnsprinklers.com/Pinellas-County-FL"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.pacificlawnsprinklers.com/about/",
+          "checkedAt": "2026-12-29T11:01:22+00:00",
+          "status": 200,
+          "final": "https://www.pacificlawnsprinklers.com/about/",
+          "title": "About Pacific Lawn Sprinklers | Lawn Sprinkler Company"
+        },
+        {
+          "url": "https://www.pacificlawnsprinklers.com/Pinellas-County-FL",
+          "checkedAt": "2026-12-29T11:00:41+00:00",
+          "status": 200,
+          "final": "https://www.pacificlawnsprinklers.com/land-o-lakes-fl/",
+          "title": "Land O' Lakes Sprinkler Company | Pacific Lawn Sprinklers"
+        }
+      ]
+    },
+    {
+      "name": "Kavalo",
+      "city": "fort-myers-fl",
+      "category": "concrete",
+      "status": "pending",
+      "limitation": "Local family operation is confirmed; FM business page also lists supply/delivery and commercial site work. Identify a specific installed residential concrete service.",
+      "sourceUrls": [
+        "https://kavalollc.com/kavalo/"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://kavalollc.com/kavalo/",
+          "checkedAt": "2026-12-29T11:02:23+00:00",
+          "status": 200,
+          "final": "https://kavalollc.com/kavalo/",
+          "title": "Kavalo, LLC"
+        }
+      ]
+    },
+    {
+      "name": "Gulf Coast Shutter",
+      "city": "grayton-beach-fl",
+      "category": "hurricane-shutters-impact-windows",
+      "status": "existing_identity_review",
+      "limitation": "Alternate Weebly URL uses a similar trade name. Canonical seed already places Gulf Coast Shutter on the Grayton Beach page. Reconcile site and provider identity before any proposed listing.",
+      "sourceUrls": [
+        "https://gcsbsi.weebly.com/"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://gcsbsi.weebly.com/",
+          "checkedAt": "2026-12-29T11:04:43+00:00",
+          "status": 200,
+          "final": "https://gcsbsi.weebly.com/",
+          "title": "GCSBSI - Home"
+        }
+      ]
+    },
+    {
+      "name": "Clean2Xtreme",
+      "city": "navarre-fl",
+      "category": "irrigation-sprinkler-repair",
+      "status": "live_verified",
+      "sourceUrls": [
+        "https://clean2xtreme.wixsite.com/clean2xtreme/irrigation",
+        "https://clean2xtreme.wixsite.com/clean2xtreme",
+        "https://clean2xtreme.wixsite.com/clean2xtreme/about"
+      ]
+    },
+    {
+      "name": "XL Pro Services & Flooring",
+      "city": "mobile-al",
+      "category": "flooring",
+      "status": "live_verified",
+      "sourceUrls": [
+        "https://www.xlproservices.com/",
+        "https://www.xlproservices.com/contact",
+        "https://www.xlproservices.com/our-products"
+      ]
+    },
+    {
+      "name": "Expert Pest Services",
+      "city": "baton-rouge-la",
+      "category": "pest-control",
+      "status": "live_verified",
+      "sourceUrls": [
+        "https://www.expertpestservices.com/",
+        "https://www.expertpestservices.com/contact-us/"
+      ]
+    },
+    {
+      "name": "Rob’s Septic Tanks",
+      "city": "orlando-fl",
+      "category": "septic-services",
+      "status": "live_verified",
+      "sourceUrls": [
+        "https://robsseptictanks.com/septic-tank-installation/orlando-fl/",
+        "https://robsseptictanks.com/about-us/"
+      ]
+    },
+    {
+      "name": "Energy Solutions Insulation",
+      "city": "birmingham-al",
+      "category": "insulation",
+      "status": "live_verified",
+      "sourceUrls": [
+        "https://energysolutionsinsulation.com/",
+        "https://energysolutionsinsulation.com/service-area-1"
+      ]
+    },
+    {
+      "name": "ACE Garage Door",
+      "city": "new-orleans-la",
+      "category": "garage-door-repair",
+      "status": "live_verified",
+      "sourceUrls": [
+        "https://acegaragedoorllc.com/locations-served/new-orleans/",
+        "https://acegaragedoorllc.com/meet-the-team/"
+      ]
+    },
+    {
+      "name": "Pro Services",
+      "city": "birmingham-al",
+      "category": "septic-services",
+      "status": "live_verified",
+      "sourceUrls": [
+        "https://proservicesplumbingandair.com/service-area/",
+        "https://proservicesplumbingandair.com/about-us/"
+      ]
+    },
+    {
+      "name": "Keane Landscaping",
+      "city": "clearwater-fl",
+      "category": "irrigation-sprinkler-repair",
+      "status": "live_verified",
+      "sourceUrls": [
+        "https://keanelandscape.com/irrigation",
+        "https://keanelandscape.com/"
+      ]
+    },
+    {
+      "name": "Hernando Septic",
+      "city": "clearwater-fl",
+      "category": "septic-services",
+      "status": "live_verified",
+      "sourceUrls": [
+        "https://hernandosepticfl.com/",
+        "https://hernandosepticfl.com/about/"
+      ]
+    },
+    {
+      "name": "American Garage Door Repair & Installation",
+      "city": "west-palm-beach-fl",
+      "category": "garage-door-repair",
+      "status": "live_verified",
+      "sourceUrls": [
+        "https://americangaragedoorandrepair.com/west-palm-beach-fl/",
+        "https://americangaragedoorandrepair.com/about-us/",
+        "https://americangaragedoorandrepair.com/contact-us/"
+      ]
+    },
+    {
+      "name": "Will Appliance Repair",
+      "city": "naples-fl",
+      "category": "appliance-repair",
+      "status": "live_verified",
+      "sourceUrls": [
+        "https://willappliancerepair.com/"
+      ]
+    },
+    {
+      "name": "Will Appliance Repair",
+      "city": "fort-myers-fl",
+      "category": "appliance-repair",
+      "status": "live_verified",
+      "sourceUrls": [
+        "https://willappliancerepair.com/"
+      ]
+    },
+    {
+      "name": "Clear Water Irrigation and Drainage Company",
+      "city": "jacksonville-fl",
+      "category": "irrigation-sprinkler-repair",
+      "status": "live_verified",
+      "sourceUrls": [
+        "https://clearwaterjax.com/",
+        "https://clearwaterjax.com/contact/",
+        "https://clearwaterjax.com/about/",
+        "https://www.clearwaterirrigation.com/"
+      ]
+    },
+    {
+      "name": "American Environmental Septic Systems",
+      "city": "birmingham-al",
+      "category": "septic-services",
+      "status": "live_verified",
+      "sourceUrls": [
+        "https://americanenvironmentalseptic.com/",
+        "https://americanenvironmentalseptic.com/contact.php",
+        "https://www.birminghamal.gov/letsgobhm/gobhm-motion-work-completed-far"
+      ]
+    }
+  ]
+}
