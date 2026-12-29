@@ -1,0 +1,259 @@
+{
+  "baselineCommit": "028c27177c6a0c0fdcf334a2b5237b353f3cf1a6",
+  "checkedAt": "2026-12-29T05:13:16+00:00",
+  "previousLedger": "historical-flags-fill1000ip-2026-12-28.json",
+  "mergeRule": "Merge by normalized business name, city, category and official domain. Keep the latest evidence and visibility observation.",
+  "flags": [
+    {
+      "name": "Retail Fix It",
+      "city": null,
+      "category": null,
+      "domain": "retailfixit.com",
+      "reasons": [
+        "unsupported_residential_service",
+        "incorrect_category",
+        "unsupported_geography",
+        "intermediary_status"
+      ],
+      "note": "The official site markets national facility maintenance to multi-location businesses. Local homeowner locksmith coverage was unsupported.",
+      "checkedAt": "2026-12-28",
+      "newFlag": false,
+      "observedVisible": false,
+      "excludeFromQualifyingUpperBound": false,
+      "sourceUrls": [
+        "https://retailfixit.com/"
+      ],
+      "latestOfficialChecks": [
+        {
+          "url": "https://retailfixit.com/",
+          "checkedAt": "2026-12-29T04:56:22+00:00",
+          "status": 200,
+          "final": "https://retailfixit.com/",
+          "title": "Retail Fix It | Facility Maintenance"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/business/retail-fix-it",
+          "checkedAt": "2026-12-29T04:56:22+00:00",
+          "status": 404,
+          "final": "https://whoknowsapro.com/business/retail-fix-it",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://whoknowsapro.com/api/business-search?q=Retail+Fix+It",
+          "checkedAt": "2026-12-29T04:56:22+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/api/business-search?q=Retail+Fix+It",
+          "name": "Retail Fix It",
+          "exactMatches": []
+        }
+      ]
+    },
+    {
+      "name": "Command7",
+      "city": null,
+      "category": null,
+      "domain": "command7.com",
+      "reasons": [
+        "unsupported_residential_service",
+        "incorrect_category",
+        "unsupported_geography",
+        "intermediary_status"
+      ],
+      "note": "The official site markets national facility maintenance to multi-location businesses. Local homeowner locksmith coverage was unsupported.",
+      "checkedAt": "2026-12-28",
+      "newFlag": false,
+      "observedVisible": false,
+      "excludeFromQualifyingUpperBound": false,
+      "sourceUrls": [
+        "https://www.command7.com/"
+      ],
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.command7.com/",
+          "checkedAt": "2026-12-29T04:56:22+00:00",
+          "status": 200,
+          "final": "https://www.command7.com/",
+          "title": "National Building Maintenance Facility Services | Command7"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/business/command7",
+          "checkedAt": "2026-12-29T04:56:22+00:00",
+          "status": 404,
+          "final": "https://whoknowsapro.com/business/command7",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://whoknowsapro.com/api/business-search?q=Command7",
+          "checkedAt": "2026-12-29T04:56:22+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/api/business-search?q=Command7",
+          "name": "Command7",
+          "exactMatches": []
+        }
+      ]
+    },
+    {
+      "name": "Yoder Septic Service",
+      "city": "panama-city-fl",
+      "category": "septic-services",
+      "domain": "yoderseptic.com",
+      "checkedAt": "2026-12-28",
+      "newFlag": true,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "reasons": [
+        "unsupported_geography"
+      ],
+      "note": "The official headline limits Bay County coverage to its northeast portion. Other wording mentions Bay County generally. The specific Panama City placement needs direct confirmation to resolve the discrepancy.",
+      "sourceUrls": [
+        "https://www.yoderseptic.com/",
+        "https://www.yoderseptic.com/contact-info.html"
+      ],
+      "latestOfficialChecks": [
+        {
+          "url": "https://www.yoderseptic.com/",
+          "checkedAt": "2026-12-29T04:56:20+00:00",
+          "status": 200,
+          "final": "https://www.yoderseptic.com/",
+          "title": "Yoder Septic Service, Inc. - Yoder Septic Service"
+        },
+        {
+          "url": "https://www.yoderseptic.com/contact-info.html",
+          "checkedAt": "2026-12-29T04:57:36+00:00",
+          "status": 200,
+          "final": "https://www.yoderseptic.com/contact-info.html",
+          "title": "Contact Info - Yoder Septic Service, Inc."
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/panama-city-fl/septic-services",
+          "checkedAt": "2026-12-29T05:09:17+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/panama-city-fl/septic-services",
+          "title": "Septic services in Panama City, FL | Who Knows a Pro?"
+        },
+        {
+          "url": "https://whoknowsapro.com/business/yoder-septic-service?region=panama-city-fl&trade=septic-services",
+          "name": "Yoder Septic Service"
+        }
+      ]
+    },
+    {
+      "name": "Service Restoration Pros",
+      "city": "panama-city-beach-fl",
+      "category": "painting",
+      "domain": "servicerestorationpros.com",
+      "checkedAt": "2026-12-28",
+      "newFlag": true,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "reasons": [
+        "incorrect_category",
+        "unsupported_residential_service"
+      ],
+      "note": "First-party sources support direct homeowner restoration work. They do not substantiate a standalone local offering for this category. Subcontracting for restoration jobs was not treated as evidence of a referral-only operation.",
+      "sourceUrls": [
+        "https://servicerestorationpros.com/about",
+        "https://www.servicerestorationpros.com/",
+        "https://servicerestorationpros.com/privacy"
+      ],
+      "latestOfficialChecks": [
+        {
+          "url": "https://servicerestorationpros.com/about",
+          "checkedAt": "2026-12-29T05:02:48+00:00",
+          "status": 200,
+          "final": "https://servicerestorationpros.com/about",
+          "title": "About Service Restoration Pros | Panama City FL | IICRC"
+        },
+        {
+          "url": "https://www.servicerestorationpros.com/",
+          "checkedAt": "2026-12-29T05:01:46+00:00",
+          "status": 200,
+          "final": "https://servicerestorationpros.com/",
+          "title": "Water, Fire & Mold Restoration Panama City FL | 24/7"
+        },
+        {
+          "url": "https://servicerestorationpros.com/privacy",
+          "checkedAt": "2026-12-29T05:02:48+00:00",
+          "status": 200,
+          "final": "https://servicerestorationpros.com/privacy",
+          "title": "Privacy Policy & SMS Terms | Service Restoration Pros"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/panama-city-beach-fl/painting",
+          "checkedAt": "2026-12-29T05:02:48+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/panama-city-beach-fl/painting",
+          "title": "Painting in Panama City Beach, FL | Who Knows a Pro?"
+        },
+        {
+          "url": "https://whoknowsapro.com/business/service-restoration-pros?region=panama-city-beach-fl&trade=painting",
+          "name": "Service Restoration Pros"
+        }
+      ]
+    },
+    {
+      "name": "Service Restoration Pros",
+      "city": "grayton-beach-fl",
+      "category": "flooring",
+      "domain": "servicerestorationpros.com",
+      "checkedAt": "2026-12-28",
+      "newFlag": true,
+      "observedVisible": true,
+      "excludeFromQualifyingUpperBound": false,
+      "reasons": [
+        "incorrect_category",
+        "unsupported_residential_service"
+      ],
+      "note": "First-party sources support direct homeowner restoration work. They do not substantiate a standalone local offering for this category. Subcontracting for restoration jobs was not treated as evidence of a referral-only operation.",
+      "sourceUrls": [
+        "https://servicerestorationpros.com/about",
+        "https://www.servicerestorationpros.com/",
+        "https://servicerestorationpros.com/privacy"
+      ],
+      "latestOfficialChecks": [
+        {
+          "url": "https://servicerestorationpros.com/about",
+          "checkedAt": "2026-12-29T05:02:48+00:00",
+          "status": 200,
+          "final": "https://servicerestorationpros.com/about",
+          "title": "About Service Restoration Pros | Panama City FL | IICRC"
+        },
+        {
+          "url": "https://www.servicerestorationpros.com/",
+          "checkedAt": "2026-12-29T05:01:46+00:00",
+          "status": 200,
+          "final": "https://servicerestorationpros.com/",
+          "title": "Water, Fire & Mold Restoration Panama City FL | 24/7"
+        },
+        {
+          "url": "https://servicerestorationpros.com/privacy",
+          "checkedAt": "2026-12-29T05:02:48+00:00",
+          "status": 200,
+          "final": "https://servicerestorationpros.com/privacy",
+          "title": "Privacy Policy & SMS Terms | Service Restoration Pros"
+        }
+      ],
+      "latestPublicChecks": [
+        {
+          "url": "https://whoknowsapro.com/grayton-beach-fl/flooring",
+          "checkedAt": "2026-12-29T05:02:48+00:00",
+          "status": 200,
+          "final": "https://whoknowsapro.com/grayton-beach-fl/flooring",
+          "title": "Flooring in Grayton Beach, FL | Who Knows a Pro?"
+        },
+        {
+          "url": "https://whoknowsapro.com/business/service-restoration-pros?region=grayton-beach-fl&trade=flooring",
+          "name": "Service Restoration Pros"
+        }
+      ]
+    }
+  ]
+}
