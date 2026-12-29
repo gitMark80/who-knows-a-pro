@@ -1,0 +1,582 @@
+{
+  "baselineCommit": "16bae42810f85eb00d45a3bff59a2756225f90a5",
+  "priorPendingLedger": "pending-candidates-fill1000ir-2026-12-29.json",
+  "checkedAt": "2026-12-29T17:09:22+00:00",
+  "decisions": [
+    {
+      "name": "Poseidon Marine",
+      "city": "panama-city-beach-fl",
+      "category": "marine-services",
+      "status": "ineligible",
+      "limitation": "Official terms identify Poseidon Marine National LLC. The same brand advertises across Florida, Texas, California and Washington. No exact currently visible match was found.",
+      "sourceUrls": [
+        "https://poseidonmarine.com/terms-conditions/",
+        "https://poseidonmarine.com/contact-us/"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://poseidonmarine.com/terms-conditions/",
+          "checkedAt": "2026-12-29T16:54:49+00:00",
+          "status": 200,
+          "final": "https://poseidonmarine.com/terms-conditions/",
+          "title": "Terms & Conditions - Poseidon Marine"
+        },
+        {
+          "url": "https://poseidonmarine.com/contact-us/",
+          "checkedAt": "2026-12-29T16:55:17+00:00",
+          "status": 200,
+          "final": "https://poseidonmarine.com/contact-us/",
+          "title": "Contact Poseidon Marine for Sales & Support"
+        }
+      ]
+    },
+    {
+      "name": "Adventure Marina",
+      "city": "fort-walton-beach-fl",
+      "category": "marine-services",
+      "status": "no_confirmed_gap",
+      "limitation": "Official site verifies recreational boat repairs and local operation. The page displays 27 and this run did not establish a remaining qualifying gap.",
+      "sourceUrls": [
+        "https://www.adventuremarina.com/--service",
+        "https://www.adventuremarina.com/learn-more-about-us--info"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.adventuremarina.com/--service",
+          "checkedAt": "2026-12-29T16:53:37+00:00",
+          "status": 200,
+          "final": "https://www.adventuremarina.com/--service",
+          "title": "Boat Service | Fort Walton Beach, FL | Boat Repairs"
+        },
+        {
+          "url": "https://www.adventuremarina.com/learn-more-about-us--info",
+          "checkedAt": "2026-12-29T16:54:49+00:00",
+          "status": 200,
+          "final": "https://www.adventuremarina.com/learn-more-about-us--info",
+          "title": "About Us | Fort Walton Beach, FL | Boat Dealership"
+        }
+      ]
+    },
+    {
+      "name": "Emerald Coast RIB Boats",
+      "city": "fort-walton-beach-fl",
+      "category": "marine-services",
+      "status": "no_confirmed_gap",
+      "limitation": "Official site identifies its local family operation and recreational boat repair. The page displays 27 and this run did not establish a remaining qualifying gap.",
+      "sourceUrls": [
+        "https://www.ecrboats.com/service/",
+        "https://www.ecrboats.com/about-us/"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.ecrboats.com/service/",
+          "checkedAt": "2026-12-29T16:53:37+00:00",
+          "status": 200,
+          "final": "https://www.ecrboats.com/service/",
+          "title": "Your Boat Repair Service Center - Emerald Coast RIB Boats"
+        },
+        {
+          "url": "https://www.ecrboats.com/about-us/",
+          "checkedAt": "2026-12-29T16:54:49+00:00",
+          "status": 200,
+          "final": "https://www.ecrboats.com/about-us/",
+          "title": "About Us - Emerald Coast RIB Boats"
+        }
+      ]
+    },
+    {
+      "name": "Hometown Garage Doors LLC",
+      "city": "crestview-fl",
+      "category": "garage-door-repair",
+      "status": "existing_identity",
+      "limitation": "Both sites show the same street address, telephone and fax. Use the existing business identity.",
+      "sourceUrls": [
+        "https://www.hometowngaragenwfl.com/contact-us",
+        "https://www.hometowngaragedoorsnf.com/contact-us"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.hometowngaragenwfl.com/contact-us",
+          "checkedAt": "2026-12-29T16:54:49+00:00",
+          "status": 200,
+          "final": "https://www.hometowngaragenwfl.com/contact-us",
+          "title": "Contact Us | Hometown Garage Doors LLC | Crestview, FL"
+        },
+        {
+          "url": "https://www.hometowngaragedoorsnf.com/contact-us",
+          "checkedAt": "2026-12-29T16:54:49+00:00",
+          "status": 200,
+          "final": "https://www.hometowngaragedoorsnf.com/contact-us",
+          "title": "Garage Door Estimates - Crestview, FL - HOMETOWN GARAGE DOORS, Co."
+        }
+      ]
+    },
+    {
+      "name": "The Appliance Center",
+      "city": "panama-city-fl",
+      "category": "appliance-repair",
+      "status": "pending",
+      "limitation": "The shop has a working local retail site. The specific homeowner repair activity needs direct service-provider evidence.",
+      "sourceUrls": [
+        "https://www.theappliancecenterpc.com/",
+        "https://www.theappliancecenterpc.com/about-us"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.theappliancecenterpc.com/",
+          "checkedAt": "2026-12-29T16:53:42+00:00",
+          "status": 200,
+          "final": "https://www.theappliancecenterpc.com/",
+          "title": "The Appliance Center | Home Appliances in Panama City, FL"
+        },
+        {
+          "url": "https://www.theappliancecenterpc.com/about-us",
+          "checkedAt": "2026-12-29T16:54:49+00:00",
+          "status": 200,
+          "final": "https://www.theappliancecenterpc.com/about-us",
+          "title": "About Us | The Appliance Center"
+        }
+      ]
+    },
+    {
+      "name": "Southern Home Appliances",
+      "city": "crestview-fl",
+      "category": "appliance-repair",
+      "status": "pending",
+      "limitation": "Discovery sources surfaced the business, but a working official website and consumer repair evidence remain unverified.",
+      "sourceUrls": [],
+      "sourceChecks": []
+    },
+    {
+      "name": "SkimNSwim",
+      "city": "perdido-key-fl",
+      "category": "pool-service",
+      "status": "pending",
+      "limitation": "The site supports residential work. The service statement says Perdido, which needs clarification for the specific Perdido Key placement.",
+      "sourceUrls": [
+        "https://skimnswimpcola.com/"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://skimnswimpcola.com/",
+          "checkedAt": "2026-12-29T16:54:56+00:00",
+          "status": 200,
+          "final": "https://skimnswimpcola.com/",
+          "title": "SkimNSwim | Pool Cleaning Service | Pensacola, FL"
+        }
+      ]
+    },
+    {
+      "name": "Cornerstone Home Inspection Services of NWFL",
+      "city": "crestview-fl",
+      "category": "home-inspections",
+      "status": "no_confirmed_gap",
+      "limitation": "Official site confirms residential inspections in Crestview. The page displays 20 and has no confirmed slot.",
+      "sourceUrls": [
+        "https://cornerstonehomeinspectionnwfl.com/"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://cornerstonehomeinspectionnwfl.com/",
+          "checkedAt": "2026-12-29T16:55:01+00:00",
+          "status": 200,
+          "final": "https://cornerstonehomeinspectionnwfl.com/",
+          "title": "Cornerstone Home Inspection Services of NWFL LLC"
+        }
+      ]
+    },
+    {
+      "name": "Saylor’s Sunset Marine",
+      "city": "pensacola-fl",
+      "category": "marine-services",
+      "status": "no_confirmed_gap",
+      "limitation": "Official website verifies direct recreational boat repairs and a Pensacola family business. The page displays 24 and has no confirmed qualifying gap.",
+      "sourceUrls": [
+        "https://saylorssunsetmarine.com/"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://saylorssunsetmarine.com/",
+          "checkedAt": "2026-12-29T16:54:56+00:00",
+          "status": 200,
+          "final": "https://saylorssunsetmarine.com/",
+          "title": "Saylor's Sunset Marine — Pensacola Boat Sales & Boat Repair"
+        }
+      ]
+    },
+    {
+      "name": "Cooper’s Coatings",
+      "city": "baton-rouge-la",
+      "category": "insulation",
+      "status": "existing_identity",
+      "limitation": "Two official domains resolve to the same brand. The existing public card is already on the target page.",
+      "sourceUrls": [
+        "https://www.coopersfoam.com/"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.coopersfoam.com/",
+          "checkedAt": "2026-12-29T16:58:33+00:00",
+          "status": 200,
+          "final": "https://www.coopersfoam.com/",
+          "title": "Cooper's Coatings Baton Rouge | Baton Rouge's #1 Residential & Commercial Insulation"
+        }
+      ]
+    },
+    {
+      "name": "Southeastern Overhead Door",
+      "city": "baton-rouge-la",
+      "category": "garage-door-repair",
+      "status": "ineligible",
+      "limitation": "The official domain matches an established exclusion. Current approval and exclusion gates were preserved.",
+      "sourceUrls": [
+        "https://www.seohd.com/"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.seohd.com/",
+          "checkedAt": "2026-12-29T16:58:33+00:00",
+          "status": 200,
+          "final": "https://www.seohd.com/",
+          "title": "Garage Door Company Baton Rouge | Overhead Door Service"
+        }
+      ]
+    },
+    {
+      "name": "Appliance Repair Tallahassee Florida",
+      "city": "tallahassee-fl",
+      "category": "appliance-repair",
+      "status": "pending",
+      "limitation": "The generic-branded site claims local household repairs. Confirm operator identity and role. The linked terms page was unavailable.",
+      "sourceUrls": [
+        "https://appliancerepairtallahasseeflorida.com/about-us/",
+        "https://appliancerepairtallahasseeflorida.com/terms-and-conditions/"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://appliancerepairtallahasseeflorida.com/about-us/",
+          "checkedAt": "2026-12-29T16:56:43+00:00",
+          "status": 200,
+          "final": "https://appliancerepairtallahasseeflorida.com/about-us/",
+          "title": "About Us: Tallahassee Appliance Repair Experts"
+        },
+        {
+          "url": "https://appliancerepairtallahasseeflorida.com/terms-and-conditions/",
+          "checkedAt": "2026-12-29T16:57:13+00:00",
+          "status": 404,
+          "final": "https://appliancerepairtallahasseeflorida.com/terms-and-conditions/",
+          "error": "HTTP Error 404: Not Found"
+        }
+      ]
+    },
+    {
+      "name": "Ward Appliance Repair",
+      "city": "atlanta-ga",
+      "category": "appliance-repair",
+      "status": "no_confirmed_gap",
+      "limitation": "Official pages support Atlanta household repair. The page displayed 21 and no evidence established an additional slot.",
+      "sourceUrls": [
+        "https://www.wardappliance.com/",
+        "https://www.wardappliance.com/service-area/"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.wardappliance.com/",
+          "checkedAt": "2026-12-29T16:58:57+00:00",
+          "status": 200,
+          "final": "https://www.wardappliance.com/",
+          "title": "Ward Appliance Repair | Refrigerator Repair & More!"
+        },
+        {
+          "url": "https://www.wardappliance.com/service-area/",
+          "checkedAt": "2026-12-29T16:59:33+00:00",
+          "status": 200,
+          "final": "https://www.wardappliance.com/service-area/",
+          "title": "Service Area | Ward Appliance Repair"
+        }
+      ]
+    },
+    {
+      "name": "ERI Appliance Repair",
+      "city": "atlanta-ga",
+      "category": "appliance-repair",
+      "status": "no_confirmed_gap",
+      "limitation": "Official site supports homeowner repair in Atlanta, where the page displayed 21 with no confirmed qualifying gap.",
+      "sourceUrls": [
+        "https://eriappliancesrepair.com/"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://eriappliancesrepair.com/",
+          "checkedAt": "2026-12-29T16:58:57+00:00",
+          "status": 200,
+          "final": "https://eriappliancesrepair.com/",
+          "title": "ERI Appliance Repair & Installation | Fast, Reliable Service"
+        }
+      ]
+    },
+    {
+      "name": "Easy Clean Septic",
+      "city": "atlanta-ga",
+      "category": "septic-services",
+      "status": "no_confirmed_gap",
+      "limitation": "The company identifies an Atlanta operation. The target page displays 20 and has no confirmed additional slot.",
+      "sourceUrls": [
+        "https://www.easycleanseptic.com/",
+        "https://www.easycleanseptic.com/about/"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.easycleanseptic.com/",
+          "checkedAt": "2026-12-29T16:59:33+00:00",
+          "status": 200,
+          "final": "https://www.easycleanseptic.com/",
+          "title": "Emergency Septic Service in Atlanta and Surrounding Areas - Easy Clean Septic"
+        },
+        {
+          "url": "https://www.easycleanseptic.com/about/",
+          "checkedAt": "2026-12-29T16:58:57+00:00",
+          "status": 200,
+          "final": "https://www.easycleanseptic.com/about/",
+          "title": "About - Easy Clean Septic"
+        }
+      ]
+    },
+    {
+      "name": "Appliance Repair Mavens",
+      "city": "fort-lauderdale-fl",
+      "category": "appliance-repair",
+      "status": "no_confirmed_gap",
+      "limitation": "First-party information verifies residential appliance repairs and explicit city coverage. The target page displays 20 and has no confirmed slot.",
+      "sourceUrls": [
+        "https://www.appliancerepairmavens.com/services/"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.appliancerepairmavens.com/services/",
+          "checkedAt": "2026-12-29T16:59:02+00:00",
+          "status": 200,
+          "final": "https://www.appliancerepairmavens.com/services/",
+          "title": "Services - ARM - Appliance Repair Mavens of Broward County"
+        }
+      ]
+    },
+    {
+      "name": "ABC Septic Service",
+      "city": "fort-myers-fl",
+      "category": "septic-services",
+      "status": "pending",
+      "limitation": "The business has a North Fort Myers base. Confirm the separate city of Fort Myers is served and verify a remaining qualifying gap.",
+      "sourceUrls": [
+        "https://www.abcsepticservice.com/"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.abcsepticservice.com/",
+          "checkedAt": "2026-12-29T17:02:19+00:00",
+          "status": 200,
+          "final": "https://www.abcsepticservice.com/",
+          "title": "Home | ABC Septic Service | North Fort Myers, FL"
+        }
+      ]
+    },
+    {
+      "name": "Lehigh Septic",
+      "city": "fort-myers-fl",
+      "category": "septic-services",
+      "status": "pending",
+      "limitation": "The official title names Fort Myers. Verify explicit homeowner project scope and a remaining qualifying gap.",
+      "sourceUrls": [
+        "https://lehighseptic.com/"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://lehighseptic.com/",
+          "checkedAt": "2026-12-29T17:02:23+00:00",
+          "status": 200,
+          "final": "https://lehighseptic.com/",
+          "title": "Lehigh Septic Inc - Septic Tanks and Systems - Fort Myers, Florida"
+        }
+      ]
+    },
+    {
+      "name": "Mr. Appliance of Auburn",
+      "city": "auburn-al",
+      "category": "appliance-repair",
+      "status": "ineligible",
+      "limitation": "The official brand site identifies the Auburn location as a branch of the national franchise. Both brand domains are already covered by exclusion rules.",
+      "sourceUrls": [
+        "https://www.mrapplianceofauburn.com/",
+        "https://www.mrappliance.com/locations/alabama/auburn/"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.mrapplianceofauburn.com/",
+          "checkedAt": "2026-12-29T17:02:19+00:00",
+          "status": 200,
+          "final": "https://www.mrapplianceofauburn.com/",
+          "title": "Mr. Appliance of Auburn | Appliance Repair Services"
+        },
+        {
+          "url": "https://www.mrappliance.com/locations/alabama/auburn/",
+          "checkedAt": "2026-12-29T17:02:19+00:00",
+          "status": 200,
+          "final": "https://www.mrappliance.com/locations/alabama/auburn/",
+          "title": "Local Appliance Repair in Auburn, AL | Mr. Appliance®"
+        }
+      ]
+    },
+    {
+      "name": "Appliance Service Auburn",
+      "city": "auburn-al",
+      "category": "appliance-repair",
+      "status": "historical_flag",
+      "limitation": "The official public site uses a phone number in the reserved fictional range. It remains excluded from qualifying counts pending proof of a working operator and contact.",
+      "sourceUrls": [
+        "https://applianceserviceauburn.com/contact",
+        "https://www.nanpa.com/numbering/555-line-numbers"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://applianceserviceauburn.com/contact",
+          "checkedAt": "2026-12-29T17:04:06+00:00",
+          "status": 200,
+          "final": "https://applianceserviceauburn.com/contact",
+          "title": "Contact — Appliance Service Auburn"
+        },
+        {
+          "url": "https://www.nanpa.com/numbering/555-line-numbers",
+          "checkedAt": "2026-12-29T17:04:06+00:00",
+          "status": 200,
+          "final": "https://www.nanpa.com/numbering/555-line-numbers",
+          "title": "555 Line Numbers | NANPA"
+        }
+      ]
+    },
+    {
+      "name": "Ranger Roofing",
+      "city": "foley-al",
+      "category": "gutters",
+      "status": "live_verified",
+      "sourceUrls": [
+        "https://www.rangerroofingal.com/gutters/gutter-installation",
+        "https://www.rangerroofingal.com/about-us",
+        "https://www.rangerroofingal.com/near-me"
+      ]
+    },
+    {
+      "name": "Ranger Roofing",
+      "city": "daphne-al",
+      "category": "gutters",
+      "status": "live_verified",
+      "sourceUrls": [
+        "https://www.rangerroofingal.com/gutters/gutter-installation",
+        "https://www.rangerroofingal.com/about-us",
+        "https://www.rangerroofingal.com/near-me"
+      ]
+    },
+    {
+      "name": "ACE Garage Door",
+      "city": "gulfport-ms",
+      "category": "garage-door-repair",
+      "status": "live_verified",
+      "sourceUrls": [
+        "https://acegaragedoorllc.com/locations-served/garage-door-repair-in-gulfport/",
+        "https://acegaragedoorllc.com/meet-the-team/"
+      ]
+    },
+    {
+      "name": "ACE Garage Door",
+      "city": "baton-rouge-la",
+      "category": "garage-door-repair",
+      "status": "live_verified",
+      "sourceUrls": [
+        "https://acegaragedoorllc.com/locations-served/garage-door-baton-rouge/",
+        "https://acegaragedoorllc.com/meet-the-team/"
+      ]
+    },
+    {
+      "name": "Ace Air Conditioning & Appliance",
+      "city": "jacksonville-fl",
+      "category": "appliance-repair",
+      "status": "live_verified",
+      "sourceUrls": [
+        "https://aaserviceplus.com/services/",
+        "https://aaserviceplus.com/",
+        "https://aaserviceplus.com/contact-us/"
+      ]
+    },
+    {
+      "name": "BhamElectrical",
+      "city": "birmingham-al",
+      "category": "generator-installation",
+      "status": "live_verified",
+      "sourceUrls": [
+        "https://bhamelectrical.com/"
+      ]
+    },
+    {
+      "name": "Shawn's Appliance Repair & HVAC Services",
+      "city": "mobile-al",
+      "category": "hvac",
+      "status": "live_verified",
+      "sourceUrls": [
+        "https://shawnsapplianceservices.com/",
+        "https://shawnsapplianceservices.com/areas.html",
+        "https://shawnsapplianceservices.com/about.html",
+        "https://shawnsapplianceservices.com/faq.html"
+      ]
+    },
+    {
+      "name": "Markham Appliance Repair",
+      "city": "huntsville-al",
+      "category": "appliance-repair",
+      "status": "live_verified",
+      "sourceUrls": [
+        "https://markhamappliance.com/"
+      ]
+    },
+    {
+      "name": "Finn’s Pool Services",
+      "city": "west-palm-beach-fl",
+      "category": "pool-service",
+      "status": "live_verified",
+      "sourceUrls": [
+        "https://finnspoolservices.com/",
+        "https://finnspoolservices.com/contact-us/",
+        "https://finnspoolservices.com/about-us/"
+      ]
+    },
+    {
+      "name": "Smith Pool Service",
+      "city": "west-palm-beach-fl",
+      "category": "pool-service",
+      "status": "live_verified",
+      "sourceUrls": [
+        "https://smithpools1.com/",
+        "https://smithpools1.com/about-us",
+        "https://smithpools1.com/contact-us"
+      ]
+    },
+    {
+      "name": "SafeSpray Pest Control",
+      "city": "auburn-al",
+      "category": "pest-control",
+      "status": "live_verified",
+      "sourceUrls": [
+        "https://safespraypestcontrol.com/"
+      ]
+    },
+    {
+      "name": "American Door Solutions",
+      "city": "panama-city-beach-fl",
+      "category": "garage-door-repair",
+      "status": "live_verified",
+      "sourceUrls": [
+        "https://www.americandoorsolutionsllc.com/faq",
+        "https://www.americandoorsolutionsllc.com/service-areas",
+        "https://www.americandoorsolutionsllc.com/about"
+      ]
+    }
+  ]
+}
