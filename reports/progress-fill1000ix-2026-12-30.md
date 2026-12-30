@@ -12,9 +12,9 @@ Run-start main was `cfee02ce40279d389afa4868019e314774330ac9`. Production and th
 | Pages displaying zero records | 0 | 0 |
 | Displayed deficit | 4731 | 4719 |
 | Pages with at least 20 qualifying businesses verified | 0 | 0 |
-| Pages confirmed below 20 qualifying businesses | 795 | 792 |
+| Pages confirmed below 20 qualifying businesses | 795 | 793 |
 | Previously audited pages with zero qualifying businesses | 1 | 1 |
-| Minimum qualifying deficit | 5191 | 5181 |
+| Minimum qualifying deficit | 5191 | 5182 |
 | Pages with unknown exact qualifying count | 1112 | 1112 |
 
 The displayed snapshot uses all run-start public pages and fresh reads for verified changed pages. Biloxi painting displayed eight at baseline, one more than in the previous report. The evidence-backed deficit is a lower bound. Exact counts remain unknown on partially audited pages. ATC geography flags are pending and are not used as hard deductions.
@@ -35,9 +35,9 @@ The displayed snapshot uses all run-start public pages and fresh reads for verif
 
 Priority market coverage and deficits by category are in the CSV. The lowest-count priority pages had strong leads already present, unconfirmed official sites or unresolved coverage. No market-wide shortage was established.
 
-Reviewed 38 named identities or candidate groups. 47 named candidate placements remain pending across current and carried research. 0 current committed placements await deployment or exact verification, and 5 prior-run placements still await exact official destination verification. Prior-run placements are excluded from run additions.
+Reviewed 48 named identities or candidate groups. 48 named candidate placements remain pending across current and carried research. 0 current committed placements await deployment or exact verification, and 5 prior-run placements still await exact official destination verification. Prior-run placements are excluded from run additions.
 
-Added 47 historical flags and retained the prior 46. The two Dothan R&R cards represent one septic operator. Mobile Appliance Repair describes connecting callers to a repair professional. The ATC Hilyer ledger records the placements without specific city evidence. Retail Fix It and Command7 returned no exact public matches and retain existing public exclusions and historical records. National pool acquisition leads were compared with directory identities. No additional national brand was confirmed for suppression.
+Added 49 historical flags and retained the prior 46. The two Dothan R&R cards represent one septic operator. Mobile Appliance Repair describes connecting callers to a repair professional. The Horst Co electrical listing is supported only by commercial services. Resolve Home Services still needs Dothan painting evidence. The ATC Hilyer ledger records the placements without specific city evidence. Retail Fix It and Command7 returned no exact public matches and retain existing public exclusions and historical records. National pool acquisition leads were compared with directory identities. No additional national brand was confirmed for suppression.
 
 JSON, registry, territory and trade slugs, baseline identity, exact placement duplication and supported capacity passed validation. The collector already targets 20, defaults to dry run and keeps unverified leads pending. Data publication follows the existing GitHub main and Vercel workflow.
 

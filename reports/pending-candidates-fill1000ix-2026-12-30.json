@@ -1,8 +1,8 @@
 {
   "baselineCommit": "cfee02ce40279d389afa4868019e314774330ac9",
   "priorLedger": "pending-candidates-fill1000iw-2026-12-30.json",
-  "namedReviewed": 38,
-  "namedPlacementsPending": 47,
+  "namedReviewed": 48,
+  "namedPlacementsPending": 48,
   "decisions": [
     {
       "name": "Gutter-Runner LLC",
@@ -396,6 +396,104 @@
       "limitation": "Sarasota operator differs from the Florida operator in the acquisition report.",
       "sourceUrls": [
         "https://alohapoolrepair.com/"
+      ]
+    },
+    {
+      "name": "Ripley’s Appliance Repair",
+      "city": "fort-walton-beach-fl",
+      "category": "appliance-repair",
+      "status": "pending",
+      "limitation": "Working first-party website and direct city coverage were not located.",
+      "sourceUrls": []
+    },
+    {
+      "name": "Mike’s Auto Collision",
+      "city": "panama-city-fl",
+      "category": "auto-body-collision",
+      "status": "already_public",
+      "limitation": "Exact listing already public.",
+      "sourceUrls": [
+        "https://www.mikesautocollision.net/collision-repair"
+      ]
+    },
+    {
+      "name": "Ben’s Automotive",
+      "city": "panama-city-fl",
+      "category": "auto-body-collision",
+      "status": "ineligible_for_category",
+      "limitation": "Official site documents mechanical repairs, with no collision offering verified.",
+      "sourceUrls": [
+        "https://www.bens-auto.com/"
+      ]
+    },
+    {
+      "name": "Coastal Excellence Mobile Dent Repair",
+      "city": "destin-fl",
+      "category": "auto-body-collision",
+      "status": "already_public",
+      "limitation": "Destin already public. Other priority markets need specific evidence.",
+      "sourceUrls": [
+        "https://www.coastalexcellencemobiledentrepair.com/our-story"
+      ]
+    },
+    {
+      "name": "Cal’s Appliance Repair",
+      "city": "fort-walton-beach-fl",
+      "category": "appliance-repair",
+      "status": "already_public",
+      "limitation": "Exact listing already public.",
+      "sourceUrls": [
+        "https://www.calsappliancerepair.com/"
+      ]
+    },
+    {
+      "name": "Gerber Collision & Glass",
+      "city": "crestview-fl",
+      "category": "auto-body-collision",
+      "status": "national_already_suppressed",
+      "limitation": "Existing public exclusion for the national brand domain.",
+      "sourceUrls": [
+        "https://www.gerbercollision.com/locations/crestview-fl"
+      ]
+    },
+    {
+      "name": "Classic Collision",
+      "city": "crestview-fl",
+      "category": "auto-body-collision",
+      "status": "national_already_suppressed",
+      "limitation": "Existing public exclusion for the national brand domain.",
+      "sourceUrls": [
+        "https://classiccollision.com/locations/classic-collision-crestview/"
+      ]
+    },
+    {
+      "name": "Backyard Paradise",
+      "city": "mobile-al",
+      "category": "screen-enclosures-pool-cages",
+      "status": "pending_historical_scope_audit",
+      "limitation": "Official site names Mobile and Baldwin. Verify expanded source placements before counting them.",
+      "sourceUrls": [
+        "https://backyardparadise.biz/"
+      ]
+    },
+    {
+      "name": "Horst Co",
+      "city": "panama-city-fl",
+      "category": "electrical",
+      "status": "historical_review",
+      "limitation": "Official pages describe commercial electrical construction and facility systems, and document no residential electrical offering for Panama City.",
+      "sourceUrls": [
+        "https://horstco.com/"
+      ]
+    },
+    {
+      "name": "Resolve Home Services",
+      "city": "dothan-al",
+      "category": "painting",
+      "status": "historical_review",
+      "limitation": "The painting territory runs from the Florida Panhandle to Tampa Bay. The official page mentions Alabama for handyman and garage-door work, and does not establish Dothan residential painting.",
+      "sourceUrls": [
+        "https://resolvepainting.com/"
       ]
     }
   ],
@@ -958,6 +1056,14 @@
       "category": "generator-installation",
       "status": "pending",
       "limitation": "Florida operating evidence does not substantiate the researched Alabama target.",
+      "sourceUrls": []
+    },
+    {
+      "name": "Ripley’s Appliance Repair",
+      "city": "fort-walton-beach-fl",
+      "category": "appliance-repair",
+      "status": "pending",
+      "limitation": "Working first-party website and direct city coverage were not located.",
       "sourceUrls": []
     }
   ],
