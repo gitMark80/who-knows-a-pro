@@ -20,8 +20,10 @@ try {
     "lib/website-studio/server.mjs",
     "db/runtime.ts",
     "db/setup.ts",
+    "lib/business-profile.ts",
     "lib/stripe.ts",
     "data/catalog.ts",
+    "data/profile-pilot.ts",
     ...[
       "audit",
       "automation",
@@ -45,6 +47,8 @@ try {
     }),
   );
   writeFileSync(tmp + "/data/marine.ts", "export const marineListings=[]");
+  // Match the synthetic directory below without importing real business contact data.
+  writeFileSync(tmp + "/data/profile-evidence.json", "{}");
   writeFileSync(
     tmp + "/data/excluded-businesses.ts",
     "export function isExcludedWebsite(){return false}",
