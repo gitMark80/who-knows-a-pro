@@ -101,4 +101,21 @@ assert.equal((await searchDirectory('Brand Placement Regression', 100)).length, 
 assert.ok(!(await listBusinesses('crestview-fl', garageTrade, Infinity)).some(row => row.id === garageSlug));
 assert.deepEqual(await listDirectoryPairCounts(), beforeCounts);
 
+const contactSeed = directorySeed.find(row => row.mainSlug === 'evans-construction-inc' && row.region === 'mobile-al' && row.trade === 'flooring');
+assert.ok(contactSeed);
+const publicContact = async () => (await listBusinesses(contactSeed.region, contactSeed.trade)).find(row => row.id === contactSeed.id);
+assert.match((await publicContact()).phone, /^\+1[0-9]{10}$/, 'unclaimed card receives a verified click-to-call number');
+assert.equal((await getBusinessProfile(contactSeed.mainSlug)).profile.phone, (await publicContact()).phone, 'profile uses the same verified number');
+await sqlRun(`INSERT INTO businesses
+  (id,name,slug,main_slug,region,trade,location,website,phone,approved,is_test,updated_at)
+  VALUES (?,?,?,?,?,?,?,?,?,?,?,?)`,
+  ['contact-override-fixture', contactSeed.name, 'contact-override-fixture', contactSeed.mainSlug,
+    contactSeed.region, contactSeed.trade, contactSeed.location, contactSeed.website, '+12025550123', 1, 0, Date.now()]);
+assert.equal((await publicContact()).phone, '+12025550123', 'existing supplied contact remains authoritative');
+await sqlRun("UPDATE businesses SET owner_email = ?, phone = null WHERE id = ?", ['owner@example.test', 'contact-override-fixture']);
+assert.equal((await publicContact()).phone, null, 'claimed blank is preserved');
+assert.equal((await getBusinessProfile(contactSeed.mainSlug)).profile.phone, null, 'claimed profile does not borrow a number');
+await sqlRun("UPDATE businesses SET owner_email = null, website = ? WHERE id = ?", ['https://unverified-contact.example.test/', 'contact-override-fixture']);
+assert.equal((await publicContact()).phone, null, 'evidence is bound to the checked website');
+
 console.log(`PASS: approval/test gates; ${excludedWebsiteDomains.length} national domain rules; local overrides; public search/profile/sitemap/count exclusions; legacy claim and billing preservation`);

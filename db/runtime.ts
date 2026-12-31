@@ -2,6 +2,7 @@ import { isBusinessProfileIndexable } from '@/lib/business-profile';
 import { createClient, type Client, type InValue } from '@libsql/client';
 import { directorySeed } from '@/data/directory';
 import evidence from '@/data/profile-evidence.json';
+import verifiedPublicContacts from '@/data/verified-public-contacts.json';
 import { inProfilePilot } from '@/data/profile-pilot';
 import { additiveColumns, schemaStatements } from '@/db/setup';
 import { isExcludedWebsite } from '@/data/excluded-businesses';
@@ -192,6 +193,27 @@ function canonicalSlug(business: Pick<Business, 'main_slug' | 'slug'>) {
   return business.main_slug || business.slug;
 }
 
+type VerifiedPublicContact = {
+  name: string;
+  regions: string[];
+  matchedWebsites: string[];
+  phone: SourcedValue & { verifiedAt: string };
+};
+
+const contactEvidence: Readonly<Record<string, VerifiedPublicContact>> = verifiedPublicContacts;
+
+/** Fill blank public fields after merging owner and listing data. */
+function withVerifiedPublicContact(business: Business): Business {
+  if (business.owner_email || !isPublicDirectoryBusiness(business)) return business;
+  const contact = Object.hasOwn(contactEvidence, canonicalSlug(business))
+    ? contactEvidence[canonicalSlug(business)]
+    : undefined;
+  if (!contact || contact.name !== business.name || !contact.regions.includes(business.region)) return business;
+
+  if (business.phone?.trim() || !contact.matchedWebsites.includes(business.website)) return business;
+  return { ...business, phone: contact.phone.value };
+}
+
 function mergeBusiness(base: Business, override?: Business | null): Business {
   if (!override) return base;
   const merged = { ...base };
@@ -316,6 +338,7 @@ export async function listBusinesses(region?: string, trade?: string, limit = 20
   const seen = new Set<string>();
   return (await withFounding(combined))
     .filter(isPublicDirectoryBusiness)
+    .map(withVerifiedPublicContact)
     .filter((business) => {
       let website = business.website.trim().toLowerCase().replace(/\/+$/, '');
       try {
@@ -550,8 +573,9 @@ function combineProfile(mainSlug: string, staticPlacements: Business[], database
   }
   if (!placements.length && override) placements.push(override);
   if (!placements.length) return null;
-  const primary = [...placements].sort((a, b) => Number(Boolean(b.owner_email)) - Number(Boolean(a.owner_email)) || b.updated_at - a.updated_at)[0];
-  const firstValue = <K extends keyof Business>(key: K) => placements.find((row) => row[key] !== null && row[key] !== '')?.[key] ?? primary[key];
+  const publicPlacements = placements.map(withVerifiedPublicContact);
+  const primary = [...publicPlacements].sort((a, b) => Number(Boolean(b.owner_email)) - Number(Boolean(a.owner_email)) || b.updated_at - a.updated_at)[0];
+  const firstValue = <K extends keyof Business>(key: K) => publicPlacements.find((row) => row[key] !== null && row[key] !== '')?.[key] ?? primary[key];
   const profile: BusinessProfile = {
     ...primary,
     main_slug: mainSlug,
@@ -574,7 +598,7 @@ function combineProfile(mainSlug: string, staticPlacements: Business[], database
     email_verified_at: firstValue('email_verified_at') as string | null,
     regions: [...new Set(placements.map((business) => business.region))],
     trades: [...new Set(placements.map((business) => business.trade))],
-    placements,
+    placements: publicPlacements,
   };
   return profile;
 }
