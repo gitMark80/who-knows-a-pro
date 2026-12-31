@@ -20,7 +20,7 @@ Fixed run-start main was `d4d4bc9de3dab136420adb381aadcf1bbf249464`. Current cat
 | Existing contact updates awaiting live verification | 0 |
 | Phone links live-verified on this run’s new placements | 4 |
 
-Checked 340 candidate contact sites in the contact research batches. Website completeness is based on whether cards have a link. Link quality was checked for researched destinations and newly added placements. Phone enrichment is applied after merging existing listing data and skips claimed records. The prior fixture failure was corrected by adding an empty contact dataset to the isolated fixture.
+Checked 200 corresponding profile pages. 200 exposed the verified number, accounting for phone formatting. The audit records any profile discrepancies separately from the 1,002 verified category-card links. Checked 340 candidate contact sites in the contact research batches. Website completeness is based on whether cards have a link. Link quality was checked for researched destinations and newly added placements. Phone enrichment is applied after merging existing listing data and skips claimed records. The prior fixture failure was corrected by adding an empty contact dataset to the isolated fixture.
 
 ## Directory coverage
 
@@ -31,11 +31,11 @@ Checked 340 candidate contact sites in the contact research batches. Website com
 | Displaying fewer than 20 records | 728 | 728 |
 | Displaying zero records | 0 | 0 |
 | Displayed deficit | 4709 | 4705 |
-| Confirmed below 20 qualifying businesses | 793 | 805 |
+| Confirmed below 20 qualifying businesses | 793 | 806 |
 | Verified with at least 20 qualifying businesses | 0 | 0 |
 | Previously audited pages with zero qualifying businesses | 1 | 1 |
 | Unknown exact qualifying business counts | 1112 | 1112 |
-| Minimum remaining qualifying deficit | 5172 | 5212 |
+| Minimum remaining qualifying deficit | 5172 | 5213 |
 
 The qualification deficit is a lower bound. Historical commercial listings are excluded where supported, and unaudited records do not establish completion. Previously flagged findings with no separately attributable deduction are handled conservatively to avoid double counting.
 
@@ -47,7 +47,7 @@ The qualification deficit is a lower bound. Historical commercial listings are e
 
 Reviewed 33 named directory candidate identities or historical groups. 65 named candidate placements remain pending across current and carried research. 5 prior-run placements still have official-destination blockers. Priority-market leads commonly repeated existing identities, lacked a first-party site or could not establish exact local residential coverage. No market-wide shortage was verified.
 
-Rechecked 110 historical Nexcore Pro and Clients First Landscape Solutions cards from current official sources. 47 had no matching earlier flag in the historical ledgers checked. Retail Fix It and Command7 remain publicly excluded and their public profiles both returned 404. No additional big national brand was confirmed for suppression.
+Rechecked 110 historical Nexcore Pro and Clients First Landscape Solutions cards from current official sources. 47 had no matching earlier flag in the historical ledgers checked. The audit also confirmed one duplicate Destin gutter placement and flagged four possible septic duplicates for ownership review. Retail Fix It and Command7 remain publicly excluded and their public profiles both returned 404. No additional big national brand was confirmed for suppression.
 
 The candidate collector already targets 20 and defaults to dry run. Qualification, exact page capacity, identity deduplication and seed preservation passed. The approval, non-test, claim and billing gates stayed in place.
 
