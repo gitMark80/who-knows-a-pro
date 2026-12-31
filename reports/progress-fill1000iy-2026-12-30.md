@@ -41,14 +41,14 @@ The qualifying deficit is a conservative lower bound because the historical audi
 
 Reviewed 46 named candidate or business identities in placement research. 60 candidate placements remain pending across the current and carried queues. 0 of this run’s committed placements await production or exact verification. 5 older placements still need destination verification after fresh retries. The named shortfalls reflect duplicate identities, unverifiable websites, ambiguous local operators, unconfirmed residential scope and time available for manual checks. No market-wide shortage was established.
 
-Recorded current findings for 179 historical public placements, including 37 placements newly flagged and 103 with commercial-only scope documented by Horst Co or Total Building Solutions. C&D Industrial Maintenance documents residential work, while city evidence for the flagged placements remains unresolved. The ledger contains the public cards, sources and geographic and website findings. Prior flags continue through the linked checkpoint. The existing public exclusions for Retail Fix It and Command7 remain active, and their direct public profile routes both returned 404. No additional national brand was confirmed on the checked public pages. Historical records, claims, billing and the approval and non-test gates were preserved.
+Recorded current findings for 178 historical public placements, including 37 placements newly flagged and 103 with commercial-only scope documented by Horst Co or Total Building Solutions. C&D Industrial Maintenance documents residential work, while city evidence for the flagged placements remains unresolved. The ledger contains the public cards, sources and geographic and website findings. Prior flags continue through the linked checkpoint. The existing public exclusions for Retail Fix It and Command7 remain active, and their direct public profile routes both returned 404. No additional national brand was confirmed on the checked public pages. Historical records, claims, billing and the approval and non-test gates were preserved.
 
 The existing collector targets 20 and defaults to dry run. Catalog, qualification policy, exact city/category capacity, redirect destination, duplicate identity, and preservation of existing seed records passed checks.
 
 | Data commit | Production | CI at checkpoint |
 | --- | --- | --- |
 | 07503f9f9af3 | READY | success |
-| 635fe50575fb | READY | in progress |
+| 635fe50575fb | READY | success |
 
 - [Placement evidence](placement-evidence-fill1000iy-2026-12-30.json)
 - [City and category coverage](live-coverage-fill1000iy-2026-12-30.csv)
