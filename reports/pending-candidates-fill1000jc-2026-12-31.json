@@ -1,0 +1,1972 @@
+{
+  "baselineCommit": "92bb489955e7b362b2f64e7f81196e517a8c29a0",
+  "priorLedger": "pending-candidates-fill1000jb-2026-12-31.json",
+  "asOf": "2026-12-31",
+  "namedReviewed": 73,
+  "namedPlacementsReviewed": 85,
+  "namedPlacementsPending": 101,
+  "decisions": [
+    {
+      "name": "Gulf Coast Shutter",
+      "city": "crestview-fl",
+      "category": "garage-door-repair",
+      "status": "category_exclusion",
+      "limitation": "The existing garage-door exclusion applies to this host. Confirm the distinction before any future category change.",
+      "sourceUrls": [
+        "https://gulfcoastshutter.com/locations/crestview/"
+      ]
+    },
+    {
+      "name": "Retail Fix It",
+      "city": "panama-city-fl",
+      "category": "locksmith",
+      "status": "excluded_intermediary",
+      "limitation": "The company advertises multi-site facilities maintenance in all 50 states and vendor coordination. No public cards match its name or domain.",
+      "sourceUrls": [
+        "https://retailfixit.com/"
+      ]
+    },
+    {
+      "name": "Command7",
+      "city": "panama-city-fl",
+      "category": "locksmith",
+      "status": "excluded_intermediary",
+      "limitation": "The company describes national facilities maintenance, commercial renovations and nationwide rollout programs. No public cards match its name or domain.",
+      "sourceUrls": [
+        "https://www.command7.com/"
+      ]
+    },
+    {
+      "name": "RD Service Pros",
+      "city": "navarre-fl",
+      "category": "appliance-repair",
+      "status": "pending",
+      "limitation": "Search index names Navarre and home appliance repair. Both exact and www official links returned 503 in the direct check.",
+      "sourceUrls": [
+        "https://rdservicepros.com/"
+      ]
+    },
+    {
+      "name": "RD Service Pros",
+      "city": "gulf-breeze-fl",
+      "category": "appliance-repair",
+      "status": "pending",
+      "limitation": "Search index names Gulf Breeze, but both official host variants returned 503 in the direct check.",
+      "sourceUrls": [
+        "https://rdservicepros.com/"
+      ]
+    },
+    {
+      "name": "MacDaddy Irrigation",
+      "city": "navarre-fl",
+      "category": "fence-builders",
+      "status": "already_above_display_target",
+      "limitation": "Local wood privacy fence installation explicitly names Navarre. Baseline already displays 23; keep this as a potential source when exact category coverage is audited.",
+      "sourceUrls": [
+        "https://macdaddyirrigation.com/fence-installation/"
+      ]
+    },
+    {
+      "name": "MacDaddy Irrigation",
+      "city": "gulf-breeze-fl",
+      "category": "fence-builders",
+      "status": "already_above_display_target",
+      "limitation": "Local wood privacy fence installation explicitly names Gulf Breeze. Baseline already displays 25; keep this as a potential source when exact category coverage is audited.",
+      "sourceUrls": [
+        "https://macdaddyirrigation.com/fence-installation/"
+      ]
+    },
+    {
+      "name": "Capital City Glass and Screen",
+      "city": "tallahassee-fl",
+      "category": "screen-enclosures-pool-cages",
+      "status": "pending",
+      "limitation": "Official site describes residential screen repair, but pool enclosure installation or repair remains unsupported and the exact source returned 403.",
+      "sourceUrls": [
+        "https://www.capitalcityglass1.com/tallahassee-screens.html"
+      ]
+    },
+    {
+      "name": "Power On Generators",
+      "city": "tallahassee-fl",
+      "category": "generator-installation",
+      "status": "already_public",
+      "limitation": "Family-owned regional company with residential standby installation serving Tallahassee. Exact brand and domain already displayed.",
+      "sourceUrls": [
+        "https://poweronusa.com/"
+      ]
+    },
+    {
+      "name": "Teddy Bear Services",
+      "city": "gulfport-ms",
+      "category": "water-damage-mold-remediation",
+      "status": "already_public",
+      "limitation": "Direct Gulfport contractor already displayed. Official page describes emergency water extraction, drying and rebuilding.",
+      "sourceUrls": [
+        "https://www.teddybearservices.com/water-and-flood-damage"
+      ]
+    },
+    {
+      "name": "HomeLyft Restoration",
+      "city": "gulfport-ms",
+      "category": "water-damage-mold-remediation",
+      "status": "already_public",
+      "limitation": "Gulfport operation and direct restoration provider already displayed under this name and domain.",
+      "sourceUrls": [
+        "https://www.homelyft.net/about/"
+      ]
+    },
+    {
+      "name": "Quality Insulation",
+      "city": "gulfport-ms",
+      "category": "insulation",
+      "status": "already_public",
+      "limitation": "Official service describes spray foam and the same Gulfport provider is already on this page.",
+      "sourceUrls": [
+        "https://www.qualityinsulation.net/spray-foam-insulation"
+      ]
+    },
+    {
+      "name": "Luas Insulation and Energy Experts",
+      "city": "gulfport-ms",
+      "category": "insulation",
+      "status": "already_public",
+      "limitation": "Official Gulfport page describes insulating homes. Existing placement uses the same domain and page.",
+      "sourceUrls": [
+        "https://www.luasinsulation.com/gulfport"
+      ]
+    },
+    {
+      "name": "Superior Insulation of the Gulf Coast",
+      "city": "gulfport-ms",
+      "category": "insulation",
+      "status": "already_public",
+      "limitation": "Exact Gulfport brand and business website already displayed.",
+      "sourceUrls": [
+        "https://superiorinsulationms.com/insulation/"
+      ]
+    },
+    {
+      "name": "Expert Insulation",
+      "city": "gulfport-ms",
+      "category": "insulation",
+      "status": "already_public",
+      "limitation": "Exact domain already displayed. Browser recheck returned 406 for the residential page.",
+      "sourceUrls": [
+        "https://www.expertinsulationgulfcoast.com/residential.htm"
+      ]
+    },
+    {
+      "name": "Anderson Power Services",
+      "city": "dothan-al",
+      "category": "generator-installation",
+      "status": "already_public",
+      "limitation": "The official local page describes home generator installation in Dothan. Existing card matches the same regional company.",
+      "sourceUrls": [
+        "https://andersonpowerservices.com/about/dothan-local-office/"
+      ]
+    },
+    {
+      "name": "White Plumbing & Electrical Co",
+      "city": "dothan-al",
+      "category": "generator-installation",
+      "status": "pending",
+      "limitation": "Dothan residential electrical service is supported. The first-party site checked does not show standby generator installation.",
+      "sourceUrls": [
+        "https://www.whiteplumbingdothan.com/"
+      ]
+    },
+    {
+      "name": "Odom's Plumbing and Electric",
+      "city": "dothan-al",
+      "category": "generator-installation",
+      "status": "pending",
+      "limitation": "Direct destination returned 403, which prevented verification of a household generator installation offer.",
+      "sourceUrls": [
+        "https://callodoms.com/"
+      ]
+    },
+    {
+      "name": "Southeastern Cooling Heating and Plumbing",
+      "city": "dothan-al",
+      "category": "generator-installation",
+      "status": "already_public",
+      "limitation": "The Dothan card is already present. Dedicated whole-home service page under the same domain.",
+      "sourceUrls": [
+        "https://southeasterncooling.com/residential-electrical-services/whole-house-generators/"
+      ]
+    },
+    {
+      "name": "Perennial South LLC",
+      "city": "dothan-al",
+      "category": "pool-installation",
+      "status": "already_public",
+      "limitation": "Same business already displayed for pool installation. Direct homepage returned 406 during recheck.",
+      "sourceUrls": [
+        "https://perennialsouth.com/locations/"
+      ]
+    },
+    {
+      "name": "Hughes Pools & Spas",
+      "city": "dothan-al",
+      "category": "pool-installation",
+      "status": "already_public",
+      "limitation": "Same regional pool company already displayed in Dothan. Manufacturer and service domain matches.",
+      "sourceUrls": [
+        "https://www.hughespools.com/pools/gunite-pools/"
+      ]
+    },
+    {
+      "name": "Cool Water Pools",
+      "city": "dothan-al",
+      "category": "pool-installation",
+      "status": "pending",
+      "limitation": "Possible local pool installer. An official working company site and a matching local operation remain unconfirmed.",
+      "sourceUrls": []
+    },
+    {
+      "name": "Tallahassee Pool Builders",
+      "city": "tallahassee-fl",
+      "category": "pool-installation",
+      "status": "excluded_intermediary",
+      "limitation": "Official footer says it is a lead generation service and contractors are independent.",
+      "sourceUrls": [
+        "https://www.tallahasseepoolbuilders.com/"
+      ]
+    },
+    {
+      "name": "Compton & Son Appliance",
+      "city": "gulfport-ms",
+      "category": "appliance-repair",
+      "status": "pending",
+      "limitation": "Official storefront and service details substantiate sales, delivery, and installation in Gulfport. Repair offered directly is unconfirmed.",
+      "sourceUrls": [
+        "https://www.comptonandsonappliance.com/",
+        "https://www.comptonandsonappliance.com/locations/gulfport-store"
+      ]
+    },
+    {
+      "name": "Jay's Appliance Repair",
+      "city": "gulfport-ms",
+      "category": "appliance-repair",
+      "status": "already_public",
+      "limitation": "Official site names Gulfport for in-home repair and matches the existing placement.",
+      "sourceUrls": [
+        "https://jaysappl.net/"
+      ]
+    },
+    {
+      "name": "Gulf Coast Appliance Repair LLC",
+      "city": "gulfport-ms",
+      "category": "appliance-repair",
+      "status": "already_public",
+      "limitation": "Exact existing direct provider. First-party home repair is clear, but the page only names Mississippi Gulf Coast for coverage and lacks a city list or defined county scope.",
+      "sourceUrls": [
+        "https://gcar-ms.com/"
+      ]
+    },
+    {
+      "name": "S&S Appliance",
+      "city": "gulfport-ms",
+      "category": "appliance-repair",
+      "status": "already_public",
+      "limitation": "Exact existing regional provider. The source describes home repair but does not specify Gulfport or a defined locality within Mississippi Gulf Coast.",
+      "sourceUrls": [
+        "https://sandsappliance.com/"
+      ]
+    },
+    {
+      "name": "Cone Appliance Repair",
+      "city": "gulfport-ms",
+      "category": "appliance-repair",
+      "status": "already_public",
+      "limitation": "The first-party service list names Gulfport. Home appliance repair is described on the same four-state regional provider site.",
+      "sourceUrls": [
+        "https://www.coneappliance.com/service-areas/",
+        "https://www.coneappliance.com/"
+      ]
+    },
+    {
+      "name": "Dobbs Appliance Repair LLC",
+      "city": "panama-city-fl",
+      "category": "appliance-repair",
+      "status": "already_public",
+      "limitation": "First-party site displays home appliance repair and a Panama City customer contact location. Matching public profile already exists.",
+      "sourceUrls": [
+        "https://dobbsappliance.com/"
+      ]
+    },
+    {
+      "name": "Dobbs Appliance Repair LLC",
+      "city": "fort-walton-beach-fl",
+      "category": "appliance-repair",
+      "status": "pending",
+      "limitation": "Official page names a Panama City location but no first-party Fort Walton Beach service was identified.",
+      "sourceUrls": [
+        "https://dobbsappliance.com/"
+      ]
+    },
+    {
+      "name": "Independent Appliance",
+      "city": "panama-city-fl",
+      "category": "appliance-repair",
+      "status": "already_public",
+      "limitation": "The local home-repair specialist is already shown under the same brand and domain.",
+      "sourceUrls": [
+        "https://www.independentappliance.com/appliance-repair.htm"
+      ]
+    },
+    {
+      "name": "Appliance Doctor",
+      "city": "panama-city-fl",
+      "category": "appliance-repair",
+      "status": "already_public",
+      "limitation": "The in-home service page identifies Panama City and is already represented by the same placement.",
+      "sourceUrls": [
+        "https://appliancedoctorfl.com/appliance-repair"
+      ]
+    },
+    {
+      "name": "Rogan's Pro Appliance Repair",
+      "city": "panama-city-fl",
+      "category": "appliance-repair",
+      "status": "already_public",
+      "limitation": "The first-party residential Panama City service page and public listing match.",
+      "sourceUrls": [
+        "https://www.rogansproappliance.com/panama-city-appliance-repair"
+      ]
+    },
+    {
+      "name": "Disaster Appliance Master",
+      "city": "fort-walton-beach-fl",
+      "category": "appliance-repair",
+      "status": "already_public",
+      "limitation": "Exact business already displayed. The service page includes Okaloosa County.",
+      "sourceUrls": [
+        "https://disasterappliancemaster.com/services/"
+      ]
+    },
+    {
+      "name": "Disaster Appliance Master",
+      "city": "crestview-fl",
+      "category": "appliance-repair",
+      "status": "already_public",
+      "limitation": "Exact company already displayed on this page.",
+      "sourceUrls": [
+        "https://disasterappliancemaster.com/services/"
+      ]
+    },
+    {
+      "name": "Disaster Appliance Master",
+      "city": "panama-city-fl",
+      "category": "appliance-repair",
+      "status": "already_public",
+      "limitation": "Exact company already displayed on this page.",
+      "sourceUrls": [
+        "https://disasterappliancemaster.com/services/"
+      ]
+    },
+    {
+      "name": "Elliott Brothers Paint & Body",
+      "city": "panama-city-fl",
+      "category": "auto-body-collision",
+      "status": "pending",
+      "limitation": "A dedicated working official domain remains unidentified. Public references to the shop do not meet placement verification.",
+      "sourceUrls": []
+    },
+    {
+      "name": "Elliott Brothers Paint & Body",
+      "city": "panama-city-beach-fl",
+      "category": "auto-body-collision",
+      "status": "pending",
+      "limitation": "A first-party source for residential consumer collision work and exact service coverage remains unidentified.",
+      "sourceUrls": []
+    },
+    {
+      "name": "Precision Auto Body",
+      "city": "crestview-fl",
+      "category": "auto-body-collision",
+      "status": "pending",
+      "limitation": "Other Florida businesses share the name. A working first-party Crestview shop site remains unconfirmed.",
+      "sourceUrls": []
+    },
+    {
+      "name": "Classic Collision",
+      "city": "panama-city-beach-fl",
+      "category": "auto-body-collision",
+      "status": "excluded_national",
+      "limitation": "National operator identifies acquired Hollis Body Shop and Affordable Body Shop locations. No matching public records were found for the confirmed aliases.",
+      "sourceUrls": [
+        "https://classiccollision.com/news/classic-collision-adds-three-new-locations-in-florida-panhandle/"
+      ]
+    },
+    {
+      "name": "Gerber Collision & Glass",
+      "city": "destin-fl",
+      "category": "auto-body-collision",
+      "status": "excluded_national",
+      "limitation": "The location uses the nationally operated Gerber brand. No matching public cards for the confirmed operator.",
+      "sourceUrls": [
+        "https://www.gerbercollision.com/locations/destin-fl"
+      ]
+    },
+    {
+      "name": "Mike's Auto Collision",
+      "city": "panama-city-fl",
+      "category": "auto-body-collision",
+      "status": "already_public",
+      "limitation": "Panama City body shop and consumer collision work confirmed on the official page.",
+      "sourceUrls": [
+        "https://www.mikesautocollision.net/collision-repair"
+      ]
+    },
+    {
+      "name": "Unique Collision Center",
+      "city": "gulfport-ms",
+      "category": "auto-body-collision",
+      "status": "already_public",
+      "limitation": "Family-owned official Gulfport body shop is represented by an existing placement.",
+      "sourceUrls": [
+        "https://uniquecollisioncenter.com/about-us/"
+      ]
+    },
+    {
+      "name": "Garage Door Repair in Tallahassee",
+      "city": "tallahassee-fl",
+      "category": "garage-door-repair",
+      "status": "pending",
+      "limitation": "Official URL returned HTTP 503. Direct operating identity needs corroboration independently of the search index.",
+      "sourceUrls": [
+        "https://garagedoorsrepairtallahassee.com/about-us/"
+      ]
+    },
+    {
+      "name": "Garage Door Repair Tallahassee",
+      "city": "tallahassee-fl",
+      "category": "garage-door-repair",
+      "status": "pending",
+      "limitation": "Official URL returned HTTP 503. A second similar domain also failed, so affiliation and local operator need checking.",
+      "sourceUrls": [
+        "https://garagedoorrepairtallahassee.net/about-us/"
+      ]
+    },
+    {
+      "name": "Capital City Septic",
+      "city": "tallahassee-fl",
+      "category": "septic-services",
+      "status": "already_public",
+      "limitation": "Local direct septic contractor already appears under the official domain.",
+      "sourceUrls": [
+        "https://www.capitalcityseptic.com/about"
+      ]
+    },
+    {
+      "name": "Southern Septic Solutions",
+      "city": "tallahassee-fl",
+      "category": "septic-services",
+      "status": "already_public",
+      "limitation": "Direct Tallahassee residential septic-service business already appears.",
+      "sourceUrls": [
+        "https://www.southernsepticsolutions.com/"
+      ]
+    },
+    {
+      "name": "Brian's Septic Service",
+      "city": "tallahassee-fl",
+      "category": "septic-services",
+      "status": "already_public",
+      "limitation": "Same regional family business already listed on the Tallahassee page.",
+      "sourceUrls": [
+        "https://www.brianseptic.com/about.html"
+      ]
+    },
+    {
+      "name": "Swain Pools & Spas",
+      "city": "tallahassee-fl",
+      "category": "pool-installation",
+      "status": "already_public",
+      "limitation": "Official residential pool installation and existing Tallahassee card use the same business.",
+      "sourceUrls": [
+        "https://swainpools.com/pools/"
+      ]
+    },
+    {
+      "name": "JRG Landscaping & Irrigation",
+      "city": "gulfport-ms",
+      "category": "irrigation-sprinkler-repair",
+      "status": "already_public",
+      "limitation": "Matching Gulfport business appears on the irrigation page.",
+      "sourceUrls": [
+        "https://jrglandscapingandirrigation.com/Accessibility?domain=jrglandscapingandirrigation"
+      ]
+    },
+    {
+      "name": "Window World",
+      "city": "gulfport-ms",
+      "category": "hurricane-shutters-impact-windows",
+      "status": "excluded_national",
+      "limitation": "Official location uses the national Window World brand and the local branded domain is already filtered.",
+      "sourceUrls": [
+        "https://www.windowworld.com/stores/mississippi/gulfport-5",
+        "https://windowworldsouthernms.com/locations/gulfport-ms/"
+      ]
+    },
+    {
+      "name": "Transcendent Paintless Dent Removal",
+      "city": "crestview-fl",
+      "category": "auto-body-collision",
+      "status": "already_public",
+      "limitation": "Company describes family ownership, consumer dent work and names Crestview. Exact card already present.",
+      "sourceUrls": [
+        "https://pensacoladentrepair.com/"
+      ]
+    },
+    {
+      "name": "Transcendent Paintless Dent Removal",
+      "city": "destin-fl",
+      "category": "auto-body-collision",
+      "status": "already_public",
+      "limitation": "Company describes family ownership and names Destin. Exact card already present.",
+      "sourceUrls": [
+        "https://pensacoladentrepair.com/"
+      ]
+    },
+    {
+      "name": "Transcendent Paintless Dent Removal",
+      "city": "panama-city-fl",
+      "category": "auto-body-collision",
+      "status": "pending",
+      "limitation": "Regional service list specifically names Pensacola-area cities and Destin. Panama City is not named.",
+      "sourceUrls": [
+        "https://pensacoladentrepair.com/"
+      ]
+    },
+    {
+      "name": "Exceptional Dent Repair",
+      "city": "pensacola-fl",
+      "category": "auto-body-collision",
+      "status": "already_public",
+      "limitation": "Pensacola consumer dent provider already appears under the same business and site.",
+      "sourceUrls": [
+        "https://www.exceptionaldentrepair.com/"
+      ]
+    },
+    {
+      "name": "Coastal Excellence Mobile Dent Repair",
+      "city": "destin-fl",
+      "category": "auto-body-collision",
+      "status": "already_public",
+      "limitation": "Official Destin mobile-dent page confirms existing family-owned placement.",
+      "sourceUrls": [
+        "https://www.coastalexcellencemobiledentrepair.com/location/destin-florida"
+      ]
+    },
+    {
+      "name": "Coastal Excellence Mobile Dent Repair",
+      "city": "crestview-fl",
+      "category": "auto-body-collision",
+      "status": "pending",
+      "limitation": "Official list includes several coastal places. Coverage for Crestview remains unsupported.",
+      "sourceUrls": [
+        "https://www.coastalexcellencemobiledentrepair.com/our-story"
+      ]
+    },
+    {
+      "name": "Carmedic",
+      "city": "crestview-fl",
+      "category": "auto-body-collision",
+      "status": "excluded_national",
+      "limitation": "Local lookup is on the shared multi-state branded Carmedic network.",
+      "sourceUrls": [
+        "https://www.carmedic.biz/find-a-carmedic/florida/crestview/"
+      ]
+    },
+    {
+      "name": "Anthony's Screens",
+      "city": "destin-fl",
+      "category": "screen-enclosures-pool-cages",
+      "status": "already_public",
+      "limitation": "The family-owned company is already represented in Destin under its official domain.",
+      "sourceUrls": [
+        "https://www.anthonysscreens.com/about"
+      ]
+    },
+    {
+      "name": "Santa Rosa Beach Patio Screen Enclosure Builders",
+      "city": "destin-fl",
+      "category": "screen-enclosures-pool-cages",
+      "status": "pending",
+      "limitation": "Destination returned 403. Direct service provider identity and local geographic evidence are unresolved.",
+      "sourceUrls": [
+        "https://www.santarosabeachpatioscreenenclosurebuilders.com/destin"
+      ]
+    },
+    {
+      "name": "R&R Backhoe and Septic",
+      "city": "dothan-al",
+      "category": "septic-services",
+      "status": "already_public",
+      "limitation": "Dothan residential septic work is documented. The same company is already displayed twice under .com and .net aliases with one direct business phone.",
+      "sourceUrls": [
+        "https://www.randrbackhoeseptic.com/septic-tank-services",
+        "https://www.randrbackhoeseptic.net/septic-pumping"
+      ]
+    },
+    {
+      "name": "Regional Septic Services",
+      "city": "dothan-al",
+      "category": "septic-services",
+      "status": "already_public",
+      "limitation": "Exact company and domain already present.",
+      "sourceUrls": [
+        "https://www.regionalportables.com/"
+      ]
+    },
+    {
+      "name": "Ross Plumbing and Septic Service",
+      "city": "dothan-al",
+      "category": "septic-services",
+      "status": "already_public",
+      "limitation": "Same direct Dothan provider on public page and official septic service page.",
+      "sourceUrls": [
+        "https://www.rossplumbingdothan.com/septic-tank-service"
+      ]
+    },
+    {
+      "name": "Exodus Marine Services",
+      "city": "gulfport-ms",
+      "category": "marine-services",
+      "status": "already_public",
+      "limitation": "Public card matches its official Gulfport recreational boat repair site.",
+      "sourceUrls": [
+        "https://www.exodusmarineservices.com/"
+      ]
+    },
+    {
+      "name": "Competition Marine",
+      "city": "gulfport-ms",
+      "category": "marine-services",
+      "status": "already_public",
+      "limitation": "Existing official domain and identity on Gulfport marine page.",
+      "sourceUrls": [
+        "https://www.competitionmarineinc.com/our-services/boat-repair"
+      ]
+    },
+    {
+      "name": "Dockside Marine Services",
+      "city": "gulfport-ms",
+      "category": "marine-services",
+      "status": "already_public",
+      "limitation": "Same direct first-party Gulfport boat repair link already displayed.",
+      "sourceUrls": [
+        "https://www.dockside-marine-services.com/boat-repair/gulfport-ms"
+      ]
+    },
+    {
+      "name": "Coast Appliance Repair LLC",
+      "city": "gulfport-ms",
+      "category": "appliance-repair",
+      "status": "pending",
+      "limitation": "A separately owned current company and working official home-repair site remain unconfirmed.",
+      "sourceUrls": []
+    },
+    {
+      "name": "Dothan Vault & Septic Tank",
+      "city": "dothan-al",
+      "category": "septic-services",
+      "status": "pending",
+      "limitation": "The company's current official website and direct homeowner installation or maintenance offer need independent verification.",
+      "sourceUrls": []
+    },
+    {
+      "name": "All About Garage Doors",
+      "city": "grayton-beach-fl",
+      "category": "garage-door-repair",
+      "status": "already_public",
+      "limitation": "Grayton Beach is named on the official service-area page and the exact company is already displayed.",
+      "sourceUrls": [
+        "https://www.allaboutgaragedoorsinc.com/service-area/"
+      ]
+    },
+    {
+      "name": "Scenic Garage Door Repair Expert of Mack",
+      "city": "grayton-beach-fl",
+      "category": "garage-door-repair",
+      "status": "pending",
+      "limitation": "The official service FAQ returned 200 and names Grayton Beach. Separate operating identity still needs independent corroboration.",
+      "sourceUrls": [
+        "https://scenicgaragedoorrepairmack.com/about/",
+        "https://scenicgaragedoorrepairmack.com/faq/"
+      ]
+    },
+    {
+      "name": "Legacy Garage Door Repair Expert of Emerald Coast",
+      "city": "grayton-beach-fl",
+      "category": "garage-door-repair",
+      "status": "pending",
+      "limitation": "The official repair page names Grayton Beach. Shared operator relationships and identity across similarly branded Florida sites need confirmation.",
+      "sourceUrls": [
+        "https://legacygaragedoorofemeraldcoast.com/about/",
+        "https://legacygaragedoorofemeraldcoast.com/services/garage-door-panel-replacement/",
+        "https://legacy-garage-doors.com/"
+      ]
+    },
+    {
+      "name": "Southern Poolscapes",
+      "city": "panama-city-fl",
+      "category": "pool-installation",
+      "status": "already_public",
+      "limitation": "Official Panama City residential pool construction with its own crews is represented by an existing same-brand card.",
+      "sourceUrls": [
+        "https://southernpoolscapes.com/locations/panama-city/"
+      ]
+    },
+    {
+      "name": "Payne Pool Professionals",
+      "city": "panama-city-beach-fl",
+      "category": "pool-installation",
+      "status": "already_public",
+      "limitation": "Panama City Beach service page and an existing profile corroborate the placement.",
+      "sourceUrls": [
+        "https://paynepoolprofessionals.com/gulf-coast/panama-city-beach/"
+      ]
+    },
+    {
+      "name": "FNF Pools",
+      "city": "panama-city-fl",
+      "category": "pool-installation",
+      "status": "already_public",
+      "limitation": "Same business is already present. Exact official website returned 503 on fresh recheck.",
+      "sourceUrls": [
+        "https://fnfpools.com/"
+      ]
+    },
+    {
+      "name": "Pro Pool & Decks",
+      "city": "panama-city-fl",
+      "category": "pool-installation",
+      "status": "pending",
+      "limitation": "Official business identifies pool resurfacing across Bay County. Full new pool installation remains unsupported.",
+      "sourceUrls": [
+        "https://www.propoolanddecks.com/"
+      ]
+    },
+    {
+      "name": "Hale Appliance Services",
+      "city": "fort-walton-beach-fl",
+      "category": "appliance-repair",
+      "status": "excluded_invalid_website",
+      "limitation": "The advertised Fort Walton Beach link redirects to a domain-for-sale page.",
+      "sourceUrls": [
+        "https://www.haleapplianceservices.com/fl/fort-walton-beach"
+      ]
+    },
+    {
+      "name": "Hometown Workforce",
+      "city": "fort-walton-beach-fl",
+      "category": "appliance-repair",
+      "status": "excluded_intermediary",
+      "limitation": "The page screens the ZIP and offers to match the homeowner to a verified pro. No identified local appliance repair operator taking responsibility for service is shown.",
+      "sourceUrls": [
+        "https://myhomet.com/services/appliance-equipment/appliance-repair/fort-walton-beach-fl"
+      ]
+    },
+    {
+      "name": "Whitton Works",
+      "city": "crestview-fl",
+      "category": "pool-service",
+      "status": "already_public",
+      "limitation": "The current local residential pool service page matches an existing Crestview card.",
+      "sourceUrls": [
+        "https://whittonworks.com/pool-cleaning/"
+      ]
+    },
+    {
+      "name": "Southern Tide Pools",
+      "city": "crestview-fl",
+      "category": "pool-service",
+      "status": "already_public",
+      "limitation": "Exact provider already displayed. Official site describes pool care and in-house repairs.",
+      "sourceUrls": [
+        "https://www.southerntidepools.com/pool-care-hub/faq"
+      ]
+    },
+    {
+      "name": "ICM Pool Service",
+      "city": "crestview-fl",
+      "category": "pool-service",
+      "status": "excluded_unsupported_geography",
+      "limitation": "First-party site identifies Lee County locations near Fort Myers and Sanibel. Crestview coverage is unsupported.",
+      "sourceUrls": [
+        "https://icmpools.com/about"
+      ]
+    },
+    {
+      "name": "Golden Construction Company",
+      "city": "tallahassee-fl",
+      "category": "pool-installation",
+      "status": "published_live_verified",
+      "limitation": "The fiberglass pool service page offers installations at homes and asks about residential features including HOAs, yards, fences and pool patios. The pool quote page names Tallahassee in its service-area list. The company lists a showroom in Crawfordville and serves Tallahassee.",
+      "sourceUrls": [
+        "https://www.mygoldenconstruction.com/fiberglass-pools/"
+      ]
+    },
+    {
+      "name": "The Chill Penguin",
+      "city": "crestview-fl",
+      "category": "garage-door-repair",
+      "status": "published_live_verified",
+      "limitation": "The official garage door page offers installed residential wood or insulated garage doors and gives home examples and consumer quote options. The company’s additional service areas page names Crestview, Florida among the communities served for the listed garage door installations.",
+      "sourceUrls": [
+        "https://www.thechillpenguin.com/",
+        "https://www.thechillpenguin.com/additional-service-areas"
+      ]
+    },
+    {
+      "name": "The Chill Penguin",
+      "city": "panama-city-fl",
+      "category": "garage-door-repair",
+      "status": "published_live_verified",
+      "limitation": "The official garage door page offers installed residential wood or insulated garage doors and gives home examples and consumer quote options. The company’s additional service areas page names Panama City, Florida among the communities served for the listed garage door installations.",
+      "sourceUrls": [
+        "https://www.thechillpenguin.com/",
+        "https://www.thechillpenguin.com/additional-service-areas"
+      ]
+    },
+    {
+      "name": "The Chill Penguin",
+      "city": "navarre-fl",
+      "category": "garage-door-repair",
+      "status": "published_live_verified",
+      "limitation": "The official garage door page offers installed residential wood or insulated garage doors and gives home examples and consumer quote options. The company’s additional service areas page names Navarre, Florida among the communities served for the listed garage door installations.",
+      "sourceUrls": [
+        "https://www.thechillpenguin.com/",
+        "https://www.thechillpenguin.com/additional-service-areas"
+      ]
+    },
+    {
+      "name": "The Chill Penguin",
+      "city": "gulf-breeze-fl",
+      "category": "garage-door-repair",
+      "status": "published_live_verified",
+      "limitation": "The official garage door page offers installed residential wood or insulated garage doors and gives home examples and consumer quote options. The company’s additional service areas page names Gulf Breeze, Florida among the communities served for the listed garage door installations.",
+      "sourceUrls": [
+        "https://www.thechillpenguin.com/",
+        "https://www.thechillpenguin.com/additional-service-areas"
+      ]
+    }
+  ],
+  "carriedCandidatePlacements": [
+    {
+      "name": "MobileFix",
+      "city": "crestview-fl",
+      "category": "auto-mechanics",
+      "status": "pending",
+      "limitation": "Direct official destination again returned an upstream error.",
+      "sourceUrls": [
+        "https://getmobilefix.com/"
+      ]
+    },
+    {
+      "name": "Murphy's Home Services",
+      "city": "destin-fl",
+      "category": "appliance-repair",
+      "status": "pending",
+      "limitation": "The prior Destin lead remains blocked by the official domain challenge.",
+      "sourceUrls": [
+        "https://new.murphyshomeservices.com/about-us/"
+      ]
+    },
+    {
+      "name": "Dragon Pest Control",
+      "city": "destin-fl",
+      "category": "pest-control",
+      "status": "pending",
+      "limitation": "Templated city page advertises home treatment. Confirm a real Florida operator and local credentials before listing.",
+      "sourceUrls": [
+        "https://pestcontroldragon.com/pest-control-destin-fl/"
+      ]
+    },
+    {
+      "name": "Ward Pest Control",
+      "city": "destin-fl",
+      "category": "pest-control",
+      "status": "pending",
+      "limitation": "The city site could not be reopened and the actual Florida operator remains unverified.",
+      "sourceUrls": [
+        "https://wardpestcontrol.com/fl/destin/"
+      ]
+    },
+    {
+      "name": "Spray Foam Panama City",
+      "city": "panama-city-fl",
+      "category": "insulation",
+      "status": "pending",
+      "limitation": "Generic branded pages are readable, but the local operator and direct provision need corroboration.",
+      "sourceUrls": [
+        "https://www.panamacityflsprayfoam.com/"
+      ]
+    },
+    {
+      "name": "Lakewood Landscape",
+      "city": "dothan-al",
+      "category": "irrigation-sprinkler-repair",
+      "status": "pending",
+      "limitation": "First-party site describes irrigation management. Find evidence of this service for households and explicit sprinkler installation or repair.",
+      "sourceUrls": [
+        "https://lakewoodlandscape.net/"
+      ]
+    },
+    {
+      "name": "Bama Pool Services",
+      "city": "dothan-al",
+      "category": "pool-service",
+      "status": "pending",
+      "limitation": "Fresh discovery still did not establish a working official site.",
+      "sourceUrls": []
+    },
+    {
+      "name": "Wiregrass Waves Pool Service",
+      "city": "dothan-al",
+      "category": "pool-service",
+      "status": "pending",
+      "limitation": "Fresh discovery still did not establish a working official site.",
+      "sourceUrls": []
+    },
+    {
+      "name": "Toles Construction / Splash Painting",
+      "city": "montgomery-al",
+      "category": "painting",
+      "status": "pending",
+      "limitation": "Toles lists painting on its Montgomery site. The details credit a different painting business. Confirm who contracts directly for this service.",
+      "sourceUrls": [
+        "https://www.tolesbuilders.com/service/1/painting"
+      ]
+    },
+    {
+      "name": "Gary's Appliance Sales, Service & Parts",
+      "city": "biloxi-ms",
+      "category": "appliance-repair",
+      "status": "pending",
+      "limitation": "Discovery found business profiles. Independent official repair site remains unverified.",
+      "sourceUrls": []
+    },
+    {
+      "name": "Freeman Roofing",
+      "city": "pensacola-fl",
+      "category": "gutters",
+      "status": "pending",
+      "limitation": "The exact gutter page did not reopen. The display count was already 20.",
+      "sourceUrls": [
+        "https://freemanroofing.com/gutter-installation/"
+      ]
+    },
+    {
+      "name": "Bugg Me Knot",
+      "city": "destin-fl",
+      "category": "pest-control",
+      "status": "pending",
+      "limitation": "Current local operator and licensing still lack independent official corroboration.",
+      "sourceUrls": [
+        "https://buggmeknot.software/"
+      ]
+    },
+    {
+      "name": "The Appliance Center",
+      "city": "panama-city-fl",
+      "category": "appliance-repair",
+      "status": "pending",
+      "limitation": "Retail listing describes appliance sales. The company’s own site did not yield readable evidence of direct household repair.",
+      "sourceUrls": [
+        "https://www.theappliancecenterpc.com/"
+      ]
+    },
+    {
+      "name": "Precision Electrical / Starr Electrical",
+      "city": "dothan-al",
+      "category": "generator-installation",
+      "status": "pending",
+      "limitation": "The advertised company differs from the domain’s business name and calls itself a local partner. An actual local operator remains unverified.",
+      "sourceUrls": [
+        "https://starrelectrical.com/dothan-al/"
+      ]
+    },
+    {
+      "name": "Dothan Concrete Company",
+      "city": "dothan-al",
+      "category": "concrete",
+      "status": "pending",
+      "limitation": "Several central service links lead to distant contractors on other domains. Verify who is responsible for local residential work before adding.",
+      "sourceUrls": [
+        "https://www.dothanconcretecontractor.com/"
+      ]
+    },
+    {
+      "name": "Total Home Exteriors of Florida",
+      "city": "perdido-key-fl",
+      "category": "gutters",
+      "status": "pending",
+      "limitation": "Local chamber data describes a local construction company. A working first-party website and exact residential gutter service remain unconfirmed.",
+      "sourceUrls": []
+    },
+    {
+      "name": "AquaTech Pool Cleaning",
+      "city": "destin-fl",
+      "category": "pool-service",
+      "status": "pending",
+      "limitation": "Multiple similarly named companies and third-party results surfaced. A working first-party Destin pool-service website and identity were not established.",
+      "sourceUrls": []
+    },
+    {
+      "name": "Polar Insulation",
+      "city": "panama-city-fl",
+      "category": "garage-door-repair",
+      "status": "pending",
+      "limitation": "An alternate official site advertises garage doors. The current primary site describes insulation as its sole business. Confirm any current residential garage-door service before a new placement.",
+      "sourceUrls": [
+        "https://polarinsulation.us/",
+        "https://www.wewahitchkainsulation.com/"
+      ],
+      "carriedFromPrior": true
+    },
+    {
+      "name": "Fulcrum Residential",
+      "city": "daphne-al",
+      "category": "kitchen-bath-remodeling",
+      "status": "pending",
+      "limitation": "Official site establishes residential construction and renovation, but a verified kitchen or bath trade placement was not established. The raw display count is 20.",
+      "sourceUrls": [
+        "https://madebyfulcrum.com/services/"
+      ]
+    },
+    {
+      "name": "Finir",
+      "city": "fairhope-al",
+      "category": "kitchen-bath-remodeling",
+      "status": "pending",
+      "limitation": "Official site confirms design and cabinetry. Find evidence it accepts direct responsibility for a scope matching the whole category.",
+      "sourceUrls": [
+        "https://www.finirfinish.com/planning-1"
+      ]
+    },
+    {
+      "name": "A+ Dent Medic",
+      "city": "orange-beach-al",
+      "category": "auto-body-collision",
+      "status": "pending",
+      "limitation": "The existing business directly repairs consumer dents. Reviewed sources did not specifically document Orange Beach service as distinct from its Gulf Shores placement.",
+      "sourceUrls": [
+        "https://aplusdentmedic.com/"
+      ],
+      "carriedFromPrior": true
+    },
+    {
+      "name": "Alabama Tree Services LLC",
+      "city": "montgomery-al",
+      "category": "tree-service",
+      "status": "pending",
+      "limitation": "The older branded site supplied a Montgomery address. The listed standalone domain did not reliably return current official content during this review.",
+      "sourceUrls": [
+        "https://alabamatreearborist.com/",
+        "https://www.hotdoodle.com/alabamatreeservicenew1/?section=contact"
+      ],
+      "carriedFromPrior": true
+    },
+    {
+      "name": "Accent Home Improvements",
+      "city": "new-orleans-la",
+      "category": "gutters",
+      "status": "pending",
+      "limitation": "The exact New Orleans gutter page did not return readable first-party content during the review.",
+      "sourceUrls": [
+        "https://www.accenthomeimprovementsofno.com/new-orleans-seamless-gutter-installation-companies/"
+      ],
+      "carriedFromPrior": true
+    },
+    {
+      "name": "WittCo Pools / Witt Co Pool Pros",
+      "city": "fort-walton-beach-fl",
+      "category": "pool-service",
+      "status": "pending",
+      "limitation": "Independent identities remain unresolved. The two rendered providers use different contact numbers, and only one site identifies an owner by name.",
+      "sourceUrls": [
+        "https://wittcopoolpros.com/",
+        "https://service.wittcopools.com/"
+      ],
+      "carriedFromPrior": true
+    },
+    {
+      "name": "People 1st Home Services",
+      "city": "fort-walton-beach-fl",
+      "category": "appliance-repair",
+      "status": "pending",
+      "limitation": "Official site offers household repairs but its service area does not name Fort Walton Beach. The existing Crestview and Grayton Beach placements are separate.",
+      "sourceUrls": [
+        "https://people1sthomeservices.com/areas"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://people1sthomeservices.com/areas",
+          "checkedAt": "2026-12-29T22:50:10+00:00",
+          "status": 200,
+          "final": "https://people1sthomeservices.com/areas",
+          "title": "Areas We Serve | People 1st Home Services"
+        }
+      ],
+      "carriedFromPrior": true
+    },
+    {
+      "name": "Appliance Doctor",
+      "city": "destin-fl",
+      "category": "appliance-repair",
+      "status": "pending",
+      "limitation": "The official service-area page names other places. A generic ability to travel for specialty work does not verify Destin household service.",
+      "sourceUrls": [
+        "https://appliancedoctorfl.com/service-area"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://appliancedoctorfl.com/service-area",
+          "checkedAt": "2026-12-29T22:50:10+00:00",
+          "status": 200,
+          "final": "https://appliancedoctorfl.com/service-area",
+          "title": "Service Area | Appliance Doctor, Panama City & NW Florida"
+        }
+      ],
+      "carriedFromPrior": true
+    },
+    {
+      "name": "Southern Home Appliances",
+      "city": "crestview-fl",
+      "category": "appliance-repair",
+      "status": "pending",
+      "limitation": "Find a working official website for the independent operation.",
+      "sourceUrls": []
+    },
+    {
+      "name": "Scenic Garage Door Repair Expert of Mack",
+      "city": "grayton-beach-fl",
+      "category": "garage-door-repair",
+      "status": "pending",
+      "limitation": "The official service FAQ returned 200 and names Grayton Beach. Separate operating identity still needs independent corroboration.",
+      "sourceUrls": [
+        "https://scenicgaragedoorrepairmack.com/about/",
+        "https://scenicgaragedoorrepairmack.com/faq/"
+      ]
+    },
+    {
+      "name": "Legacy Garage Door Repair Expert of Emerald Coast",
+      "city": "grayton-beach-fl",
+      "category": "garage-door-repair",
+      "status": "pending",
+      "limitation": "The official repair page names Grayton Beach. Shared operator relationships and identity across similarly branded Florida sites need confirmation.",
+      "sourceUrls": [
+        "https://legacygaragedoorofemeraldcoast.com/about/",
+        "https://legacygaragedoorofemeraldcoast.com/services/garage-door-panel-replacement/",
+        "https://legacy-garage-doors.com/"
+      ]
+    },
+    {
+      "name": "A.W. Insulation",
+      "city": "gulf-breeze-fl",
+      "category": "insulation",
+      "status": "pending",
+      "limitation": "Fresh official site still describes commercial and institutional projects. Three other placements were flagged where the exact live cards were confirmed.",
+      "sourceUrls": [
+        "https://awinsulation.weebly.com/"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://awinsulation.weebly.com/",
+          "checkedAt": "2026-12-29T22:56:33+00:00",
+          "status": 200,
+          "final": "https://awinsulation.weebly.com/",
+          "title": "A.W. INSULATION - Home"
+        }
+      ],
+      "carriedFromPrior": true
+    },
+    {
+      "name": "The Garage Door Authority Florida",
+      "city": "perdido-key-fl",
+      "category": "garage-door-repair",
+      "status": "pending",
+      "limitation": "Official residential service and Perdido Key coverage appear on a Florida domain. Resolve ownership and identity with the similarly named business already listed in Gulfport before import.",
+      "sourceUrls": [
+        "https://thegaragedoorauthorityflorida.com/contact/",
+        "https://thegaragedoorauthority.com/contact/"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://thegaragedoorauthorityflorida.com/contact/",
+          "checkedAt": "2026-12-29T22:49:57+00:00",
+          "status": 200,
+          "final": "https://thegaragedoorauthorityflorida.com/contact/",
+          "title": "Contact - The Garage Door Authority Florida"
+        },
+        {
+          "url": "https://thegaragedoorauthority.com/contact/",
+          "checkedAt": "2026-12-29T22:51:28+00:00",
+          "status": 200,
+          "final": "https://thegaragedoorauthority.com/contact/",
+          "title": "Contact The Garage Door Authority | Gulfport, MS Garage Door Service"
+        }
+      ],
+      "carriedFromPrior": true
+    },
+    {
+      "name": "Joe’s Home & Garage Door Repair Service",
+      "city": "orlando-fl",
+      "category": "garage-door-repair",
+      "status": "pending",
+      "limitation": "The company website describes direct repair work in the Orlando area. Confirm specific city operation or city service coverage.",
+      "sourceUrls": [
+        "https://www.joesrepairservice.com/"
+      ],
+      "sourceChecks": [
+        {
+          "url": "https://www.joesrepairservice.com/",
+          "checkedAt": "2026-12-29T22:57:29+00:00",
+          "status": 200,
+          "final": "https://www.joesrepairservice.com/",
+          "title": "Home | Home & Garage Door"
+        }
+      ],
+      "carriedFromPrior": true
+    },
+    {
+      "name": "ZAPS Pest Control",
+      "city": "panama-city-fl",
+      "category": "pest-control",
+      "status": "pending",
+      "limitation": "The existing profile uses a different domain. Resolve the two identities and possible alias before adding.",
+      "sourceUrls": [
+        "https://zapspest.com/",
+        "https://www.zapspestcontrol.com/"
+      ]
+    },
+    {
+      "name": "Custom Paint and Repair",
+      "city": "auburn-al",
+      "category": "painting",
+      "status": "pending",
+      "limitation": "Exact homepage returned HTTP 503 on the fresh check.",
+      "sourceUrls": [
+        "https://cprauburn.com/"
+      ]
+    },
+    {
+      "name": "Montgomery Mold Remediation Pros",
+      "city": "montgomery-al",
+      "category": "water-damage-mold-remediation",
+      "status": "pending",
+      "limitation": "Site names an operator and documents residential mold work. Local operating entity and precise coverage for the city need independent confirmation. A similarly templated Birmingham brand appeared in search.",
+      "sourceUrls": [
+        "https://montgomerymoldremediation.com/",
+        "https://montgomerymoldremediation.com/about/"
+      ]
+    },
+    {
+      "name": "Tallahassee Appliance Repair Experts",
+      "city": "tallahassee-fl",
+      "category": "appliance-repair",
+      "status": "pending",
+      "limitation": "The site describes in-home repair. Unable to corroborate the identity of the operator or establish that customers hire the listed business directly.",
+      "sourceUrls": [
+        "https://appliancerepairtallahasseeflorida.com/about-us/"
+      ]
+    },
+    {
+      "name": "Concord Construction / Coastal Alabama Construction",
+      "city": "foley-al",
+      "category": "kitchen-bath-remodeling",
+      "status": "pending",
+      "limitation": "The domain shows conflicting names across published versions. Current Foley display already reaches 20. Resolve operator identity before considering any other placement.",
+      "sourceUrls": [
+        "https://cacdllc.com/"
+      ]
+    },
+    {
+      "name": "Pangolin",
+      "city": "destin-fl",
+      "category": "pool-service",
+      "status": "pending",
+      "limitation": "Only existing Grayton Beach placement located. Homepage could not be read freshly and Destin pool-service scope is unclear.",
+      "sourceUrls": []
+    },
+    {
+      "name": "TruNorth",
+      "city": "panama-city-fl",
+      "category": "pool-service",
+      "status": "pending",
+      "limitation": "Official coverage evidence names Panama City Beach. City-specific evidence for Panama City is outstanding.",
+      "sourceUrls": []
+    },
+    {
+      "name": "Guaranteed Appliance Services",
+      "city": "destin-fl",
+      "category": "appliance-repair",
+      "status": "pending",
+      "limitation": "Template city site and toll-free contact do not establish an identified local direct operator.",
+      "sourceUrls": []
+    },
+    {
+      "name": "Magnuson",
+      "city": "fort-walton-beach-fl",
+      "category": "auto-body-collision",
+      "status": "pending",
+      "limitation": "Working official site and category evidence not established.",
+      "sourceUrls": []
+    },
+    {
+      "name": "Car-Aid",
+      "city": "crestview-fl",
+      "category": "auto-mechanics",
+      "status": "pending",
+      "limitation": "Working official website and operator identity not established.",
+      "sourceUrls": []
+    },
+    {
+      "name": "MVP Pool",
+      "city": "crestview-fl",
+      "category": "pool-service",
+      "status": "pending",
+      "limitation": "Working official site with residential Crestview service not located.",
+      "sourceUrls": []
+    },
+    {
+      "name": "The ROC Pool",
+      "city": "crestview-fl",
+      "category": "pool-service",
+      "status": "pending",
+      "limitation": "Working official site with residential Crestview service not located.",
+      "sourceUrls": []
+    },
+    {
+      "name": "Trinity Property Maintenance",
+      "city": "biloxi-ms",
+      "category": "irrigation-sprinkler-repair",
+      "status": "pending",
+      "limitation": "The official site describes sprinkler repairs. Biloxi is named under other work, and sprinkler-specific or all-services city scope needs confirmation.",
+      "sourceUrls": [
+        "https://www.trinitypropertymaintenance.com/maintenance"
+      ]
+    },
+    {
+      "name": "Coronas Painting & More",
+      "city": "dothan-al",
+      "category": "painting",
+      "status": "pending",
+      "limitation": "Direct official destination again returned an upstream error.",
+      "sourceUrls": [
+        "https://www.coronaspaintingmore.com/"
+      ]
+    },
+    {
+      "name": "RCS",
+      "city": "mobile-al",
+      "category": "generator-installation",
+      "status": "pending",
+      "limitation": "Florida operating evidence does not substantiate the researched Alabama target.",
+      "sourceUrls": []
+    },
+    {
+      "name": "Ripley's Appliance Repair",
+      "city": "fort-walton-beach-fl",
+      "category": "appliance-repair",
+      "status": "pending",
+      "limitation": "No working first-party website and exact service scope were established.",
+      "sourceUrls": []
+    },
+    {
+      "name": "Murphy's Home Services",
+      "city": "fort-walton-beach-fl",
+      "category": "appliance-repair",
+      "status": "pending",
+      "limitation": "City-service and company URLs return a challenge. The exact current official destination could not be verified.",
+      "sourceUrls": [
+        "https://murphyshomeservices.com/fort-walton-beach-appliance-repair/"
+      ]
+    },
+    {
+      "name": "Ready2Prime Paint and Finish",
+      "city": "dothan-al",
+      "category": "painting",
+      "status": "pending",
+      "limitation": "Exact official homepage was previously unavailable. Working current site evidence remains needed.",
+      "sourceUrls": [
+        "https://ready2prime.com/"
+      ]
+    },
+    {
+      "name": "Toles Construction Co.",
+      "city": "montgomery-al",
+      "category": "painting",
+      "status": "pending",
+      "limitation": "The painting text credits Splash Painting, a separately identified operator. Toles direct responsibility for painting remains unresolved.",
+      "sourceUrls": [
+        "https://www.tolesbuilders.com/service/1/painting"
+      ]
+    },
+    {
+      "name": "RDK Flooring",
+      "city": "mobile-al",
+      "category": "flooring",
+      "status": "pending",
+      "limitation": "Exact first-party URL returned a WordPress error.",
+      "sourceUrls": [
+        "https://rdkflooring.com/about/"
+      ]
+    },
+    {
+      "name": "Bluewater Exteriors",
+      "city": "foley-al",
+      "category": "gutters",
+      "status": "pending",
+      "limitation": "Current full franchise operating footprint remains unresolved. Earlier evidence establishes family-owned local operation.",
+      "sourceUrls": [
+        "https://bluewaterexteriors.com/about-us/"
+      ]
+    },
+    {
+      "name": "Southern Home Appliance Services",
+      "city": "crestview-fl",
+      "category": "appliance-repair",
+      "status": "pending",
+      "limitation": "A working first-party website and household service statement were not located.",
+      "sourceUrls": []
+    },
+    {
+      "name": "Eddie's Auto Body",
+      "city": "panama-city-fl",
+      "category": "auto-body-collision",
+      "status": "pending",
+      "limitation": "Public directory identities exist. A working first-party service site was not located.",
+      "sourceUrls": []
+    },
+    {
+      "name": "Freeman Collision LLC",
+      "city": "foley-al",
+      "category": "auto-body-collision",
+      "status": "pending",
+      "limitation": "The chamber lists the shop. A working official domain with service evidence was not located.",
+      "sourceUrls": []
+    },
+    {
+      "name": "Bayside Collision Center",
+      "city": "gulf-breeze-fl",
+      "category": "auto-body-collision",
+      "status": "pending",
+      "limitation": "The regional Wren’s listing already displays. Confirm whether the Bayside name identifies an independent current operator with its own official site.",
+      "sourceUrls": [
+        "https://www.wrenscollisioncenters.com/gulf-breeze"
+      ]
+    },
+    {
+      "name": "Ground Zero Metalworks",
+      "city": "panama-city-fl",
+      "category": "auto-body-collision",
+      "status": "pending",
+      "limitation": "No verified standalone official domain was located.",
+      "sourceUrls": []
+    },
+    {
+      "name": "John Lee Collision",
+      "city": "panama-city-fl",
+      "category": "auto-body-collision",
+      "status": "pending",
+      "limitation": "Confirm independent collision identity and a working first-party destination beyond national dealership branding.",
+      "sourceUrls": []
+    },
+    {
+      "name": "RD Service Pros",
+      "city": "pensacola-fl",
+      "category": "appliance-repair",
+      "status": "pending",
+      "limitation": "Working official destination and exact Pensacola household-appliance service still need confirmation.",
+      "sourceUrls": [
+        "https://rdservicepros.com/"
+      ]
+    },
+    {
+      "name": "Appliance Partners",
+      "city": "pensacola-fl",
+      "category": "appliance-repair",
+      "status": "pending",
+      "limitation": "Homepage mentions Pensacola but the linked Pensacola page returns 404 and the main service navigation omits it.",
+      "sourceUrls": [
+        "https://appliance.partners/appliance-repair-in-pensacola-fl/"
+      ]
+    },
+    {
+      "name": "Wimpee’s Floor Center",
+      "city": "mobile-al",
+      "category": "flooring",
+      "status": "pending",
+      "limitation": "Official source documents a family-owned floor supply store and installation advice. Direct residential installation still needs evidence.",
+      "sourceUrls": [
+        "https://www.wimpeesfloorcenter.com/about"
+      ]
+    },
+    {
+      "name": "Southern Climate Solutions",
+      "city": "navarre-fl",
+      "category": "water-damage-mold-remediation",
+      "status": "pending",
+      "limitation": "Navarre source documents moisture-control systems. Verify actual water damage remediation work for homeowners before placement.",
+      "sourceUrls": [
+        "https://southernclimatesolutions.com/navarre/"
+      ]
+    },
+    {
+      "name": "Eagle Dent Repair",
+      "city": "foley-al",
+      "category": "auto-body-collision",
+      "status": "pending",
+      "limitation": "Existing Mobile business. Official evidence for direct Foley coverage remains unresolved.",
+      "sourceUrls": [
+        "https://eagledent.com/"
+      ]
+    },
+    {
+      "name": "Pulse Point LLC",
+      "city": "dothan-al",
+      "category": "flooring",
+      "status": "pending",
+      "limitation": "Official site describes nationwide reach. Regional residential operating scope needs confirmation before adding.",
+      "sourceUrls": [
+        "https://www.pulsepointsurfaces.com/flooring-installation"
+      ]
+    },
+    {
+      "name": "OJM Painting & Sheetrock Repair LLC",
+      "city": "gulf-shores-al",
+      "category": "painting",
+      "status": "pending",
+      "limitation": "Older content lists Gulf Shores. The current official contact materials support Foley and Mobile and need a fresh Gulf Shores confirmation.",
+      "sourceUrls": [
+        "https://ojmpaintingllc.com/contact"
+      ]
+    },
+    {
+      "name": "Compton & Son Appliance",
+      "city": "gulfport-ms",
+      "category": "appliance-repair",
+      "status": "pending",
+      "limitation": "Official storefront and service details substantiate sales, delivery, and installation in Gulfport. Repair offered directly is unconfirmed.",
+      "sourceUrls": [
+        "https://www.comptonandsonappliance.com/",
+        "https://www.comptonandsonappliance.com/locations/gulfport-store"
+      ]
+    },
+    {
+      "name": "Superior Collision",
+      "city": "foley-al",
+      "category": "auto-body-collision",
+      "status": "pending",
+      "limitation": "Official destination and service scope still need confirmation.",
+      "sourceUrls": []
+    },
+    {
+      "name": "Second Chance Used Appliances & Repair",
+      "city": "fort-walton-beach-fl",
+      "category": "appliance-repair",
+      "status": "pending",
+      "limitation": "Find a working official site that establishes residential repair and the current local operation.",
+      "sourceUrls": []
+    },
+    {
+      "name": "A1 Guaranteed Appliance",
+      "city": "fort-walton-beach-fl",
+      "category": "appliance-repair",
+      "status": "pending",
+      "limitation": "First-party service website and identity need confirmation.",
+      "sourceUrls": []
+    },
+    {
+      "name": "Dothan Outboard Repair",
+      "city": "dothan-al",
+      "category": "marine-services",
+      "status": "pending",
+      "limitation": "Official website and private-boat repair scope still need confirmation.",
+      "sourceUrls": []
+    },
+    {
+      "name": "Ashley Marine",
+      "city": "dothan-al",
+      "category": "marine-services",
+      "status": "pending",
+      "limitation": "Regional dealer was found. Dothan branch or specific repair coverage remains unverified.",
+      "sourceUrls": [
+        "https://www.ashleysboats.com/contact"
+      ]
+    },
+    {
+      "name": "Carson Cutters & Irrigation",
+      "city": "gulfport-ms",
+      "category": "irrigation-sprinkler-repair",
+      "status": "pending",
+      "limitation": "Official Biloxi operation lacks explicit Gulfport coverage.",
+      "sourceUrls": [
+        "https://carsoncutters.com/"
+      ]
+    },
+    {
+      "name": "Dothan Premier Concrete Co.",
+      "city": "dothan-al",
+      "category": "concrete",
+      "status": "pending",
+      "limitation": "Exact official candidate URL returned HTTP 503. Provider details remain unverified.",
+      "sourceUrls": [
+        "https://dothanpremierconcreteco.com/"
+      ]
+    },
+    {
+      "name": "Summit Irrigation and Lighting",
+      "city": "birmingham-al",
+      "category": "irrigation-sprinkler-repair",
+      "status": "pending",
+      "limitation": "Official homepage unavailable through fresh direct access. Check a stable first-party service link and coverage.",
+      "sourceUrls": [
+        "https://www.summit-irrigation.com/"
+      ]
+    },
+    {
+      "name": "Husband Roofing & Contracting",
+      "city": "gulfport-ms",
+      "category": "roofing",
+      "status": "pending",
+      "limitation": "The official company page asserts residential Gulfport roofing, but direct read encountered a website challenge. Existing Biloxi company.",
+      "sourceUrls": [
+        "https://husbandroofing.com/about-us"
+      ]
+    },
+    {
+      "name": "Contracting 24-7",
+      "city": "gulfport-ms",
+      "category": "concrete",
+      "status": "pending",
+      "limitation": "The official site confirms a local contractor, residential construction and heavy concrete work. Homeowner concrete scope still needs a specific source.",
+      "sourceUrls": [
+        "https://www.contracting24-7.com/"
+      ]
+    },
+    {
+      "name": "Skipper Pools",
+      "city": "montgomery-al",
+      "category": "pool-installation",
+      "status": "pending",
+      "limitation": "Direct maintenance and equipment installation are established. New residential pool construction needs a specific first-party source.",
+      "sourceUrls": [
+        "https://www.skipperpools.com/services"
+      ]
+    },
+    {
+      "name": "R & R Appliance Repair",
+      "city": "huntsville-al",
+      "category": "appliance-repair",
+      "status": "pending",
+      "limitation": "Only third-party profiles surfaced. Need current official destination and household service identity.",
+      "sourceUrls": []
+    },
+    {
+      "name": "Peterman Cement Finishers",
+      "city": "dothan-al",
+      "category": "concrete",
+      "status": "pending",
+      "limitation": "Need working first-party site and evidence of residential concrete services.",
+      "sourceUrls": []
+    },
+    {
+      "name": "Capitol area Frank's Flooring Installations",
+      "city": "montgomery-al",
+      "category": "flooring",
+      "status": "pending",
+      "limitation": "Potential local flooring installer. Working first-party site and exact identity still need verification.",
+      "sourceUrls": []
+    },
+    {
+      "name": "AllSouth Appliance Group",
+      "city": "fort-walton-beach-fl",
+      "category": "appliance-repair",
+      "status": "pending",
+      "limitation": "Official page confirms a showroom. The sources did not establish that the Fort Walton Beach operation directly performs household repair.",
+      "sourceUrls": [
+        "https://myallsouth.com/fort-walton-beach"
+      ]
+    },
+    {
+      "name": "Fixatol LLC",
+      "city": "fort-walton-beach-fl",
+      "category": "appliance-repair",
+      "status": "pending",
+      "limitation": "Discovery identified a Florida business entity. No first-party domain or local residential repair service statement was verified.",
+      "sourceUrls": []
+    },
+    {
+      "name": "RD Service Pros",
+      "city": "navarre-fl",
+      "category": "appliance-repair",
+      "status": "pending",
+      "limitation": "Search index names Navarre and home appliance repair. Both exact and www official links returned 503 in the direct check.",
+      "sourceUrls": [
+        "https://rdservicepros.com/"
+      ]
+    },
+    {
+      "name": "RD Service Pros",
+      "city": "gulf-breeze-fl",
+      "category": "appliance-repair",
+      "status": "pending",
+      "limitation": "Search index names Gulf Breeze, but both official host variants returned 503 in the direct check.",
+      "sourceUrls": [
+        "https://rdservicepros.com/"
+      ]
+    },
+    {
+      "name": "Capital City Glass and Screen",
+      "city": "tallahassee-fl",
+      "category": "screen-enclosures-pool-cages",
+      "status": "pending",
+      "limitation": "Official site describes residential screen repair, but pool enclosure installation or repair remains unsupported and the exact source returned 403.",
+      "sourceUrls": [
+        "https://www.capitalcityglass1.com/tallahassee-screens.html"
+      ]
+    },
+    {
+      "name": "White Plumbing & Electrical Co",
+      "city": "dothan-al",
+      "category": "generator-installation",
+      "status": "pending",
+      "limitation": "Dothan residential electrical service is supported. The first-party site checked does not show standby generator installation.",
+      "sourceUrls": [
+        "https://www.whiteplumbingdothan.com/"
+      ]
+    },
+    {
+      "name": "Odom's Plumbing and Electric",
+      "city": "dothan-al",
+      "category": "generator-installation",
+      "status": "pending",
+      "limitation": "Direct destination returned 403, which prevented verification of a household generator installation offer.",
+      "sourceUrls": [
+        "https://callodoms.com/"
+      ]
+    },
+    {
+      "name": "Cool Water Pools",
+      "city": "dothan-al",
+      "category": "pool-installation",
+      "status": "pending",
+      "limitation": "Possible local pool installer. An official working company site and a matching local operation remain unconfirmed.",
+      "sourceUrls": []
+    },
+    {
+      "name": "Dobbs Appliance Repair LLC",
+      "city": "fort-walton-beach-fl",
+      "category": "appliance-repair",
+      "status": "pending",
+      "limitation": "Official page names a Panama City location but no first-party Fort Walton Beach service was identified.",
+      "sourceUrls": [
+        "https://dobbsappliance.com/"
+      ]
+    },
+    {
+      "name": "Elliott Brothers Paint & Body",
+      "city": "panama-city-fl",
+      "category": "auto-body-collision",
+      "status": "pending",
+      "limitation": "A dedicated working official domain remains unidentified. Public references to the shop do not meet placement verification.",
+      "sourceUrls": []
+    },
+    {
+      "name": "Elliott Brothers Paint & Body",
+      "city": "panama-city-beach-fl",
+      "category": "auto-body-collision",
+      "status": "pending",
+      "limitation": "A first-party source for residential consumer collision work and exact service coverage remains unidentified.",
+      "sourceUrls": []
+    },
+    {
+      "name": "Precision Auto Body",
+      "city": "crestview-fl",
+      "category": "auto-body-collision",
+      "status": "pending",
+      "limitation": "Other Florida businesses share the name. A working first-party Crestview shop site remains unconfirmed.",
+      "sourceUrls": []
+    },
+    {
+      "name": "Garage Door Repair in Tallahassee",
+      "city": "tallahassee-fl",
+      "category": "garage-door-repair",
+      "status": "pending",
+      "limitation": "Official URL returned HTTP 503. Direct operating identity needs corroboration independently of the search index.",
+      "sourceUrls": [
+        "https://garagedoorsrepairtallahassee.com/about-us/"
+      ]
+    },
+    {
+      "name": "Garage Door Repair Tallahassee",
+      "city": "tallahassee-fl",
+      "category": "garage-door-repair",
+      "status": "pending",
+      "limitation": "Official URL returned HTTP 503. A second similar domain also failed, so affiliation and local operator need checking.",
+      "sourceUrls": [
+        "https://garagedoorrepairtallahassee.net/about-us/"
+      ]
+    },
+    {
+      "name": "Transcendent Paintless Dent Removal",
+      "city": "panama-city-fl",
+      "category": "auto-body-collision",
+      "status": "pending",
+      "limitation": "Regional service list specifically names Pensacola-area cities and Destin. Panama City is not named.",
+      "sourceUrls": [
+        "https://pensacoladentrepair.com/"
+      ]
+    },
+    {
+      "name": "Coastal Excellence Mobile Dent Repair",
+      "city": "crestview-fl",
+      "category": "auto-body-collision",
+      "status": "pending",
+      "limitation": "Official list includes several coastal places. Coverage for Crestview remains unsupported.",
+      "sourceUrls": [
+        "https://www.coastalexcellencemobiledentrepair.com/our-story"
+      ]
+    },
+    {
+      "name": "Santa Rosa Beach Patio Screen Enclosure Builders",
+      "city": "destin-fl",
+      "category": "screen-enclosures-pool-cages",
+      "status": "pending",
+      "limitation": "Destination returned 403. Direct service provider identity and local geographic evidence are unresolved.",
+      "sourceUrls": [
+        "https://www.santarosabeachpatioscreenenclosurebuilders.com/destin"
+      ]
+    },
+    {
+      "name": "Coast Appliance Repair LLC",
+      "city": "gulfport-ms",
+      "category": "appliance-repair",
+      "status": "pending",
+      "limitation": "A separately owned current company and working official home-repair site remain unconfirmed.",
+      "sourceUrls": []
+    },
+    {
+      "name": "Dothan Vault & Septic Tank",
+      "city": "dothan-al",
+      "category": "septic-services",
+      "status": "pending",
+      "limitation": "The company's current official website and direct homeowner installation or maintenance offer need independent verification.",
+      "sourceUrls": []
+    },
+    {
+      "name": "Pro Pool & Decks",
+      "city": "panama-city-fl",
+      "category": "pool-installation",
+      "status": "pending",
+      "limitation": "Official business identifies pool resurfacing across Bay County. Full new pool installation remains unsupported.",
+      "sourceUrls": [
+        "https://www.propoolanddecks.com/"
+      ]
+    }
+  ],
+  "publicationPending": 0,
+  "priorRunStillPending": [
+    {
+      "name": "Target Exterminating & Lawn Care",
+      "city": "montgomery-al",
+      "category": "pest-control",
+      "website": "https://targetexterminatingandlawncare.com/",
+      "sourceUrl": "https://targetexterminatingandlawncare.com/about-target-exterminating-and-lawn-care-in-montgomery-al/",
+      "evidenceNote": "The Montgomery-area company identifies itself as a local, family-owned direct provider of household pest and termite control. Its official company pages name Montgomery among the River Region markets served.",
+      "supportingUrls": [
+        "https://targetexterminatingandlawncare.com/",
+        "https://targetexterminatingandlawncare.com/about-target-exterminating-and-lawn-care-in-montgomery-al/"
+      ],
+      "baselineIdentity": "new",
+      "sourceVerifiedAt": "2026-12-30",
+      "baselineDisplayed": 5,
+      "publicationStatus": "deployed_pending_live_verification",
+      "pageStatus": 200,
+      "profileStatus": 200,
+      "display": 6,
+      "publicVerified": true,
+      "profile": "https://whoknowsapro.com/business/target-exterminating-lawn-care?region=montgomery-al&trade=pest-control",
+      "publishedWebsite": "https://targetexterminatingandlawncare.com/",
+      "checkedAt": "Wed, 30 Dec 2026 16:57:15 GMT",
+      "complete": false,
+      "officialConfirmedFinalUrl": null,
+      "officialDestinationStatus": "The exact linked website failed repeated fresh reads and returned an HTTP/2 protocol error in a browser. Earlier first-party evidence established Montgomery service.",
+      "dataCommit": "4121a61da62d22909d8b892e4705e2be372994a1",
+      "deploymentId": "dpl_HccppMnkemmodZxyCATyp6URVuEM",
+      "lastRetry": "2026-12-31",
+      "lastRetryResult": "503 https://Targetrxterminating.com/"
+    },
+    {
+      "name": "Conrad Construction",
+      "city": "foley-al",
+      "category": "kitchen-bath-remodeling",
+      "website": "https://conradconstructionremodeling.com/",
+      "sourceUrl": "https://conradconstructionremodeling.com/",
+      "sourceVerifiedAt": "2026-12-30",
+      "evidenceNote": "The family-owned contractor's official home page offers direct residential kitchen and bathroom renovations and lists Foley in its service area. The same company already has a public Orange Beach placement.",
+      "supportingUrls": [
+        "https://conradconstructionremodeling.com/",
+        "https://conradconstructionremodeling.com/about-us/",
+        "https://baldwincountyal.gov/municipalities"
+      ],
+      "baselineIdentity": "existing",
+      "publicBaselineWebsite": "https://conradconstructionremodeling.com/",
+      "publicBaselineProfile": "https://whoknowsapro.com/business/conrad-construction?region=orange-beach-al&trade=kitchen-bath-remodeling",
+      "baselineDisplayed": 17,
+      "publicationStatus": "deployed_pending_live_verification",
+      "pageStatus": 200,
+      "profileStatus": 200,
+      "display": 18,
+      "publicVerified": true,
+      "profile": "https://whoknowsapro.com/business/conrad-construction?region=foley-al&trade=kitchen-bath-remodeling",
+      "publishedWebsite": "https://conradconstructionremodeling.com/",
+      "checkedAt": "Wed, 30 Dec 2026 17:02:02 GMT",
+      "complete": false,
+      "officialConfirmedFinalUrl": null,
+      "officialDestinationStatus": "The exact non-www link did not reopen after deployment. The alternate www site showed the intended company, and the exact link previously returned company content.",
+      "dataCommit": "30b946343de642ff4ff5aa2b6fbcb4f1bffd92c4",
+      "deploymentId": "dpl_FYQgqQ1YGCC5toebZscwizwsthXy",
+      "lastRetry": "2026-12-31",
+      "lastRetryResult": "000 https://conradconstructionremodeling.com/"
+    },
+    {
+      "name": "14:FIVE Catastrophe Services",
+      "city": "fairhope-al",
+      "category": "water-damage-mold-remediation",
+      "website": "https://145cs.com/",
+      "publicationStatus": "prior_run_deployed_pending_official_destination",
+      "detail": "The public category still links to this website. Repeat fresh destination checks produced no readable company content.",
+      "lastRetry": "2026-12-31",
+      "lastRetryResult": "503 https://145cs.com/"
+    },
+    {
+      "name": "14:FIVE Catastrophe Services",
+      "city": "daphne-al",
+      "category": "water-damage-mold-remediation",
+      "website": "https://145cs.com/",
+      "publicationStatus": "prior_run_deployed_pending_official_destination",
+      "detail": "The public category still links to this website. Repeat fresh destination checks produced no readable company content.",
+      "lastRetry": "2026-12-31",
+      "lastRetryResult": "503 https://145cs.com/"
+    },
+    {
+      "name": "S & J Irrigation",
+      "city": "dothan-al",
+      "category": "irrigation-sprinkler-repair",
+      "website": "https://www.sandjirrigation.com/",
+      "publicationStatus": "prior_run_deployed_pending_official_destination",
+      "detail": "The public category still links to this website. Repeat fresh destination checks produced no readable company content.",
+      "lastRetry": "2026-12-31",
+      "lastRetryResult": "404 https://www.sandjirrigation.com/"
+    }
+  ],
+  "priorDomainQueueCarryForward": 106
+}
