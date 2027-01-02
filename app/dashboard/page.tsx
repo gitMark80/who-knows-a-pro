@@ -1,5 +1,6 @@
 import { businessResults, emptyResults } from '@/db/business-results';
 import { BusinessResultsPanel } from '@/components/site/business-results';
+import Link from 'next/link';
 import type { Metadata } from 'next';
 import { redirect } from 'next/navigation';
 import { ArrowLeft, BadgeCheck } from 'lucide-react';
@@ -58,6 +59,7 @@ export default async function Dashboard({ searchParams }: { searchParams: Promis
         <p className="break-words">{quote.phone} · {quote.email}</p>
       </details>)}
     </section>}
+    <p className="my-5 text-sm leading-6 text-slate-600">Waiting for a customer to reply? <Link href="/estimate-follow-up" className="font-bold text-[#142c4c] underline underline-offset-4">Get free estimate follow-up templates</Link></p>
     <DashboardForm
       business={profile}
       pageOptions={pageOptions}
