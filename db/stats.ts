@@ -1,3 +1,4 @@
+import { guidePath } from '@/lib/estimate-guide';
 import { sqlAll } from '@/db/runtime';
 
 /**
@@ -48,6 +49,23 @@ export async function statTotals(since: number): Promise<Totals> {
     visits: n(e.visits), returning: n(e.returning_visits), flagged: n(e.flagged), checkouts: n(e.checkouts), activations: n(e.activations),
     profileViews: n(views[0]?.count), websiteClicks: n(clicks[0]?.website), phoneClicks: n(clicks[0]?.phone),
     quotes: n(quotes[0]?.count), claims: n(claims[0]?.count),
+  };
+}
+
+export async function estimateGuideStats(since: number) {
+  const [row] = await sqlAll<{
+    views: number; copies: number; hcp: number; hcp_paid_link: number; gr: number; gr_paid_link: number;
+  }>(`SELECT SUM(event = 'estimate_guide_viewed') AS views,
+      SUM(event = 'estimate_template_copied') AS copies,
+      SUM(event = 'estimate_vendor_clicked' AND detail = 'housecallpro-standard') AS hcp,
+      SUM(event = 'estimate_vendor_clicked' AND detail = 'housecallpro-affiliate') AS hcp_paid_link,
+      SUM(event = 'estimate_vendor_clicked' AND detail = 'getresponse-standard') AS gr,
+      SUM(event = 'estimate_vendor_clicked' AND detail = 'getresponse-affiliate') AS gr_paid_link
+    FROM analytics_events WHERE path = ? AND automation = 0 AND created_at >= ?`, [guidePath, since]);
+  return {
+    views: n(row?.views), copies: n(row?.copies),
+    housecallpro: { standard: n(row?.hcp), affiliate: n(row?.hcp_paid_link) },
+    getresponse: { standard: n(row?.gr), affiliate: n(row?.gr_paid_link) },
   };
 }
 

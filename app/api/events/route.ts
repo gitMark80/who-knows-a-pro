@@ -1,3 +1,4 @@
+import { guideEvents, guideLinks, guidePath } from '@/lib/estimate-guide';
 import { NextResponse } from 'next/server';
 import { activeRegions, visibleTrades as trades } from '@/data/catalog';
 import { clientEvents, cleanPath, cleanToken, optedOut, recordEvent } from '@/lib/analytics';
@@ -5,6 +6,7 @@ import { clientIp, HOUR, isAutomatedUserAgent, overLimit, requestCountry, sameOr
 
 import { answerDetails, results } from '@/app/business-growth/model';
 
+const guide = new Set<string>(guideEvents);
 const allowed = new Set<string>(clientEvents);
 const growthResults = new Set<string>(results);
 
@@ -20,6 +22,22 @@ export async function POST(request: Request) {
   if (!allowed.has(event)) return NextResponse.json({ ok: false }, { status: 400 });
   if (await overLimit({ bucket: 'events-ip-hour', id: clientIp(request), limit: 120, windowMs: HOUR })) {
     return new Response(null, { status: 204 });
+  }
+  if (guide.has(event)) {
+    if (input.path !== guidePath) return NextResponse.json({ ok: false }, { status: 400 });
+    let detail = null;
+    if (event === 'estimate_vendor_clicked') {
+      const vendor = input.detail;
+      if (vendor !== 'housecallpro' && vendor !== 'getresponse') return NextResponse.json({ ok: false }, { status: 400 });
+      detail = vendor + (guideLinks()[vendor].sponsored ? '-affiliate' : '-standard');
+    } else if (input.detail !== undefined) {
+      return NextResponse.json({ ok: false }, { status: 400 });
+    }
+    // Never attach a business, location, form value, or the outbound URL to these events.
+    await recordEvent(event as (typeof guideEvents)[number], {
+      path: guidePath, detail, country: requestCountry(request), automation: input.wd === true,
+    });
+    return NextResponse.json({ ok: true });
   }
   const region = activeRegions.some((item) => item.slug === input.region) ? String(input.region) : null;
   const trade = trades.some((item) => item.slug === input.trade) ? String(input.trade) : null;

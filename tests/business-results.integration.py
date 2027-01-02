@@ -61,3 +61,30 @@ t=Text();t.feed(html);text=' '.join(' '.join(t.parts).split())
 for expected in ['Website clicks 1 Last month: 1','Phone clicks 1 Last month: 0','Assigned quote requests 1 Last month: 0']:
     assert expected in text, (expected,text[:1800])
 print('PASS: valid clicks; cross-origin, invalid and bot rejection; private listing exclusion; repeat deduplication; monthly aggregation; lead attribution; owner isolation; admin access.')
+
+# Estimate guide is public. Only fixed actions are counted and totals stay with the admin.
+guide = '/estimate-follow-up'
+status, html, _ = req(guide)
+assert status == 200 and 'How to follow up on an estimate' in html and 'Copy message' in html
+assert 'https://www.housecallpro.com/features/pipeline/' in html and 'https://www.getresponse.com/features/marketing-automation' in html
+assert 'sponsored nofollow' not in html
+assert guide in req('/sitemap.xml')[1]
+assert req('/admin/stats')[2].endswith('/admin')
+visit = {'path': guide, 'event': 'estimate_guide_viewed'}
+click = {'path': guide, 'event': 'estimate_vendor_clicked', 'detail': 'housecallpro'}
+assert req('/api/events', visit, cookie='wkap_nocount=1')[0] == 204
+assert req('/api/events', dict(click, path='/pricing'))[0] == 400
+assert req('/api/events', dict(click, detail='anything-else'))[0] == 400
+assert req('/api/events', dict(visit, detail='unexpected'))[0] == 400
+assert req('/api/events', visit)[0] == 200
+assert req('/api/events', dict(visit, event='estimate_template_copied'))[0] == 200
+assert req('/api/events', dict(click, business='omit', plan='featured', region='pensacola-fl'))[0] == 200
+assert req('/api/events', dict(click, wd=True))[0] == 200
+assert db.execute('SELECT detail,business_slug,plan,region FROM analytics_events WHERE path=? AND detail IS NOT NULL AND automation=0', (guide,)).fetchall() == [('housecallpro-standard', None, None, None)]
+status, admin, _ = req('/admin/stats?range=7', cookie='admin_session=admin-test')
+t = Text()
+t.feed(admin)
+stats = ' '.join(' '.join(t.parts).split())
+assert status == 200 and '1 guide view · 1 message copy' in stats, stats
+assert 'Housecall Pro Standard link only 1 0 GetResponse Standard link only 0 0' in stats, stats
+print('PASS: estimate templates, regular links, sitemap, allowed actions, opt-out, privacy, admin totals and automation filtering.')

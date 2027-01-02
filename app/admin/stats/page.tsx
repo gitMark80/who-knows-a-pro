@@ -5,7 +5,8 @@ import { Footer } from '@/components/site/footer';
 import { Header } from '@/components/site/header';
 import { regions, trades } from '@/data/catalog';
 import { currentAdminEmail } from '@/db/auth';
-import { STAT_RANGES, parseRange, rangeStart, statTotals, statsByDay, statsByPlace, statsBySource, type DayRow } from '@/db/stats';
+import { guideLinks, guidePath, vendors } from '@/lib/estimate-guide';
+import { STAT_RANGES, estimateGuideStats, parseRange, rangeStart, statTotals, statsByDay, statsByPlace, statsBySource, type DayRow } from '@/db/stats';
 import { NoCountToggle } from './no-count-toggle';
 
 export const dynamic = 'force-dynamic';
@@ -46,7 +47,9 @@ export default async function StatsPage({ searchParams }: { searchParams: Promis
   if (!await currentAdminEmail()) redirect('/admin');
   const range = parseRange((await searchParams).range);
   const since = rangeStart(range);
-  const [totals, days, sources, cities, categories] = await Promise.all([
+  const links = guideLinks();
+  const [guide, totals, days, sources, cities, categories] = await Promise.all([
+    estimateGuideStats(since),
     statTotals(since), statsByDay(30), statsBySource(since), statsByPlace('region', since), statsByPlace('trade', since),
   ]);
   const label = range === '1' ? 'today' : range === 'all' ? 'all time' : `last ${range} days`;
@@ -93,6 +96,24 @@ export default async function StatsPage({ searchParams }: { searchParams: Promis
       <table className="mt-3 w-full min-w-[640px] text-sm"><thead><tr className="border-b text-xs text-slate-500"><th className="py-2 text-left font-semibold">Source</th><th className={head}>Visits</th><th className={head}>Returning</th><th className={head}>Profile views</th><th className={head}>Quotes</th><th className={head}>Claims</th><th className={head}>Checkouts</th><th className={head}>Paid</th></tr></thead>
         <tbody>{sources.map((row) => <tr key={row.source} className="border-b border-slate-100"><td className="py-2 font-semibold capitalize">{row.source}</td><td className={cell}>{zero(row.visits)}</td><td className={cell}>{zero(row.returning)}</td><td className={cell}>{zero(row.views)}</td><td className={cell}>{zero(row.quotes)}</td><td className={cell}>{zero(row.claims)}</td><td className={cell}>{zero(row.checkouts)}</td><td className={cell}>{zero(row.activations)}</td></tr>)}</tbody></table>
       {!sources.length ? <p className="mt-3 text-sm text-slate-500">Nothing recorded for this range yet.</p> : null}
+    </section>
+
+    <section className="rounded-2xl border bg-white p-5">
+      <h2 className="text-lg font-black"><a href={guidePath} className="underline underline-offset-4">Estimate follow-up guide</a>, {label}</h2>
+      <p className="mt-2 text-sm text-slate-600">{fmt(guide.views)} guide {guide.views === 1 ? 'view' : 'views'} · {fmt(guide.copies)} message {guide.copies === 1 ? 'copy' : 'copies'}</p>
+      <table className="mt-3 w-full text-sm">
+        <thead><tr className="border-b text-xs text-slate-600">
+          <th className="py-2 text-left">Provider</th><th className={head}>Standard clicks</th><th className={head}>Affiliate clicks</th>
+        </tr></thead>
+        <tbody>{Object.values(links).map(({ vendor, sponsored }) => <tr key={vendor} className="border-b border-slate-100">
+          <th scope="row" className="py-2 text-left">{vendors[vendor].name}
+            <span className="block text-xs font-normal text-slate-600">{sponsored ? 'Affiliate link configured' : 'Standard link only'}</span>
+          </th>
+          <td className={cell}>{fmt(guide[vendor].standard)}</td>
+          <td className={cell}>{fmt(guide[vendor].affiliate)}</td>
+        </tr>)}</tbody>
+      </table>
+      <p className="mt-3 text-xs leading-5 text-slate-600">Counts include repeat actions. Standard links earn no commission. Check the partner dashboard for approved signups and earnings.</p>
     </section>
 
     <div className="grid gap-6 lg:grid-cols-2">

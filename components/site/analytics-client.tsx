@@ -1,5 +1,6 @@
 'use client';
 
+import type { GuideEvent, Vendor } from '@/lib/estimate-guide';
 import { useEffect } from 'react';
 
 const COOKIE = 'wkap_src';
@@ -52,9 +53,9 @@ function countVisit() {
   } catch { /* Counting is optional. */ }
 }
 
-type ClientEvent = 'pricing_viewed' | 'claim_page_viewed' | 'claim_started' | 'site_visit';
+type ClientEvent = GuideEvent | 'pricing_viewed' | 'claim_page_viewed' | 'claim_started' | 'site_visit';
 
-export function sendClientEvent(event: ClientEvent, extra: { region?: string; trade?: string; plan?: string; business?: string; visit?: 'new' | 'returning' } = {}) {
+export function sendClientEvent(event: ClientEvent, extra: { detail?: Vendor; region?: string; trade?: string; plan?: string; business?: string; visit?: 'new' | 'returning' } = {}) {
   try {
     const body = JSON.stringify({
       event,
