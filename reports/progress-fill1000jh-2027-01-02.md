@@ -21,7 +21,7 @@ Data commits `2489737cac9d455330f288e541c0ad843229658d` and `5370093c441113f8d03
 
 ## Contacts and historical checks
 
-Checked 18,181 baseline cards across 7,734 profiles for missing contact fields and made 1,543 official-source attempts. Confirmed 63 existing-card click-to-call links and 57 profiles with the correct phone and direct website links. 12,173 still-public original cards lack a phone. 0 still-public original cards lack a website field. Zero website fields added. Five associated profile pages still need verification of the matching phone and website pair. 0 published phone updates await live verification.
+Checked 18,181 baseline cards across 7,734 profiles for missing contact fields and made 1,543 official-source attempts. Confirmed 63 existing-card click-to-call links and 62 profiles with the correct phone and direct website links. 12,173 still-public original cards lack a phone. 0 still-public original cards lack a website field. Zero website fields added. Five associated profiles use a different official page on the same business website, verified separately. 0 published phone updates await live verification.
 
 Forensic Home Inspections identified itself as a national brand. Verified public suppression of 3 cards through the website filter. No business data was deleted. Approval, non-test, claim and billing preservation checks passed, as did TypeScript and placement eligibility validation. Retail Fix It and Command7 had no live matches. Prior unsupported historical flags remain open, including the 22 ScreenIT pool-service category flags and the Wright Appliance Repair identity flag.
 
