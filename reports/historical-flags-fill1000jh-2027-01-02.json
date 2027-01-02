@@ -1,0 +1,56 @@
+{
+  "baselineCommit": "f10671d7f2864137dcfdd739028f2dd2acfbd5d2",
+  "asOf": "2027-01-02",
+  "priorFlags": "historical-flags-fill1000jg-2027-01-01.json",
+  "priorOpenFlagsRetained": true,
+  "nationalBrandPublicSuppressions": [
+    {
+      "slug": "forensic-home-inspections",
+      "city": "atlanta-ga",
+      "category": "home-inspections",
+      "liveSuppressed": true,
+      "displayed": 17,
+      "observedDeployment": "dpl_ErJ5Cj4dPCjbE5t7h1ugN7LGspVX"
+    },
+    {
+      "slug": "forensic-home-inspections",
+      "city": "miami-fl",
+      "category": "home-inspections",
+      "liveSuppressed": true,
+      "displayed": 14,
+      "observedDeployment": "dpl_ErJ5Cj4dPCjbE5t7h1ugN7LGspVX"
+    },
+    {
+      "slug": "forensic-home-inspections",
+      "city": "orlando-fl",
+      "category": "home-inspections",
+      "liveSuppressed": true,
+      "displayed": 19,
+      "observedDeployment": "dpl_ErJ5Cj4dPCjbE5t7h1ugN7LGspVX"
+    }
+  ],
+  "newUnsupportedHistoricalPlacements": [],
+  "specificReviews": [
+    {
+      "name": "Retail Fix It",
+      "urls": [
+        "https://www.retailfixit.com/services/national-locksmith"
+      ],
+      "finding": "National retail and commercial locksmith matching. No baseline public card matched the brand or domain."
+    },
+    {
+      "name": "Command7",
+      "urls": [
+        "https://www.command7.com/"
+      ],
+      "finding": "No baseline public card matched the brand or domain."
+    },
+    {
+      "name": "C&D Industrial Maintenance",
+      "urls": [
+        "https://www.cdindmaint.com/residential-garage-doors"
+      ],
+      "finding": "Separately identifies a direct residential garage door operation across eight states. Review each city and local brand fit before adding any placements."
+    }
+  ]
+}
