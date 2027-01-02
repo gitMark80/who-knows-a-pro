@@ -7,6 +7,9 @@
  * and billing are preserved. Do not add local-branch exceptions for nationals.
  */
 export const excludedWebsiteDomains = [
+  // Forensic Home Inspections identifies itself as a national inspection company.
+  'forensichomeinspections.com',
+
   // Bass Pro Shops and Cabela’s operate these boating centers nationally.
   'bassproboatingcenters.com',
   'bugdoctor911.com',
